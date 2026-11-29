@@ -649,13 +649,6 @@ main {
   flex-wrap: wrap;
 }
 
-.quick-toggles {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex: 0 0 auto;
-}
-
 .toggle-chip {
   display: inline-flex;
   align-items: center;
@@ -1084,8 +1077,7 @@ main {
 }
 
 /* Screenshot & Banner Media Frame on Card */
-.card-media,
-.card-screenshot-wrap {
+.card-media {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -1096,8 +1088,7 @@ main {
 }
 
 /* Skeleton shimmer */
-.card-media.loading-shimmer::after,
-.card-screenshot-wrap.loading-shimmer::after {
+.card-media.loading-shimmer::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -1120,8 +1111,7 @@ main {
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
 }
 
-.card-media:hover .card-screenshot,
-.card-screenshot-wrap:hover .card-screenshot {
+.card-media:hover .card-screenshot {
   transform: scale(1.03);
 }
 
@@ -1156,8 +1146,7 @@ main {
   backdrop-filter: blur(2px);
 }
 
-.card-media:hover .screenshot-hover-overlay,
-.card-screenshot-wrap:hover .screenshot-hover-overlay {
+.card-media:hover .screenshot-hover-overlay {
   opacity: 1;
 }
 
@@ -1176,8 +1165,7 @@ main {
   transition: transform 0.2s ease;
 }
 
-.card-media:hover .screenshot-quicklook-pill,
-.card-screenshot-wrap:hover .screenshot-quicklook-pill {
+.card-media:hover .screenshot-quicklook-pill {
   transform: translateY(0);
 }
 
@@ -1315,12 +1303,6 @@ main {
   background: var(--border);
 }
 
-.app-primary-cat {
-  font-size: 11.5px;
-  color: var(--text-tertiary);
-  text-transform: capitalize;
-}
-
 /* Favorite Star Button */
 .fav-btn {
   background: transparent;
@@ -1358,8 +1340,7 @@ main {
 }
 
 /* Card Meta Row (Stars, Languages, Activity) */
-.app-meta,
-.app-tags {
+.app-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1439,26 +1420,6 @@ main {
   margin-left: auto;
 }
 
-.tag {
-  font-size: 11px;
-  font-weight: 500;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: var(--border);
-  color: var(--text-secondary);
-}
-
-.tag.lang {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.tag.lang img {
-  width: 12px;
-  height: 12px;
-}
-
 /* Card Links & Action Buttons */
 .app-links {
   display: flex;
@@ -1508,10 +1469,6 @@ main {
 
 .btn-details:hover {
   color: var(--text) !important;
-}
-
-.btn-preview-shots {
-  color: var(--accent) !important;
 }
 
 /* ===== APP GRID (Compact Mode) ===== */
@@ -1736,12 +1693,6 @@ main {
   gap: 12px;
 }
 
-.dot-btn {
-  cursor: pointer;
-  border: none;
-  outline: none;
-}
-
 .quicklook-title {
   flex: 1;
   text-align: center;
@@ -1957,10 +1908,6 @@ main {
 }
 
 /* ===== New Interactive & Discovery Components ===== */
-.quicklinks {
-  align-items: center;
-  flex-wrap: wrap;
-}
 
 .quicklink-btn {
   display: inline-flex;
@@ -2032,101 +1979,17 @@ main {
   font-weight: 600;
 }
 
-/* Clickable Language Tag Buttons on Cards */
-.tag-btn {
-  border: 1px solid transparent;
-  font-family: inherit;
-  cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-}
-
-.tag-btn:hover {
-  border-color: var(--border-strong);
-  color: var(--text);
-}
-
-.tag-btn.active {
-  background: rgba(var(--accent-rgb), 0.14);
-  border-color: rgba(var(--accent-rgb), 0.35);
-  color: var(--accent-text);
-}
-
-/* GitHub Repository Metadata Tags */
-.tag-stars {
-  background: rgba(255, 159, 10, 0.14);
-  color: var(--stars-text);
-  font-weight: 600;
-  border: 1px solid rgba(255, 159, 10, 0.28);
-}
-
-[data-theme="dark"] .tag-stars {
-  color: #fbbf24;
-  background: rgba(255, 159, 10, 0.16);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .tag-stars {
-    color: #fbbf24;
-    background: rgba(255, 159, 10, 0.16);
-  }
-}
-
-.tag-license {
-  font-family: var(--mono-font);
-  font-size: 10.5px;
-  opacity: 0.85;
-}
-
-/* Download Latest Release Button */
+/* Download Latest Release Button (cards, details panel, Quick Look) */
 .btn-download-release {
-  color: #15803d !important;
+  color: var(--success-text) !important;
   background: rgba(52, 199, 89, 0.12) !important;
-  border-color: rgba(52, 199, 89, 0.32) !important;
+  border-color: rgba(52, 199, 89, 0.34) !important;
   font-weight: 600 !important;
 }
 
 .btn-download-release:hover {
   background: rgba(52, 199, 89, 0.22) !important;
   border-color: rgba(52, 199, 89, 0.48) !important;
-}
-
-[data-theme="dark"] .btn-download-release {
-  color: #4ade80 !important;
-  background: rgba(52, 199, 89, 0.15) !important;
-  border-color: rgba(52, 199, 89, 0.35) !important;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .btn-download-release {
-    color: #4ade80 !important;
-    background: rgba(52, 199, 89, 0.15) !important;
-    border-color: rgba(52, 199, 89, 0.35) !important;
-  }
-}
-
-.tag-updated {
-  color: var(--text-tertiary);
-  background: transparent;
-  border: 1px dashed var(--border-strong);
-  font-size: 10.5px;
-}
-
-.tag-archived {
-  background: rgba(255, 59, 48, 0.12);
-  color: var(--danger-text);
-  border: 1px solid rgba(255, 59, 48, 0.28);
-  font-weight: 600;
-}
-
-/* Card Share Button */
-.btn-share-app {
-  margin-left: auto;
-  padding: 5px 8px !important;
-  color: var(--text-secondary) !important;
-}
-
-.btn-share-app:hover {
-  color: var(--text) !important;
 }
 
 /* QuickLook Thumbnail Strip & Share Button */
@@ -2801,9 +2664,7 @@ main {
     align-items: center;
   }
 
-  .quick-toggles {
-    flex-wrap: wrap;
-  }
+  
 
   .toolbar-right {
     margin-left: auto;

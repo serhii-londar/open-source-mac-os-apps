@@ -601,13 +601,8 @@
 
   function renderStats() {
     document.getElementById("stat-apps").textContent = state.apps.length;
-    const withShots = state.apps.filter((a) => a._hasScreenshots).length;
-    const shotStat = document.getElementById("stat-screenshots");
-    if (shotStat) shotStat.textContent = withShots;
 
-    const rootCategoryCount = state.categories.filter((c) => !c.parent).length +
-      state.categories.filter((c) => c.parent).length;
-    document.getElementById("stat-categories").textContent = rootCategoryCount;
+    document.getElementById("stat-categories").textContent = state.categories.length;
 
     const langSet = new Set();
     state.apps.forEach((app) => app._languages.forEach((l) => langSet.add(l)));
@@ -643,7 +638,6 @@
         if (children.length > 0) {
           const expanded = state.expandedCategories.has(cat.id);
           row.classList.add("has-children");
-          if (expanded) row.classList.add("is-expanded");
           const listId = `cat-children-${cat.id.replace(/[^a-z0-9-]/g, "-")}`;
 
           const toggle = document.createElement("button");
@@ -1950,13 +1944,11 @@
   function setupQuickLookModal() {
     const backdrop = document.getElementById("quicklook-backdrop");
     const closeBtn = document.getElementById("quicklook-close");
-    const closeDot = document.getElementById("quicklook-close-dot");
     const prevBtn = document.getElementById("quicklook-prev");
     const nextBtn = document.getElementById("quicklook-next");
 
     backdrop.addEventListener("click", closeQuickLook);
     closeBtn.addEventListener("click", closeQuickLook);
-    if (closeDot) closeDot.addEventListener("click", closeQuickLook);
     prevBtn.addEventListener("click", quickLookPrev);
     nextBtn.addEventListener("click", quickLookNext);
   }
@@ -2230,7 +2222,6 @@
 
     const backdrop = document.getElementById("submit-backdrop");
     const closeBtn = document.getElementById("submit-close");
-    const closeDot = document.getElementById("submit-close-dot");
     const copyBtn = document.getElementById("copy-submit-json");
     const outputEl = document.getElementById("submit-json-output");
 
@@ -2285,7 +2276,6 @@
     openBtn.addEventListener("click", openSubmit);
     backdrop.addEventListener("click", closeSubmit);
     closeBtn.addEventListener("click", closeSubmit);
-    if (closeDot) closeDot.addEventListener("click", closeSubmit);
 
     fields.forEach((id) => {
       const el = document.getElementById(id);
