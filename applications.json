@@ -1,6 +1,22 @@
 {
     "applications": [
         {
+            "short_description": "Finds and cleans build folders (node_modules, target, build, .gradle) across all your projects, including nested ones, by running each toolchain's own clean command. Open source.",
+            "categories": [
+                "utilities"
+            ],
+            "repo_url": "https://github.com/dizitart/kruftle",
+            "title": "Kruftle",
+            "icon_url": "https://raw.githubusercontent.com/dizitart/kruftle/main/assets/icon/kruftle-512.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/dizitart/kruftle/main/tool/demo/kruftle-demo.gif"
+            ],
+            "official_site": "https://kruftle.dizitart.com",
+            "languages": [
+                "dart"
+            ]
+        },
+        {
             "short_description": "Live bilingual subtitles for videos, streams and online classes using system audio and configurable speech and translation services.",
             "categories": [
                 "audio",
@@ -6543,7 +6559,7 @@
             ]
         },
         {
-            "short_description": "Monitor your Mac's fan speed and CPU temperature from your Notification Center. ",
+            "short_description": "Monitor your Mac's fan speeds and CPU and GPU temperatures from the menu bar, a floating window, and widgets.",
             "categories": [
                 "system"
             ],
@@ -6551,11 +6567,11 @@
             "title": "Fanny",
             "icon_url": "",
             "screenshots": [
-                "https://cloud.githubusercontent.com/assets/10573489/26471886/ac78360e-4171-11e7-8b89-1e27fe6a582e.png"
+                "https://raw.githubusercontent.com/DanielStormApps/Fanny/master/readme-assets/fanny-screenshot.jpg"
             ],
-            "official_site": "",
+            "official_site": "https://www.fannywidget.com",
             "languages": [
-                "objective_c"
+                "swift"
             ]
         },
         {
@@ -11039,6 +11055,7 @@
             ],
             "repo_url": "https://github.com/sane-apps/SaneClip",
             "title": "SaneClip",
+            "source_available": true,
             "icon_url": "https://raw.githubusercontent.com/sane-apps/SaneClip/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256%402x.png",
             "screenshots": [
                 "https://raw.githubusercontent.com/sane-apps/SaneClip/main/docs/images/screenshot-popover.png",
@@ -11057,6 +11074,7 @@
             ],
             "repo_url": "https://github.com/sane-apps/SaneHosts",
             "title": "SaneHosts",
+            "source_available": true,
             "icon_url": "https://raw.githubusercontent.com/sane-apps/SaneHosts/main/SaneHosts/Assets.xcassets/AppIcon.appiconset/icon_256x256%402x.png",
             "screenshots": [
                 "https://raw.githubusercontent.com/sane-apps/SaneHosts/main/website/screenshot.png"
@@ -11093,6 +11111,7 @@
             ],
             "repo_url": "https://github.com/sane-apps/SaneClick",
             "title": "SaneClick",
+            "source_available": true,
             "icon_url": "https://raw.githubusercontent.com/sane-apps/SaneClick/main/SaneClick/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256%402x.png",
             "screenshots": [
                 "https://raw.githubusercontent.com/sane-apps/SaneClick/main/docs/screenshots/main-window.png"
@@ -24425,6 +24444,515 @@
                 "go",
                 "swift"
             ]
+        },
+        {
+            "short_description": "Reverse mouse scrolling independently of the trackpad, map multitouch gestures, and draw shapes to launch apps.",
+            "categories": [
+                "menubar",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/sailjkeee/gestures-and-scroll",
+            "title": "Gestures & Scroll",
+            "icon_url": "",
+            "screenshots": [],
+            "official_site": "https://github.com/sailjkeee/gestures-and-scroll",
+            "languages": [
+                "swift",
+                "c"
+            ]
+        },
+        {
+            "title": "Verticar",
+            "short_description": "Use an iPad as a portrait display over Sidecar.",
+            "categories": [
+                "menubar",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/sarogreco/Verticar",
+            "icon_url": "https://raw.githubusercontent.com/sarogreco/Verticar/main/docs/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/sarogreco/Verticar/main/docs/screenshot.jpg"
+            ],
+            "official_site": "",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "Sill",
+            "short_description": "Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers.",
+            "categories": [
+                "utilities",
+                "window-management"
+            ],
+            "repo_url": "https://github.com/Saffsanity/sill",
+            "icon_url": "https://raw.githubusercontent.com/Saffsanity/sill/main/iOSClient/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg",
+                "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg",
+                "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg"
+            ],
+            "official_site": "https://getsill.app",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "short_description": "Command-line tool that speaks developer jargon aloud from a community pronunciation dictionary.",
+            "categories": [
+                "terminal",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/anzy-renlab-ai/pronounce",
+            "title": "say-it",
+            "icon_url": "https://pronounce.renlab.ai/icon-512.png",
+            "screenshots": [
+                "https://pronounce.renlab.ai/demo.gif"
+            ],
+            "official_site": "https://pronounce.renlab.ai",
+            "languages": [
+                "shell"
+            ]
+        },
+        {
+            "short_description": "Menu bar app that arranges every window on the display with one keystroke, with layouts that adapt to the window count and screen shape.",
+            "categories": [
+                "window-management"
+            ],
+            "repo_url": "https://github.com/ordino-app/ordino",
+            "title": "ordino",
+            "icon_url": "https://raw.githubusercontent.com/ordino-app/ordino/main/web/apple-touch-icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/ordino-app/ordino/main/docs/media/demo.gif"
+            ],
+            "official_site": "https://ordino-app.github.io/ordino/",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "lpm",
+            "short_description": "Desktop app that starts a project's dev servers in one click and runs coding agents such as Claude Code and Codex beside them in a built-in terminal.",
+            "categories": [
+                "development",
+                "terminal"
+            ],
+            "repo_url": "https://github.com/gug007/lpm",
+            "icon_url": "https://raw.githubusercontent.com/gug007/lpm/main/desktop/frontend/src-tauri/icons/128x128@2x.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/gug007/lpm/main/website/public/og/lpm-app-window.jpg"
+            ],
+            "official_site": "https://lpm.cx",
+            "languages": [
+                "rust",
+                "typescript"
+            ]
+        },
+        {
+            "short_description": "Desktop app for chatting with self-hosted AI agents that have their own computers, memory, and scheduled tasks.",
+            "categories": [
+                "chat",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/elie222/rakazo",
+            "title": "Rakazo",
+            "icon_url": "https://rakazo.com/brand/kit/rakazo-icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/elie222/rakazo/main/docs/screenshots/readme/groups.png",
+                "https://raw.githubusercontent.com/elie222/rakazo/main/docs/screenshots/readme/routines.png"
+            ],
+            "official_site": "https://rakazo.com",
+            "languages": [
+                "typescript"
+            ]
+        },
+        {
+            "title": "Ladder",
+            "short_description": "Workspace for AI coding agents that runs Claude Code, Codex and ACP agents across many repos in one window, with approval cards, a git worktree per session and plan usage limits.",
+            "categories": [
+                "development",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/nicolocardozo/ladder",
+            "icon_url": "https://raw.githubusercontent.com/nicolocardozo/ladder/main/brand/app-icon/png/circuit/ladder-256.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/nicolocardozo/ladder/main/docs/images/ladder.png"
+            ],
+            "official_site": "https://itsladder.dev",
+            "languages": [
+                "typescript"
+            ]
+        },
+        {
+            "title": "FreeAITokens",
+            "short_description": "Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.",
+            "categories": [
+                "development",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/timchosen/freeaitokens",
+            "icon_url": "https://raw.githubusercontent.com/timchosen/freeaitokens/main/desktop/icons/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/timchosen/freeaitokens/main/site/static/shots/app-light.webp"
+            ],
+            "official_site": "https://freeaitokens.co",
+            "languages": [
+                "typescript"
+            ]
+        },
+        {
+            "title": "KeyCream",
+            "short_description": "Menu bar app that plays recorded mechanical keyboard switch sounds as you type, with seven sound packs and support for Mechvibes packs.",
+            "categories": [
+                "audio",
+                "keyboard",
+                "menubar"
+            ],
+            "repo_url": "https://github.com/halitsever/keycream",
+            "icon_url": "https://raw.githubusercontent.com/halitsever/keycream/main/Resources/Icons/AppIcon-1024.png",
+            "screenshots": [],
+            "official_site": "https://halitsever.github.io/keycream/",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "Glyph Bot",
+            "short_description": "Chat with your AI agents over a local folder of notes you own; each reply shows what it read, and nothing is saved until you approve it.",
+            "categories": [
+                "productivity"
+            ],
+            "repo_url": "https://github.com/fru-dev3/glyph-studio",
+            "icon_url": "https://raw.githubusercontent.com/fru-dev3/glyph/main/assets/family/studio-512.png",
+            "screenshots": [
+                "https://glyph.fru.dev/bot/chat-sources.webp",
+                "https://glyph.fru.dev/bot/01-home.webp"
+            ],
+            "official_site": "https://glyph.fru.dev/bot",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "Any2WebP",
+            "short_description": "Batch convert images to WebP or GIF and create animations from stills or video clips on your Mac.",
+            "categories": [
+                "images",
+                "video"
+            ],
+            "repo_url": "https://github.com/ixiehao/Any2WebP",
+            "icon_url": "https://raw.githubusercontent.com/ixiehao/Any2WebP/v0.2.30/src-tauri/icons/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/ixiehao/Any2WebP/v0.2.30/docs/assets/any2webp-en.png"
+            ],
+            "official_site": "https://ixiehao.github.io/Any2WebP/",
+            "languages": [
+                "rust",
+                "javascript"
+            ]
+        },
+        {
+            "short_description": "Menu bar app that shows what is using your memory, groups helper processes into apps, and frees memory by quitting apps or pausing idle Claude Code sessions.",
+            "categories": [
+                "menubar",
+                "system"
+            ],
+            "repo_url": "https://github.com/ryan-helou/MacMemoryMonitor",
+            "title": "Mac Memory Monitor",
+            "icon_url": "https://raw.githubusercontent.com/ryan-helou/MacMemoryMonitor/main/docs/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/ryan-helou/MacMemoryMonitor/main/docs/main.png",
+                "https://raw.githubusercontent.com/ryan-helou/MacMemoryMonitor/main/docs/history.png"
+            ],
+            "official_site": "",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "Grain",
+            "short_description": "Cinema for Mac, iPhone and iPad: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player.",
+            "categories": [
+                "player",
+                "video"
+            ],
+            "repo_url": "https://github.com/w3ltyyy/Grain",
+            "icon_url": "https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/cover-en.webp",
+                "https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/title-en.webp"
+            ],
+            "official_site": "https://grained.space",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "macleanup",
+            "short_description": "Safe-by-default cleanup from the terminal: 28 numbered sections, per-section confirmation and a real dry run that previews every path before anything is deleted.",
+            "categories": [
+                "utilities",
+                "system",
+                "terminal"
+            ],
+            "repo_url": "https://github.com/aoneahsan/macleanup",
+            "icon_url": "https://macleanup.aoneahsan.com/assets/pwa/apple-touch-icon.png",
+            "screenshots": [],
+            "official_site": "https://macleanup.aoneahsan.com",
+            "languages": [
+                "shell",
+                "javascript"
+            ]
+        },
+        {
+            "short_description": "Real-time collaboration for MuseScore: several people edit the same music score at once, with live cursors.",
+            "categories": [
+                "audio",
+                "music",
+                "editors"
+            ],
+            "repo_url": "https://github.com/specialith/ploq-app",
+            "title": "Ploq",
+            "icon_url": "https://raw.githubusercontent.com/specialith/ploq-app/main/share/icons/Ploq/Ploq_512x512.png",
+            "screenshots": [
+                "https://ploq.app/hero/hero-poster.jpg"
+            ],
+            "official_site": "https://ploq.app",
+            "languages": [
+                "cpp"
+            ]
+        },
+        {
+            "title": "Not Boring Notch",
+            "short_description": "Notch app for coding agent status (Claude Code, Codex, pi, OpenCode), music with synced lyrics, a file shelf and an app launcher.",
+            "categories": [
+                "utilities",
+                "menubar"
+            ],
+            "repo_url": "https://github.com/AllenReder/not-boring-notch",
+            "icon_url": "https://raw.githubusercontent.com/AllenReder/not-boring-notch/main/assets/app-icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/AllenReder/not-boring-notch/main/assets/demo.gif"
+            ],
+            "official_site": "https://github.com/AllenReder/not-boring-notch",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "tablex",
+            "short_description": "Native database client written in Rust for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, MongoDB, Redis and ClickHouse, with each database supported by a separate driver plugin.",
+            "categories": [
+                "database"
+            ],
+            "repo_url": "https://github.com/tablex-org/tablex",
+            "icon_url": "https://raw.githubusercontent.com/tablex-org/tablex/main/.github/logo.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/tablex-org/tablex/main/.github/screenshots/sql-results.png",
+                "https://raw.githubusercontent.com/tablex-org/tablex/main/.github/screenshots/mongodb.png",
+                "https://raw.githubusercontent.com/tablex-org/tablex/main/.github/screenshots/diagram.png"
+            ],
+            "official_site": "https://tablex-org.github.io",
+            "languages": [
+                "rust"
+            ]
+        },
+        {
+            "short_description": "Mirror and control Android phones from your Mac, with an MCP server that lets AI agents drive the phone.",
+            "categories": [
+                "development"
+            ],
+            "repo_url": "https://github.com/Zfinix/another",
+            "title": "Another",
+            "icon_url": "https://raw.githubusercontent.com/Zfinix/another/main/src-tauri/icons/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/Zfinix/another/main/shot.png"
+            ],
+            "official_site": "",
+            "languages": [
+                "rust",
+                "typescript"
+            ]
+        },
+        {
+            "title": "Pilothouse",
+            "short_description": "Runs terminal coding agents (Claude Code, Codex, Gemini CLI, Antigravity, opencode) side by side in tabs, with one inbox for their approvals and an iPhone app or browser to answer them away from the desk.",
+            "categories": [
+                "terminal",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/aemresrbyk/pilothouse",
+            "icon_url": "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/logo-240.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/demo.gif",
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/gallery-1-hero.png",
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/gallery-2-features.png"
+            ],
+            "official_site": "https://usepilothouse.com",
+            "languages": [
+                "typescript",
+                "swift"
+            ]
+        },
+        {
+            "title": "Trek",
+            "short_description": "Native app that runs Claude Code, Codex, OpenCode, Cursor, Copilot and other coding agents, plus API and local models, from one inbox, with approvals, per-turn diffs and undo, worktrees, a terminal and a browser beside each thread.",
+            "categories": [
+                "development",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/dokyit/Trek",
+            "icon_url": "https://raw.githubusercontent.com/dokyit/Trek/main/docs/assets/trek-icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/dokyit/Trek/main/docs/assets/screenshots/mac/hero-paper.png",
+                "https://raw.githubusercontent.com/dokyit/Trek/main/docs/assets/screenshots/mac/approval-night.png"
+            ],
+            "official_site": "https://trekdesktop.com",
+            "languages": [
+                "rust",
+                "swift"
+            ]
+        },
+        {
+            "title": "OpenAutark",
+            "short_description": "Free open-source desktop app for your own AI team: a manager, specialist agents, memory and tasks on your PC, running on the AI plans you already pay for.",
+            "categories": [
+                "productivity"
+            ],
+            "repo_url": "https://github.com/teydra/OpenAutark",
+            "icon_url": "https://raw.githubusercontent.com/teydra/OpenAutark/main/apps/desktop/assets/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/teydra/OpenAutark/main/docs/screenshots/main-window.png"
+            ],
+            "official_site": "https://openautark.com",
+            "languages": [
+                "typescript"
+            ]
+        },
+        {
+            "title": "OpenVireo",
+            "short_description": "Password manager that keeps your vault in a local KeePass (KDBX) file or syncs it end-to-end encrypted across devices. A fork of KeePassXC.",
+            "categories": [
+                "security",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/openvireo/openvireo",
+            "icon_url": "https://openvireo.com/assets/brand/openvireo-app-icon-1024.png",
+            "screenshots": [
+                "https://openvireo.com/assets/img/screenshots/database_view.png",
+                "https://openvireo.com/assets/img/screenshots/account_start_screen.png"
+            ],
+            "official_site": "https://openvireo.com",
+            "languages": [
+                "cpp"
+            ]
+        },
+        {
+            "title": "Destiny Release Verifier",
+            "short_description": "Open-source MIT CLI for offline macOS Developer ID notarization, Sparkle Ed25519 signature, and CycloneDX 1.6 SBOM verification.",
+            "categories": [
+                "security",
+                "other-development"
+            ],
+            "repo_url": "https://github.com/karany97/destiny",
+            "icon_url": "https://nandai.org/assets/icons/destiny-lovebird-v7-512.png",
+            "screenshots": [],
+            "official_site": "https://nandai.org/opensource",
+            "languages": [
+                "Shell",
+                "Python"
+            ]
+        },
+        {
+            "short_description": "Developer-focused activity monitor that shows every dev server, port, project, container, database and coding agent, and lets you start, stop or fix them.",
+            "categories": [
+                "system",
+                "other-development"
+            ],
+            "repo_url": "https://github.com/islandboymv/devtop",
+            "title": "Devtop",
+            "icon_url": "https://raw.githubusercontent.com/islandboymv/devtop/main/Resources/icon-256.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/islandboymv/devtop/main/docs/images/overview-dark.png",
+                "https://raw.githubusercontent.com/islandboymv/devtop/main/docs/images/stacks.png"
+            ],
+            "official_site": "https://devtop.islandboy.xyz/",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "title": "macup",
+            "short_description": "Fast, DAG-parallel macOS update orchestrator for Homebrew, toolchains, editor extensions, and apps with a Bubble Tea TUI, silent launchd Autopilot, and offline rollback.",
+            "categories": [
+                "development",
+                "terminal",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/HMarzban/macup",
+            "icon_url": "https://hmarzban.github.io/macup/icon-512.png",
+            "screenshots": [
+                "https://hmarzban.github.io/macup/preview.png",
+                "https://hmarzban.github.io/macup/preview-dag.png",
+                "https://hmarzban.github.io/macup/preview-autopilot.png"
+            ],
+            "official_site": "https://hmarzban.github.io/macup/",
+            "languages": [
+                "go"
+            ]
+        },
+        {
+            "title": "Nudge Lamp",
+            "short_description": "Menu bar light bulb that shows when a Claude Code session is waiting for permission, asking a question or finished, and jumps to its terminal tab in iTerm2, Terminal, Ghostty or Rex.",
+            "categories": [
+                "menubar",
+                "development"
+            ],
+            "repo_url": "https://github.com/yoshimoriryu/nudge-lamp",
+            "icon_url": "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/showcase.gif",
+                "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/walk.gif"
+            ],
+            "official_site": "https://yoshimoriryu.github.io/nudge-lamp/",
+            "languages": [
+                "swift"
+            ]
+        },
+        {
+            "short_description": "Turns RAW photo series into time-lapse videos: finds exposure ramps, removes flicker, keyframes and astro tools, exports ProRes or HEVC.",
+            "categories": [
+                "video",
+                "images"
+            ],
+            "repo_url": "https://github.com/t-kramarczyk/lapsewerk",
+            "title": "Lapsewerk",
+            "icon_url": "",
+            "screenshots": [
+                "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step2.png",
+                "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/compare.png"
+            ],
+            "official_site": "https://lapsewerk.de/en/",
+            "languages": [
+                "rust"
+            ]
+        },
+        {
+            "short_description": "Multi-panel file manager with tabs and built-in text, hex, image, PDF, HTML and Markdown viewers.",
+            "categories": [
+                "finder"
+            ],
+            "repo_url": "https://github.com/benny-cz/FileCat",
+            "title": "FileCat",
+            "icon_url": "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/images/filecat-icon-72.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/screenshots/macos/ClassicDark.png"
+            ],
+            "official_site": "https://github.com/benny-cz/FileCat",
+            "languages": [
+                "c_sharp"
+            ],
+            "macos_version": "26.0"
         }
     ]
 }
