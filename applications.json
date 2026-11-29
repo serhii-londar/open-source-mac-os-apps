@@ -24918,6 +24918,24 @@
             "languages": [
                 "swift"
             ]
+        },
+        {
+            "short_description": "Turns RAW photo series into time-lapse videos: finds exposure ramps, removes flicker, keyframes and astro tools, exports ProRes or HEVC.",
+            "categories": [
+                "video",
+                "images"
+            ],
+            "repo_url": "https://github.com/t-kramarczyk/lapsewerk",
+            "title": "Lapsewerk",
+            "icon_url": "",
+            "screenshots": [
+                "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step2.png",
+                "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/compare.png"
+            ],
+            "official_site": "https://lapsewerk.de/en/",
+            "languages": [
+                "rust"
+            ]
         }
     ]
 }
