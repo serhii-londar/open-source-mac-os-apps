@@ -29,21 +29,21 @@
     "keyboard" : 21,
     "mail" : 14,
     "medical" : 2,
-    "menubar" : 160,
+    "menubar" : 159,
     "music" : 20,
     "news" : 5,
     "notes" : 33,
     "other" : 27,
     "player" : 9,
     "podcast" : 6,
-    "productivity" : 152,
+    "productivity" : 151,
     "screensaver" : 12,
     "security" : 19,
     "sharing-files" : 15,
     "social-networking" : 9,
     "streaming" : 2,
     "subtitles" : 3,
-    "system" : 59,
+    "system" : 58,
     "terminal" : 37,
     "touch-bar" : 6,
     "utilities" : 160,
@@ -52,7 +52,284 @@
     "wallpaper" : 22,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T16:43:20Z",
-  "total_apps" : 1474,
+  "categories" : [
+    {
+      "emoji" : "🤖",
+      "id" : "ai",
+      "title" : "AI"
+    },
+    {
+      "emoji" : "🎵",
+      "id" : "audio",
+      "title" : "Audio"
+    },
+    {
+      "emoji" : "💾",
+      "id" : "backup",
+      "title" : "Backup"
+    },
+    {
+      "emoji" : "⛓️",
+      "id" : "blockchain",
+      "title" : "Blockchain"
+    },
+    {
+      "emoji" : "🌐",
+      "id" : "browser",
+      "title" : "Browser"
+    },
+    {
+      "emoji" : "💬",
+      "id" : "chat",
+      "title" : "Chat"
+    },
+    {
+      "emoji" : "💰",
+      "id" : "cryptocurrency",
+      "title" : "Cryptocurrency"
+    },
+    {
+      "emoji" : "🗄️",
+      "id" : "database",
+      "title" : "Database"
+    },
+    {
+      "emoji" : "👨‍💻",
+      "id" : "development",
+      "title" : "Development"
+    },
+    {
+      "emoji" : "⬇️",
+      "id" : "downloader",
+      "title" : "Downloader"
+    },
+    {
+      "emoji" : "📝",
+      "id" : "editors",
+      "title" : "Editors"
+    },
+    {
+      "emoji" : "🧩",
+      "id" : "extensions",
+      "title" : "Extensions"
+    },
+    {
+      "emoji" : "💵",
+      "id" : "finance",
+      "title" : "Finance"
+    },
+    {
+      "emoji" : "🔍",
+      "id" : "finder",
+      "title" : "Finder"
+    },
+    {
+      "emoji" : "🎮",
+      "id" : "games",
+      "title" : "Games"
+    },
+    {
+      "emoji" : "🎨",
+      "id" : "graphics",
+      "title" : "Graphics"
+    },
+    {
+      "emoji" : "💻",
+      "id" : "ide",
+      "title" : "IDE"
+    },
+    {
+      "emoji" : "🖼️",
+      "id" : "images",
+      "title" : "Images"
+    },
+    {
+      "emoji" : "⌨️",
+      "id" : "keyboard",
+      "title" : "Keyboard"
+    },
+    {
+      "emoji" : "📧",
+      "id" : "mail",
+      "title" : "Mail"
+    },
+    {
+      "emoji" : "🏥",
+      "id" : "medical",
+      "title" : "Medical"
+    },
+    {
+      "emoji" : "📊",
+      "id" : "menubar",
+      "title" : "Menubar"
+    },
+    {
+      "emoji" : "🎧",
+      "id" : "music",
+      "title" : "Music"
+    },
+    {
+      "emoji" : "📰",
+      "id" : "news",
+      "title" : "News"
+    },
+    {
+      "emoji" : "📔",
+      "id" : "notes",
+      "title" : "Notes"
+    },
+    {
+      "emoji" : "📦",
+      "id" : "other",
+      "title" : "Other"
+    },
+    {
+      "emoji" : "▶️",
+      "id" : "player",
+      "title" : "Player"
+    },
+    {
+      "emoji" : "🎙️",
+      "id" : "podcast",
+      "title" : "Podcast"
+    },
+    {
+      "emoji" : "⏱️",
+      "id" : "productivity",
+      "title" : "Productivity"
+    },
+    {
+      "emoji" : "🌙",
+      "id" : "screensaver",
+      "title" : "Screensaver"
+    },
+    {
+      "emoji" : "🔒",
+      "id" : "security",
+      "title" : "Security"
+    },
+    {
+      "emoji" : "📤",
+      "id" : "sharing-files",
+      "title" : "Sharing Files"
+    },
+    {
+      "emoji" : "👥",
+      "id" : "social-networking",
+      "title" : "Social Networking"
+    },
+    {
+      "emoji" : "📡",
+      "id" : "streaming",
+      "title" : "Streaming"
+    },
+    {
+      "emoji" : "💬",
+      "id" : "subtitles",
+      "title" : "Subtitles"
+    },
+    {
+      "emoji" : "⚙️",
+      "id" : "system",
+      "title" : "System"
+    },
+    {
+      "emoji" : "📺",
+      "id" : "terminal",
+      "title" : "Terminal"
+    },
+    {
+      "emoji" : "🎚️",
+      "id" : "touch-bar",
+      "title" : "Touch Bar"
+    },
+    {
+      "emoji" : "🛠️",
+      "id" : "utilities",
+      "title" : "Utilities"
+    },
+    {
+      "emoji" : "🔐",
+      "id" : "vpn--proxy",
+      "title" : "VPN & Proxy"
+    },
+    {
+      "emoji" : "🎬",
+      "id" : "video",
+      "title" : "Video"
+    },
+    {
+      "emoji" : "🖥️",
+      "id" : "wallpaper",
+      "title" : "Wallpaper"
+    },
+    {
+      "emoji" : "🪟",
+      "id" : "window-management",
+      "title" : "Window Management"
+    },
+    {
+      "emoji" : "📊",
+      "id" : "editors/csv",
+      "parent" : "editors",
+      "title" : "CSV"
+    },
+    {
+      "emoji" : "📦",
+      "id" : "development/git",
+      "parent" : "development",
+      "title" : "Git"
+    },
+    {
+      "emoji" : "📋",
+      "id" : "editors/json",
+      "parent" : "editors",
+      "title" : "JSON"
+    },
+    {
+      "emoji" : "🔄",
+      "id" : "development/json-parsing",
+      "parent" : "development",
+      "title" : "JSON Parsing"
+    },
+    {
+      "emoji" : "📝",
+      "id" : "editors/markdown",
+      "parent" : "editors",
+      "title" : "Markdown"
+    },
+    {
+      "emoji" : "🔧",
+      "id" : "development/other-development",
+      "parent" : "development",
+      "title" : "Other Development"
+    },
+    {
+      "emoji" : "📐",
+      "id" : "editors/tex",
+      "parent" : "editors",
+      "title" : "TeX"
+    },
+    {
+      "emoji" : "✏️",
+      "id" : "editors/text",
+      "parent" : "editors",
+      "title" : "Text"
+    },
+    {
+      "emoji" : "🌍",
+      "id" : "development/web-development",
+      "parent" : "development",
+      "title" : "Web Development"
+    },
+    {
+      "emoji" : "📱",
+      "id" : "development/ios--macos",
+      "parent" : "development",
+      "title" : "iOS / macOS"
+    }
+  ],
+  "generated_at" : "2026-11-29T21:29:30Z",
+  "total_apps" : 1471,
   "total_categories" : 53
 }

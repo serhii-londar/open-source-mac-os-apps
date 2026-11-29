@@ -8900,22 +8900,7 @@
     },
     {
       "categories" : [
-        "menubar"
-      ],
-      "icon_url" : "https://github.com/jordanbaird/Ice/blob/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://icemenubar.app/",
-      "repo_url" : "https://github.com/jordanbaird/Ice",
-      "screenshots" : [
-        "https://icemenubar.app/gallery/Show%20On%20Hover.mov"
-      ],
-      "short_description" : "Powerful menu bar manager for macOS",
-      "title" : "Ice"
-    },
-    {
-      "categories" : [
+        "menubar",
         "productivity",
         "utilities",
         "window-management"
@@ -15698,7 +15683,7 @@
       ],
       "icon_url" : "https://github.com/ganeshrvel/openmtp/blob/master/app/app.icns",
       "languages" : [
-        "English"
+        "javascript"
       ],
       "official_site" : "https://openmtp.ganeshrvel.com/",
       "repo_url" : "https://github.com/ganeshrvel/openmtp",
@@ -22820,29 +22805,6 @@
     },
     {
       "categories" : [
-        "menubar",
-        "productivity"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/public/icon.png",
-      "languages" : [
-        "css",
-        "javascript",
-        "typescript"
-      ],
-      "official_site" : "https://timescribe.app",
-      "repo_url" : "https://github.com/WINBIGFOX/timescribe",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/.github/images/menubar_light.png",
-        "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/.github/images/dayview_en_light.webp",
-        "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/.github/images/app_activity_en_light.webp",
-        "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/.github/images/absences_en_light.webp",
-        "https://raw.githubusercontent.com/WINBIGFOX/timescribe/refs/heads/main/.github/images/start_break_en_light.webp"
-      ],
-      "short_description" : "Simple and free working time recording.",
-      "title" : "TimeScribe"
-    },
-    {
-      "categories" : [
         "editors/text"
       ],
       "icon_url" : "https://raw.githubusercontent.com/CodingFriends/Tincta/master/Source/app_icon.iconset/icon_512x512.png",
@@ -25103,31 +25065,16 @@
     },
     {
       "categories" : [
-        "utilities"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "cpp"
-      ],
-      "official_site" : "https://www.wireshark.org",
-      "repo_url" : "https://github.com/wireshark/wireshark",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Wireshark is the world’s foremost and widely-used network protocol analyzer. It lets you see what’s happening on your network at a microscopic level and is the de facto (and often de jure) standard across many commercial and non-profit enterprises, government agencies, and educational institutions. ",
-      "title" : "Wireshark"
-    },
-    {
-      "categories" : [
+        "utilities",
         "system"
       ],
       "icon_url" : "",
       "languages" : [
         "c",
-        "c++"
+        "cpp"
       ],
-      "official_site" : "https://www.wireshark.org/",
-      "repo_url" : "https://gitlab.com/wireshark/wireshark/-/tree/master",
+      "official_site" : "https://www.wireshark.org",
+      "repo_url" : "https://github.com/wireshark/wireshark",
       "screenshots" : [
 
       ],

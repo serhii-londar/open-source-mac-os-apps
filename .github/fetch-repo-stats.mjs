@@ -1,29 +1,22 @@
 #!/usr/bin/env node
 /**
- * Batch-fetches comprehensive GitHub repository metadata for all GitHub
- * repositories in applications.json using the GitHub GraphQL API (with REST
- * fallback for renamed/transferred repositories) and writes repo-stats.json.
+ * Batch-fetches GitHub repository metadata for all GitHub repositories in
+ * applications.json using the GitHub GraphQL API (with REST fallback for
+ * renamed/transferred repositories) and writes repo-stats.json.
  *
- * Fields collected per repository:
- * - full_name: canonical "Owner/Repo"
- * - description: GitHub repository description
- * - homepage: repository homepageUrl
- * - stars: stargazerCount
- * - forks: forkCount
- * - watchers: watchers count
- * - open_issues: open issues count
- * - created_at: ISO timestamp
- * - updated_at: ISO timestamp
- * - pushed_at: ISO timestamp
- * - default_branch: default branch name (e.g. "main" or "master")
+ * Only the fields the GitHub Pages site (assets/app.js) and the README
+ * generator (.github/main.swift) read are stored, one repository per line,
+ * to keep the file small and its diffs readable:
+ * - stars, forks
+ * - created_at, updated_at, pushed_at: ISO timestamps
  * - license: SPDX license ID (e.g. "MIT", "GPL-3.0")
- * - primary_language: primary language name
- * - languages: top 5 languages in the repository
- * - topics: up to 10 repository topics
- * - latest_release: { tag, name, published_at, url }
+ * - topics: up to 8 repository topics
  * - archived: boolean
- * - disabled: boolean
- * - is_fork: boolean
+ * - latest_release: { tag, published_at, url }
+ *
+ * Usage:
+ *   node .github/fetch-repo-stats.mjs                  # fetch and write
+ *   node .github/fetch-repo-stats.mjs --reformat-only  # rewrite the existing file in the current format, no network
  */
 
 import fs from "node:fs";
@@ -72,21 +65,13 @@ async function fetchGraphQLBatch(batch, token, retries = 3) {
     .map(
       (item, idx) =>
         `r${idx}: repository(owner: "${escapeGraphQLString(item.owner)}", name: "${escapeGraphQLString(item.name)}") {
-          nameWithOwner
-          description
-          homepageUrl
           stargazerCount
           forkCount
-          watchers { totalCount }
           createdAt
           updatedAt
           pushedAt
           isArchived
-          isDisabled
-          isFork
-          defaultBranchRef { name }
           licenseInfo { spdxId }
-          primaryLanguage { name }
           repositoryTopics(first: 8) {
             nodes { topic { name } }
           }
@@ -134,23 +119,13 @@ async function fetchRestFallback(item, token) {
     if (!res.ok) return null;
     const data = await res.json();
     return formatRepoRecord({
-      nameWithOwner: data.full_name,
-      description: data.description,
-      homepageUrl: data.homepage,
       stargazerCount: data.stargazers_count,
       forkCount: data.forks_count,
-      watchers: { totalCount: data.subscribers_count ?? data.watchers_count ?? 0 },
-      issues: { totalCount: data.open_issues_count ?? 0 },
       createdAt: data.created_at,
       updatedAt: data.updated_at,
       pushedAt: data.pushed_at,
       isArchived: data.archived,
-      isDisabled: data.disabled,
-      isFork: data.fork,
-      defaultBranchRef: data.default_branch ? { name: data.default_branch } : null,
       licenseInfo: data.license ? { spdxId: data.license.spdx_id } : null,
-      primaryLanguage: data.language ? { name: data.language } : null,
-      languages: data.language ? { nodes: [{ name: data.language }] } : null,
       repositoryTopics: Array.isArray(data.topics)
         ? { nodes: data.topics.map((t) => ({ topic: { name: t } })) }
         : null,
@@ -168,56 +143,49 @@ function formatRepoRecord(node) {
   const license = spdx && spdx !== "NOASSERTION" ? spdx : null;
   const topics = (node.repositoryTopics?.nodes || []).map((n) => n?.topic?.name).filter(Boolean);
 
-  const record = {
-    full_name: node.nameWithOwner || null,
+  return slimRecord({
     stars: node.stargazerCount,
     forks: node.forkCount ?? 0,
-    watchers: node.watchers?.totalCount ?? 0,
     created_at: node.createdAt || null,
     updated_at: node.updatedAt || null,
     pushed_at: node.pushedAt || null,
-    default_branch: node.defaultBranchRef?.name || null,
     license,
-    primary_language: node.primaryLanguage?.name || null,
     topics,
     archived: Boolean(node.isArchived),
-    disabled: Boolean(node.isDisabled),
-    is_fork: Boolean(node.isFork),
-  };
-
-  if (node.description) record.description = node.description;
-  if (node.homepageUrl) record.homepage = node.homepageUrl;
-
-  if (node.latestRelease && node.latestRelease.tagName) {
-    record.latest_release = {
-      tag: node.latestRelease.tagName,
-      published_at: node.latestRelease.publishedAt || null,
-      url: node.latestRelease.url || null,
-    };
-  }
-
-  return record;
+    latest_release:
+      node.latestRelease && node.latestRelease.tagName
+        ? {
+            tag: node.latestRelease.tagName,
+            published_at: node.latestRelease.publishedAt || null,
+            url: node.latestRelease.url || null,
+          }
+        : undefined,
+  });
 }
 
-async function main() {
-  const token = getGitHubToken();
-  if (!token) {
-    console.error("Error: No GitHub token found in GITHUB_TOKEN, API_TOKEN, or `gh auth token`.");
-    process.exit(1);
+// Keep only the stored fields, in a fixed order so regenerated files diff cleanly
+function slimRecord(record) {
+  const slim = {
+    stars: record.stars,
+    forks: record.forks ?? 0,
+    created_at: record.created_at || null,
+    updated_at: record.updated_at || null,
+    pushed_at: record.pushed_at || null,
+    license: record.license || null,
+    topics: Array.isArray(record.topics) ? record.topics : [],
+    archived: Boolean(record.archived),
+  };
+  if (record.latest_release && record.latest_release.tag) {
+    slim.latest_release = {
+      tag: record.latest_release.tag,
+      published_at: record.latest_release.published_at || null,
+      url: record.latest_release.url || null,
+    };
   }
+  return slim;
+}
 
-  const rawText = fs.readFileSync(APPS_PATH, "utf8").replace(/,(\s*[\]}])/g, "$1");
-  const apps = JSON.parse(rawText).applications || [];
-
-  let existingRepos = {};
-  if (fs.existsSync(STATS_PATH)) {
-    try {
-      existingRepos = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).repos || {};
-    } catch {
-      existingRepos = {};
-    }
-  }
-
+function collectRepos(apps) {
   const uniqueMap = new Map();
   for (const app of apps) {
     const parsed = parseGitHubOwnerRepo(app.repo_url) || parseGitHubOwnerRepo(app.official_site);
@@ -225,9 +193,65 @@ async function main() {
       uniqueMap.set(parsed.key, parsed);
     }
   }
+  return uniqueMap;
+}
+
+function readApps() {
+  const rawText = fs.readFileSync(APPS_PATH, "utf8").replace(/,(\s*[\]}])/g, "$1");
+  return JSON.parse(rawText).applications || [];
+}
+
+function readExistingRepos() {
+  if (!fs.existsSync(STATS_PATH)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).repos || {};
+  } catch {
+    return {};
+  }
+}
+
+// Writes one repository per line: small file, readable diffs
+function writeStats(results, wantedKeys, generatedAt) {
+  const keys = Object.keys(results)
+    .filter((k) => wantedKeys.has(k))
+    .sort();
+  const lines = keys.map((k) => `    ${JSON.stringify(k)}: ${JSON.stringify(slimRecord(results[k]))}`);
+  const text =
+    "{\n" +
+    `  "generated_at": ${JSON.stringify(generatedAt)},\n` +
+    `  "total_repos": ${keys.length},\n` +
+    `  "repos": {\n${lines.join(",\n")}\n  }\n` +
+    "}\n";
+  fs.writeFileSync(STATS_PATH, text, "utf8");
+  return keys.length;
+}
+
+async function main() {
+  const apps = readApps();
+  const existingRepos = readExistingRepos();
+  const uniqueMap = collectRepos(apps);
+  const wantedKeys = new Set(uniqueMap.keys());
+
+  if (process.argv.includes("--reformat-only")) {
+    let generatedAt = new Date().toISOString();
+    try {
+      generatedAt = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).generated_at || generatedAt;
+    } catch {
+      /* keep current time */
+    }
+    const count = writeStats(existingRepos, wantedKeys, generatedAt);
+    console.log(`Reformatted repo-stats.json (${count} repositories)`);
+    return;
+  }
+
+  const token = getGitHubToken();
+  if (!token) {
+    console.error("Error: No GitHub token found in GITHUB_TOKEN, API_TOKEN, or `gh auth token`.");
+    process.exit(1);
+  }
 
   const allItems = Array.from(uniqueMap.values());
-  console.log(`Fetching comprehensive metadata for ${allItems.length} unique GitHub repositories...`);
+  console.log(`Fetching metadata for ${allItems.length} unique GitHub repositories...`);
 
   const results = { ...existingRepos };
   const missingForRest = [];
@@ -269,21 +293,9 @@ async function main() {
     console.log(`Recovered ${recovered} moved/renamed repositories via REST.`);
   }
 
-  const sortedRepos = {};
-  Object.keys(results)
-    .sort()
-    .forEach((k) => {
-      sortedRepos[k] = results[k];
-    });
-
-  const payload = {
-    generated_at: new Date().toISOString(),
-    total_repos: Object.keys(sortedRepos).length,
-    repos: sortedRepos,
-  };
-
-  fs.writeFileSync(STATS_PATH, JSON.stringify(payload, null, 2) + "\n", "utf8");
-  console.log(`Saved metadata for ${payload.total_repos} repositories to repo-stats.json`);
+  // Repositories no longer listed in applications.json are dropped
+  const count = writeStats(results, wantedKeys, new Date().toISOString());
+  console.log(`Saved metadata for ${count} repositories to repo-stats.json`);
 }
 
 main().catch((err) => {

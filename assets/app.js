@@ -3,12 +3,14 @@
   "use strict";
 
   const PAGE_SIZE = 24;
+  // Pages loaded automatically while scrolling before a "Show more" button takes over,
+  // so the footer stays reachable
+  const AUTO_LOAD_PAGES = 4;
   const VALID_SORTS = new Set([
     "stars-desc",
     "forks-desc",
     "updated-desc",
     "created-desc",
-    "recently-added",
     "name-asc",
     "name-desc",
     "screenshots-first",
@@ -29,14 +31,18 @@
     filterFavorites: false,
     favorites: new Set(),
     viewMode: "grid", // 'grid' | 'compact'
-    langExpanded: false,
+    expandedCategories: new Set(),
+    thumbs: new Set(), // keys of generated thumbnails (thumbs/manifest.json)
 
     // Infinite scroll & rendering
     filteredApps: [],
     renderedCount: 0,
+    autoLoadBudget: 0,
     observer: null,
 
-    // QuickLook Lightbox
+    // App details panel & QuickLook lightbox
+    detailApp: null,
+    detailIndex: 0,
     quicklookApp: null,
     quicklookIndex: 0,
     pendingAppSlug: null,
@@ -57,31 +63,43 @@
     "vim script": "vim script",
   };
 
+  // Colors follow GitHub Linguist so the dots match what people see on GitHub
   const LANG_META = {
-    "swift": { label: "Swift", icon: "icons/swift-64.png" },
-    "objective-c": { label: "Objective-C", icon: "icons/objective-c-64.png" },
-    "javascript": { label: "JavaScript", icon: "icons/javascript-64.png" },
-    "typescript": { label: "TypeScript", icon: "icons/typescript-64.png" },
-    "c++": { label: "C++", icon: "icons/cpp-64.png" },
-    "c": { label: "C", icon: "icons/c-64.png" },
-    "c#": { label: "C#", icon: "icons/csharp-64.png" },
-    "python": { label: "Python", icon: "icons/python-64.png" },
-    "rust": { label: "Rust", icon: "icons/rust-64.png" },
-    "css": { label: "CSS", icon: "icons/css-64.png" },
-    "java": { label: "Java", icon: "icons/java-64.png" },
-    "shell": { label: "Shell", icon: "icons/shell-64.png" },
-    "go": { label: "Go", icon: "icons/golang-64.png" },
-    "lua": { label: "Lua", icon: "icons/Lua-64.png" },
-    "ruby": { label: "Ruby", icon: "icons/ruby-64.png" },
-    "haskell": { label: "Haskell", icon: "icons/haskell-64.png" },
-    "elm": { label: "Elm", icon: "icons/elm-64.png" },
-    "clojure": { label: "Clojure", icon: "icons/clojure-64.png" },
-    "coffeescript": { label: "CoffeeScript", icon: "icons/coffeescript-64.png" },
-    "metal": { label: "Metal", icon: "icons/metal-64.png" },
-    "applescript": { label: "AppleScript", icon: "icons/applescript-64.png" },
-    "vim script": { label: "Vim Script", icon: "icons/Vim%20script_icon.png" },
-    "html": { label: "HTML", icon: null },
+    "swift": { label: "Swift", color: "#F05138" },
+    "objective-c": { label: "Objective-C", color: "#438EFF" },
+    "javascript": { label: "JavaScript", color: "#F1E05A" },
+    "typescript": { label: "TypeScript", color: "#3178C6" },
+    "c++": { label: "C++", color: "#F34B7D" },
+    "c": { label: "C", color: "#555555" },
+    "c#": { label: "C#", color: "#178600" },
+    "python": { label: "Python", color: "#3572A5" },
+    "rust": { label: "Rust", color: "#DEA584" },
+    "css": { label: "CSS", color: "#663399" },
+    "java": { label: "Java", color: "#B07219" },
+    "shell": { label: "Shell", color: "#89E051" },
+    "go": { label: "Go", color: "#00ADD8" },
+    "lua": { label: "Lua", color: "#000080" },
+    "ruby": { label: "Ruby", color: "#701516" },
+    "haskell": { label: "Haskell", color: "#5E5086" },
+    "elm": { label: "Elm", color: "#60B5CC" },
+    "clojure": { label: "Clojure", color: "#DB5855" },
+    "coffeescript": { label: "CoffeeScript", color: "#244776" },
+    "metal": { label: "Metal", color: "#8F14E9" },
+    "applescript": { label: "AppleScript", color: "#101F1F" },
+    "vim script": { label: "Vim Script", color: "#199F4B" },
+    "html": { label: "HTML", color: "#E34C26" },
+    "kotlin": { label: "Kotlin", color: "#A97BFF" },
+    "dart": { label: "Dart", color: "#00B4AB" },
+    "vue": { label: "Vue", color: "#41B883" },
+    "php": { label: "PHP", color: "#4F5D95" },
+    "scss": { label: "SCSS", color: "#C6538C" },
+    "elixir": { label: "Elixir", color: "#6E4A7E" },
+    "zig": { label: "Zig", color: "#EC915C" },
+    "pascal": { label: "Pascal", color: "#E3F171" },
+    "svelte": { label: "Svelte", color: "#FF3E00" },
+    "nix": { label: "Nix", color: "#7E7EFF" },
   };
+  const DEFAULT_LANG_COLOR = "#8E8E93";
 
   const AVATAR_COLORS = ["#007aff", "#5856d6", "#ff3b30", "#ff9500", "#34c759", "#af52de", "#5ac8fa", "#ff2d55"];
 
@@ -122,7 +140,46 @@
   }
 
   function languageMeta(normalized) {
-    return LANG_META[normalized] || { label: titleCase(normalized), icon: null };
+    return LANG_META[normalized] || { label: titleCase(normalized), color: DEFAULT_LANG_COLOR };
+  }
+
+  function langDotHtml(lang) {
+    return `<span class="lang-dot" style="--dot:${languageMeta(lang).color}" aria-hidden="true"></span>`;
+  }
+
+  // 53-bit string hash; must stay identical to cyrb53() in .github/generate-thumbnails.mjs
+  function cyrb53(str, seed = 0) {
+    let h1 = 0xdeadbeef ^ seed;
+    let h2 = 0x41c6ce57 ^ seed;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+  }
+
+  // Small WebP generated by the repo-stats workflow, or null when it doesn't exist yet
+  function thumbnailFor(screenshotUrl) {
+    const key = cyrb53(screenshotUrl);
+    return state.thumbs.has(key) ? `thumbs/${key}.webp` : null;
+  }
+
+  function prefersReducedMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  // Re-render a container and put keyboard focus back on the equivalent element
+  function rebuildPreservingFocus(container, build) {
+    const active = document.activeElement;
+    const key = active && container.contains(active) ? active.getAttribute("data-focus-key") : null;
+    build();
+    if (key) {
+      const el = container.querySelector(`[data-focus-key="${CSS.escape(key)}"]`);
+      if (el) el.focus({ preventScroll: true });
+    }
   }
 
   function titleCase(str) {
@@ -269,8 +326,9 @@
     if (state.filterFavorites) {
       params.set("favs", "1");
     }
-    if (state.quicklookApp) {
-      params.set("app", state.quicklookApp._slug);
+    const linkedApp = state.quicklookApp || state.detailApp;
+    if (linkedApp) {
+      params.set("app", linkedApp._slug);
     }
 
     const qs = params.toString();
@@ -351,15 +409,16 @@
     favCountEl.hidden = count === 0;
 
     // Update star buttons on currently rendered cards
-    document.querySelectorAll(".fav-btn").forEach((btn) => {
+    document.querySelectorAll(".fav-btn[data-app-key]").forEach((btn) => {
       const key = btn.getAttribute("data-app-key");
       const isFav = state.favorites.has(key);
+      const app = state.apps.find((a) => a._key === key);
+      const name = app ? app.title : "app";
       btn.classList.toggle("is-fav", isFav);
-      btn.innerHTML = isFav
-        ? `<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`
-        : `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+      btn.innerHTML = starIconSvg(isFav);
       btn.setAttribute("title", isFav ? "Remove from Favorites" : "Add to Favorites");
-      btn.setAttribute("aria-label", isFav ? "Remove from Favorites" : "Add to Favorites");
+      btn.setAttribute("aria-label", `${isFav ? "Remove" : "Add"} ${name} ${isFav ? "from" : "to"} Favorites`);
+      btn.setAttribute("aria-pressed", String(isFav));
     });
   }
 
@@ -398,15 +457,39 @@
     return `${years}y ago`;
   }
 
+  // Screenshots are rendered with <img>, so drop video files and invalid URLs up front
+  const VIDEO_EXT_RE = /\.(mov|mp4|m4v|webm|avi|mkv)(?:[?#]|$)/i;
+
+  function isRenderableScreenshot(url) {
+    const safe = sanitizeUrl(url);
+    return Boolean(safe) && !VIDEO_EXT_RE.test(new URL(safe).pathname);
+  }
+
+  // Fallback title for category ids missing from api.json, e.g. "editors/rich-text" -> "Rich Text"
+  function categoryTitleFromId(id) {
+    const leaf = id.includes("/") ? id.slice(id.indexOf("/") + 1) : id;
+    return leaf.split("--").map(titleCase).join(" / ");
+  }
+
   async function loadData() {
-    const [categoriesData, applicationsData, repoStatsData] = await Promise.all([
-      fetchJson("categories.json"),
+    // Categories are generated from applications.json by .github/main.swift into api.json
+    const [apiData, applicationsData, repoStatsData, thumbsData] = await Promise.all([
+      fetchJson("api.json").catch(() => ({})),
       fetchJson("applications.json"),
       fetchJson("repo-stats.json").catch(() => ({ repos: {} })),
+      fetchJson("thumbs/manifest.json").catch(() => ({ thumbs: [] })),
     ]);
 
     const repoStats = (repoStatsData && repoStatsData.repos) || {};
-    state.categories = categoriesData.categories || [];
+    state.thumbs = new Set(Array.isArray(thumbsData.thumbs) ? thumbsData.thumbs : []);
+    state.categories = (Array.isArray(apiData.categories) ? apiData.categories : [])
+      .filter((cat) => cat && cat.id)
+      .map((cat) => ({
+        id: slugify(cat.id),
+        title: cat.title || categoryTitleFromId(slugify(cat.id)),
+        emoji: cat.emoji || "",
+        parent: cat.parent ? slugify(cat.parent) : undefined,
+      }));
     state.apps = applicationsData.applications || [];
 
     // Pre-calculate clean metadata and search index for high-speed filtering
@@ -416,7 +499,8 @@
       app._categoryList = (app.categories || []).map(slugify);
       app._categorySet = new Set(app._categoryList);
       app._languages = (app.languages || []).map(normalizeLanguage);
-      app._hasScreenshots = Boolean(app.screenshots && app.screenshots.length > 0);
+      app.screenshots = (app.screenshots || []).filter(isRenderableScreenshot);
+      app._hasScreenshots = app.screenshots.length > 0;
       app._key = getAppKey(app);
 
       const ghKey = parseGitHubKey(app.repo_url) || parseGitHubKey(app.official_site);
@@ -444,8 +528,27 @@
       app._searchIndex = `${app._titleLower} ${app._descLower} ${app._categoryList.join(" ")} ${app._languages.join(" ")} ${app._topics.join(" ")} ${(app._license || "").toLowerCase()}`;
     });
 
+    // Add category ids used by apps but missing from api.json (e.g. a stale api.json),
+    // deriving the parent from the "parent/child" id format
+    const knownIds = new Set(state.categories.map((cat) => cat.id));
+    const addCategory = (cat) => {
+      state.categories.push(cat);
+      knownIds.add(cat.id);
+    };
+    state.apps.forEach((app) => {
+      app._categoryList.forEach((id) => {
+        if (knownIds.has(id)) return;
+        const slash = id.indexOf("/");
+        const parent = slash > 0 ? id.slice(0, slash) : undefined;
+        if (parent && !knownIds.has(parent)) {
+          addCategory({ id: parent, title: categoryTitleFromId(parent) });
+        }
+        addCategory({ id, title: categoryTitleFromId(id), parent });
+      });
+    });
+
     state.categories.forEach((cat) => {
-      state.categoryById.set(cat.id.toLowerCase(), cat);
+      state.categoryById.set(cat.id, cat);
       if (cat.parent) {
         const list = state.childrenByParent.get(cat.parent) || [];
         list.push(cat);
@@ -453,27 +556,19 @@
       }
     });
 
-    // Discover category slugs used by apps but missing from categories.json
-    const knownIds = new Set(state.categoryById.keys());
-    const discovered = new Map();
-    state.apps.forEach((app) => {
-      (app.categories || []).forEach((raw) => {
-        const id = slugify(raw);
-        if (!knownIds.has(id) && !discovered.has(id)) {
-          discovered.set(id, { id, title: titleCase(raw), description: "" });
-        }
-      });
-    });
-    discovered.forEach((cat) => {
-      state.categories.push(cat);
-      state.categoryById.set(cat.id, cat);
-      knownIds.add(cat.id);
-    });
-
     // Validate URL category after loading categories
     if (state.activeCategory !== "all" && !state.categoryById.has(state.activeCategory)) {
       state.activeCategory = "all";
     }
+    expandForCategory(state.activeCategory);
+  }
+
+  // Open the sidebar group that contains a category (or the category itself, if it has children)
+  function expandForCategory(id) {
+    const cat = state.categoryById.get(id);
+    if (!cat) return;
+    if (cat.parent) state.expandedCategories.add(cat.parent);
+    if (state.childrenByParent.has(cat.id)) state.expandedCategories.add(cat.id);
   }
 
   function matchesNonCategoryFilters(app) {
@@ -521,45 +616,110 @@
 
   function renderSidebar() {
     const nav = document.getElementById("category-nav");
-    nav.innerHTML = "";
+    rebuildPreservingFocus(nav, () => {
+      const fragment = document.createDocumentFragment();
 
-    const allCount = state.apps.filter(matchesNonCategoryFilters).length;
-    const allBtn = document.createElement("button");
-    allBtn.className = "cat-item" + (state.activeCategory === "all" ? " active" : "");
-    allBtn.setAttribute("aria-pressed", String(state.activeCategory === "all"));
-    allBtn.innerHTML = `<span>All Apps</span><span class="count">${allCount}</span>`;
-    allBtn.addEventListener("click", () => selectCategory("all"));
-    nav.appendChild(allBtn);
+      const allCount = state.apps.filter(matchesNonCategoryFilters).length;
+      const allRow = document.createElement("div");
+      allRow.className = "cat-row";
+      allRow.appendChild(makeCategoryButton({ id: "all", title: "All Apps", emoji: "✨" }, false, allCount));
+      fragment.appendChild(allRow);
 
-    const roots = state.categories
-      .filter((c) => !c.parent)
-      .sort((a, b) => a.title.localeCompare(b.title));
-
-    roots.forEach((cat) => {
-      nav.appendChild(makeCategoryButton(cat, false));
-      const children = (state.childrenByParent.get(cat.id) || [])
-        .slice()
+      const roots = state.categories
+        .filter((c) => !c.parent)
         .sort((a, b) => a.title.localeCompare(b.title));
-      children.forEach((child) => nav.appendChild(makeCategoryButton(child, true)));
+
+      roots.forEach((cat) => {
+        const children = (state.childrenByParent.get(cat.id) || [])
+          .slice()
+          .sort((a, b) => a.title.localeCompare(b.title));
+        const group = document.createElement("div");
+        group.className = "cat-group";
+        const row = document.createElement("div");
+        row.className = "cat-row";
+        row.appendChild(makeCategoryButton(cat, false));
+        group.appendChild(row);
+
+        if (children.length > 0) {
+          const expanded = state.expandedCategories.has(cat.id);
+          row.classList.add("has-children");
+          if (expanded) row.classList.add("is-expanded");
+          const listId = `cat-children-${cat.id.replace(/[^a-z0-9-]/g, "-")}`;
+
+          const toggle = document.createElement("button");
+          toggle.type = "button";
+          toggle.className = "cat-toggle";
+          toggle.setAttribute("data-focus-key", `toggle:${cat.id}`);
+          toggle.setAttribute("aria-expanded", String(expanded));
+          toggle.setAttribute("aria-controls", listId);
+          toggle.setAttribute("aria-label", `${expanded ? "Hide" : "Show"} ${cat.title} subcategories`);
+          toggle.innerHTML = '<svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 4 10 8 6 12"/></svg>';
+          toggle.addEventListener("click", () => {
+            if (state.expandedCategories.has(cat.id)) state.expandedCategories.delete(cat.id);
+            else state.expandedCategories.add(cat.id);
+            renderSidebar();
+          });
+          row.appendChild(toggle);
+
+          const list = document.createElement("div");
+          list.className = "cat-children";
+          list.id = listId;
+          list.setAttribute("role", "group");
+          list.setAttribute("aria-label", `${cat.title} subcategories`);
+          list.hidden = !expanded;
+          children.forEach((child) => list.appendChild(makeCategoryButton(child, true)));
+          group.appendChild(list);
+        }
+        fragment.appendChild(group);
+      });
+
+      nav.replaceChildren(fragment);
     });
+    revealActiveCategory();
   }
 
-  function makeCategoryButton(cat, isChild) {
+  function makeCategoryButton(cat, isChild, knownCount) {
     const btn = document.createElement("button");
-    const count = categoryCount(cat.id);
+    btn.type = "button";
+    const count = typeof knownCount === "number" ? knownCount : categoryCount(cat.id);
+    const active = state.activeCategory === cat.id;
     btn.className =
       "cat-item" +
       (isChild ? " child" : "") +
-      (state.activeCategory === cat.id ? " active" : "") +
+      (active ? " active" : "") +
       (count === 0 ? " empty-cat" : "");
-    btn.setAttribute("aria-pressed", String(state.activeCategory === cat.id));
-    btn.innerHTML = `<span>${escapeHtml(cat.title)}</span><span class="count">${count}</span>`;
+    btn.setAttribute("data-focus-key", `item:${cat.id}`);
+    btn.setAttribute("aria-pressed", String(active));
+    const emoji = cat.emoji ? `<span class="cat-emoji" aria-hidden="true">${escapeHtml(cat.emoji)}</span>` : "";
+    btn.innerHTML = `<span class="cat-label">${emoji}<span class="cat-name">${escapeHtml(cat.title)}</span></span><span class="count">${count}</span>`;
     btn.addEventListener("click", () => selectCategory(cat.id));
     return btn;
   }
 
+  // Scroll the sidebar (vertical on desktop, horizontal strip on small screens) so the
+  // selected category is visible, e.g. after opening a ?category= link
+  function revealActiveCategory() {
+    const nav = document.getElementById("category-nav");
+    const active = nav.querySelector(".cat-item.active");
+    if (!active) return;
+    const horizontal = nav.scrollWidth > nav.clientWidth + 1;
+    const scroller = horizontal ? nav : document.getElementById("sidebar");
+    const sRect = scroller.getBoundingClientRect();
+    const aRect = active.getBoundingClientRect();
+    if (horizontal) {
+      if (aRect.left < sRect.left || aRect.right > sRect.right) {
+        scroller.scrollLeft += aRect.left - sRect.left - (sRect.width - aRect.width) / 2;
+      }
+    } else if (scroller.scrollHeight > scroller.clientHeight + 1) {
+      if (aRect.top < sRect.top || aRect.bottom > sRect.bottom) {
+        scroller.scrollTop += aRect.top - sRect.top - (sRect.height - aRect.height) / 2;
+      }
+    }
+  }
+
   function selectCategory(id) {
     state.activeCategory = id;
+    expandForCategory(id);
     renderSidebar();
     renderLanguageFilter();
     renderActiveFilters();
@@ -575,49 +735,48 @@
     applyFilters();
   }
 
-  const LANG_CHIP_LIMIT = 12;
-
+  // All languages, most used first, inside the Filters panel
   function renderLanguageFilter() {
     const counts = new Map();
     state.apps.forEach((app) => {
       app._languages.forEach((lang) => counts.set(lang, (counts.get(lang) || 0) + 1));
     });
-    const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
-    const visible = state.langExpanded ? sorted : sorted.slice(0, LANG_CHIP_LIMIT);
-
-    // Ensure any currently active language not in top 12 is still visible
-    if (!state.langExpanded) {
-      const visibleKeys = new Set(visible.map(([k]) => k));
-      sorted.forEach((entry) => {
-        if (state.activeLanguages.has(entry[0]) && !visibleKeys.has(entry[0])) {
-          visible.push(entry);
-        }
-      });
-    }
+    const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
     const container = document.getElementById("lang-filter");
-    container.innerHTML = "";
-    visible.forEach(([lang, count]) => {
-      const meta = languageMeta(lang);
-      const chip = document.createElement("button");
-      const active = state.activeLanguages.has(lang);
-      chip.className = "lang-chip" + (active ? " active" : "");
-      chip.setAttribute("aria-pressed", String(active));
-      chip.innerHTML = `${meta.icon ? `<img src="${meta.icon}" alt="" onerror="this.remove()">` : ""}<span>${escapeHtml(meta.label)}</span>`;
-      chip.title = `${meta.label} (${count})`;
-      chip.addEventListener("click", () => toggleLanguageFilter(lang));
-      container.appendChild(chip);
+    rebuildPreservingFocus(container, () => {
+      const fragment = document.createDocumentFragment();
+      sorted.forEach(([lang, count]) => {
+        const meta = languageMeta(lang);
+        const option = document.createElement("button");
+        option.type = "button";
+        const active = state.activeLanguages.has(lang);
+        option.className = "lang-option" + (active ? " active" : "");
+        option.setAttribute("data-focus-key", `lang:${lang}`);
+        option.setAttribute("aria-pressed", String(active));
+        option.innerHTML = `${langDotHtml(lang)}<span class="lang-option-name">${escapeHtml(meta.label)}</span><span class="lang-option-count">${count}</span>`;
+        option.addEventListener("click", () => toggleLanguageFilter(lang));
+        fragment.appendChild(option);
+      });
+      container.replaceChildren(fragment);
     });
 
-    if (sorted.length > LANG_CHIP_LIMIT) {
-      const more = document.createElement("button");
-      more.className = "lang-more-btn";
-      more.textContent = state.langExpanded ? "Show less" : `+${sorted.length - LANG_CHIP_LIMIT} more`;
-      more.addEventListener("click", () => {
-        state.langExpanded = !state.langExpanded;
-        renderLanguageFilter();
-      });
-      container.appendChild(more);
+    const clearBtn = document.getElementById("clear-languages");
+    if (clearBtn) clearBtn.hidden = state.activeLanguages.size === 0;
+    updateFilterCount();
+  }
+
+  function updateFilterCount() {
+    const count = state.activeLanguages.size + (state.filterHasScreenshots ? 1 : 0) + (state.filterHideArchived ? 1 : 0);
+    const badge = document.getElementById("filter-count");
+    const btn = document.getElementById("filter-menu-btn");
+    if (badge) {
+      badge.textContent = count;
+      badge.hidden = count === 0;
+    }
+    if (btn) {
+      btn.classList.toggle("active", count > 0);
+      btn.setAttribute("aria-label", count > 0 ? `Filters, ${count} active` : "Filters");
     }
   }
 
@@ -638,7 +797,7 @@
     });
     if (state.filterHasScreenshots) {
       chips.push({
-        label: "With Screenshots",
+        label: "With screenshots",
         onRemove: () => {
           state.filterHasScreenshots = false;
           updateQuickTogglesUI();
@@ -650,7 +809,7 @@
     }
     if (state.filterHideArchived) {
       chips.push({
-        label: "Active only",
+        label: "Hide archived",
         onRemove: () => {
           state.filterHideArchived = false;
           updateQuickTogglesUI();
@@ -790,9 +949,6 @@
         return (b._stars ?? -1) - (a._stars ?? -1);
       });
     }
-    if (state.sort === "recently-added") {
-      return apps.slice().sort((a, b) => a._index - b._index);
-    }
     if (state.sort === "shuffle") {
       const shuffled = apps.slice();
       for (let i = shuffled.length - 1; i > 0; i--) {
@@ -815,23 +971,33 @@
   }
 
   function githubIconSvg() {
-    return '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
+    return '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
   }
 
   function globeIconSvg() {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>';
-  }
-
-  function cameraIconSvg() {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>';
   }
 
   function shareIconSvg() {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
   }
 
   function downloadIconSvg() {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>';
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>';
+  }
+
+  function arrowRightIconSvg() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
+  }
+
+  function linkIconSvg() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+  }
+
+  function starIconSvg(filled) {
+    return filled
+      ? '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>'
+      : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
   }
 
   function formatReleaseTag(tag) {
@@ -854,349 +1020,281 @@
     }
   }
 
-  function renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl) {
-    shotWrap.innerHTML = "";
-    shotWrap.className = "card-screenshot-wrap is-placeholder";
-    const accent = avatarColor(app.title || "?");
-    shotWrap.style.setProperty("--app-accent", accent);
+  function releaseInfo(app, repoUrl) {
+    if (!app._latestRelease || !app._latestRelease.tag) return null;
+    const url = sanitizeUrl(app._latestRelease.url) || (repoUrl ? `${repoUrl.replace(/\/$/, "")}/releases/latest` : null);
+    if (!url) return null;
+    const date = app._latestRelease.published_at ? app._latestRelease.published_at.slice(0, 10) : "";
+    return { url, tag: app._latestRelease.tag, date };
+  }
 
-    const repoSlug = extractRepoSlug(repoUrl || siteUrl) || (app.title || "macOS App");
-    const primaryCatId = (app._categoryList && app._categoryList[0]) || "";
-    const primaryCatObj = state.categoryById.get(primaryCatId);
-    const catLabel = primaryCatObj ? primaryCatObj.title : (primaryCatId ? titleCase(primaryCatId) : "macOS");
-    const primaryLang = (app._languages && app._languages[0]) ? languageMeta(app._languages[0]).label : "";
-
-    const win = document.createElement("div");
-    win.className = "placeholder-window";
-
-    const bar = document.createElement("div");
-    bar.className = "placeholder-window-bar";
-    bar.innerHTML = `
-      <span class="pw-dots"><i></i><i></i><i></i></span>
-      <span class="pw-slug">${escapeHtml(repoSlug)}</span>
-    `;
-    win.appendChild(bar);
-
-    const stage = document.createElement("div");
-    stage.className = "placeholder-window-stage";
-
-    if (iconUrl) {
-      const img = document.createElement("img");
-      img.className = "pw-icon";
-      img.loading = "lazy";
-      img.decoding = "async";
-      img.referrerPolicy = "no-referrer";
-      img.src = iconUrl;
-      img.alt = "";
-      img.onerror = () => {
-        const fb = buildIconFallback(app.title);
-        fb.classList.add("pw-icon-fallback");
-        img.replaceWith(fb);
-      };
-      stage.appendChild(img);
-    } else {
+  function buildAppIcon(app, className) {
+    const iconUrl = sanitizeUrl(app.icon_url);
+    const fallback = () => {
       const fb = buildIconFallback(app.title);
-      fb.classList.add("pw-icon-fallback");
-      stage.appendChild(fb);
-    }
+      fb.classList.add(`${className}-fallback`);
+      return fb;
+    };
+    if (!iconUrl) return fallback();
+    const img = document.createElement("img");
+    img.className = className;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.referrerPolicy = "no-referrer";
+    img.src = iconUrl;
+    img.alt = "";
+    img.onerror = () => img.replaceWith(fallback());
+    return img;
+  }
 
-    const metaRow = document.createElement("div");
-    metaRow.className = "pw-meta";
-    const pills = [catLabel, primaryLang].filter(Boolean);
-    if (typeof app._stars === "number") {
-      pills.unshift(`★ ${formatStars(app._stars)}`);
-    }
-    metaRow.innerHTML = pills.map((p) => `<span class="pw-pill">${escapeHtml(p)}</span>`).join("");
-    stage.appendChild(metaRow);
+  function createLink(href, className, html, label) {
+    const a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.className = className;
+    a.innerHTML = html;
+    if (label) a.setAttribute("aria-label", label);
+    return a;
+  }
 
-    win.appendChild(stage);
-    shotWrap.appendChild(win);
+  // Card header for apps without a usable screenshot: a soft accent wash with the app icon
+  function renderBanner(media, app, repoUrl, siteUrl) {
+    media.replaceChildren();
+    media.classList.remove("loading-shimmer");
+    media.classList.add("is-banner");
+    media.style.setProperty("--app-accent", avatarColor(app.title || "?"));
+    media.appendChild(buildAppIcon(app, "banner-icon"));
+    const slug = document.createElement("span");
+    slug.className = "banner-slug";
+    slug.textContent = extractRepoSlug(repoUrl || siteUrl) || app.title || "";
+    media.appendChild(slug);
   }
 
   function buildCard(app) {
     const card = document.createElement("article");
-    card.className = "app-card" + (app._hasScreenshots ? "" : " no-screenshots") + (app._archived ? " is-archived" : "");
+    card.className = "app-card" + (app._hasScreenshots ? " has-shot" : " no-shot") + (app._archived ? " is-archived" : "");
     card.setAttribute("data-app-slug", app._slug);
 
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
-    const iconUrl = sanitizeUrl(app.icon_url);
-    const hasShots = app._hasScreenshots;
-    const isFav = state.favorites.has(app._key);
+    const title = app.title || "Untitled";
 
-    // Screenshot container or macOS Window Placeholder (visual grid view)
-    const shotWrap = document.createElement("div");
-    if (hasShots) {
-      shotWrap.className = "card-screenshot-wrap loading-shimmer";
-      shotWrap.setAttribute("role", "button");
-      shotWrap.setAttribute("tabindex", "0");
-      shotWrap.setAttribute("aria-label", `View screenshots for ${app.title || "app"}`);
+    // Media: first screenshot (opens Quick Look) or a banner
+    const media = document.createElement("div");
+    media.className = "card-media";
+    if (app._hasScreenshots) {
+      media.classList.add("loading-shimmer");
+      media.setAttribute("role", "button");
+      media.setAttribute("tabindex", "0");
+      media.setAttribute("aria-label", `View screenshots of ${title}`);
 
-      const shotImg = document.createElement("img");
-      shotImg.className = "card-screenshot";
-      shotImg.loading = "lazy";
-      shotImg.decoding = "async";
-      shotImg.referrerPolicy = "no-referrer";
-      shotImg.alt = `${app.title || "App"} preview`;
-      shotImg.src = app.screenshots[0];
-
-      shotImg.onload = () => {
-        shotWrap.classList.remove("loading-shimmer");
+      const original = app.screenshots[0];
+      const thumb = thumbnailFor(original);
+      let usingThumb = Boolean(thumb);
+      const shot = document.createElement("img");
+      shot.className = "card-screenshot";
+      shot.loading = "lazy";
+      shot.decoding = "async";
+      shot.referrerPolicy = "no-referrer";
+      shot.alt = "";
+      shot.onload = () => media.classList.remove("loading-shimmer");
+      shot.onerror = () => {
+        if (usingThumb) {
+          usingThumb = false;
+          shot.src = original;
+          return;
+        }
+        // Screenshot unavailable: show the banner; clicking the card then opens the details panel
+        media.removeAttribute("role");
+        media.removeAttribute("tabindex");
+        media.removeAttribute("aria-label");
+        media.dataset.failed = "true";
+        renderBanner(media, app, repoUrl, siteUrl);
       };
-      shotImg.onerror = () => {
-        // Gracefully fall back to the macOS window preview banner so grid alignment never breaks
-        renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl);
-      };
+      shot.src = thumb || original;
+      media.appendChild(shot);
 
-      shotWrap.appendChild(shotImg);
-
-      // Multiple screenshot badge
       if (app.screenshots.length > 1) {
         const badge = document.createElement("div");
         badge.className = "screenshot-badge";
-        badge.innerHTML = `📷 ${app.screenshots.length}`;
-        shotWrap.appendChild(badge);
+        badge.setAttribute("aria-hidden", "true");
+        badge.textContent = `1 / ${app.screenshots.length}`;
+        media.appendChild(badge);
       }
 
-      // Hover overlay with Quick Look button
       const overlay = document.createElement("div");
       overlay.className = "screenshot-hover-overlay";
+      overlay.setAttribute("aria-hidden", "true");
       overlay.innerHTML = `<span class="screenshot-quicklook-pill"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg> Quick Look</span>`;
-      shotWrap.appendChild(overlay);
+      media.appendChild(overlay);
 
-      shotWrap.addEventListener("click", () => {
-        if (shotWrap.classList.contains("is-placeholder")) {
-          const targetUrl = repoUrl || siteUrl;
-          if (targetUrl) window.open(targetUrl, "_blank", "noopener,noreferrer");
-        } else {
+      media.addEventListener("click", (e) => {
+        if (media.dataset.failed) return; // handled by the card click
+        e.stopPropagation();
+        openQuickLook(app, 0);
+      });
+      media.addEventListener("keydown", (e) => {
+        if (media.dataset.failed) return;
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
           openQuickLook(app, 0);
         }
       });
-      shotWrap.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          shotWrap.click();
-        }
-      });
     } else {
-      renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl);
-      const targetUrl = repoUrl || siteUrl;
-      if (targetUrl) {
-        shotWrap.setAttribute("role", "link");
-        shotWrap.setAttribute("tabindex", "0");
-        shotWrap.setAttribute("aria-label", `Open ${app.title || "app"} repository`);
-        shotWrap.addEventListener("click", () => {
-          window.open(targetUrl, "_blank", "noopener,noreferrer");
-        });
-        shotWrap.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            window.open(targetUrl, "_blank", "noopener,noreferrer");
-          }
-        });
-      }
+      renderBanner(media, app, repoUrl, siteUrl);
     }
-    card.appendChild(shotWrap);
+    card.appendChild(media);
 
-    // Card Body
     const body = document.createElement("div");
     body.className = "app-card-body";
 
-    // Head (Icon + Title + Category + Star)
+    // Head: icon, title (opens details), categories, favorite
     const head = document.createElement("div");
     head.className = "app-card-head";
-
-    if (iconUrl) {
-      const img = document.createElement("img");
-      img.className = "app-icon";
-      img.loading = "lazy";
-      img.decoding = "async";
-      img.src = iconUrl;
-      img.alt = "";
-      img.referrerPolicy = "no-referrer";
-      img.onerror = () => { img.replaceWith(buildIconFallback(app.title)); };
-      head.appendChild(img);
-    } else {
-      head.appendChild(buildIconFallback(app.title));
-    }
+    head.appendChild(buildAppIcon(app, "app-icon"));
 
     const titleWrap = document.createElement("div");
     titleWrap.className = "app-title-wrap";
-
     const titleH3 = document.createElement("h3");
     titleH3.className = "app-title";
     const titleLink = document.createElement("a");
-    titleLink.href = repoUrl || siteUrl || "#";
-    titleLink.target = "_blank";
-    titleLink.rel = "noopener noreferrer";
-    titleLink.innerHTML = highlightMatches(app.title || "Untitled", state.query);
+    titleLink.className = "app-title-link";
+    titleLink.href = `?app=${encodeURIComponent(app._slug)}`;
+    titleLink.innerHTML = highlightMatches(title, state.query);
+    titleLink.addEventListener("click", (e) => {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // let the browser open a new tab
+      e.preventDefault();
+      openDetail(app);
+    });
     titleH3.appendChild(titleLink);
     titleWrap.appendChild(titleH3);
 
-    if (app._categoryList && app._categoryList.length > 0) {
+    if (app._categoryList.length > 0) {
       const catRow = document.createElement("div");
       catRow.className = "app-cat-row";
-      app._categoryList.forEach((catId) => {
+      app._categoryList.slice(0, 2).forEach((catId) => {
         const catObj = state.categoryById.get(catId);
         const catBtn = document.createElement("button");
         catBtn.type = "button";
         catBtn.className = "app-cat-btn" + (state.activeCategory === catId ? " active" : "");
         catBtn.textContent = catObj ? catObj.title : titleCase(catId);
-        catBtn.title = `Filter by ${catBtn.textContent}`;
-        catBtn.addEventListener("click", (e) => {
-          e.stopPropagation();
+        catBtn.title = `Show all ${catBtn.textContent} apps`;
+        catBtn.addEventListener("click", () => {
           selectCategory(state.activeCategory === catId ? "all" : catId);
         });
         catRow.appendChild(catBtn);
       });
+      if (app._categoryList.length > 2) {
+        const more = document.createElement("span");
+        more.className = "app-cat-more";
+        more.textContent = `+${app._categoryList.length - 2}`;
+        more.title = app._categoryList
+          .slice(2)
+          .map((id) => (state.categoryById.get(id) || { title: titleCase(id) }).title)
+          .join(", ");
+        catRow.appendChild(more);
+      }
       titleWrap.appendChild(catRow);
     }
     head.appendChild(titleWrap);
 
-    // Favorite star button
+    const isFav = state.favorites.has(app._key);
     const favBtn = document.createElement("button");
+    favBtn.type = "button";
     favBtn.className = "fav-btn" + (isFav ? " is-fav" : "");
     favBtn.setAttribute("data-app-key", app._key);
     favBtn.setAttribute("title", isFav ? "Remove from Favorites" : "Add to Favorites");
-    favBtn.setAttribute("aria-label", isFav ? "Remove from Favorites" : "Add to Favorites");
-    favBtn.innerHTML = isFav
-      ? `<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`
-      : `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
-    favBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      toggleFavorite(app);
-    });
+    favBtn.setAttribute("aria-label", `${isFav ? "Remove" : "Add"} ${title} ${isFav ? "from" : "to"} Favorites`);
+    favBtn.innerHTML = starIconSvg(isFav);
+    favBtn.addEventListener("click", () => toggleFavorite(app));
     head.appendChild(favBtn);
-
     body.appendChild(head);
 
-    // Description
     const desc = document.createElement("p");
     desc.className = "app-desc";
     desc.innerHTML = highlightMatches(app.short_description || "", state.query);
     body.appendChild(desc);
 
-    // Clickable Language & Repo Metadata Tags
-    const tags = document.createElement("div");
-    tags.className = "app-tags";
-
+    // Meta: stars, up to two languages (filter buttons), last activity
+    const meta = document.createElement("div");
+    meta.className = "app-meta";
     if (typeof app._stars === "number") {
-      const starTag = document.createElement("span");
-      starTag.className = "tag tag-stars";
-      const tipParts = [`${app._stars.toLocaleString()} stars`];
-      if (typeof app._forks === "number") tipParts.push(`${app._forks.toLocaleString()} forks`);
-      if (app._createdAt) tipParts.push(`Created: ${app._createdAt.slice(0, 10)}`);
-      if (app._pushedAt) tipParts.push(`Last commit: ${app._pushedAt.slice(0, 10)}`);
-      starTag.title = tipParts.join(" • ");
-      starTag.innerHTML = `★ ${escapeHtml(formatStars(app._stars))}`;
-      tags.appendChild(starTag);
+      const stars = document.createElement("span");
+      stars.className = "meta-stars";
+      stars.title = `${app._stars.toLocaleString()} stars` + (typeof app._forks === "number" ? ` · ${app._forks.toLocaleString()} forks` : "");
+      stars.innerHTML = `<span aria-hidden="true">★</span> ${escapeHtml(formatStars(app._stars))}<span class="visually-hidden"> stars</span>`;
+      meta.appendChild(stars);
     }
-
-    app._languages.slice(0, 3).forEach((lang) => {
-      const meta = languageMeta(lang);
+    app._languages.slice(0, 2).forEach((lang) => {
+      const langMeta = languageMeta(lang);
       const tag = document.createElement("button");
       tag.type = "button";
       const isActive = state.activeLanguages.has(lang);
-      tag.className = "tag lang tag-btn" + (isActive ? " active" : "");
-      tag.title = `Filter by ${meta.label}`;
-      tag.innerHTML = `${meta.icon ? `<img src="${meta.icon}" alt="" onerror="this.remove()">` : ""}${escapeHtml(meta.label)}`;
+      tag.className = "meta-lang" + (isActive ? " active" : "");
+      tag.setAttribute("aria-pressed", String(isActive));
+      tag.title = `${isActive ? "Remove" : "Filter by"} ${langMeta.label}`;
+      tag.innerHTML = `${langDotHtml(lang)}${escapeHtml(langMeta.label)}`;
       tag.addEventListener("click", () => toggleLanguageFilter(lang));
-      tags.appendChild(tag);
+      meta.appendChild(tag);
     });
-    if (app._languages.length > 3) {
-      const extra = document.createElement("span");
-      extra.className = "tag";
-      extra.textContent = `+${app._languages.length - 3}`;
-      extra.title = app._languages.slice(3).map((l) => languageMeta(l).label).join(", ");
-      tags.appendChild(extra);
-    }
-
-    if (app._license) {
-      const licTag = document.createElement("span");
-      licTag.className = "tag tag-license";
-      licTag.title = `License: ${app._license}`;
-      licTag.textContent = app._license;
-      tags.appendChild(licTag);
-    }
-
     if (app._archived) {
-      const archTag = document.createElement("span");
-      archTag.className = "tag tag-archived";
-      archTag.title = "This GitHub repository has been archived by its owner";
-      archTag.textContent = "Archived";
-      tags.appendChild(archTag);
+      const archived = document.createElement("span");
+      archived.className = "meta-archived";
+      archived.title = "This GitHub repository has been archived by its owner";
+      archived.textContent = "Archived";
+      meta.appendChild(archived);
     } else if (app._pushedAt) {
       const rel = formatRelativeDate(app._pushedAt);
       if (rel) {
-        const updTag = document.createElement("span");
-        updTag.className = "tag tag-updated";
-        updTag.title = `Last commit pushed on ${app._pushedAt}`;
-        updTag.textContent = rel;
-        tags.appendChild(updTag);
+        const updated = document.createElement("span");
+        updated.className = "meta-updated";
+        updated.title = `Last commit on ${app._pushedAt.slice(0, 10)}`;
+        updated.textContent = rel === "today" ? "Updated today" : `Updated ${rel}`;
+        meta.appendChild(updated);
       }
     }
+    body.appendChild(meta);
 
-    body.appendChild(tags);
-
-    // Links / Actions
+    // Actions: one primary action, a source link, and details
     const links = document.createElement("div");
     links.className = "app-links";
-
-    if (app._latestRelease && app._latestRelease.tag) {
-      const releaseUrl = sanitizeUrl(app._latestRelease.url) || (repoUrl ? `${repoUrl.replace(/\/$/, "")}/releases/latest` : null);
-      if (releaseUrl) {
-        const dl = document.createElement("a");
-        dl.href = releaseUrl;
-        dl.target = "_blank";
-        dl.rel = "noopener noreferrer";
-        dl.className = "btn-download-release";
-        const pubDate = app._latestRelease.published_at ? ` (${app._latestRelease.published_at.slice(0, 10)})` : "";
-        dl.title = `Download latest release: ${app._latestRelease.tag}${pubDate}`;
-        dl.innerHTML = `${downloadIconSvg()}<span>${escapeHtml(formatReleaseTag(app._latestRelease.tag))}</span>`;
-        links.appendChild(dl);
-      }
+    const release = releaseInfo(app, repoUrl);
+    if (release) {
+      const dl = createLink(
+        release.url,
+        "btn-action btn-download-release",
+        `${downloadIconSvg()}<span class="btn-label">Download</span>`,
+        `Download ${title} ${release.tag}`
+      );
+      dl.title = `Download ${release.tag}` + (release.date ? ` (released ${release.date})` : "");
+      links.appendChild(dl);
     }
-
-    if (hasShots) {
-      const previewBtn = document.createElement("button");
-      previewBtn.type = "button";
-      previewBtn.className = "btn-preview-shots";
-      previewBtn.innerHTML = `${cameraIconSvg()}<span>Preview</span>`;
-      previewBtn.title = `View screenshots (${app.screenshots.length})`;
-      previewBtn.addEventListener("click", () => openQuickLook(app, 0));
-      links.appendChild(previewBtn);
-    }
-
     if (repoUrl) {
-      const a = document.createElement("a");
-      a.href = repoUrl;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.innerHTML = `${githubIconSvg()}<span>Repo</span>`;
-      links.appendChild(a);
+      const repo = createLink(repoUrl, "btn-action btn-repo", `${githubIconSvg()}<span class="btn-label">Repo</span>`, `${title} source code`);
+      repo.title = extractRepoSlug(repoUrl) || "Source code";
+      links.appendChild(repo);
+    } else if (siteUrl) {
+      links.appendChild(createLink(siteUrl, "btn-action btn-repo", `${globeIconSvg()}<span class="btn-label">Website</span>`, `${title} website`));
     }
-    if (siteUrl && siteUrl !== repoUrl) {
-      const a = document.createElement("a");
-      a.href = siteUrl;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.innerHTML = `${globeIconSvg()}<span>Website</span>`;
-      links.appendChild(a);
-    }
-
-    const shareBtn = document.createElement("button");
-    shareBtn.type = "button";
-    shareBtn.className = "btn-share-app";
-    shareBtn.title = `Copy direct link to ${app.title}`;
-    shareBtn.setAttribute("aria-label", `Copy direct link to ${app.title}`);
-    shareBtn.innerHTML = shareIconSvg();
-    shareBtn.addEventListener("click", () => {
-      copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${app.title}`);
-    });
-    links.appendChild(shareBtn);
-
+    const detailsBtn = document.createElement("button");
+    detailsBtn.type = "button";
+    detailsBtn.className = "btn-action btn-details";
+    detailsBtn.setAttribute("aria-label", `Show details for ${title}`);
+    detailsBtn.title = "Details";
+    detailsBtn.innerHTML = `<span class="btn-label">Details</span>${arrowRightIconSvg()}`;
+    detailsBtn.addEventListener("click", () => openDetail(app));
+    links.appendChild(detailsBtn);
     body.appendChild(links);
+
     card.appendChild(body);
+
+    // Clicking anywhere else on the card opens the details panel
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a, button, input, select, [role='button']")) return;
+      if (String(window.getSelection ? window.getSelection() : "").length > 0) return; // keep text selectable
+      openDetail(app);
+    });
 
     return card;
   }
@@ -1212,11 +1310,13 @@
 
     grid.innerHTML = "";
     state.renderedCount = 0;
+    state.autoLoadBudget = AUTO_LOAD_PAGES;
 
     if (state.filteredApps.length === 0) {
       grid.hidden = true;
       empty.hidden = false;
       if (state.observer) state.observer.disconnect();
+      updateLoadMore();
     } else {
       grid.hidden = false;
       empty.hidden = true;
@@ -1227,8 +1327,9 @@
     resultCount.textContent = `${state.filteredApps.length} of ${state.apps.length} apps`;
   }
 
+  // Appends the next page of cards and returns the first new card
   function renderNextChunk() {
-    if (state.renderedCount >= state.filteredApps.length) return;
+    if (state.renderedCount >= state.filteredApps.length) return null;
 
     const grid = document.getElementById("app-grid");
     const nextSlice = state.filteredApps.slice(state.renderedCount, state.renderedCount + PAGE_SIZE);
@@ -1238,6 +1339,7 @@
       fragment.appendChild(buildCard(app));
     });
 
+    const firstNew = fragment.firstElementChild;
     grid.appendChild(fragment);
     state.renderedCount += nextSlice.length;
 
@@ -1245,6 +1347,27 @@
     if (state.renderedCount >= state.filteredApps.length && state.observer) {
       state.observer.disconnect();
     }
+    updateLoadMore();
+    return firstNew;
+  }
+
+  function updateLoadMore() {
+    const btn = document.getElementById("load-more");
+    if (!btn) return;
+    const remaining = state.filteredApps.length - state.renderedCount;
+    btn.hidden = remaining <= 0;
+    btn.textContent = `Show more apps (${remaining} more)`;
+  }
+
+  function setupLoadMore() {
+    document.getElementById("load-more").addEventListener("click", () => {
+      const firstNew = renderNextChunk();
+      // Resume automatic loading for a few more pages
+      state.autoLoadBudget = AUTO_LOAD_PAGES;
+      // Move keyboard focus to the first new app instead of leaving it below the list
+      const link = firstNew && firstNew.querySelector(".app-title-link");
+      if (link) link.focus();
+    });
   }
 
   function setupIntersectionObserver() {
@@ -1255,7 +1378,8 @@
 
     state.observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
+        if (entry.isIntersecting && state.autoLoadBudget > 0) {
+          state.autoLoadBudget--;
           renderNextChunk();
         }
       });
@@ -1267,21 +1391,70 @@
   }
 
   function updateQuickTogglesUI() {
-    const shotBtn = document.getElementById("filter-has-screenshots");
-    if (shotBtn) {
-      shotBtn.classList.toggle("active", state.filterHasScreenshots);
-      shotBtn.setAttribute("aria-pressed", String(state.filterHasScreenshots));
-    }
-    const activeBtn = document.getElementById("filter-hide-archived");
-    if (activeBtn) {
-      activeBtn.classList.toggle("active", state.filterHideArchived);
-      activeBtn.setAttribute("aria-pressed", String(state.filterHideArchived));
-    }
+    const shotSwitch = document.getElementById("filter-has-screenshots");
+    if (shotSwitch) shotSwitch.setAttribute("aria-checked", String(state.filterHasScreenshots));
+    const archivedSwitch = document.getElementById("filter-hide-archived");
+    if (archivedSwitch) archivedSwitch.setAttribute("aria-checked", String(state.filterHideArchived));
     const favBtn = document.getElementById("filter-favorites");
     if (favBtn) {
       favBtn.classList.toggle("active", state.filterFavorites);
       favBtn.setAttribute("aria-pressed", String(state.filterFavorites));
     }
+    updateFilterCount();
+  }
+
+  function refreshAfterFilterChange() {
+    updateQuickTogglesUI();
+    renderSidebar();
+    renderLanguageFilter();
+    renderActiveFilters();
+    applyFilters();
+  }
+
+  // ===== Filters popover (switches + languages) =====
+  const filterMenu = { close() {}, isOpen: () => false };
+
+  function setupFilterMenu() {
+    const menu = document.getElementById("filter-menu");
+    const btn = document.getElementById("filter-menu-btn");
+    const panel = document.getElementById("filter-panel");
+
+    function open() {
+      if (sortMenu.isOpen()) sortMenu.close(false);
+      panel.hidden = false;
+      btn.setAttribute("aria-expanded", "true");
+      const first = panel.querySelector("button");
+      if (first) first.focus();
+    }
+
+    function close(returnFocus) {
+      if (panel.hidden) return;
+      panel.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+      if (returnFocus) btn.focus();
+    }
+
+    filterMenu.close = close;
+    filterMenu.isOpen = () => !panel.hidden;
+
+    btn.addEventListener("click", () => (panel.hidden ? open() : close(false)));
+    document.getElementById("filter-done").addEventListener("click", () => close(true));
+    document.getElementById("filter-reset").addEventListener("click", () => {
+      state.activeLanguages.clear();
+      state.filterHasScreenshots = false;
+      state.filterHideArchived = false;
+      refreshAfterFilterChange();
+    });
+    document.getElementById("clear-languages").addEventListener("click", () => {
+      state.activeLanguages.clear();
+      refreshAfterFilterChange();
+      btn.focus();
+      open();
+    });
+    // composedPath() still contains the panel when the clicked option was re-rendered away
+    document.addEventListener("click", (e) => {
+      if (!panel.hidden && !e.composedPath().includes(menu)) close(false);
+    });
   }
 
   function clearSearch() {
@@ -1411,13 +1584,88 @@
     setView(state.viewMode);
   }
 
+  const sortMenu = { close() {}, isOpen: () => false };
+
   function setupSort() {
     const select = document.getElementById("sort-select");
-    select.value = state.sort;
-    select.addEventListener("change", () => {
-      state.sort = select.value;
-      applyFilters();
-    });
+    const menu = document.getElementById("sort-menu");
+    const btn = document.getElementById("sort-menu-btn");
+    const panel = document.getElementById("sort-panel");
+    const valueEl = document.getElementById("sort-menu-value");
+    const options = panel ? Array.from(panel.querySelectorAll(".sort-option")) : [];
+
+    function syncSortUI() {
+      if (select) select.value = state.sort;
+      options.forEach((opt) => {
+        const isSelected = opt.getAttribute("data-sort") === state.sort;
+        opt.classList.toggle("active", isSelected);
+        opt.setAttribute("aria-selected", String(isSelected));
+        if (isSelected && valueEl) {
+          const label = opt.querySelector(".sort-option-label");
+          if (label) valueEl.textContent = label.textContent;
+        }
+      });
+    }
+
+    function open() {
+      if (!panel || !btn) return;
+      if (filterMenu.isOpen()) filterMenu.close(false);
+      panel.hidden = false;
+      btn.setAttribute("aria-expanded", "true");
+      const currentOpt = panel.querySelector(`.sort-option[data-sort="${state.sort}"]`) || options[0];
+      if (currentOpt) currentOpt.focus();
+    }
+
+    function close(returnFocus) {
+      if (!panel || !btn || panel.hidden) return;
+      panel.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+      if (returnFocus) btn.focus();
+    }
+
+    sortMenu.close = close;
+    sortMenu.isOpen = () => Boolean(panel && !panel.hidden);
+
+    syncSortUI();
+
+    if (btn && panel && menu) {
+      btn.addEventListener("click", () => (panel.hidden ? open() : close(false)));
+
+      options.forEach((opt) => {
+        opt.addEventListener("click", () => {
+          const nextSort = opt.getAttribute("data-sort");
+          if (nextSort && VALID_SORTS.has(nextSort)) {
+            state.sort = nextSort;
+            syncSortUI();
+            close(true);
+            applyFilters();
+          }
+        });
+      });
+
+      panel.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          const idx = options.indexOf(document.activeElement);
+          const nextIdx = e.key === "ArrowDown"
+            ? (idx + 1) % options.length
+            : (idx - 1 + options.length) % options.length;
+          if (options[nextIdx]) options[nextIdx].focus();
+        }
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!panel.hidden && !e.composedPath().includes(menu)) close(false);
+      });
+    }
+
+    if (select) {
+      select.addEventListener("change", () => {
+        state.sort = select.value;
+        syncSortUI();
+        applyFilters();
+      });
+    }
   }
 
   function setupResetFilters() {
@@ -1439,7 +1687,10 @@
   function setupTheme() {
     const toggle = document.getElementById("theme-toggle");
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const stored = localStorage.getItem("theme");
+    let stored = null;
+    try {
+      stored = localStorage.getItem("theme");
+    } catch (e) { /* storage unavailable */ }
     if (stored) document.documentElement.setAttribute("data-theme", stored);
     const initialTheme = stored || (prefersDark ? "dark" : "light");
     updateThemeIcon(initialTheme);
@@ -1449,9 +1700,15 @@
       const current = document.documentElement.getAttribute("data-theme") || (sysDark ? "dark" : "light");
       const next = current === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("theme", next);
+      try {
+        localStorage.setItem("theme", next);
+      } catch (e) { /* storage unavailable */ }
       updateThemeIcon(next);
     });
+  }
+
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
   }
 
   function setupScrollTop() {
@@ -1459,10 +1716,68 @@
     window.addEventListener("scroll", () => {
       btn.hidden = window.scrollY < 400;
     }, { passive: true });
-    btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    btn.addEventListener("click", () => scrollToTop());
+  }
+
+  // ===== Modal Focus Management =====
+  const FOCUSABLE_SELECTOR =
+    'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  const modalReturnFocus = new Map();
+
+  function getFocusable(modal) {
+    return Array.from(modal.querySelectorAll(FOCUSABLE_SELECTOR)).filter(
+      (el) => !el.closest("[hidden]") && el.getClientRects().length > 0
+    );
+  }
+
+  // Show a dialog, move focus into it, and remember where focus was so it can be restored on close
+  function showModal(modal, initialFocus) {
+    if (!modalReturnFocus.has(modal)) modalReturnFocus.set(modal, document.activeElement);
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const target = initialFocus || getFocusable(modal)[0];
+    if (target) target.focus();
+  }
+
+  function anyModalOpen() {
+    return ["detail-modal", "quicklook-modal", "submit-modal"].some((id) => {
+      const el = document.getElementById(id);
+      return el && !el.hidden;
+    });
+  }
+
+  function hideModal(modal) {
+    modal.hidden = true;
+    if (!anyModalOpen()) document.body.style.overflow = "";
+    const returnTo = modalReturnFocus.get(modal);
+    modalReturnFocus.delete(modal);
+    if (returnTo && returnTo !== document.body && document.contains(returnTo)) {
+      returnTo.focus();
+    }
+  }
+
+  // Keep Tab / Shift+Tab cycling inside the open dialog
+  function trapFocus(modal, e) {
+    const focusable = getFocusable(modal);
+    if (focusable.length === 0) {
+      e.preventDefault();
+      return;
+    }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const inside = modal.contains(document.activeElement);
+    if (e.shiftKey && (!inside || document.activeElement === first)) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && (!inside || document.activeElement === last)) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 
   // ===== QuickLook Lightbox Logic =====
+  let quicklookLoadToken = 0;
+
   function openQuickLook(app, index = 0) {
     if (!app.screenshots || app.screenshots.length === 0) return;
 
@@ -1470,11 +1785,8 @@
     state.quicklookIndex = index;
     syncUrlState();
 
-    const modal = document.getElementById("quicklook-modal");
-    modal.hidden = false;
-    document.body.style.overflow = "hidden";
-
     updateQuickLookView();
+    showModal(document.getElementById("quicklook-modal"), document.getElementById("quicklook-close"));
   }
 
   function updateQuickLookView() {
@@ -1528,6 +1840,9 @@
           thumbBtn.addEventListener("click", () => {
             state.quicklookIndex = idx;
             updateQuickLookView();
+            // The strip is rebuilt, so keep keyboard focus on the newly active thumbnail
+            const activeThumb = thumbsEl.querySelector(".quicklook-thumb-btn.active");
+            if (activeThumb) activeThumb.focus();
           });
           thumbsEl.appendChild(thumbBtn);
         });
@@ -1582,7 +1897,14 @@
       actionsEl.appendChild(a);
     }
 
-    // Load image
+    // Load image. The token discards results from a screenshot the user already navigated away from.
+    const loadToken = ++quicklookLoadToken;
+    const errorEl = document.getElementById("quicklook-error");
+    const errorLink = document.getElementById("quicklook-error-link");
+    errorEl.hidden = true;
+    imgEl.hidden = false;
+    imgEl.referrerPolicy = "no-referrer";
+    imgEl.alt = `${app.title || "App"} screenshot ${index + 1} of ${total}`;
     spinner.style.display = "block";
     imgEl.style.opacity = "0.2";
 
@@ -1590,22 +1912,25 @@
     const preload = new Image();
     preload.referrerPolicy = "no-referrer";
     preload.onload = () => {
+      if (loadToken !== quicklookLoadToken) return;
       imgEl.src = targetSrc;
       imgEl.style.opacity = "1";
       spinner.style.display = "none";
     };
     preload.onerror = () => {
-      imgEl.alt = "Failed to load screenshot";
+      if (loadToken !== quicklookLoadToken) return;
       spinner.style.display = "none";
-      imgEl.style.opacity = "0.7";
+      imgEl.hidden = true;
+      imgEl.removeAttribute("src");
+      errorLink.href = targetSrc;
+      errorEl.hidden = false;
     };
     preload.src = targetSrc;
   }
 
   function closeQuickLook() {
-    const modal = document.getElementById("quicklook-modal");
-    modal.hidden = true;
-    document.body.style.overflow = "";
+    quicklookLoadToken++;
+    hideModal(document.getElementById("quicklook-modal"));
     state.quicklookApp = null;
     syncUrlState();
   }
@@ -1634,6 +1959,267 @@
     if (closeDot) closeDot.addEventListener("click", closeQuickLook);
     prevBtn.addEventListener("click", quickLookPrev);
     nextBtn.addEventListener("click", quickLookNext);
+  }
+
+  // ===== App Details Panel =====
+  const EDIT_APPS_URL = "https://github.com/serhii-londar/open-source-mac-os-apps/edit/master/applications.json";
+
+  function openDetail(app) {
+    state.detailApp = app;
+    state.detailIndex = 0;
+    renderDetail();
+    syncUrlState();
+    const modal = document.getElementById("detail-modal");
+    if (modal.hidden) showModal(modal, document.getElementById("detail-close"));
+    document.getElementById("detail-body").scrollTop = 0;
+  }
+
+  function closeDetail() {
+    hideModal(document.getElementById("detail-modal"));
+    state.detailApp = null;
+    syncUrlState();
+  }
+
+  // Close the panel, apply a filter, and bring the results into view
+  function closeDetailAnd(action) {
+    closeDetail();
+    action();
+    scrollToTop();
+  }
+
+  function formatMonthYear(dateStr) {
+    const ts = Date.parse(dateStr || "");
+    if (Number.isNaN(ts)) return "";
+    return new Date(ts).toLocaleDateString(undefined, { year: "numeric", month: "short" });
+  }
+
+  function detailSection(titleText) {
+    const section = document.createElement("section");
+    section.className = "detail-section";
+    const heading = document.createElement("h3");
+    heading.className = "detail-section-title";
+    heading.textContent = titleText;
+    section.appendChild(heading);
+    return section;
+  }
+
+  function renderDetail() {
+    const app = state.detailApp;
+    if (!app) return;
+    const repoUrl = sanitizeUrl(app.repo_url);
+    const siteUrl = sanitizeUrl(app.official_site);
+    const title = app.title || "Untitled";
+
+    // Header
+    document.getElementById("detail-icon").replaceChildren(buildAppIcon(app, "detail-app-icon"));
+    document.getElementById("detail-title").textContent = title;
+    const cats = document.getElementById("detail-cats");
+    cats.replaceChildren();
+    app._categoryList.forEach((catId) => {
+      const cat = state.categoryById.get(catId) || { title: titleCase(catId), emoji: "" };
+      const parent = cat.parent ? state.categoryById.get(cat.parent) : null;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "detail-cat";
+      btn.textContent = `${cat.emoji ? cat.emoji + " " : ""}${parent ? parent.title + " › " : ""}${cat.title}`;
+      btn.title = `Show all ${cat.title} apps`;
+      btn.addEventListener("click", () => closeDetailAnd(() => selectCategory(catId)));
+      cats.appendChild(btn);
+    });
+    const favBtn = document.getElementById("detail-fav");
+    favBtn.setAttribute("data-app-key", app._key);
+    favBtn.onclick = () => toggleFavorite(app);
+    updateFavoritesUI();
+
+    const body = document.getElementById("detail-body");
+    body.replaceChildren();
+
+    if (app._archived) {
+      const notice = document.createElement("p");
+      notice.className = "detail-notice";
+      notice.textContent = "This repository has been archived by its owner and is no longer maintained.";
+      body.appendChild(notice);
+    }
+
+    if (app._hasScreenshots) {
+      const gallery = document.createElement("div");
+      gallery.className = "detail-gallery";
+      body.appendChild(gallery);
+      renderDetailGallery(gallery, app);
+    }
+
+    if (app.short_description) {
+      const desc = document.createElement("p");
+      desc.className = "detail-desc";
+      desc.textContent = app.short_description.trim();
+      body.appendChild(desc);
+    }
+
+    // Actions
+    const actions = document.createElement("div");
+    actions.className = "detail-actions";
+    const release = releaseInfo(app, repoUrl);
+    if (release) {
+      const dl = createLink(
+        release.url,
+        "btn-action btn-download-release",
+        `${downloadIconSvg()}<span>Download ${escapeHtml(formatReleaseTag(release.tag))}</span>`,
+        `Download ${title} ${release.tag}`
+      );
+      if (release.date) dl.title = `Released ${release.date}`;
+      actions.appendChild(dl);
+    }
+    if (repoUrl) actions.appendChild(createLink(repoUrl, "btn-action", `${githubIconSvg()}<span>Source code</span>`));
+    if (siteUrl && siteUrl !== repoUrl) actions.appendChild(createLink(siteUrl, "btn-action", `${globeIconSvg()}<span>Website</span>`));
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "btn-action";
+    copyBtn.innerHTML = `${linkIconSvg()}<span>Copy link</span>`;
+    copyBtn.addEventListener("click", () => copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${title}`));
+    actions.appendChild(copyBtn);
+    body.appendChild(actions);
+
+    // Repository facts
+    const facts = [];
+    if (typeof app._stars === "number") facts.push(["Stars", app._stars.toLocaleString()]);
+    if (typeof app._forks === "number") facts.push(["Forks", app._forks.toLocaleString()]);
+    if (app._license) facts.push(["License", app._license]);
+    if (app._pushedAt) facts.push(["Last commit", `${formatRelativeDate(app._pushedAt)} · ${app._pushedAt.slice(0, 10)}`]);
+    if (release) facts.push(["Latest release", release.date ? `${formatReleaseTag(release.tag)} · ${release.date}` : formatReleaseTag(release.tag)]);
+    if (app._createdAt) facts.push(["Created", formatMonthYear(app._createdAt)]);
+    const factsSection = detailSection("Repository");
+    if (facts.length) {
+      const dl = document.createElement("dl");
+      dl.className = "detail-facts";
+      facts.forEach(([label, value]) => {
+        const item = document.createElement("div");
+        const dt = document.createElement("dt");
+        dt.textContent = label;
+        const dd = document.createElement("dd");
+        dd.textContent = value;
+        item.append(dt, dd);
+        dl.appendChild(item);
+      });
+      factsSection.appendChild(dl);
+    } else {
+      const note = document.createElement("p");
+      note.className = "detail-muted";
+      note.textContent = "Repository statistics are available for GitHub projects only.";
+      factsSection.appendChild(note);
+    }
+    body.appendChild(factsSection);
+
+    if (app._languages.length) {
+      const langSection = detailSection("Languages");
+      const chips = document.createElement("div");
+      chips.className = "detail-chips";
+      app._languages.forEach((lang) => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "detail-chip";
+        chip.title = `Show all ${languageMeta(lang).label} apps`;
+        chip.innerHTML = `${langDotHtml(lang)}${escapeHtml(languageMeta(lang).label)}`;
+        chip.addEventListener("click", () =>
+          closeDetailAnd(() => {
+            if (!state.activeLanguages.has(lang)) toggleLanguageFilter(lang);
+          })
+        );
+        chips.appendChild(chip);
+      });
+      langSection.appendChild(chips);
+      body.appendChild(langSection);
+    }
+
+    if (app._topics.length) {
+      const topicSection = detailSection("Topics");
+      const chips = document.createElement("div");
+      chips.className = "detail-chips";
+      app._topics.forEach((topic) => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "detail-chip topic";
+        chip.title = `Search for “${topic}”`;
+        chip.textContent = topic;
+        chip.addEventListener("click", () => closeDetailAnd(() => setSearchQuery(topic)));
+        chips.appendChild(chip);
+      });
+      topicSection.appendChild(chips);
+      body.appendChild(topicSection);
+    }
+
+    const footer = document.createElement("p");
+    footer.className = "detail-footer";
+    footer.innerHTML = `Something out of date? <a href="${EDIT_APPS_URL}" target="_blank" rel="noopener noreferrer">Suggest an edit to applications.json</a>.`;
+    body.appendChild(footer);
+  }
+
+  function renderDetailGallery(gallery, app) {
+    rebuildPreservingFocus(gallery, () => {
+      gallery.replaceChildren();
+      const total = app.screenshots.length;
+      const index = Math.min(state.detailIndex, total - 1);
+      const title = app.title || "App";
+
+      const main = document.createElement("button");
+      main.type = "button";
+      main.className = "detail-shot";
+      main.setAttribute("data-focus-key", "shot");
+      main.setAttribute("aria-label", `Open screenshot ${index + 1} of ${total} full size`);
+      const img = document.createElement("img");
+      img.referrerPolicy = "no-referrer";
+      img.decoding = "async";
+      img.alt = `${title} screenshot ${index + 1}`;
+      img.onerror = () => {
+        const error = document.createElement("div");
+        error.className = "detail-shot-error";
+        error.textContent = "This screenshot couldn’t be loaded.";
+        img.replaceWith(error);
+      };
+      img.src = app.screenshots[index];
+      main.appendChild(img);
+      main.addEventListener("click", () => openQuickLook(app, state.detailIndex));
+      gallery.appendChild(main);
+
+      if (total > 1) {
+        const thumbs = document.createElement("div");
+        thumbs.className = "detail-thumbs";
+        app.screenshots.forEach((src, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "detail-thumb" + (i === index ? " active" : "");
+          btn.setAttribute("data-focus-key", `thumb:${i}`);
+          btn.setAttribute("aria-label", `Show screenshot ${i + 1} of ${total}`);
+          btn.setAttribute("aria-pressed", String(i === index));
+          const thumbImg = document.createElement("img");
+          thumbImg.src = thumbnailFor(src) || src;
+          thumbImg.alt = "";
+          thumbImg.loading = "lazy";
+          thumbImg.referrerPolicy = "no-referrer";
+          btn.appendChild(thumbImg);
+          btn.addEventListener("click", () => {
+            state.detailIndex = i;
+            renderDetailGallery(gallery, app);
+          });
+          thumbs.appendChild(btn);
+        });
+        gallery.appendChild(thumbs);
+      }
+    });
+  }
+
+  function setSearchQuery(text) {
+    const input = document.getElementById("search");
+    input.value = text;
+    state.query = text.trim().toLowerCase();
+    document.getElementById("search-clear").hidden = state.query.length === 0;
+    renderSidebar();
+    renderActiveFilters();
+    applyFilters();
+  }
+
+  function setupDetailPanel() {
+    document.getElementById("detail-backdrop").addEventListener("click", closeDetail);
+    document.getElementById("detail-close").addEventListener("click", closeDetail);
   }
 
   // ===== Submit an App Modal Logic =====
@@ -1689,14 +2275,11 @@
 
     function openSubmit() {
       updatePreview();
-      modal.hidden = false;
-      document.body.style.overflow = "hidden";
-      document.getElementById("sub-title").focus();
+      showModal(modal, document.getElementById("sub-title"));
     }
 
     function closeSubmit() {
-      modal.hidden = true;
-      document.body.style.overflow = "";
+      hideModal(modal);
     }
 
     openBtn.addEventListener("click", openSubmit);
@@ -1720,21 +2303,7 @@
     state.pendingAppSlug = null;
 
     const target = state.apps.find((a) => a._slug === slug || a._titleLower === slug);
-    if (!target) return;
-
-    if (target._hasScreenshots) {
-      openQuickLook(target, 0);
-    } else {
-      // Filter search to surface the deep-linked app
-      state.query = target._titleLower;
-      const input = document.getElementById("search");
-      const clearBtn = document.getElementById("search-clear");
-      if (input) input.value = target.title;
-      if (clearBtn) clearBtn.hidden = false;
-      renderSidebar();
-      renderActiveFilters();
-      applyFilters();
-    }
+    if (target) openDetail(target);
   }
 
   function setupKeyboardShortcuts() {
@@ -1748,8 +2317,9 @@
       if (submitModal && !submitModal.hidden) {
         if (e.key === "Escape") {
           e.preventDefault();
-          submitModal.hidden = true;
-          document.body.style.overflow = "";
+          hideModal(submitModal);
+        } else if (e.key === "Tab") {
+          trapFocus(submitModal, e);
         }
         return;
       }
@@ -1766,7 +2336,33 @@
         } else if (e.key === "ArrowLeft") {
           e.preventDefault();
           quickLookPrev();
+        } else if (e.key === "Tab") {
+          trapFocus(modal, e);
         }
+        return;
+      }
+
+      // When the details panel is open
+      const detailModal = document.getElementById("detail-modal");
+      if (detailModal && !detailModal.hidden) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          closeDetail();
+        } else if (e.key === "Tab") {
+          trapFocus(detailModal, e);
+        }
+        return;
+      }
+
+      if (filterMenu.isOpen() && e.key === "Escape") {
+        e.preventDefault();
+        filterMenu.close(true);
+        return;
+      }
+
+      if (sortMenu.isOpen() && e.key === "Escape") {
+        e.preventDefault();
+        sortMenu.close(true);
         return;
       }
 
@@ -1791,7 +2387,10 @@
     setupScrollTop();
     setupSort();
     setupQuickLookModal();
+    setupDetailPanel();
     setupSubmitModal();
+    setupFilterMenu();
+    setupLoadMore();
     setupKeyboardShortcuts();
 
     try {

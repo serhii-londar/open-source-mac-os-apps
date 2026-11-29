@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Source for assets/og-image.png: rsvg-convert -w 1200 -h 630 assets/og-image.svg -o assets/og-image.png -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1222"/>
+      <stop offset="1" stop-color="#1a1733"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0.15" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#0a84ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0a84ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#bf5af2" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#bf5af2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#5856d6"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a33"/>
+      <stop offset="1" stop-color="#1e1e26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glowBlue)"/>
+  <rect width="1200" height="630" fill="url(#glowPurple)"/>
+
+  <!-- Brand mark -->
+  <rect x="80" y="96" width="88" height="88" rx="22" fill="url(#mark)"/>
+  <g transform="translate(100 116) scale(2)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="14" rx="2"/>
+    <line x1="8" y1="21" x2="16" y2="21"/>
+    <line x1="12" y1="17" x2="12" y2="21"/>
+  </g>
+
+  <!-- Title -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="80" y="270" font-size="60" font-weight="700" letter-spacing="-1.2">Awesome macOS</text>
+    <text x="80" y="342" font-size="60" font-weight="700" letter-spacing="-1.2">Open Source Apps</text>
+    <text x="80" y="404" font-size="27" fill="#b9bfd3">A searchable directory of free &amp; open</text>
+    <text x="80" y="442" font-size="27" fill="#b9bfd3">source Mac apps, by category and language.</text>
+  </g>
+
+  <!-- URL pill -->
+  <rect x="80" y="490" width="606" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="104" y="524" font-family="Menlo, Monaco, monospace" font-size="19" fill="#d6dbea">serhii-londar.github.io/open-source-mac-os-apps</text>
+
+  <!-- macOS window with app icon grid -->
+  <g transform="translate(700 110)">
+    <rect width="420" height="388" rx="22" fill="url(#window)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="30" cy="30" r="7" fill="#ff5f57"/>
+    <circle cx="54" cy="30" r="7" fill="#febc2e"/>
+    <circle cx="78" cy="30" r="7" fill="#28c840"/>
+    <rect x="110" y="20" width="280" height="20" rx="10" fill="#ffffff" fill-opacity="0.07"/>
+    <line x1="0" y1="60" x2="420" y2="60" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g transform="translate(38 92)">
+      <rect x="0"   y="0"   width="72" height="72" rx="17" fill="#0a84ff"/>
+      <rect x="92"  y="0"   width="72" height="72" rx="17" fill="#ff9f0a"/>
+      <rect x="184" y="0"   width="72" height="72" rx="17" fill="#30d158"/>
+      <rect x="276" y="0"   width="72" height="72" rx="17" fill="#bf5af2"/>
+      <rect x="0"   y="96"  width="72" height="72" rx="17" fill="#ff375f"/>
+      <rect x="92"  y="96"  width="72" height="72" rx="17" fill="#64d2ff"/>
+      <rect x="184" y="96"  width="72" height="72" rx="17" fill="#5e5ce6"/>
+      <rect x="276" y="96"  width="72" height="72" rx="17" fill="#ffd60a"/>
+      <rect x="0"   y="192" width="72" height="72" rx="17" fill="#ac8e68"/>
+      <rect x="92"  y="192" width="72" height="72" rx="17" fill="#ff453a"/>
+      <rect x="184" y="192" width="72" height="72" rx="17" fill="#66d4cf"/>
+      <rect x="276" y="192" width="72" height="72" rx="17" fill="#8e8e93"/>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.85">
+      <path d="M74 142 l14 -14 l14 14 M88 128 v28" transform="translate(-14 -6)" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M150 116 h28 v28 h-28 z" transform="translate(4 4)" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M242 112 l10 10 l18 -18" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 18)"/>
+      <circle cx="350" cy="128" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
