@@ -24846,6 +24846,22 @@
             "languages": [
                 "cpp"
             ]
+        },
+        {
+            "title": "Destiny Release Verifier",
+            "short_description": "Open-source MIT CLI for offline macOS Developer ID notarization, Sparkle Ed25519 signature, and CycloneDX 1.6 SBOM verification.",
+            "categories": [
+                "security",
+                "other-development"
+            ],
+            "repo_url": "https://github.com/karany97/destiny",
+            "icon_url": "https://nandai.org/assets/icons/destiny-lovebird-v7-512.png",
+            "screenshots": [],
+            "official_site": "https://nandai.org/opensource",
+            "languages": [
+                "Shell",
+                "Python"
+            ]
         }
     ]
 }
