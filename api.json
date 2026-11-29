@@ -9,7 +9,7 @@
     "cryptocurrency" : 6,
     "csv" : 2,
     "database" : 21,
-    "development" : 79,
+    "development" : 80,
     "downloader" : 16,
     "editors" : 8,
     "Editors" : 1,
@@ -53,9 +53,9 @@
     "vpn--proxy" : 13,
     "wallpaper" : 22,
     "web-development" : 16,
-    "window-management" : 40
+    "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:15:48Z",
-  "total_apps" : 1449,
+  "generated_at" : "2026-11-29T14:18:50Z",
+  "total_apps" : 1451,
   "total_categories" : 49
 }
