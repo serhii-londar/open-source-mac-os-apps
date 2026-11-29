@@ -12,7 +12,7 @@
     <a href="https://t.me/opensourcemacosapps"><img alt="Telegram Channel" src="https://img.shields.io/badge/Telegram-Channel-blue.svg" /></a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Apps-1447-blue" alt="Total Apps"/>
+    <img src="https://img.shields.io/badge/Total%20Apps-1448-blue" alt="Total Apps"/>
     <img src="https://img.shields.io/badge/Categories-49-green" alt="Categories"/>
     <img src="https://img.shields.io/badge/Last%20Updated-November%2029,%202026-orange" alt="Last Updated"/>
   </p>
@@ -44,9 +44,9 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 | Metric | Count |
 |--------|-------|
-| 📱 Total Applications | 1447 |
+| 📱 Total Applications | 1448 |
 | 📂 Categories | 49 |
-| 🔝 Top Languages | Swift: 824 • TypeScript: 192 • Rust: 158 • JavaScript: 154 • Objective-C: 145 |
+| 🔝 Top Languages | Swift: 825 • TypeScript: 192 • Rust: 158 • JavaScript: 154 • Objective-C: 145 |
 
 ## Contents
 - [Audio](#audio)
@@ -2034,7 +2034,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="utilities"/>
 
-### 🛠️ Utilities (409)
+### 🛠️ Utilities (410)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - Open-source automated time tracker that tracks how you spend time on your devices. ([Website](https://activitywatch.net)) — `Python` `TypeScript`
 - [Adieu](https://github.com/lijunyu726/adieu) - Free uninstaller and cleaner that explains why each item can be removed. Also reviews app leftovers, large files, developer caches and Git worktrees. ([Website](https://adieu.lijunyu.com.cn)) — `Swift`
@@ -2365,6 +2365,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [ShinyMac](https://github.com/pballada/shinyMac) - Mac cleaner with a native SwiftUI interface: Smart Care, complete app uninstaller, junk and Xcode cleanup, Space Lens and hidden macOS settings. — `Swift`
 - [Shuffle](https://github.com/WizenPainter/shuffle) - Fast, GPU-rendered file manager and Finder alternative built in Rust with GPUI, featuring dual panes, tabs, a fuzzy command palette, terminal mode, and theming. ([Website](https://shuffleapp.co)) — `Rust`
 - [sigstop](https://github.com/Mohamed-Elshesheny/sigstop) - Menu bar break reminder that infers what you are doing and holds the break during calls, with zero permissions. ([Website](https://sigstop-app.vercel.app)) — `Swift`
+- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) — `Swift`
 - [SimpleScreenTab](https://github.com/k33ssa/SimpleScreenTab) - Per-monitor Cmd-Tab app switcher that shows only the apps on the display under the mouse. — `Swift`
 - [Skilly](https://github.com/tryskilly/skilly) - Voice-first AI tutor that watches your screen and points at on-screen UI elements to teach creative software like Blender, Figma, and Premiere. ([Website](https://tryskilly.app)) — `Swift`
 - [Slime](https://github.com/Mas0nSun/Slime) - App icon assets generator written in SwiftUI — `Swift`
@@ -2558,7 +2559,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="window-management"/>
 
-### 🪟 Window Management (42)
+### 🪟 Window Management (43)
 - [AltTab](https://github.com/lwouis/alt-tab-macos) - AltTab brings the power of Windows alt-tab to macOS. ([Website](https://alt-tab.app/)) — `Swift` `Shell`
 - [Amethyst](https://github.com/ianyh/Amethyst) - Automatic tiling window manager for macOS. — `Swift`
 - [AnyDrag](https://github.com/XueshiQiao/AnyDrag) - Move any window by holding a modifier key and dragging anywhere on it, as smooth as a native title bar. ([Website](https://xueshi.dev/anydrag)) — `Swift`
@@ -2590,6 +2591,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Rectangle is a window manager heavily based on Spectacle, written in Swift. ([Website](https://rectangleapp.com)) — `Swift`
 - [ShiftIt](https://github.com/fikovnik/ShiftIt) - Managing windows size and position. — `Objective-C`
 - [Show Desktop](https://github.com/stanczykwyatt/show-desktop) - Hides every window with one click or a shortcut to show the Desktop, then brings them all back exactly as they were. ([Website](https://stanczykwyatt.github.io/show-desktop/)) — `Swift`
+- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) — `Swift`
 - [SimpleScreenTab](https://github.com/k33ssa/SimpleScreenTab) - Per-monitor Cmd-Tab app switcher that shows only the apps on the display under the mouse. — `Swift`
 - [Slate](https://github.com/jigish/slate) - Slate is a window management application similar to Divvy and SizeUp — `Objective-C`
 - [SlideScroll](https://github.com/majnioui/SlideScroll) - Scrolling window manager in the style of niri and PaperWM: windows are columns on a strip you swipe or scroll through. ([Website](https://slidescroll.majnioui.me)) — `Rust`
