@@ -9,7 +9,7 @@
     "cryptocurrency" : 6,
     "csv" : 2,
     "database" : 22,
-    "development" : 82,
+    "development" : 83,
     "downloader" : 16,
     "editors" : 8,
     "Editors" : 1,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:21:46Z",
-  "total_apps" : 1463,
+  "generated_at" : "2026-11-29T14:22:04Z",
+  "total_apps" : 1464,
   "total_categories" : 49
 }
