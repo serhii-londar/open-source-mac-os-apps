@@ -8215,6 +8215,26 @@
     },
     {
       "categories" : [
+        "video",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bestboystudio/grip/main/build/icon.png",
+      "languages" : [
+        "typescript",
+        "rust",
+        "svelte"
+      ],
+      "official_site" : "https://bestboy.dev/grip",
+      "repo_url" : "https://github.com/bestboystudio/grip",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/bestboystudio/grip/main/.github/readme/editor.webp",
+        "https://raw.githubusercontent.com/bestboystudio/grip/main/.github/readme/capture.webp"
+      ],
+      "short_description" : "Screen recorder and editor that zooms where you click, smooths the cursor, and captions your voice on device.",
+      "title" : "Grip"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "",
