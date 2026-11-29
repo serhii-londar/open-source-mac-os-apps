@@ -24288,6 +24288,22 @@
     },
     {
       "categories" : [
+        "downloader"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SnowfallHD/vodforge/v0.2.9/assets/VODForge.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://getvodforge.com/",
+      "repo_url" : "https://github.com/SnowfallHD/vodforge",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Save YouTube videos and playlists as video or audio and browse them in a searchable local library.",
+      "title" : "VODForge"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "productivity"
