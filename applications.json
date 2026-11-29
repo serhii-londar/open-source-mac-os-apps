@@ -24862,6 +24862,24 @@
                 "Shell",
                 "Python"
             ]
+        },
+        {
+            "short_description": "Developer-focused activity monitor that shows every dev server, port, project, container, database and coding agent, and lets you start, stop or fix them.",
+            "categories": [
+                "system",
+                "other-development"
+            ],
+            "repo_url": "https://github.com/islandboymv/devtop",
+            "title": "Devtop",
+            "icon_url": "https://raw.githubusercontent.com/islandboymv/devtop/main/Resources/icon-256.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/islandboymv/devtop/main/docs/images/overview-dark.png",
+                "https://raw.githubusercontent.com/islandboymv/devtop/main/docs/images/stacks.png"
+            ],
+            "official_site": "https://devtop.islandboy.xyz/",
+            "languages": [
+                "swift"
+            ]
         }
     ]
 }
