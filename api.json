@@ -2,7 +2,7 @@
   "apps_by_category" : {
     "ai" : 1,
     "Android" : 1,
-    "audio" : 109,
+    "audio" : 110,
     "backup" : 11,
     "browser" : 24,
     "chat" : 28,
@@ -48,14 +48,14 @@
     "tex" : 2,
     "text" : 8,
     "touch-bar" : 6,
-    "utilities" : 157,
+    "utilities" : 159,
     "video" : 35,
     "vpn--proxy" : 13,
     "wallpaper" : 22,
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:20:49Z",
-  "total_apps" : 1459,
+  "generated_at" : "2026-11-29T14:21:25Z",
+  "total_apps" : 1462,
   "total_categories" : 49
 }
