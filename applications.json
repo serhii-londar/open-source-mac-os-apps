@@ -24773,6 +24773,26 @@
                 "rust",
                 "typescript"
             ]
+        },
+        {
+            "title": "Pilothouse",
+            "short_description": "Runs terminal coding agents (Claude Code, Codex, Gemini CLI, Antigravity, opencode) side by side in tabs, with one inbox for their approvals and an iPhone app or browser to answer them away from the desk.",
+            "categories": [
+                "terminal",
+                "productivity"
+            ],
+            "repo_url": "https://github.com/aemresrbyk/pilothouse",
+            "icon_url": "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/logo-240.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/demo.gif",
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/gallery-1-hero.png",
+                "https://raw.githubusercontent.com/aemresrbyk/pilothouse/main/docs/media/producthunt/gallery-2-features.png"
+            ],
+            "official_site": "https://usepilothouse.com",
+            "languages": [
+                "typescript",
+                "swift"
+            ]
         }
     ]
 }
