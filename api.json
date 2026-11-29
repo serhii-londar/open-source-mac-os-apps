@@ -9,7 +9,7 @@
     "cryptocurrency" : 6,
     "csv" : 2,
     "database" : 22,
-    "development" : 83,
+    "development" : 84,
     "downloader" : 16,
     "editors" : 8,
     "Editors" : 1,
@@ -44,7 +44,7 @@
     "streaming" : 2,
     "subtitles" : 3,
     "system" : 58,
-    "terminal" : 36,
+    "terminal" : 37,
     "tex" : 2,
     "text" : 8,
     "touch-bar" : 6,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:22:04Z",
-  "total_apps" : 1464,
+  "generated_at" : "2026-11-29T14:22:30Z",
+  "total_apps" : 1466,
   "total_categories" : 49
 }
