@@ -24425,6 +24425,26 @@
                 "go",
                 "swift"
             ]
+        },
+        {
+            "title": "Mac Cool & Care",
+            "short_description": "Native Apple Silicon fan-curve, battery thermal shield, and Adobe Unified Memory autopilot built with Swift and IOKit.",
+            "categories": [
+                "system",
+                "utilities",
+                "menubar"
+            ],
+            "repo_url": "https://github.com/kevinduong0101/mac-cool-care",
+            "icon_url": "https://raw.githubusercontent.com/kevinduong0101/mac-cool-care/main/assets/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/kevinduong0101/mac-cool-care/main/assets/maccool-preview.png",
+                "https://raw.githubusercontent.com/kevinduong0101/mac-cool-care/main/assets/adobecare-preview.png"
+            ],
+            "official_site": "https://github.com/kevinduong0101/mac-cool-care",
+            "languages": [
+                "swift",
+                "python"
+            ]
         }
     ]
 }
