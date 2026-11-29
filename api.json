@@ -27,7 +27,7 @@
     "mail" : 14,
     "markdown" : 29,
     "medical" : 2,
-    "menubar" : 157,
+    "menubar" : 158,
     "music" : 20,
     "news" : 5,
     "notes" : 33,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 40
   },
-  "generated_at" : "2026-11-29T14:07:57Z",
-  "total_apps" : 1445,
+  "generated_at" : "2026-11-29T14:11:32Z",
+  "total_apps" : 1446,
   "total_categories" : 49
 }
