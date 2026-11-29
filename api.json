@@ -44,7 +44,7 @@
     "streaming" : 2,
     "subtitles" : 3,
     "system" : 58,
-    "terminal" : 35,
+    "terminal" : 36,
     "tex" : 2,
     "text" : 8,
     "touch-bar" : 6,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 40
   },
-  "generated_at" : "2026-11-29T14:15:03Z",
-  "total_apps" : 1448,
+  "generated_at" : "2026-11-29T14:15:48Z",
+  "total_apps" : 1449,
   "total_categories" : 49
 }
