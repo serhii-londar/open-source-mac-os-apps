@@ -38,12 +38,12 @@
     "podcast" : 6,
     "productivity" : 152,
     "screensaver" : 12,
-    "security" : 18,
+    "security" : 19,
     "sharing-files" : 15,
     "social-networking" : 9,
     "streaming" : 2,
     "subtitles" : 3,
-    "system" : 58,
+    "system" : 59,
     "terminal" : 37,
     "tex" : 2,
     "text" : 8,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:22:58Z",
-  "total_apps" : 1468,
+  "generated_at" : "2026-11-29T14:23:30Z",
+  "total_apps" : 1470,
   "total_categories" : 49
 }
