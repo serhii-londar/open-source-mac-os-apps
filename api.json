@@ -2,7 +2,7 @@
   "apps_by_category" : {
     "ai" : 1,
     "Android" : 1,
-    "audio" : 108,
+    "audio" : 109,
     "backup" : 11,
     "browser" : 24,
     "chat" : 28,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:19:24Z",
-  "total_apps" : 1454,
+  "generated_at" : "2026-11-29T14:19:50Z",
+  "total_apps" : 1455,
   "total_categories" : 49
 }
