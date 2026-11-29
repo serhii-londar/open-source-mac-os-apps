@@ -24828,6 +24828,24 @@
             "languages": [
                 "typescript"
             ]
+        },
+        {
+            "title": "OpenVireo",
+            "short_description": "Password manager that keeps your vault in a local KeePass (KDBX) file or syncs it end-to-end encrypted across devices. A fork of KeePassXC.",
+            "categories": [
+                "security",
+                "utilities"
+            ],
+            "repo_url": "https://github.com/openvireo/openvireo",
+            "icon_url": "https://openvireo.com/assets/brand/openvireo-app-icon-1024.png",
+            "screenshots": [
+                "https://openvireo.com/assets/img/screenshots/database_view.png",
+                "https://openvireo.com/assets/img/screenshots/account_start_screen.png"
+            ],
+            "official_site": "https://openvireo.com",
+            "languages": [
+                "cpp"
+            ]
         }
     ]
 }
