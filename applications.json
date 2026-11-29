@@ -24900,6 +24900,24 @@
             "languages": [
                 "go"
             ]
+        },
+        {
+            "title": "Nudge Lamp",
+            "short_description": "Menu bar light bulb that shows when a Claude Code session is waiting for permission, asking a question or finished, and jumps to its terminal tab in iTerm2, Terminal, Ghostty or Rex.",
+            "categories": [
+                "menubar",
+                "development"
+            ],
+            "repo_url": "https://github.com/yoshimoriryu/nudge-lamp",
+            "icon_url": "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/showcase.gif",
+                "https://raw.githubusercontent.com/yoshimoriryu/nudge-lamp/main/docs/walk.gif"
+            ],
+            "official_site": "https://yoshimoriryu.github.io/nudge-lamp/",
+            "languages": [
+                "swift"
+            ]
         }
     ]
 }
