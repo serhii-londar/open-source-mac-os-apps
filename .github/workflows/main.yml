@@ -37,9 +37,9 @@ jobs:
             git reset --hard --quiet origin/master
             swift ./.github/main.swift
 
-            git add README.md api.json
+            git add README.md api.json applications.json
             if git diff --cached --quiet; then
-              echo "README.md and api.json are already up to date"
+              echo "README.md, api.json, and applications.json are already up to date"
               exit 0
             fi
 

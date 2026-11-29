@@ -4,29 +4,29 @@ Please ensure your pull request adheres to the following guidelines:
 
 - Search previous suggestions before making a new one, as yours may be a duplicate.
 - Make an individual pull request for each suggestion.
-- Edit [applications.json](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/applications.json) instead of [README.md](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md).
+- Edit [applications.json](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/applications.json) instead of [README.md](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md). Insert your application in alphabetical order by `title` to avoid merge conflicts.
 - Use the following format: 
 ```json
-    {
-            "short_description": "Description of repository",
+        {
             "categories": [
-                "Application category 1",
-                "Application category 2"
+                "development",
+                "development/git"
             ],
-            "repo_url": "Link to repository",
-            "title": "Name of application",
             "icon_url": "URL to application icon",
-            "screenshots": [
-               "Screenshot url 1",
-               "Screenshot url 2"
-            ],
-            "official_site": "Official site link",
             "languages": [
                 "Language name"
-            ]
+            ],
+            "official_site": "Official site link",
+            "repo_url": "Link to repository",
+            "screenshots": [
+                "Screenshot url 1",
+                "Screenshot url 2"
+            ],
+            "short_description": "Description of repository.",
+            "title": "Name of application"
         }
 ```
-- New categories, or improvements to the existing categorization are welcome. List of all categories can be found in [categories.json](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/categories.json).
+- Categories are generated automatically from the `categories` field in [applications.json](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/applications.json). To use a child category (subcategory), use the `parent/child` format (e.g. `"development/git"`, `"development/ios--macos"` or `"development/ios/macos"`, `"editors/markdown"`). New categories or improvements to existing categorization are welcome!
 - Keep descriptions short and simple, but descriptive.
 - End all descriptions with a full stop/period.
 - Check your spelling and grammar.

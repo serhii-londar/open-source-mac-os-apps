@@ -9,7 +9,7 @@
 import Foundation
 
 // MARK: - Dynamic Header Generator
-func generateHeader(totalApps: Int, categoriesCount: Int, languageStats: [String: Int]) -> String {
+func generateHeader(totalApps: Int, categoriesCount: Int, languageStats: [String: Int], contentsMarkdown: String) -> String {
     let dateFormatter = DateFormatter()
     dateFormatter.dateFormat = "MMMM d, yyyy"
     let lastUpdated = dateFormatter.string(from: Date())
@@ -70,53 +70,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 | 🔝 Top Languages | \(languagesSummary) |
 
 ## Contents
-- [Audio](#audio)
-- [Backup](#backup)
-- [Browser](#browser)
-- [Chat](#chat)
-- [Cryptocurrency](#cryptocurrency)
-- [Database](#database)
-- [Development](#development)
-- [Git](#git)
-- [iOS / macOS](#ios--macos)
-- [JSON Parsing](#json-parsing)
-- [Web development](#web-development)
-- [Other development](#other-development)
-- [Downloader](#downloader)
-- [Editors](#editors)
-- [CSV](#csv)
-- [JSON](#json)
-- [Markdown](#markdown)
-- [TeX](#tex)
-- [Text](#text)
-- [Extensions](#extensions)
-- [Finder](#finder)
-- [Games](#games)
-- [Graphics](#graphics)
-- [IDE](#ide)
-- [Images](#images)
-- [Keyboard](#keyboard)
-- [Mail](#mail)
-- [Menubar](#menubar)
-- [Music](#music)
-- [News](#news)
-- [Notes](#notes)
-- [Other](#other)
-- [Podcast](#podcast)
-- [Productivity](#productivity)
-- [Screensaver](#screensaver)
-- [Security](#security)
-- [Sharing Files](#sharing-files)
-- [Social Networking](#social-networking)
-- [Streaming](#streaming)
-- [System](#system)
-- [Terminal](#terminal)
-- [Touch Bar](#touch-bar)
-- [Utilities](#utilities)
-- [VPN & Proxy](#vpn--proxy)
-- [Video](#video)
-- [Wallpaper](#wallpaper)
-- [Window Management](#window-management)
+\(contentsMarkdown)
 
 ## Applications
 
@@ -183,7 +137,7 @@ class JSONApplication: Codable {
         case sourceAvailable = "source_available"
     }
     
-    init(title: String, iconURL: String, repoURL: String, shortDescription: String, languages: [String], screenshots: [String], categories: [String], officialSite: String, homebrewCask: String? = nil, macOSVersion: String? = nil, appStoreID: String? = nil, deprecated: Bool? = nil) {
+    init(title: String, iconURL: String, repoURL: String, shortDescription: String, languages: [String], screenshots: [String], categories: [String], officialSite: String, homebrewCask: String? = nil, macOSVersion: String? = nil, appStoreID: String? = nil, deprecated: Bool? = nil, sourceAvailable: Bool? = nil) {
         self.title = title
         self.iconURL = iconURL
         self.repoURL = repoURL
@@ -196,32 +150,144 @@ class JSONApplication: Codable {
         self.macOSVersion = macOSVersion
         self.appStoreID = appStoreID
         self.deprecated = deprecated
+        self.sourceAvailable = sourceAvailable
     }
 }
 
-class Categories: Codable {
-    let categories: [Category]
-    
-    init(categories: [Category]) {
-        self.categories = categories
-    }
-    
-    required public init(from decoder: Decoder) throws {
-        let values = try decoder.container(keyedBy: CodingKeys.self)
-        categories = try values.decodeIfPresent([Category].self, forKey: .categories) ?? []
-    }
-}
-
-class Category: Codable {
-    let title, id, description: String
+struct Category: Equatable {
+    let title: String
+    let id: String
+    let fullId: String
     let parent: String?
-    
-    init(title: String, id: String, description: String, parent: String?) {
-        self.title = title
-        self.id = id
-        self.description = description
-        self.parent = parent
+}
+
+// MARK: - Dynamic Category Parsing & Normalization
+private let legacySubcategoryParents: [String: String] = [
+    "git": "development",
+    "ios--macos": "development",
+    "json-parsing": "development",
+    "web-development": "development",
+    "other-development": "development",
+    "csv": "editors",
+    "json": "editors",
+    "markdown": "editors",
+    "tex": "editors",
+    "text": "editors"
+]
+
+private let categorySynonyms: [String: String] = [
+    "utility": "utilities",
+    "file transfare": "sharing-files",
+    "android": "utilities"
+]
+
+func parseCategoryString(_ raw: String) -> (parent: String?, id: String, fullId: String)? {
+    let cleaned = raw.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+    if cleaned.isEmpty || cleaned == "macos" {
+        return nil
     }
+    
+    // Special handling for ios/macos (both top-level "ios/macos" and child "development/ios/macos")
+    if cleaned == "ios/macos" || cleaned == "ios--macos" {
+        return (parent: "development", id: "ios--macos", fullId: "development/ios--macos")
+    }
+    if cleaned.hasSuffix("/ios/macos") {
+        let parentPart = String(cleaned.dropLast("/ios/macos".count))
+        let parentId = parentPart.replacingOccurrences(of: " ", with: "-")
+        return (parent: parentId, id: "ios--macos", fullId: "\(parentId)/ios--macos")
+    }
+    
+    let normalizedRaw = categorySynonyms[cleaned] ?? cleaned
+    
+    if normalizedRaw.contains("/") {
+        let parts = normalizedRaw.split(separator: "/", maxSplits: 1).map(String.init)
+        let parentId = parts[0].trimmingCharacters(in: .whitespaces).replacingOccurrences(of: " ", with: "-")
+        var childId = parts[1].trimmingCharacters(in: .whitespaces)
+            .replacingOccurrences(of: " / ", with: "--")
+            .replacingOccurrences(of: "/", with: "--")
+            .replacingOccurrences(of: " ", with: "-")
+        if childId == "ios-macos" {
+            childId = "ios--macos"
+        }
+        return (parent: parentId, id: childId, fullId: "\(parentId)/\(childId)")
+    }
+    
+    let id = normalizedRaw.replacingOccurrences(of: " ", with: "-")
+    if let legacyParent = legacySubcategoryParents[id] {
+        return (parent: legacyParent, id: id, fullId: "\(legacyParent)/\(id)")
+    }
+    
+    return (parent: nil, id: id, fullId: id)
+}
+
+func formatCategoryTitle(_ id: String) -> String {
+    switch id {
+    case "ai": return "AI"
+    case "csv": return "CSV"
+    case "ide": return "IDE"
+    case "ios--macos", "ios-macos": return "iOS / macOS"
+    case "json": return "JSON"
+    case "json-parsing": return "JSON Parsing"
+    case "tex": return "TeX"
+    case "vpn--proxy", "vpn-proxy": return "VPN & Proxy"
+    default:
+        if id.contains("--") {
+            return id.components(separatedBy: "--")
+                .map { formatCategoryTitle($0) }
+                .joined(separator: " / ")
+        }
+        return id.split(separator: "-")
+            .map { $0.capitalized }
+            .joined(separator: " ")
+    }
+}
+
+func buildCategories(from applications: [JSONApplication]) -> (topLevel: [Category], subcategories: [Category]) {
+    var topLevelMap: [String: Category] = [:]
+    var subcategoryMap: [String: Category] = [:]
+    
+    for app in applications {
+        var normalizedCategories: [String] = []
+        for rawCat in app.categories {
+            guard let parsed = parseCategoryString(rawCat) else { continue }
+            if !normalizedCategories.contains(parsed.fullId) {
+                normalizedCategories.append(parsed.fullId)
+            }
+            
+            if let parentId = parsed.parent {
+                if topLevelMap[parentId] == nil {
+                    topLevelMap[parentId] = Category(
+                        title: formatCategoryTitle(parentId),
+                        id: parentId,
+                        fullId: parentId,
+                        parent: nil
+                    )
+                }
+                if subcategoryMap[parsed.fullId] == nil {
+                    subcategoryMap[parsed.fullId] = Category(
+                        title: formatCategoryTitle(parsed.id),
+                        id: parsed.id,
+                        fullId: parsed.fullId,
+                        parent: parentId
+                    )
+                }
+            } else {
+                if topLevelMap[parsed.id] == nil {
+                    topLevelMap[parsed.id] = Category(
+                        title: formatCategoryTitle(parsed.id),
+                        id: parsed.id,
+                        fullId: parsed.fullId,
+                        parent: nil
+                    )
+                }
+            }
+        }
+        app.categories = normalizedCategories
+    }
+    
+    let sortedTopLevel = topLevelMap.values.sorted { $0.title < $1.title }
+    let sortedSubcategories = subcategoryMap.values.sorted { $0.title < $1.title }
+    return (sortedTopLevel, sortedSubcategories)
 }
 
 class ReadmeGenerator {
@@ -230,26 +296,18 @@ class ReadmeGenerator {
     func generateReadme() {
         print("Start")
         do {
-            // get current file path:
-            let thisFilePath:String = #file
+            let thisFilePath: String = #file
             var url = URL(fileURLWithPath: thisFilePath)
-
-            //cd ../ to the root folder: (delete `.github/main.swift`
             url = url.deletingLastPathComponent().deletingLastPathComponent()
 
             let applicationsUrl = url.appendingPathComponent(FilePaths.applications.rawValue)
             let applicationsData = try Data(contentsOf: applicationsUrl)
-            let categoriesData = try Data(contentsOf: url.appendingPathComponent(FilePaths.categories.rawValue))
             let jsonDecoder = JSONDecoder()
             let applicationsObject = try jsonDecoder.decode(JSONApplications.self, from: applicationsData)
-            let categoriesObject = try jsonDecoder.decode(Categories.self, from: categoriesData)
-            
-            var categories = categoriesObject.categories
-            let subcategories = categories.filter({ $0.parent != nil && !$0.parent!.isEmpty })
             let applications = applicationsObject.applications
             
             // Validate applications
-            let validApplications = applications.filter { app in
+            var validApplications = applications.filter { app in
                 let isValid = !app.title.isEmpty && !app.repoURL.isEmpty
                 if !isValid {
                     print("⚠️ Warning: Skipping invalid app - Title: '\(app.title)', URL: '\(app.repoURL)'")
@@ -257,7 +315,20 @@ class ReadmeGenerator {
                 return isValid
             }
             
+            // Sort applications alphabetically by title to minimize merge conflicts
+            validApplications.sort {
+                let lhs = $0.title.lowercased()
+                let rhs = $1.title.lowercased()
+                if lhs != rhs { return lhs < rhs }
+                if $0.title != $1.title { return $0.title < $1.title }
+                return $0.repoURL < $1.repoURL
+            }
+            
             print("📊 Total apps: \(validApplications.count), Invalid/skipped: \(applications.count - validApplications.count)")
+            
+            // Build categories dynamically from applications
+            let (categories, subcategories) = buildCategories(from: validApplications)
+            let allCategories = categories + subcategories
             
             // Calculate language statistics
             var languageStats: [String: Int] = [:]
@@ -268,19 +339,25 @@ class ReadmeGenerator {
                 }
             }
             
-            for subcategory in subcategories {
-                if let index = categories.lastIndex(where: { $0.parent != subcategory.id }) {
-                    categories.remove(at: index)
+            // Generate dynamic Table of Contents
+            var tocLines: [String] = []
+            for category in categories {
+                tocLines.append("- [\(category.title)](#\(generateAnchorId(category.id)))")
+                let childCategories = subcategories
+                    .filter { $0.parent == category.id }
+                    .sorted { $0.title < $1.title }
+                for sub in childCategories {
+                    tocLines.append("  - [\(sub.title)](#\(generateAnchorId(sub.id)))")
                 }
             }
-            
-            categories = categories.sorted(by: { $0.title < $1.title })
+            let contentsMarkdown = tocLines.joined(separator: "\n")
             
             // Generate header with statistics
             let header = generateHeader(
                 totalApps: validApplications.count,
-                categoriesCount: categories.count + subcategories.count,
-                languageStats: languageStats
+                categoriesCount: allCategories.count,
+                languageStats: languageStats,
+                contentsMarkdown: contentsMarkdown
             )
             
             readmeString.append(header)
@@ -288,34 +365,36 @@ class ReadmeGenerator {
             
             for category in categories {
                 // Add category header with emoji and count
-                let categoryApps = validApplications.filter({ $0.categories.contains(category.id) })
+                let categoryApps = validApplications.filter {
+                    $0.categories.contains(category.fullId) || $0.categories.contains(category.id)
+                }
                 let categoryCount = categoryApps.count
                 let categoryEmoji = getCategoryEmoji(category.id)
                 readmeString.append(String.anchorHTMLbegin + generateAnchorId(category.id) + String.anchorHTMLend + String.enter + String.enter)
                 readmeString.append(String.section + String.space + categoryEmoji + String.space + category.title + String.space + "(\(categoryCount))" + String.enter)
                 
-                var categoryApplications = categoryApps
-                categoryApplications = categoryApplications.sorted(by: { $0.title.lowercased() < $1.title.lowercased() })
-                
+                let categoryApplications = categoryApps.sorted { $0.title.lowercased() < $1.title.lowercased() }
                 for application in categoryApplications {
                     readmeString.append(application.markdownDescription())
                 }
                 readmeString.append(String.enter)
                 
-                var subcategories = subcategories.filter({ $0.parent == category.id })
-                guard subcategories.count > 0 else { continue }
-                subcategories = subcategories.sorted(by: { $0.title < $1.title })
-                for subcategory in subcategories {
-                    // Add subcategory header with emoji and count
-                    let subcategoryApps = validApplications.filter({ $0.categories.contains(subcategory.id) })
+                let childCategories = subcategories
+                    .filter { $0.parent == category.id }
+                    .sorted { $0.title < $1.title }
+                guard !childCategories.isEmpty else { continue }
+                
+                for subcategory in childCategories {
+                    let subcategoryApps = validApplications.filter {
+                        $0.categories.contains(subcategory.fullId) || $0.categories.contains(subcategory.id)
+                    }
                     let subcategoryCount = subcategoryApps.count
                     let subcategoryEmoji = getCategoryEmoji(subcategory.id)
+                    readmeString.append(String.anchorHTMLbegin + generateAnchorId(subcategory.id) + String.anchorHTMLend + String.enter + String.enter)
                     readmeString.append(String.subsection + String.space + subcategoryEmoji + String.space + subcategory.title + String.space + "(\(subcategoryCount))" + String.enter)
                     
-                    var categoryApplications = subcategoryApps
-                    categoryApplications = categoryApplications.sorted(by: { $0.title.lowercased() < $1.title.lowercased() })
-                    
-                    for application in categoryApplications {
+                    let subApplications = subcategoryApps.sorted { $0.title.lowercased() < $1.title.lowercased() }
+                    for application in subApplications {
                         readmeString.append(application.markdownDescription())
                     }
                     readmeString.append(String.enter)
@@ -326,11 +405,27 @@ class ReadmeGenerator {
             try readmeString.data(using: .utf8)?.write(to: url.appendingPathComponent(FilePaths.readme.rawValue))
             
             // Generate JSON API file for external consumers
-            try generateAPIFile(applications: validApplications, categories: categoriesObject.categories, to: url)
+            try generateAPIFile(applications: validApplications, categories: allCategories, to: url)
+            
+            // Write normalized and sorted applications back to applications.json
+            try saveNormalizedApplications(validApplications, to: applicationsUrl)
             
             print("✅ Finish - Generated README.md and api.json")
         } catch {
             print("❌ Error: \(error)")
+        }
+    }
+    
+    // Save normalized & sorted applications back to applications.json
+    private func saveNormalizedApplications(_ applications: [JSONApplication], to fileURL: URL) throws {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+        let data = try encoder.encode(JSONApplications(applications: applications))
+        if var jsonString = String(data: data, encoding: .utf8) {
+            if !jsonString.hasSuffix("\n") {
+                jsonString.append("\n")
+            }
+            try jsonString.data(using: .utf8)?.write(to: fileURL)
         }
     }
     
@@ -344,7 +439,7 @@ class ReadmeGenerator {
                 .mapValues { $0.count }
         ]
         
-        let jsonData = try JSONSerialization.data(withJSONObject: apiData, options: [.prettyPrinted, .sortedKeys])
+        let jsonData = try JSONSerialization.data(withJSONObject: apiData, options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
         try jsonData.write(to: baseURL.appendingPathComponent("api.json"))
     }
 }
@@ -429,8 +524,10 @@ private func isAppStoreURL(_ string: String) -> Bool {
 // Helper function to get emoji for categories
 func getCategoryEmoji(_ categoryId: String) -> String {
     switch categoryId {
+    case "ai": return "🤖"
     case "audio": return "🎵"
     case "backup": return "💾"
+    case "blockchain": return "⛓️"
     case "browser": return "🌐"
     case "chat": return "💬"
     case "cryptocurrency": return "💰"
@@ -439,6 +536,7 @@ func getCategoryEmoji(_ categoryId: String) -> String {
     case "downloader": return "⬇️"
     case "editors": return "📝"
     case "extensions": return "🧩"
+    case "finance": return "💵"
     case "finder": return "🔍"
     case "games": return "🎮"
     case "graphics": return "🎨"
@@ -460,6 +558,7 @@ func getCategoryEmoji(_ categoryId: String) -> String {
     case "sharing-files": return "📤"
     case "social-networking": return "👥"
     case "streaming": return "📡"
+    case "subtitles": return "💬"
     case "system": return "⚙️"
     case "terminal": return "📺"
     case "touch-bar": return "🎚️"
@@ -486,7 +585,6 @@ func getCategoryEmoji(_ categoryId: String) -> String {
 enum FilePaths: String {
     case readme = "./README.md"
     case applications = "./applications.json"
-    case categories = "./categories.json"
 }
 
 struct Constants {
@@ -506,4 +604,3 @@ struct Constants {
 }
 
 ReadmeGenerator().generateReadme()
-
