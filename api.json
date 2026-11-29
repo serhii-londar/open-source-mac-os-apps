@@ -8,7 +8,7 @@
     "chat" : 28,
     "cryptocurrency" : 6,
     "csv" : 2,
-    "database" : 21,
+    "database" : 22,
     "development" : 82,
     "downloader" : 16,
     "editors" : 8,
@@ -55,7 +55,7 @@
     "web-development" : 16,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T14:21:25Z",
-  "total_apps" : 1462,
+  "generated_at" : "2026-11-29T14:21:46Z",
+  "total_apps" : 1463,
   "total_categories" : 49
 }
