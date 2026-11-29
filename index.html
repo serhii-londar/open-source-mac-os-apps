@@ -5,64 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Awesome macOS Open Source Apps</title>
 <meta name="description" content="A curated, searchable directory of open source applications for macOS — browse by category, language and search hundreds of free, open source Mac apps.">
+<link rel="canonical" href="https://serhii-londar.github.io/open-source-mac-os-apps/">
 <meta property="og:title" content="Awesome macOS Open Source Apps">
-<meta property="og:description" content="A curated, searchable directory of open source applications for macOS.">
-<meta property="og:image" content="icons/icon.png">
+<meta property="og:description" content="A curated, searchable directory of open source applications for macOS — browse by category, language and search hundreds of free, open source Mac apps.">
+<meta property="og:url" content="https://serhii-londar.github.io/open-source-mac-os-apps/">
+<meta property="og:image" content="https://serhii-londar.github.io/open-source-mac-os-apps/icons/icon.png">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Awesome macOS Open Source Apps">
+<meta name="twitter:description" content="A curated, searchable directory of free &amp; open source applications for macOS.">
+<meta name="twitter:image" content="https://serhii-londar.github.io/open-source-mac-os-apps/icons/icon.png">
 <meta name="theme-color" content="#0a84ff">
 <link rel="icon" href="icons/icon.png">
 <link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Awesome macOS Open Source Apps",
+  "description": "A curated, searchable directory of free and open source applications for macOS.",
+  "url": "https://serhii-londar.github.io/open-source-mac-os-apps/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome macOS Open Source Apps",
+    "url": "https://serhii-londar.github.io/open-source-mac-os-apps/"
+  }
+}
+</script>
 </head>
 <body>
 
-<div class="titlebar">
-  <div class="traffic-lights" aria-hidden="true">
-    <span class="dot red"></span>
-    <span class="dot yellow"></span>
-    <span class="dot green"></span>
-  </div>
-  <div class="titlebar-title">Awesome macOS Open Source Apps</div>
-  <div class="titlebar-actions">
-    <div class="view-switcher" role="group" aria-label="View mode">
-      <button class="icon-btn active" id="view-grid" aria-label="Grid view" title="Grid view" aria-pressed="true">
-        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z"/></svg>
-      </button>
-      <button class="icon-btn" id="view-compact" aria-label="Compact view" title="Compact view" aria-pressed="false">
-        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M2 3.75A.75.75 0 0 1 2.75 3h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 3.75zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 8zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75z"/></svg>
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>Awesome macOS Open Source Apps</h1>
+        <p class="brand-meta">
+          <span><strong id="stat-apps">–</strong> apps</span>
+          <span class="meta-dot">·</span>
+          <span><strong id="stat-categories">–</strong> categories</span>
+          <span class="meta-dot">·</span>
+          <span><strong id="stat-languages">–</strong> languages</span>
+          <span hidden><strong id="stat-screenshots">–</strong></span>
+        </p>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="search" type="text" placeholder="Search apps by name, description, category, or topic…" autocomplete="off" spellcheck="false" aria-label="Search applications">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
+    </div>
+
+    <div class="header-actions">
+      <button type="button" id="open-submit-modal" class="quicklink-btn">+ Submit App</button>
+      <a class="header-link" href="https://t.me/opensourcemacosapps" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="header-link" href="https://www.patreon.com/serhiilondar" target="_blank" rel="noopener noreferrer">Support ☕️</a>
+      <div class="view-switcher" role="group" aria-label="View mode">
+        <button class="icon-btn active" id="view-grid" aria-label="Grid view" title="Grid view" aria-pressed="true">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z"/></svg>
+        </button>
+        <button class="icon-btn" id="view-compact" aria-label="Compact view" title="Compact view" aria-pressed="false">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path fill-rule="evenodd" d="M2 3.75A.75.75 0 0 1 2.75 3h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 3.75zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 8zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75z"/></svg>
+        </button>
+      </div>
+      <a class="icon-btn" href="https://github.com/serhii-londar/open-source-mac-os-apps" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" title="View on GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg id="theme-icon" viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
       </button>
     </div>
-    <a class="icon-btn" href="https://github.com/serhii-londar/open-source-mac-os-apps" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" title="View on GitHub">
-      <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    </a>
-    <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
-      <svg id="theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
-    </button>
-  </div>
-</div>
-
-<header class="hero">
-  <img class="hero-icon" src="icons/icon.png" alt="" width="72" height="72" loading="eager">
-  <h1>Awesome macOS Open Source Apps</h1>
-  <p class="tagline">A curated, searchable directory of free &amp; open source applications for macOS.</p>
-
-  <div class="stats-row" id="stats-row">
-    <div class="stat-pill"><strong id="stat-apps">–</strong><span>Applications</span></div>
-    <div class="stat-pill"><strong id="stat-screenshots">–</strong><span>With Screenshots</span></div>
-    <div class="stat-pill"><strong id="stat-categories">–</strong><span>Categories</span></div>
-    <div class="stat-pill"><strong id="stat-languages">–</strong><span>Languages</span></div>
-  </div>
-
-  <div class="search-wrap">
-    <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-    <input id="search" type="text" placeholder="Search applications by name, description, or tags…" autocomplete="off" spellcheck="false" aria-label="Search applications">
-    <kbd class="search-kbd" aria-hidden="true">/</kbd>
-    <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
-  </div>
-
-  <div class="quicklinks">
-    <a href="https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute</a>
-    <a href="https://t.me/opensourcemacosapps" target="_blank" rel="noopener noreferrer">Telegram</a>
-    <a href="https://www.patreon.com/serhiilondar" target="_blank" rel="noopener noreferrer">Support ☕️</a>
   </div>
 </header>
 
@@ -83,6 +100,10 @@
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
           <span>Screenshots only</span>
         </button>
+        <button class="toggle-chip" id="filter-hide-archived" aria-pressed="false" title="Hide archived GitHub repositories">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Active only</span>
+        </button>
         <button class="toggle-chip" id="filter-favorites" aria-pressed="false" title="Show your saved favorite apps">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <span>Favorites</span>
@@ -95,6 +116,11 @@
       <div class="toolbar-right">
         <label class="sort-label" for="sort-select">Sort</label>
         <select id="sort-select" class="sort-select" aria-label="Sort applications">
+          <option value="stars-desc">Most stars</option>
+          <option value="forks-desc">Most forks</option>
+          <option value="updated-desc">Recently updated</option>
+          <option value="created-desc">Newest repos</option>
+          <option value="recently-added">Recently added</option>
           <option value="name-asc">Name (A–Z)</option>
           <option value="name-desc">Name (Z–A)</option>
           <option value="screenshots-first">Screenshots first</option>
@@ -126,11 +152,6 @@
   <div class="quicklook-container">
     <div class="quicklook-window">
       <div class="quicklook-bar">
-        <div class="traffic-lights" aria-hidden="true">
-          <button class="dot red dot-btn" id="quicklook-close-dot" aria-label="Close preview"></button>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-        </div>
         <div class="quicklook-title" id="quicklook-title">Preview</div>
         <div class="quicklook-counter" id="quicklook-counter"></div>
         <button class="icon-btn quicklook-close-btn" id="quicklook-close" aria-label="Close modal">✕</button>
@@ -149,6 +170,8 @@
         </button>
       </div>
 
+      <div id="quicklook-thumbs" class="quicklook-thumbs" hidden></div>
+
       <div class="quicklook-footer">
         <div class="quicklook-info">
           <h4 id="quicklook-app-name"></h4>
@@ -159,6 +182,73 @@
     </div>
   </div>
 </div>
+
+<!-- Submit an App Modal -->
+<div id="submit-modal" class="quicklook-modal" hidden role="dialog" aria-modal="true" aria-label="Submit an Application">
+  <div class="quicklook-backdrop" id="submit-backdrop"></div>
+  <div class="quicklook-container submit-container">
+    <div class="quicklook-window">
+      <div class="quicklook-bar">
+        <div class="quicklook-title">Submit an Open Source macOS App</div>
+        <button class="icon-btn quicklook-close-btn" id="submit-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="submit-body">
+        <p class="submit-intro">Fill in your app details below to generate a validated entry for <code>applications.json</code>.</p>
+        <div class="submit-grid">
+          <label class="submit-field">
+            <span>App Name *</span>
+            <input type="text" id="sub-title" placeholder="e.g. Rectangle" autocomplete="off">
+          </label>
+          <label class="submit-field">
+            <span>GitHub Repository URL *</span>
+            <input type="url" id="sub-repo" placeholder="https://github.com/rxhanson/Rectangle" autocomplete="off">
+          </label>
+          <label class="submit-field">
+            <span>Categories (comma-separated) *</span>
+            <input type="text" id="sub-categories" placeholder="window-management, utilities" autocomplete="off">
+          </label>
+          <label class="submit-field">
+            <span>Languages (comma-separated) *</span>
+            <input type="text" id="sub-languages" placeholder="swift, objective-c" autocomplete="off">
+          </label>
+          <label class="submit-field submit-field-full">
+            <span>Short Description *</span>
+            <input type="text" id="sub-desc" placeholder="Move and resize windows on macOS with keyboard shortcuts and snap areas." autocomplete="off">
+          </label>
+          <label class="submit-field">
+            <span>Icon URL (optional)</span>
+            <input type="url" id="sub-icon" placeholder="https://raw.githubusercontent.com/.../icon.png" autocomplete="off">
+          </label>
+          <label class="submit-field">
+            <span>Official Website (optional)</span>
+            <input type="url" id="sub-site" placeholder="https://rectangleapp.com" autocomplete="off">
+          </label>
+          <label class="submit-field submit-field-full">
+            <span>Screenshot URLs (comma-separated, optional)</span>
+            <input type="text" id="sub-screenshots" placeholder="https://raw.githubusercontent.com/.../screenshot.png" autocomplete="off">
+          </label>
+        </div>
+        <div class="submit-preview-wrap">
+          <div class="submit-preview-header">
+            <span>Generated JSON Entry</span>
+            <button type="button" id="copy-submit-json" class="btn-secondary">Copy JSON</button>
+          </div>
+          <pre id="submit-json-output" class="submit-json-output"></pre>
+        </div>
+      </div>
+      <div class="quicklook-footer">
+        <div class="quicklook-info">
+          <p>Copy the JSON snippet above, then paste it into <code>applications.json</code> in a pull request.</p>
+        </div>
+        <div class="quicklook-actions">
+          <a href="https://github.com/serhii-londar/open-source-mac-os-apps/edit/master/applications.json" target="_blank" rel="noopener noreferrer" class="btn-primary-link">Open applications.json on GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
 <button id="scroll-top" class="scroll-top" aria-label="Scroll to top" hidden>↑</button>
 

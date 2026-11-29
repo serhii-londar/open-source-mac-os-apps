@@ -1,0 +1,49 @@
+name: Update Repository Stats
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Every Monday at 06:00 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - "applications.json"
+
+concurrency:
+  group: update-repo-stats
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch GitHub repository stats and commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "serhii-londar"
+          git config user.email "serhii.londar@gmail.com"
+
+          node ./.github/fetch-repo-stats.mjs
+
+          git add repo-stats.json
+          if git diff --cached --quiet; then
+            echo "repo-stats.json is already up to date"
+            exit 0
+          fi
+
+          git commit -m "Update repo-stats.json"
+          git pull --rebase origin master
+          git push origin HEAD:master

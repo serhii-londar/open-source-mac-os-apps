@@ -3,6 +3,17 @@
   "use strict";
 
   const PAGE_SIZE = 24;
+  const VALID_SORTS = new Set([
+    "stars-desc",
+    "forks-desc",
+    "updated-desc",
+    "created-desc",
+    "recently-added",
+    "name-asc",
+    "name-desc",
+    "screenshots-first",
+    "shuffle",
+  ]);
 
   const state = {
     apps: [],
@@ -12,8 +23,9 @@
     activeCategory: "all",
     activeLanguages: new Set(),
     query: "",
-    sort: "name-asc",
+    sort: "stars-desc",
     filterHasScreenshots: false,
+    filterHideArchived: false,
     filterFavorites: false,
     favorites: new Set(),
     viewMode: "grid", // 'grid' | 'compact'
@@ -27,6 +39,7 @@
     // QuickLook Lightbox
     quicklookApp: null,
     quicklookIndex: 0,
+    pendingAppSlug: null,
   };
 
   const LANG_ALIASES = {
@@ -72,6 +85,23 @@
 
   const AVATAR_COLORS = ["#007aff", "#5856d6", "#ff3b30", "#ff9500", "#34c759", "#af52de", "#5ac8fa", "#ff2d55"];
 
+  let toastTimer = null;
+
+  function showToast(message) {
+    const toast = document.getElementById("toast");
+    if (!toast) return;
+    toast.textContent = message;
+    toast.hidden = false;
+    toast.classList.add("visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove("visible");
+      setTimeout(() => {
+        toast.hidden = true;
+      }, 200);
+    }, 2400);
+  }
+
   function avatarColor(seed) {
     let hash = 0;
     for (let i = 0; i < seed.length; i++) hash = (hash * 31 + seed.charCodeAt(i)) | 0;
@@ -105,6 +135,12 @@
     return String(str).trim().toLowerCase();
   }
 
+  function appSlug(app) {
+    const base = (app.title || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    if (base) return base;
+    return slugify(getAppKey(app)).replace(/[^a-z0-9]+/g, "-");
+  }
+
   function parseLenientJson(text) {
     return JSON.parse(text.replace(/,(\s*[\]}])/g, "$1"));
   }
@@ -128,6 +164,28 @@
     return div.innerHTML;
   }
 
+  function escapeRegExp(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function highlightMatches(text, query) {
+    const raw = String(text ?? "");
+    if (!query) return escapeHtml(raw);
+    const tokens = query
+      .split(/\s+/)
+      .map((t) => t.trim())
+      .filter((t) => t.length >= 2);
+    if (tokens.length === 0) return escapeHtml(raw);
+
+    // Sort longest tokens first to prevent partial token clobbering
+    const unique = Array.from(new Set(tokens)).sort((a, b) => b.length - a.length);
+    const pattern = new RegExp(`(${unique.map(escapeRegExp).join("|")})`, "gi");
+    const parts = raw.split(pattern);
+    return parts
+      .map((part, i) => (i % 2 === 1 ? `<mark class="search-highlight">${escapeHtml(part)}</mark>` : escapeHtml(part)))
+      .join("");
+  }
+
   async function fetchJson(path) {
     const res = await fetch(path, { cache: "no-cache" });
     if (!res.ok) throw new Error(`Failed to fetch ${path}: ${res.status}`);
@@ -137,6 +195,116 @@
 
   function getAppKey(app) {
     return app.repo_url || app.official_site || app.title;
+  }
+
+  // ===== URL State Sync & Deep Linking =====
+  function loadStateFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+
+    const cat = params.get("category");
+    if (cat) state.activeCategory = slugify(cat);
+
+    const langParam = params.get("lang");
+    if (langParam) {
+      state.activeLanguages.clear();
+      langParam
+        .split(",")
+        .map((l) => normalizeLanguage(l))
+        .filter(Boolean)
+        .forEach((l) => state.activeLanguages.add(l));
+    }
+
+    const q = params.get("q");
+    if (q !== null) {
+      state.query = q.trim().toLowerCase();
+      const input = document.getElementById("search");
+      const clearBtn = document.getElementById("search-clear");
+      if (input) input.value = q.trim();
+      if (clearBtn) clearBtn.hidden = state.query.length === 0;
+    }
+
+    const sort = params.get("sort");
+    if (sort && VALID_SORTS.has(sort)) {
+      state.sort = sort;
+      const select = document.getElementById("sort-select");
+      if (select) select.value = sort;
+    }
+
+    if (params.get("shots") === "1") {
+      state.filterHasScreenshots = true;
+    }
+    if (params.get("active") === "1") {
+      state.filterHideArchived = true;
+    }
+    if (params.get("favs") === "1") {
+      state.filterFavorites = true;
+    }
+
+    const appParam = params.get("app");
+    if (appParam) {
+      state.pendingAppSlug = appParam.trim().toLowerCase();
+    }
+  }
+
+  function syncUrlState() {
+    const params = new URLSearchParams();
+    if (state.activeCategory && state.activeCategory !== "all") {
+      params.set("category", state.activeCategory);
+    }
+    if (state.activeLanguages.size > 0) {
+      params.set("lang", Array.from(state.activeLanguages).join(","));
+    }
+    if (state.query) {
+      params.set("q", state.query);
+    }
+    if (state.sort && state.sort !== "stars-desc") {
+      params.set("sort", state.sort);
+    }
+    if (state.filterHasScreenshots) {
+      params.set("shots", "1");
+    }
+    if (state.filterHideArchived) {
+      params.set("active", "1");
+    }
+    if (state.filterFavorites) {
+      params.set("favs", "1");
+    }
+    if (state.quicklookApp) {
+      params.set("app", state.quicklookApp._slug);
+    }
+
+    const qs = params.toString();
+    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    try {
+      window.history.replaceState(null, "", newUrl);
+    } catch (e) {
+      /* ignore history errors in restricted contexts */
+    }
+  }
+
+  function buildAppShareUrl(app) {
+    const url = new URL(window.location.href);
+    url.search = "";
+    url.searchParams.set("app", app._slug);
+    return url.toString();
+  }
+
+  async function copyTextToClipboard(text, successMsg) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(successMsg);
+    } catch (e) {
+      // Fallback for older browsers
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast(successMsg);
+    }
   }
 
   // Load favorites and view mode from localStorage
@@ -158,7 +326,8 @@
 
   function toggleFavorite(app) {
     const key = getAppKey(app);
-    if (state.favorites.has(key)) {
+    const added = !state.favorites.has(key);
+    if (!added) {
       state.favorites.delete(key);
     } else {
       state.favorites.add(key);
@@ -168,6 +337,7 @@
     } catch (e) {
       console.warn("Could not save favorites", e);
     }
+    showToast(added ? `Added ${app.title} to Favorites` : `Removed ${app.title} from Favorites`);
     updateFavoritesUI();
     if (state.filterFavorites) {
       applyFilters();
@@ -193,24 +363,85 @@
     });
   }
 
+  function parseGitHubKey(rawUrl) {
+    if (!rawUrl || typeof rawUrl !== "string") return null;
+    try {
+      const parsed = new URL(rawUrl.trim());
+      if (parsed.hostname !== "github.com" && parsed.hostname !== "www.github.com") return null;
+      const parts = parsed.pathname.replace(/\.git$/i, "").split("/").filter(Boolean);
+      if (parts.length < 2) return null;
+      return `${parts[0]}/${parts[1]}`.toLowerCase();
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function formatStars(count) {
+    if (typeof count !== "number") return "";
+    if (count >= 1000) {
+      const k = count / 1000;
+      return `${k >= 100 ? Math.round(k) : k.toFixed(1).replace(/\.0$/, "")}k`;
+    }
+    return String(count);
+  }
+
+  function formatRelativeDate(dateStr) {
+    if (!dateStr) return "";
+    const ts = Date.parse(dateStr);
+    if (Number.isNaN(ts)) return "";
+    const days = Math.max(0, Math.floor((Date.now() - ts) / 86400000));
+    if (days === 0) return "today";
+    if (days < 30) return `${days}d ago`;
+    const months = Math.floor(days / 30);
+    if (months < 12) return `${months}mo ago`;
+    const years = Math.floor(days / 365);
+    return `${years}y ago`;
+  }
+
   async function loadData() {
-    const [categoriesData, applicationsData] = await Promise.all([
+    const [categoriesData, applicationsData, repoStatsData] = await Promise.all([
       fetchJson("categories.json"),
       fetchJson("applications.json"),
+      fetchJson("repo-stats.json").catch(() => ({ repos: {} })),
     ]);
 
+    const repoStats = (repoStatsData && repoStatsData.repos) || {};
     state.categories = categoriesData.categories || [];
     state.apps = applicationsData.applications || [];
 
     // Pre-calculate clean metadata and search index for high-speed filtering
-    state.apps.forEach((app) => {
-      app._categorySet = new Set((app.categories || []).map(slugify));
+    const slugCounts = new Map();
+    state.apps.forEach((app, index) => {
+      app._index = index;
+      app._categoryList = (app.categories || []).map(slugify);
+      app._categorySet = new Set(app._categoryList);
       app._languages = (app.languages || []).map(normalizeLanguage);
       app._hasScreenshots = Boolean(app.screenshots && app.screenshots.length > 0);
       app._key = getAppKey(app);
 
-      // Pre-tokenized search index string
-      app._searchIndex = `${app.title || ""} ${app.short_description || ""} ${(app.categories || []).join(" ")} ${app._languages.join(" ")}`.toLowerCase();
+      const ghKey = parseGitHubKey(app.repo_url) || parseGitHubKey(app.official_site);
+      const stat = ghKey ? repoStats[ghKey] : null;
+      app._stars = stat && typeof stat.stars === "number" ? stat.stars : null;
+      app._forks = stat && typeof stat.forks === "number" ? stat.forks : null;
+      app._watchers = stat && typeof stat.watchers === "number" ? stat.watchers : null;
+      app._createdAt = (stat && stat.created_at) || null;
+      app._updatedAt = (stat && stat.updated_at) || null;
+      app._pushedAt = (stat && stat.pushed_at) || null;
+      app._license = (stat && stat.license) || null;
+      app._topics = (stat && Array.isArray(stat.topics) ? stat.topics : []).map((t) => String(t).toLowerCase());
+      app._latestRelease = (stat && stat.latest_release) || null;
+      app._archived = Boolean(stat && stat.archived);
+
+      const baseSlug = appSlug(app);
+      const seen = slugCounts.get(baseSlug) || 0;
+      slugCounts.set(baseSlug, seen + 1);
+      app._slug = seen === 0 ? baseSlug : `${baseSlug}-${seen + 1}`;
+
+      app._titleLower = (app.title || "").toLowerCase();
+      app._descLower = (app.short_description || "").toLowerCase();
+
+      // Pre-tokenized search index string (includes GitHub topics and license)
+      app._searchIndex = `${app._titleLower} ${app._descLower} ${app._categoryList.join(" ")} ${app._languages.join(" ")} ${app._topics.join(" ")} ${(app._license || "").toLowerCase()}`;
     });
 
     state.categories.forEach((cat) => {
@@ -238,6 +469,26 @@
       state.categoryById.set(cat.id, cat);
       knownIds.add(cat.id);
     });
+
+    // Validate URL category after loading categories
+    if (state.activeCategory !== "all" && !state.categoryById.has(state.activeCategory)) {
+      state.activeCategory = "all";
+    }
+  }
+
+  function matchesNonCategoryFilters(app) {
+    if (state.filterHasScreenshots && !app._hasScreenshots) return false;
+    if (state.filterHideArchived && app._archived) return false;
+    if (state.filterFavorites && !state.favorites.has(app._key)) return false;
+    if (state.activeLanguages.size > 0) {
+      let ok = false;
+      for (const wanted of state.activeLanguages) {
+        if (app._languages.includes(wanted)) { ok = true; break; }
+      }
+      if (!ok) return false;
+    }
+    if (state.query && !matchesQueryTokens(app, state.query)) return false;
+    return true;
   }
 
   function categoryCount(id) {
@@ -245,6 +496,7 @@
     const idsToMatch = new Set([id]);
     if (wantChildren) wantChildren.forEach((c) => idsToMatch.add(c.id));
     return state.apps.filter((app) => {
+      if (!matchesNonCategoryFilters(app)) return false;
       for (const wanted of idsToMatch) {
         if (app._categorySet.has(wanted)) return true;
       }
@@ -271,10 +523,11 @@
     const nav = document.getElementById("category-nav");
     nav.innerHTML = "";
 
+    const allCount = state.apps.filter(matchesNonCategoryFilters).length;
     const allBtn = document.createElement("button");
     allBtn.className = "cat-item" + (state.activeCategory === "all" ? " active" : "");
     allBtn.setAttribute("aria-pressed", String(state.activeCategory === "all"));
-    allBtn.innerHTML = `<span>All Apps</span><span class="count">${state.apps.length}</span>`;
+    allBtn.innerHTML = `<span>All Apps</span><span class="count">${allCount}</span>`;
     allBtn.addEventListener("click", () => selectCategory("all"));
     nav.appendChild(allBtn);
 
@@ -293,9 +546,13 @@
 
   function makeCategoryButton(cat, isChild) {
     const btn = document.createElement("button");
-    btn.className = "cat-item" + (isChild ? " child" : "") + (state.activeCategory === cat.id ? " active" : "");
-    btn.setAttribute("aria-pressed", String(state.activeCategory === cat.id));
     const count = categoryCount(cat.id);
+    btn.className =
+      "cat-item" +
+      (isChild ? " child" : "") +
+      (state.activeCategory === cat.id ? " active" : "") +
+      (count === 0 ? " empty-cat" : "");
+    btn.setAttribute("aria-pressed", String(state.activeCategory === cat.id));
     btn.innerHTML = `<span>${escapeHtml(cat.title)}</span><span class="count">${count}</span>`;
     btn.addEventListener("click", () => selectCategory(cat.id));
     return btn;
@@ -304,6 +561,16 @@
   function selectCategory(id) {
     state.activeCategory = id;
     renderSidebar();
+    renderLanguageFilter();
+    renderActiveFilters();
+    applyFilters();
+  }
+
+  function toggleLanguageFilter(lang) {
+    if (state.activeLanguages.has(lang)) state.activeLanguages.delete(lang);
+    else state.activeLanguages.add(lang);
+    renderSidebar();
+    renderLanguageFilter();
     renderActiveFilters();
     applyFilters();
   }
@@ -318,6 +585,16 @@
     const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
     const visible = state.langExpanded ? sorted : sorted.slice(0, LANG_CHIP_LIMIT);
 
+    // Ensure any currently active language not in top 12 is still visible
+    if (!state.langExpanded) {
+      const visibleKeys = new Set(visible.map(([k]) => k));
+      sorted.forEach((entry) => {
+        if (state.activeLanguages.has(entry[0]) && !visibleKeys.has(entry[0])) {
+          visible.push(entry);
+        }
+      });
+    }
+
     const container = document.getElementById("lang-filter");
     container.innerHTML = "";
     visible.forEach(([lang, count]) => {
@@ -328,13 +605,7 @@
       chip.setAttribute("aria-pressed", String(active));
       chip.innerHTML = `${meta.icon ? `<img src="${meta.icon}" alt="" onerror="this.remove()">` : ""}<span>${escapeHtml(meta.label)}</span>`;
       chip.title = `${meta.label} (${count})`;
-      chip.addEventListener("click", () => {
-        if (state.activeLanguages.has(lang)) state.activeLanguages.delete(lang);
-        else state.activeLanguages.add(lang);
-        renderLanguageFilter();
-        renderActiveFilters();
-        applyFilters();
-      });
+      chip.addEventListener("click", () => toggleLanguageFilter(lang));
       container.appendChild(chip);
     });
 
@@ -362,12 +633,7 @@
     state.activeLanguages.forEach((lang) => {
       chips.push({
         label: languageMeta(lang).label,
-        onRemove: () => {
-          state.activeLanguages.delete(lang);
-          renderLanguageFilter();
-          renderActiveFilters();
-          applyFilters();
-        },
+        onRemove: () => toggleLanguageFilter(lang),
       });
     });
     if (state.filterHasScreenshots) {
@@ -376,6 +642,19 @@
         onRemove: () => {
           state.filterHasScreenshots = false;
           updateQuickTogglesUI();
+          renderSidebar();
+          renderActiveFilters();
+          applyFilters();
+        },
+      });
+    }
+    if (state.filterHideArchived) {
+      chips.push({
+        label: "Active only",
+        onRemove: () => {
+          state.filterHideArchived = false;
+          updateQuickTogglesUI();
+          renderSidebar();
           renderActiveFilters();
           applyFilters();
         },
@@ -387,6 +666,7 @@
         onRemove: () => {
           state.filterFavorites = false;
           updateQuickTogglesUI();
+          renderSidebar();
           renderActiveFilters();
           applyFilters();
         },
@@ -422,14 +702,42 @@
     }
   }
 
-  function matchesFilters(app) {
-    if (state.filterHasScreenshots && !app._hasScreenshots) {
-      return false;
+  function matchesQueryTokens(app, query) {
+    const tokens = query.split(/\s+/).filter(Boolean);
+    for (let i = 0; i < tokens.length; i++) {
+      if (!app._searchIndex.includes(tokens[i])) return false;
     }
+    return true;
+  }
 
-    if (state.filterFavorites && !state.favorites.has(app._key)) {
-      return false;
+  function computeSearchScore(app, query) {
+    if (!query) return 0;
+    let score = 0;
+    const title = app._titleLower;
+    const desc = app._descLower;
+
+    if (title === query) score += 120;
+    else if (title.startsWith(query)) score += 75;
+    else if (title.includes(query)) score += 45;
+
+    const tokens = query.split(/\s+/).filter(Boolean);
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (title === tok) score += 40;
+      else if (title.startsWith(tok)) score += 25;
+      else if (title.includes(tok)) score += 15;
+
+      if (app._categorySet.has(tok)) score += 18;
+      if (app._languages.includes(tok)) score += 18;
+      if (app._topics && app._topics.includes(tok)) score += 14;
+      if (desc.includes(tok)) score += 6;
     }
+    if (app._hasScreenshots) score += 2;
+    return score;
+  }
+
+  function matchesFilters(app) {
+    if (!matchesNonCategoryFilters(app)) return false;
 
     if (state.activeCategory !== "all") {
       const children = state.childrenByParent.get(state.activeCategory);
@@ -438,22 +746,53 @@
       if (!ok) return false;
     }
 
-    if (state.activeLanguages.size > 0) {
-      let ok = false;
-      for (const wanted of state.activeLanguages) {
-        if (app._languages.includes(wanted)) { ok = true; break; }
-      }
-      if (!ok) return false;
-    }
-
-    if (state.query) {
-      if (!app._searchIndex.includes(state.query)) return false;
-    }
-
     return true;
   }
 
   function sortApps(apps) {
+    // When searching, rank by search relevance first, then by stars
+    if (state.query && (state.sort === "stars-desc" || state.sort === "name-asc")) {
+      return apps.slice().sort((a, b) => {
+        const diff = computeSearchScore(b, state.query) - computeSearchScore(a, state.query);
+        if (diff !== 0) return diff;
+        const starDiff = (b._stars ?? -1) - (a._stars ?? -1);
+        if (starDiff !== 0) return starDiff;
+        return (a.title || "").localeCompare(b.title || "");
+      });
+    }
+    if (state.sort === "stars-desc") {
+      return apps.slice().sort((a, b) => {
+        const starDiff = (b._stars ?? -1) - (a._stars ?? -1);
+        if (starDiff !== 0) return starDiff;
+        return (a.title || "").localeCompare(b.title || "");
+      });
+    }
+    if (state.sort === "forks-desc") {
+      return apps.slice().sort((a, b) => {
+        const forkDiff = (b._forks ?? -1) - (a._forks ?? -1);
+        if (forkDiff !== 0) return forkDiff;
+        return (b._stars ?? -1) - (a._stars ?? -1);
+      });
+    }
+    if (state.sort === "updated-desc") {
+      return apps.slice().sort((a, b) => {
+        const aDate = a._pushedAt || a._updatedAt || "";
+        const bDate = b._pushedAt || b._updatedAt || "";
+        if (aDate !== bDate) return bDate.localeCompare(aDate);
+        return (b._stars ?? -1) - (a._stars ?? -1);
+      });
+    }
+    if (state.sort === "created-desc") {
+      return apps.slice().sort((a, b) => {
+        const aDate = a._createdAt || "";
+        const bDate = b._createdAt || "";
+        if (aDate !== bDate) return bDate.localeCompare(aDate);
+        return (b._stars ?? -1) - (a._stars ?? -1);
+      });
+    }
+    if (state.sort === "recently-added") {
+      return apps.slice().sort((a, b) => a._index - b._index);
+    }
     if (state.sort === "shuffle") {
       const shuffled = apps.slice();
       for (let i = shuffled.length - 1; i > 0; i--) {
@@ -466,6 +805,8 @@
       return apps.slice().sort((a, b) => {
         if (a._hasScreenshots && !b._hasScreenshots) return -1;
         if (!a._hasScreenshots && b._hasScreenshots) return 1;
+        const starDiff = (b._stars ?? -1) - (a._stars ?? -1);
+        if (starDiff !== 0) return starDiff;
         return (a.title || "").localeCompare(b.title || "");
       });
     }
@@ -485,9 +826,97 @@
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
   }
 
+  function shareIconSvg() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
+  }
+
+  function downloadIconSvg() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>';
+  }
+
+  function formatReleaseTag(tag) {
+    const clean = String(tag || "").trim();
+    if (clean.length <= 16) return clean;
+    return clean.slice(0, 15) + "…";
+  }
+
+  function extractRepoSlug(url) {
+    if (!url) return "";
+    try {
+      const parsed = new URL(url);
+      if (parsed.hostname.includes("github.com") || parsed.hostname.includes("gitlab.com") || parsed.hostname.includes("codeberg.org")) {
+        const parts = parsed.pathname.split("/").filter(Boolean);
+        if (parts.length >= 2) return `${parts[0]}/${parts[1]}`;
+      }
+      return parsed.hostname.replace(/^www\./, "");
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl) {
+    shotWrap.innerHTML = "";
+    shotWrap.className = "card-screenshot-wrap is-placeholder";
+    const accent = avatarColor(app.title || "?");
+    shotWrap.style.setProperty("--app-accent", accent);
+
+    const repoSlug = extractRepoSlug(repoUrl || siteUrl) || (app.title || "macOS App");
+    const primaryCatId = (app._categoryList && app._categoryList[0]) || "";
+    const primaryCatObj = state.categoryById.get(primaryCatId);
+    const catLabel = primaryCatObj ? primaryCatObj.title : (primaryCatId ? titleCase(primaryCatId) : "macOS");
+    const primaryLang = (app._languages && app._languages[0]) ? languageMeta(app._languages[0]).label : "";
+
+    const win = document.createElement("div");
+    win.className = "placeholder-window";
+
+    const bar = document.createElement("div");
+    bar.className = "placeholder-window-bar";
+    bar.innerHTML = `
+      <span class="pw-dots"><i></i><i></i><i></i></span>
+      <span class="pw-slug">${escapeHtml(repoSlug)}</span>
+    `;
+    win.appendChild(bar);
+
+    const stage = document.createElement("div");
+    stage.className = "placeholder-window-stage";
+
+    if (iconUrl) {
+      const img = document.createElement("img");
+      img.className = "pw-icon";
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.referrerPolicy = "no-referrer";
+      img.src = iconUrl;
+      img.alt = "";
+      img.onerror = () => {
+        const fb = buildIconFallback(app.title);
+        fb.classList.add("pw-icon-fallback");
+        img.replaceWith(fb);
+      };
+      stage.appendChild(img);
+    } else {
+      const fb = buildIconFallback(app.title);
+      fb.classList.add("pw-icon-fallback");
+      stage.appendChild(fb);
+    }
+
+    const metaRow = document.createElement("div");
+    metaRow.className = "pw-meta";
+    const pills = [catLabel, primaryLang].filter(Boolean);
+    if (typeof app._stars === "number") {
+      pills.unshift(`★ ${formatStars(app._stars)}`);
+    }
+    metaRow.innerHTML = pills.map((p) => `<span class="pw-pill">${escapeHtml(p)}</span>`).join("");
+    stage.appendChild(metaRow);
+
+    win.appendChild(stage);
+    shotWrap.appendChild(win);
+  }
+
   function buildCard(app) {
     const card = document.createElement("article");
-    card.className = "app-card";
+    card.className = "app-card" + (app._hasScreenshots ? "" : " no-screenshots") + (app._archived ? " is-archived" : "");
+    card.setAttribute("data-app-slug", app._slug);
 
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
@@ -495,11 +924,12 @@
     const hasShots = app._hasScreenshots;
     const isFav = state.favorites.has(app._key);
 
-    // Screenshot container (visual grid view)
+    // Screenshot container or macOS Window Placeholder (visual grid view)
+    const shotWrap = document.createElement("div");
     if (hasShots) {
-      const shotWrap = document.createElement("div");
       shotWrap.className = "card-screenshot-wrap loading-shimmer";
       shotWrap.setAttribute("role", "button");
+      shotWrap.setAttribute("tabindex", "0");
       shotWrap.setAttribute("aria-label", `View screenshots for ${app.title || "app"}`);
 
       const shotImg = document.createElement("img");
@@ -514,8 +944,8 @@
         shotWrap.classList.remove("loading-shimmer");
       };
       shotImg.onerror = () => {
-        // If image fails to load, gracefully hide this container
-        shotWrap.style.display = "none";
+        // Gracefully fall back to the macOS window preview banner so grid alignment never breaks
+        renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl);
       };
 
       shotWrap.appendChild(shotImg);
@@ -534,9 +964,39 @@
       overlay.innerHTML = `<span class="screenshot-quicklook-pill"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg> Quick Look</span>`;
       shotWrap.appendChild(overlay);
 
-      shotWrap.addEventListener("click", () => openQuickLook(app, 0));
-      card.appendChild(shotWrap);
+      shotWrap.addEventListener("click", () => {
+        if (shotWrap.classList.contains("is-placeholder")) {
+          const targetUrl = repoUrl || siteUrl;
+          if (targetUrl) window.open(targetUrl, "_blank", "noopener,noreferrer");
+        } else {
+          openQuickLook(app, 0);
+        }
+      });
+      shotWrap.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          shotWrap.click();
+        }
+      });
+    } else {
+      renderPlaceholderStage(shotWrap, app, iconUrl, repoUrl, siteUrl);
+      const targetUrl = repoUrl || siteUrl;
+      if (targetUrl) {
+        shotWrap.setAttribute("role", "link");
+        shotWrap.setAttribute("tabindex", "0");
+        shotWrap.setAttribute("aria-label", `Open ${app.title || "app"} repository`);
+        shotWrap.addEventListener("click", () => {
+          window.open(targetUrl, "_blank", "noopener,noreferrer");
+        });
+        shotWrap.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            window.open(targetUrl, "_blank", "noopener,noreferrer");
+          }
+        });
+      }
     }
+    card.appendChild(shotWrap);
 
     // Card Body
     const body = document.createElement("div");
@@ -569,15 +1029,27 @@
     titleLink.href = repoUrl || siteUrl || "#";
     titleLink.target = "_blank";
     titleLink.rel = "noopener noreferrer";
-    titleLink.textContent = app.title || "Untitled";
+    titleLink.innerHTML = highlightMatches(app.title || "Untitled", state.query);
     titleH3.appendChild(titleLink);
     titleWrap.appendChild(titleH3);
 
-    if (app.categories && app.categories.length > 0) {
-      const catSub = document.createElement("div");
-      catSub.className = "app-primary-cat";
-      catSub.textContent = titleCase(app.categories[0]);
-      titleWrap.appendChild(catSub);
+    if (app._categoryList && app._categoryList.length > 0) {
+      const catRow = document.createElement("div");
+      catRow.className = "app-cat-row";
+      app._categoryList.forEach((catId) => {
+        const catObj = state.categoryById.get(catId);
+        const catBtn = document.createElement("button");
+        catBtn.type = "button";
+        catBtn.className = "app-cat-btn" + (state.activeCategory === catId ? " active" : "");
+        catBtn.textContent = catObj ? catObj.title : titleCase(catId);
+        catBtn.title = `Filter by ${catBtn.textContent}`;
+        catBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          selectCategory(state.activeCategory === catId ? "all" : catId);
+        });
+        catRow.appendChild(catBtn);
+      });
+      titleWrap.appendChild(catRow);
     }
     head.appendChild(titleWrap);
 
@@ -601,24 +1073,89 @@
     // Description
     const desc = document.createElement("p");
     desc.className = "app-desc";
-    desc.textContent = app.short_description || "";
+    desc.innerHTML = highlightMatches(app.short_description || "", state.query);
     body.appendChild(desc);
 
-    // Language Tags
+    // Clickable Language & Repo Metadata Tags
     const tags = document.createElement("div");
     tags.className = "app-tags";
+
+    if (typeof app._stars === "number") {
+      const starTag = document.createElement("span");
+      starTag.className = "tag tag-stars";
+      const tipParts = [`${app._stars.toLocaleString()} stars`];
+      if (typeof app._forks === "number") tipParts.push(`${app._forks.toLocaleString()} forks`);
+      if (app._createdAt) tipParts.push(`Created: ${app._createdAt.slice(0, 10)}`);
+      if (app._pushedAt) tipParts.push(`Last commit: ${app._pushedAt.slice(0, 10)}`);
+      starTag.title = tipParts.join(" • ");
+      starTag.innerHTML = `★ ${escapeHtml(formatStars(app._stars))}`;
+      tags.appendChild(starTag);
+    }
+
     app._languages.slice(0, 3).forEach((lang) => {
       const meta = languageMeta(lang);
-      const tag = document.createElement("span");
-      tag.className = "tag lang";
+      const tag = document.createElement("button");
+      tag.type = "button";
+      const isActive = state.activeLanguages.has(lang);
+      tag.className = "tag lang tag-btn" + (isActive ? " active" : "");
+      tag.title = `Filter by ${meta.label}`;
       tag.innerHTML = `${meta.icon ? `<img src="${meta.icon}" alt="" onerror="this.remove()">` : ""}${escapeHtml(meta.label)}`;
+      tag.addEventListener("click", () => toggleLanguageFilter(lang));
       tags.appendChild(tag);
     });
+    if (app._languages.length > 3) {
+      const extra = document.createElement("span");
+      extra.className = "tag";
+      extra.textContent = `+${app._languages.length - 3}`;
+      extra.title = app._languages.slice(3).map((l) => languageMeta(l).label).join(", ");
+      tags.appendChild(extra);
+    }
+
+    if (app._license) {
+      const licTag = document.createElement("span");
+      licTag.className = "tag tag-license";
+      licTag.title = `License: ${app._license}`;
+      licTag.textContent = app._license;
+      tags.appendChild(licTag);
+    }
+
+    if (app._archived) {
+      const archTag = document.createElement("span");
+      archTag.className = "tag tag-archived";
+      archTag.title = "This GitHub repository has been archived by its owner";
+      archTag.textContent = "Archived";
+      tags.appendChild(archTag);
+    } else if (app._pushedAt) {
+      const rel = formatRelativeDate(app._pushedAt);
+      if (rel) {
+        const updTag = document.createElement("span");
+        updTag.className = "tag tag-updated";
+        updTag.title = `Last commit pushed on ${app._pushedAt}`;
+        updTag.textContent = rel;
+        tags.appendChild(updTag);
+      }
+    }
+
     body.appendChild(tags);
 
     // Links / Actions
     const links = document.createElement("div");
     links.className = "app-links";
+
+    if (app._latestRelease && app._latestRelease.tag) {
+      const releaseUrl = sanitizeUrl(app._latestRelease.url) || (repoUrl ? `${repoUrl.replace(/\/$/, "")}/releases/latest` : null);
+      if (releaseUrl) {
+        const dl = document.createElement("a");
+        dl.href = releaseUrl;
+        dl.target = "_blank";
+        dl.rel = "noopener noreferrer";
+        dl.className = "btn-download-release";
+        const pubDate = app._latestRelease.published_at ? ` (${app._latestRelease.published_at.slice(0, 10)})` : "";
+        dl.title = `Download latest release: ${app._latestRelease.tag}${pubDate}`;
+        dl.innerHTML = `${downloadIconSvg()}<span>${escapeHtml(formatReleaseTag(app._latestRelease.tag))}</span>`;
+        links.appendChild(dl);
+      }
+    }
 
     if (hasShots) {
       const previewBtn = document.createElement("button");
@@ -647,6 +1184,17 @@
       links.appendChild(a);
     }
 
+    const shareBtn = document.createElement("button");
+    shareBtn.type = "button";
+    shareBtn.className = "btn-share-app";
+    shareBtn.title = `Copy direct link to ${app.title}`;
+    shareBtn.setAttribute("aria-label", `Copy direct link to ${app.title}`);
+    shareBtn.innerHTML = shareIconSvg();
+    shareBtn.addEventListener("click", () => {
+      copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${app.title}`);
+    });
+    links.appendChild(shareBtn);
+
     body.appendChild(links);
     card.appendChild(body);
 
@@ -656,6 +1204,7 @@
   // Progressive infinite scroll rendering
   function applyFilters() {
     state.filteredApps = sortApps(state.apps.filter(matchesFilters));
+    syncUrlState();
 
     const grid = document.getElementById("app-grid");
     const empty = document.getElementById("empty-state");
@@ -723,6 +1272,11 @@
       shotBtn.classList.toggle("active", state.filterHasScreenshots);
       shotBtn.setAttribute("aria-pressed", String(state.filterHasScreenshots));
     }
+    const activeBtn = document.getElementById("filter-hide-archived");
+    if (activeBtn) {
+      activeBtn.classList.toggle("active", state.filterHideArchived);
+      activeBtn.setAttribute("aria-pressed", String(state.filterHideArchived));
+    }
     const favBtn = document.getElementById("filter-favorites");
     if (favBtn) {
       favBtn.classList.toggle("active", state.filterFavorites);
@@ -736,6 +1290,7 @@
     input.value = "";
     state.query = "";
     clearBtn.hidden = true;
+    renderSidebar();
     renderActiveFilters();
     applyFilters();
   }
@@ -744,6 +1299,7 @@
     state.activeCategory = "all";
     state.activeLanguages.clear();
     state.filterHasScreenshots = false;
+    state.filterHideArchived = false;
     state.filterFavorites = false;
     state.query = "";
     document.getElementById("search").value = "";
@@ -768,6 +1324,7 @@
     const clearBtn = document.getElementById("search-clear");
 
     const debouncedFilter = debounce(() => {
+      renderSidebar();
       renderActiveFilters();
       applyFilters();
     }, 120);
@@ -790,6 +1347,18 @@
       shotToggle.addEventListener("click", () => {
         state.filterHasScreenshots = !state.filterHasScreenshots;
         updateQuickTogglesUI();
+        renderSidebar();
+        renderActiveFilters();
+        applyFilters();
+      });
+    }
+
+    const activeToggle = document.getElementById("filter-hide-archived");
+    if (activeToggle) {
+      activeToggle.addEventListener("click", () => {
+        state.filterHideArchived = !state.filterHideArchived;
+        updateQuickTogglesUI();
+        renderSidebar();
         renderActiveFilters();
         applyFilters();
       });
@@ -800,6 +1369,7 @@
       favToggle.addEventListener("click", () => {
         state.filterFavorites = !state.filterFavorites;
         updateQuickTogglesUI();
+        renderSidebar();
         renderActiveFilters();
         applyFilters();
       });
@@ -854,16 +1424,33 @@
     document.getElementById("reset-filters").addEventListener("click", resetAllFilters);
   }
 
+  function updateThemeIcon(theme) {
+    const icon = document.getElementById("theme-icon");
+    if (!icon) return;
+    if (theme === "dark") {
+      // Sun icon for switching to light mode
+      icon.innerHTML = '<circle cx="12" cy="12" r="5"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/>';
+    } else {
+      // Moon icon for switching to dark mode
+      icon.innerHTML = '<path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/>';
+    }
+  }
+
   function setupTheme() {
     const toggle = document.getElementById("theme-toggle");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     const stored = localStorage.getItem("theme");
     if (stored) document.documentElement.setAttribute("data-theme", stored);
+    const initialTheme = stored || (prefersDark ? "dark" : "light");
+    updateThemeIcon(initialTheme);
+
     toggle.addEventListener("click", () => {
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      const current = document.documentElement.getAttribute("data-theme") || (prefersDark ? "dark" : "light");
+      const sysDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const current = document.documentElement.getAttribute("data-theme") || (sysDark ? "dark" : "light");
       const next = current === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
       localStorage.setItem("theme", next);
+      updateThemeIcon(next);
     });
   }
 
@@ -881,6 +1468,7 @@
 
     state.quicklookApp = app;
     state.quicklookIndex = index;
+    syncUrlState();
 
     const modal = document.getElementById("quicklook-modal");
     modal.hidden = false;
@@ -906,20 +1494,77 @@
     const prevBtn = document.getElementById("quicklook-prev");
     const nextBtn = document.getElementById("quicklook-next");
     const actionsEl = document.getElementById("quicklook-actions");
+    const thumbsEl = document.getElementById("quicklook-thumbs");
 
     titleEl.textContent = app.title || "Preview";
     counterEl.textContent = `${index + 1} / ${total}`;
-    appNameEl.textContent = app.title || "Untitled";
+    const metaSuffix = [];
+    if (typeof app._stars === "number") metaSuffix.push(`★ ${formatStars(app._stars)}`);
+    if (app._license) metaSuffix.push(app._license);
+    if (app._archived) metaSuffix.push("Archived");
+    appNameEl.textContent = (app.title || "Untitled") + (metaSuffix.length ? `  (${metaSuffix.join(" · ")})` : "");
     descEl.textContent = app.short_description || "";
 
     // Prev / Next button visibility
     prevBtn.hidden = total <= 1;
     nextBtn.hidden = total <= 1;
 
-    // Actions (Repo & Website links)
+    // Thumbnail strip for multi-screenshot apps
+    if (thumbsEl) {
+      thumbsEl.innerHTML = "";
+      if (total > 1) {
+        thumbsEl.hidden = false;
+        app.screenshots.forEach((src, idx) => {
+          const thumbBtn = document.createElement("button");
+          thumbBtn.type = "button";
+          thumbBtn.className = "quicklook-thumb-btn" + (idx === index ? " active" : "");
+          thumbBtn.setAttribute("aria-label", `Screenshot ${idx + 1}`);
+          const thumbImg = document.createElement("img");
+          thumbImg.src = src;
+          thumbImg.alt = "";
+          thumbImg.loading = "lazy";
+          thumbImg.referrerPolicy = "no-referrer";
+          thumbBtn.appendChild(thumbImg);
+          thumbBtn.addEventListener("click", () => {
+            state.quicklookIndex = idx;
+            updateQuickLookView();
+          });
+          thumbsEl.appendChild(thumbBtn);
+        });
+      } else {
+        thumbsEl.hidden = true;
+      }
+    }
+
+    // Actions (Download Release, Share, Repo & Website links)
     actionsEl.innerHTML = "";
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
+
+    if (app._latestRelease && app._latestRelease.tag) {
+      const releaseUrl = sanitizeUrl(app._latestRelease.url) || (repoUrl ? `${repoUrl.replace(/\/$/, "")}/releases/latest` : null);
+      if (releaseUrl) {
+        const dl = document.createElement("a");
+        dl.href = releaseUrl;
+        dl.target = "_blank";
+        dl.rel = "noopener noreferrer";
+        dl.className = "btn-download-release";
+        const pubDate = app._latestRelease.published_at ? ` (${app._latestRelease.published_at.slice(0, 10)})` : "";
+        dl.title = `Download latest release: ${app._latestRelease.tag}${pubDate}`;
+        dl.innerHTML = `${downloadIconSvg()}<span>Download ${escapeHtml(formatReleaseTag(app._latestRelease.tag))}</span>`;
+        actionsEl.appendChild(dl);
+      }
+    }
+
+    const shareBtn = document.createElement("button");
+    shareBtn.type = "button";
+    shareBtn.className = "quicklook-action-btn";
+    shareBtn.innerHTML = `${shareIconSvg()}<span>Share</span>`;
+    shareBtn.addEventListener("click", () => {
+      copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${app.title}`);
+    });
+    actionsEl.appendChild(shareBtn);
+
     if (repoUrl) {
       const a = document.createElement("a");
       a.href = repoUrl;
@@ -962,6 +1607,7 @@
     modal.hidden = true;
     document.body.style.overflow = "";
     state.quicklookApp = null;
+    syncUrlState();
   }
 
   function quickLookNext() {
@@ -985,9 +1631,110 @@
 
     backdrop.addEventListener("click", closeQuickLook);
     closeBtn.addEventListener("click", closeQuickLook);
-    closeDot.addEventListener("click", closeQuickLook);
+    if (closeDot) closeDot.addEventListener("click", closeQuickLook);
     prevBtn.addEventListener("click", quickLookPrev);
     nextBtn.addEventListener("click", quickLookNext);
+  }
+
+  // ===== Submit an App Modal Logic =====
+  function setupSubmitModal() {
+    const modal = document.getElementById("submit-modal");
+    const openBtn = document.getElementById("open-submit-modal");
+    if (!modal || !openBtn) return;
+
+    const backdrop = document.getElementById("submit-backdrop");
+    const closeBtn = document.getElementById("submit-close");
+    const closeDot = document.getElementById("submit-close-dot");
+    const copyBtn = document.getElementById("copy-submit-json");
+    const outputEl = document.getElementById("submit-json-output");
+
+    const fields = ["sub-title", "sub-repo", "sub-categories", "sub-languages", "sub-desc", "sub-icon", "sub-site", "sub-screenshots"];
+
+    function buildEntryJson() {
+      const title = document.getElementById("sub-title").value.trim() || "My Mac App";
+      const repo_url = document.getElementById("sub-repo").value.trim() || "https://github.com/username/my-mac-app";
+      const short_description = document.getElementById("sub-desc").value.trim() || "Short description of what the application does.";
+      const categories = document.getElementById("sub-categories").value
+        .split(",")
+        .map((s) => slugify(s))
+        .filter(Boolean);
+      const languages = document.getElementById("sub-languages").value
+        .split(",")
+        .map((s) => normalizeLanguage(s))
+        .filter(Boolean);
+      const icon_url = document.getElementById("sub-icon").value.trim();
+      const official_site = document.getElementById("sub-site").value.trim();
+      const screenshots = document.getElementById("sub-screenshots").value
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      const entry = {
+        title,
+        short_description,
+        categories: categories.length ? categories : ["utilities"],
+        repo_url,
+      };
+      if (icon_url) entry.icon_url = icon_url;
+      if (screenshots.length) entry.screenshots = screenshots;
+      if (official_site) entry.official_site = official_site;
+      entry.languages = languages.length ? languages : ["swift"];
+
+      return JSON.stringify(entry, null, 4);
+    }
+
+    function updatePreview() {
+      outputEl.textContent = buildEntryJson();
+    }
+
+    function openSubmit() {
+      updatePreview();
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      document.getElementById("sub-title").focus();
+    }
+
+    function closeSubmit() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    openBtn.addEventListener("click", openSubmit);
+    backdrop.addEventListener("click", closeSubmit);
+    closeBtn.addEventListener("click", closeSubmit);
+    if (closeDot) closeDot.addEventListener("click", closeSubmit);
+
+    fields.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("input", updatePreview);
+    });
+
+    copyBtn.addEventListener("click", () => {
+      copyTextToClipboard(buildEntryJson(), "Copied application JSON to clipboard");
+    });
+  }
+
+  function handleDeepLinkedApp() {
+    if (!state.pendingAppSlug) return;
+    const slug = state.pendingAppSlug;
+    state.pendingAppSlug = null;
+
+    const target = state.apps.find((a) => a._slug === slug || a._titleLower === slug);
+    if (!target) return;
+
+    if (target._hasScreenshots) {
+      openQuickLook(target, 0);
+    } else {
+      // Filter search to surface the deep-linked app
+      state.query = target._titleLower;
+      const input = document.getElementById("search");
+      const clearBtn = document.getElementById("search-clear");
+      if (input) input.value = target.title;
+      if (clearBtn) clearBtn.hidden = false;
+      renderSidebar();
+      renderActiveFilters();
+      applyFilters();
+    }
   }
 
   function setupKeyboardShortcuts() {
@@ -995,6 +1742,17 @@
     document.addEventListener("keydown", (e) => {
       const tag = (e.target && e.target.tagName) || "";
       const isTyping = tag === "INPUT" || tag === "TEXTAREA" || e.target?.isContentEditable;
+
+      // When Submit Modal is active
+      const submitModal = document.getElementById("submit-modal");
+      if (submitModal && !submitModal.hidden) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          submitModal.hidden = true;
+          document.body.style.overflow = "";
+        }
+        return;
+      }
 
       // When QuickLook is active
       const modal = document.getElementById("quicklook-modal");
@@ -1024,6 +1782,7 @@
 
   async function init() {
     loadPersistedPreferences();
+    loadStateFromUrl();
     setupTheme();
     setupViewSwitcher();
     setupSearch();
@@ -1032,16 +1791,19 @@
     setupScrollTop();
     setupSort();
     setupQuickLookModal();
+    setupSubmitModal();
     setupKeyboardShortcuts();
 
     try {
       await loadData();
+      updateQuickTogglesUI();
       renderStats();
       updateFavoritesUI();
       renderSidebar();
       renderLanguageFilter();
       renderActiveFilters();
       applyFilters();
+      handleDeepLinkedApp();
     } catch (err) {
       console.error(err);
       document.getElementById("loading").innerHTML =
