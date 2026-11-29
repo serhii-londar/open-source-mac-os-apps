@@ -24812,6 +24812,22 @@
                 "rust",
                 "swift"
             ]
+        },
+        {
+            "title": "OpenAutark",
+            "short_description": "Free open-source desktop app for your own AI team: a manager, specialist agents, memory and tasks on your PC, running on the AI plans you already pay for.",
+            "categories": [
+                "productivity"
+            ],
+            "repo_url": "https://github.com/teydra/OpenAutark",
+            "icon_url": "https://raw.githubusercontent.com/teydra/OpenAutark/main/apps/desktop/assets/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/teydra/OpenAutark/main/docs/screenshots/main-window.png"
+            ],
+            "official_site": "https://openautark.com",
+            "languages": [
+                "typescript"
+            ]
         }
     ]
 }
