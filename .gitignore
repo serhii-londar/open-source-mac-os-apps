@@ -3,4 +3,3 @@
 .agents/skills/merge-pull-request/SKILL.md
 .agents/skills/merge-pull-request/scripts/review_prs.py
 node_modules/
-.claude/launch.json
