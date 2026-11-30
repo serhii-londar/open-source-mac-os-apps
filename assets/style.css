@@ -395,7 +395,7 @@ body {
 
 /* Sidebar */
 .sidebar {
-  flex: 0 0 240px;
+  flex: 0 0 276px;
   position: sticky;
   top: 74px;
   max-height: calc(100vh - 92px);
@@ -474,6 +474,11 @@ body {
   padding-right: 4px;
 }
 
+/* Rows without a chevron reserve its space so every count lines up (4 + 2 gap + 26 + 4 margin) */
+.cat-row:not(.has-children) .cat-item {
+  padding-right: 36px;
+}
+
 .cat-children .cat-item:hover {
   background: var(--border);
 }
@@ -547,13 +552,17 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin: 2px 0 6px 18px;
-  padding-left: 8px;
+  margin: 2px 0 6px 12px;
+  padding-left: 6px;
   border-left: 1px solid var(--border-strong);
 }
 
+.cat-item.child .count {
+  min-width: 30px;
+}
+
 .cat-item.child {
-  padding: 6px 10px;
+  padding: 6px 36px 6px 8px; /* same count column as the parent rows */
   font-size: 12.5px;
   color: var(--text-secondary);
 }
@@ -570,6 +579,9 @@ body {
   border-radius: 999px;
   padding: 1px 7px;
   flex: 0 0 auto;
+  min-width: 38px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 
 .cat-item.active .count {
