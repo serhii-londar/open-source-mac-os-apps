@@ -12103,6 +12103,23 @@
     },
     {
       "categories" : [
+        "notes",
+        "editors/markdown"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/lydiehq/lydie/main/apps/desktop/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://lydie.co",
+      "repo_url" : "https://github.com/lydiehq/lydie",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/lydiehq/lydie/main/.github/screenshot.png"
+      ],
+      "short_description" : "Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases.",
+      "title" : "Lydie"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ateymoori/lyricglow/main/build/icon.png",
