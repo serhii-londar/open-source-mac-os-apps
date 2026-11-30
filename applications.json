@@ -24297,7 +24297,8 @@
       "official_site" : "https://getvodforge.com/",
       "repo_url" : "https://github.com/SnowfallHD/vodforge",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/SnowfallHD/vodforge/103605b5b94434fe1961c0302eb536e69257c678/assets/readme/current-design/mac/watch.jpg",
+        "https://raw.githubusercontent.com/SnowfallHD/vodforge/103605b5b94434fe1961c0302eb536e69257c678/assets/readme/current-design/mac/forge.jpg"
       ],
       "short_description" : "Save YouTube videos and playlists as video or audio and browse them in a searchable local library.",
       "title" : "VODForge"
