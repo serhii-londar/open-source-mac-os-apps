@@ -325,6 +325,17 @@ class ReadmeGenerator {
             }
             
             print("📊 Total apps: \(validApplications.count), Invalid/skipped: \(applications.count - validApplications.count)")
+
+            // Point icons and screenshots at the image itself (see normalizeImageURL),
+            // and store each language under one spelling (see canonicalLanguageKey)
+            for app in validApplications {
+                app.iconURL = normalizeImageURL(app.iconURL)
+                app.screenshots = app.screenshots.map(normalizeImageURL)
+                var seenLanguages = Set<String>()
+                app.languages = app.languages
+                    .map(canonicalLanguageKey)
+                    .filter { !$0.isEmpty && seenLanguages.insert($0).inserted }
+            }
             
             // Build categories dynamically from applications
             let (categories, subcategories) = buildCategories(from: validApplications)
@@ -406,7 +417,10 @@ class ReadmeGenerator {
             
             // Generate JSON API file for external consumers
             try generateAPIFile(applications: validApplications, categories: allCategories, to: url)
-            
+
+            // Refresh the crawlable (JSON-LD + <noscript>) blocks of the GitHub Pages site
+            try updateSiteIndex(applications: validApplications, categories: categories, subcategories: subcategories, baseURL: url)
+
             // Write normalized and sorted applications back to applications.json
             try saveNormalizedApplications(validApplications, to: applicationsUrl)
             
@@ -436,12 +450,231 @@ class ReadmeGenerator {
             "total_apps": applications.count,
             "total_categories": categories.count,
             "apps_by_category": Dictionary(grouping: applications, by: { $0.categories.first ?? "other" })
-                .mapValues { $0.count }
+                .mapValues { $0.count },
+            // Category tree consumed by the GitHub Pages site (index.html / assets/app.js).
+            // `id` matches the normalized values stored in applications.json.
+            "categories": categories.map { category -> [String: Any] in
+                var entry: [String: Any] = [
+                    "id": category.fullId,
+                    "title": category.title,
+                    "emoji": getCategoryEmoji(category.id)
+                ]
+                if let parent = category.parent {
+                    entry["parent"] = parent
+                }
+                return entry
+            }
         ]
         
         let jsonData = try JSONSerialization.data(withJSONObject: apiData, options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
         try jsonData.write(to: baseURL.appendingPathComponent("api.json"))
     }
+
+    // MARK: - GitHub Pages SEO blocks
+
+    // The site renders the app list with JavaScript, so crawlers and no-JS visitors get a small
+    // generated summary instead: JSON-LD structured data in <head> and a <noscript> list in <main>.
+    // Both live between marker comments in index.html; everything else in the file is hand-written.
+    private func updateSiteIndex(applications: [JSONApplication], categories: [Category], subcategories: [Category], baseURL: URL) throws {
+        let indexURL = baseURL.appendingPathComponent(FilePaths.siteIndex.rawValue)
+        guard var html = try? String(contentsOf: indexURL, encoding: .utf8) else {
+            print("ℹ️ index.html not found, skipping site SEO blocks")
+            return
+        }
+
+        let topApps = popularApplications(applications, baseURL: baseURL, limit: SiteConstants.popularAppsLimit)
+
+        html = replaceGeneratedBlock(in: html, name: "JSONLD", with: try jsonLDBlock(for: topApps, categories: categories))
+        html = replaceGeneratedBlock(in: html, name: "NOSCRIPT", with: noscriptBlock(for: topApps, categories: categories, subcategories: subcategories))
+        try html.write(to: indexURL, atomically: true, encoding: .utf8)
+    }
+
+    // Most-starred apps according to repo-stats.json (written by .github/fetch-repo-stats.mjs).
+    // Falls back to alphabetical order for apps without stats.
+    private func popularApplications(_ applications: [JSONApplication], baseURL: URL, limit: Int) -> [JSONApplication] {
+        var starsByRepo: [String: Int] = [:]
+        if let data = try? Data(contentsOf: baseURL.appendingPathComponent("repo-stats.json")),
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+           let repos = json["repos"] as? [String: Any] {
+            for (key, value) in repos {
+                if let record = value as? [String: Any], let stars = record["stars"] as? Int {
+                    starsByRepo[key] = stars
+                }
+            }
+        }
+        func stars(_ app: JSONApplication) -> Int {
+            guard let (owner, repo) = githubOwnerRepo(from: app.repoURL) else { return -1 }
+            return starsByRepo["\(owner)/\(repo)".lowercased()] ?? -1
+        }
+        let ranked = applications.sorted {
+            let lhs = stars($0), rhs = stars($1)
+            if lhs != rhs { return lhs > rhs }
+            return $0.title.lowercased() < $1.title.lowercased()
+        }
+        return Array(ranked.prefix(limit))
+    }
+
+    private func categoryTitle(for app: JSONApplication, categories: [Category]) -> String? {
+        guard let first = app.categories.first else { return nil }
+        let rootId = first.split(separator: "/").first.map(String.init) ?? first
+        return categories.first { $0.fullId == rootId }?.title
+    }
+
+    private func jsonLDBlock(for apps: [JSONApplication], categories: [Category]) throws -> String {
+        let items: [[String: Any]] = apps.enumerated().map { index, app in
+            var software: [String: Any] = [
+                "@type": "SoftwareApplication",
+                "name": app.title,
+                "description": app.shortDescription.trimmingCharacters(in: .whitespacesAndNewlines),
+                "operatingSystem": "macOS",
+                "url": app.repoURL,
+                "offers": ["@type": "Offer", "price": "0", "priceCurrency": "USD"]
+            ]
+            if let category = categoryTitle(for: app, categories: categories) {
+                software["applicationCategory"] = category
+            }
+            return ["@type": "ListItem", "position": index + 1, "item": software]
+        }
+        let document: [String: Any] = [
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": SiteConstants.name,
+            "description": SiteConstants.description,
+            "url": SiteConstants.url,
+            "isPartOf": ["@type": "WebSite", "name": SiteConstants.name, "url": SiteConstants.url],
+            "mainEntity": [
+                "@type": "ItemList",
+                "name": "Popular open source macOS apps",
+                "numberOfItems": items.count,
+                "itemListElement": items
+            ]
+        ]
+        let data = try JSONSerialization.data(withJSONObject: document, options: [.sortedKeys, .withoutEscapingSlashes])
+        // "</" inside a <script> element would end it early
+        let json = (String(data: data, encoding: .utf8) ?? "{}").replacingOccurrences(of: "</", with: "<\\/")
+        return "<script type=\"application/ld+json\">\(json)</script>"
+    }
+
+    private func noscriptBlock(for apps: [JSONApplication], categories: [Category], subcategories: [Category]) -> String {
+        var lines: [String] = []
+        lines.append("<noscript>")
+        lines.append("  <section class=\"noscript-list\">")
+        lines.append("    <p>This directory needs JavaScript for search and filters. The full list is in the <a href=\"\(SiteConstants.repoURL)#readme\">README on GitHub</a>.</p>")
+        lines.append("    <h2>Popular apps</h2>")
+        lines.append("    <ol>")
+        for app in apps {
+            let description = escapeHTML(app.shortDescription.trimmingCharacters(in: .whitespacesAndNewlines))
+            lines.append("      <li><a href=\"\(escapeHTML(app.repoURL))\">\(escapeHTML(app.title))</a> — \(description)</li>")
+        }
+        lines.append("    </ol>")
+        lines.append("    <h2>Categories</h2>")
+        lines.append("    <ul>")
+        for category in categories {
+            let children = subcategories.filter { $0.parent == category.id }.sorted { $0.title < $1.title }
+            let link = "<a href=\"\(SiteConstants.repoURL)#\(generateAnchorId(category.id))\">\(escapeHTML(category.title))</a>"
+            if children.isEmpty {
+                lines.append("      <li>\(link)</li>")
+            } else {
+                let childLinks = children
+                    .map { "<a href=\"\(SiteConstants.repoURL)#\(generateAnchorId($0.id))\">\(escapeHTML($0.title))</a>" }
+                    .joined(separator: ", ")
+                lines.append("      <li>\(link): \(childLinks)</li>")
+            }
+        }
+        lines.append("    </ul>")
+        lines.append("  </section>")
+        lines.append("</noscript>")
+        return lines.joined(separator: "\n")
+    }
+
+    private func replaceGeneratedBlock(in html: String, name: String, with content: String) -> String {
+        let startMarker = "<!-- GENERATED:\(name):START -->"
+        let endMarker = "<!-- GENERATED:\(name):END -->"
+        guard let start = html.range(of: startMarker),
+              let end = html.range(of: endMarker, range: start.upperBound..<html.endIndex) else {
+            print("⚠️ Warning: \(startMarker) markers not found in index.html")
+            return html
+        }
+        return html.replacingCharacters(in: start.upperBound..<end.lowerBound, with: "\n\(content)\n")
+    }
+}
+
+// Language keys as stored in applications.json: lowercase, with the historical spellings for
+// C++, Objective-C, C# and CoffeeScript (the README generator and the site both read these)
+func canonicalLanguageKey(_ raw: String) -> String {
+    let key = raw.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+    switch key {
+    case "c++": return "cpp"
+    case "objective-c": return "objective_c"
+    case "c#", "csharp": return "c_sharp"
+    case "coffeescript": return "coffee_script"
+    case "golang": return "go"
+    case "free-pascal": return "pascal"
+    default: return key
+    }
+}
+
+// Image links that GitHub answers with an HTML page or an expiring proxy are rewritten to the image itself:
+// - https://github.com/<owner>/<repo>/blob/<ref>/<path>  ->  https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>
+// - https://camo.githubusercontent.com/<digest>/<hex-encoded original URL>  ->  the original URL
+func normalizeImageURL(_ raw: String) -> String {
+    var trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+    // Drop an empty query ("…/image.png?")
+    if trimmed.hasSuffix("?") {
+        trimmed.removeLast()
+    }
+    guard let components = URLComponents(string: trimmed), let host = components.host?.lowercased() else {
+        return trimmed
+    }
+    let parts = components.percentEncodedPath.split(separator: "/").map(String.init)
+
+    if host == "github.com" || host == "www.github.com", parts.count >= 5, parts[2] == "blob" {
+        let path = ([parts[0], parts[1]] + parts[3...]).joined(separator: "/")
+        return "https://raw.githubusercontent.com/\(path)"
+    }
+
+    // Legacy raw.github.com links redirect to raw.githubusercontent.com
+    if host == "raw.github.com", parts.count >= 3 {
+        return "https://raw.githubusercontent.com/\(parts.joined(separator: "/"))"
+    }
+
+    if host == "camo.githubusercontent.com", parts.count >= 2,
+       let decoded = decodeHex(parts[parts.count - 1]),
+       decoded.hasPrefix("http://") || decoded.hasPrefix("https://") {
+        return normalizeImageURL(decoded)
+    }
+
+    return trimmed
+}
+
+private func decodeHex(_ hex: String) -> String? {
+    guard !hex.isEmpty, hex.count % 2 == 0 else { return nil }
+    var bytes: [UInt8] = []
+    bytes.reserveCapacity(hex.count / 2)
+    var index = hex.startIndex
+    while index < hex.endIndex {
+        let next = hex.index(index, offsetBy: 2)
+        guard let byte = UInt8(hex[index..<next], radix: 16) else { return nil }
+        bytes.append(byte)
+        index = next
+    }
+    return String(bytes: bytes, encoding: .utf8)
+}
+
+private func escapeHTML(_ string: String) -> String {
+    return string
+        .replacingOccurrences(of: "&", with: "&amp;")
+        .replacingOccurrences(of: "<", with: "&lt;")
+        .replacingOccurrences(of: ">", with: "&gt;")
+        .replacingOccurrences(of: "\"", with: "&quot;")
+}
+
+struct SiteConstants {
+    static let name = "Awesome macOS Open Source Apps"
+    static let description = "A curated, searchable directory of free and open source applications for macOS."
+    static let url = "https://serhii-londar.github.io/open-source-mac-os-apps/"
+    static let repoURL = "https://github.com/serhii-londar/open-source-mac-os-apps"
+    static let popularAppsLimit = 30
 }
 
 // Helper function to normalize language names for statistics and labels
@@ -585,6 +818,7 @@ func getCategoryEmoji(_ categoryId: String) -> String {
 enum FilePaths: String {
     case readme = "./README.md"
     case applications = "./applications.json"
+    case siteIndex = "./index.html"
 }
 
 struct Constants {
