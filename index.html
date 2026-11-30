@@ -309,22 +309,31 @@
 <div id="detail-modal" class="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-title">
   <div class="detail-backdrop" id="detail-backdrop"></div>
   <aside class="detail-panel">
-    <div class="detail-controls">
+    <div class="detail-topbar">
+      <button type="button" class="detail-back" id="detail-close" aria-label="Back to the app list">
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="10 3 5 8 10 13"/></svg>
+        <span>Back</span>
+      </button>
       <button type="button" class="fav-btn detail-fav" id="detail-fav"></button>
-      <button type="button" class="icon-btn" id="detail-close" aria-label="Close details">✕</button>
     </div>
     <div class="detail-scroll" id="detail-scroll">
       <header class="detail-header">
-        <div class="detail-hero">
-          <div class="detail-icon" id="detail-icon"></div>
-          <div class="detail-heading">
-            <h2 id="detail-title" class="detail-title"></h2>
-            <div class="detail-cats" id="detail-cats"></div>
+        <div class="detail-inner">
+          <div class="detail-hero">
+            <div class="detail-icon" id="detail-icon"></div>
+            <div class="detail-heading">
+              <h2 id="detail-title" class="detail-title"></h2>
+              <div class="detail-cats" id="detail-cats"></div>
+              <div class="detail-cta" id="detail-cta"></div>
+            </div>
           </div>
         </div>
-        <div class="detail-cta" id="detail-cta"></div>
       </header>
-      <div class="detail-body" id="detail-body"></div>
+      <div class="detail-inner detail-layout">
+        <div class="detail-main" id="detail-body"></div>
+        <div class="detail-side" id="detail-side"></div>
+      </div>
+      <div class="detail-inner detail-related" id="detail-related"></div>
     </div>
   </aside>
 </div>

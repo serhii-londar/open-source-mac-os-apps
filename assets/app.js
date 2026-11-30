@@ -2179,6 +2179,8 @@
 
     const body = document.getElementById("detail-body");
     body.replaceChildren();
+    const side = document.getElementById("detail-side");
+    side.replaceChildren();
 
     if (app._archived) {
       const notice = document.createElement("p");
@@ -2256,8 +2258,32 @@
       go.textContent = "Release notes ↗";
       row.append(tag, when, go);
       news.appendChild(row);
+      const notes = document.createElement("div");
+      notes.className = "detail-prose";
+      notes.id = "detail-notes";
+      notes.hidden = true;
+      news.appendChild(notes);
       body.appendChild(news);
     }
+
+    // README excerpt, filled in once GitHub answers
+    const readmeSection = detailSection("About this project");
+    readmeSection.id = "detail-readme-section";
+    readmeSection.hidden = true;
+    const readmeBody = document.createElement("div");
+    readmeBody.className = "detail-prose";
+    readmeBody.id = "detail-readme";
+    readmeSection.appendChild(readmeBody);
+    if (repoUrl) {
+      const more = document.createElement("a");
+      more.className = "detail-more-link";
+      more.href = `${repoUrl.replace(/\/$/, "")}#readme`;
+      more.target = "_blank";
+      more.rel = "noopener noreferrer";
+      more.textContent = "Read the full README on GitHub ↗";
+      readmeSection.appendChild(more);
+    }
+    body.appendChild(readmeSection);
 
     // Information list
     const info = document.createElement("dl");
@@ -2295,7 +2321,7 @@
       note.textContent = "Repository statistics are available for GitHub projects only.";
       infoSection.appendChild(note);
     }
-    body.appendChild(infoSection);
+    side.appendChild(infoSection);
 
     if (app._topics.length) {
       const topicSection = detailSection("Topics");
@@ -2311,13 +2337,216 @@
         chips.appendChild(chip);
       });
       topicSection.appendChild(chips);
-      body.appendChild(topicSection);
+      side.appendChild(topicSection);
     }
 
     const footer = document.createElement("p");
     footer.className = "detail-footer";
     footer.innerHTML = `Something out of date? <a href="${EDIT_APPS_URL}" target="_blank" rel="noopener noreferrer">Suggest an edit to applications.json</a>.`;
-    body.appendChild(footer);
+    side.appendChild(footer);
+
+    renderRelated(app);
+    loadRepoExtras(app);
+  }
+
+
+  // ===== Related apps =====
+  function renderRelated(app) {
+    const root = document.getElementById("detail-related");
+    root.replaceChildren();
+    const others = state.apps.filter((a) => a !== app && !a._archived);
+    const byStars = (a, b) => (b._stars ?? -1) - (a._stars ?? -1);
+
+    const sameCategory = others.filter((a) => a._categoryList.some((id) => app._categorySet.has(id))).sort(byStars).slice(0, 12);
+    const shown = new Set(sameCategory);
+
+    const topics = new Set(app._topics);
+    const similar = topics.size
+      ? others
+          .filter((a) => !shown.has(a))
+          .map((a) => ({
+            a,
+            score: a._topics.filter((t) => topics.has(t)).length * 2 + a._languages.filter((l) => app._languages.includes(l)).length,
+            overlap: a._topics.some((t) => topics.has(t)),
+          }))
+          .filter((x) => x.overlap)
+          .sort((x, y) => y.score - x.score || byStars(x.a, y.a))
+          .slice(0, 12)
+          .map((x) => x.a)
+      : [];
+
+    const addRow = (title, list) => {
+      if (list.length < 2) return;
+      const section = discoverSection(title, "", null, true);
+      const row = document.createElement("div");
+      row.className = "disc-row-scroll";
+      list.forEach((a) => row.appendChild(buildShotCard(a, [primaryCategoryTitle(a), typeof a._stars === "number" ? `★ ${formatStars(a._stars)}` : ""].filter(Boolean).join(" · "))));
+      section.appendChild(row);
+      root.appendChild(section);
+    };
+    const cat = state.categoryById.get(app._categoryList[0]);
+    addRow(cat ? `More in ${cat.title}` : "More apps like this", sameCategory);
+    addRow("You might also like", similar);
+  }
+
+  // ===== README excerpt and release notes (fetched from GitHub when a page opens) =====
+  const githubExtras = new Map();
+
+  async function githubGet(url, accept) {
+    const res = await fetch(url, { headers: { Accept: accept } });
+    if (!res.ok) throw new Error(`GitHub ${res.status}`);
+    return accept.includes("json") ? res.json() : res.text();
+  }
+
+  async function fetchGithubExtras(app) {
+    const key = parseGitHubKey(app.repo_url);
+    if (!key) return null;
+    if (githubExtras.has(key)) return githubExtras.get(key);
+    try {
+      const cached = sessionStorage.getItem(`gh:${key}`);
+      if (cached) {
+        const data = JSON.parse(cached);
+        githubExtras.set(key, data);
+        return data;
+      }
+    } catch (e) { /* storage unavailable */ }
+
+    const [readme, release] = await Promise.all([
+      githubGet(`https://api.github.com/repos/${key}/readme`, "application/vnd.github.raw").catch(() => null),
+      app._latestRelease ? githubGet(`https://api.github.com/repos/${key}/releases/latest`, "application/vnd.github+json").catch(() => null) : null,
+    ]);
+    const data = { readme: readme ? readme.slice(0, 12000) : "", notes: release && release.body ? String(release.body).slice(0, 4000) : "" };
+    // Do not cache a total failure (rate limit, offline) so a later visit can retry
+    if (readme || release) {
+      githubExtras.set(key, data);
+      try {
+        sessionStorage.setItem(`gh:${key}`, JSON.stringify(data));
+      } catch (e) { /* ignore */ }
+    }
+    return data;
+  }
+
+  // Small, safe Markdown subset built with DOM nodes (no HTML from GitHub is ever inserted)
+  function appendInline(parent, text) {
+    const clean = text.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/<[^>]+>/g, "");
+    const re = /\[([^\]]+)\]\(([^)\s]+)[^)]*\)|`([^`]+)`|\*\*([^*]+)\*\*|__([^_]+)__/g;
+    let last = 0;
+    let m;
+    while ((m = re.exec(clean))) {
+      if (m.index > last) parent.appendChild(document.createTextNode(clean.slice(last, m.index)));
+      if (m[1]) {
+        const href = sanitizeUrl(m[2]);
+        if (href) {
+          const a = document.createElement("a");
+          a.href = href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = m[1].replace(/[*_`]/g, "");
+          parent.appendChild(a);
+        } else {
+          parent.appendChild(document.createTextNode(m[1]));
+        }
+      } else if (m[3]) {
+        const code = document.createElement("code");
+        code.textContent = m[3];
+        parent.appendChild(code);
+      } else {
+        const strong = document.createElement("strong");
+        strong.textContent = m[4] || m[5];
+        parent.appendChild(strong);
+      }
+      last = re.lastIndex;
+    }
+    if (last < clean.length) parent.appendChild(document.createTextNode(clean.slice(last)));
+  }
+
+  function renderMarkdownInto(container, markdown, maxChars) {
+    container.replaceChildren();
+    const lines = String(markdown)
+      .replace(/\r/g, "")
+      .split("\n")
+      .map((l) => l.replace(/^\s*>\s?/, "")) // quotes and callouts read as plain text
+      .filter((l) => !/^\s*\[!\w+\]\s*$/.test(l));
+    const isBlockStart = (l) => /^\s*(#{1,6}\s|```|([-*+]|\d+\.)\s)/.test(l);
+    let used = 0;
+    let i = 0;
+    while (i < lines.length && used < maxChars) {
+      const line = lines[i];
+      if (!line.trim()) { i++; continue; }
+      if (/^\s*```/.test(line)) {
+        const code = [];
+        i++;
+        while (i < lines.length && !/^\s*```/.test(lines[i])) code.push(lines[i++]);
+        i++;
+        const pre = document.createElement("pre");
+        const c = document.createElement("code");
+        c.textContent = code.slice(0, 12).join("\n");
+        pre.appendChild(c);
+        container.appendChild(pre);
+        used += c.textContent.length;
+        continue;
+      }
+      // Skip raw HTML, badges, images, rules and tables
+      if (/^\s*</.test(line) || /^\s*(!\[|\[!\[)/.test(line) || /^\s*([-*_]\s*){3,}$/.test(line) || /^\s*\|/.test(line)) { i++; continue; }
+      const heading = /^(#{1,6})\s+(.*)$/.exec(line);
+      if (heading) {
+        i++;
+        if (heading[1].length === 1 && used === 0) continue; // the project name is already the page title
+        const h = document.createElement("h4");
+        appendInline(h, heading[2].replace(/#+\s*$/, ""));
+        if (h.textContent.trim()) {
+          container.appendChild(h);
+          used += h.textContent.length;
+        }
+        continue;
+      }
+      const listMatch = /^\s*([-*+]|\d+\.)\s+/.exec(line);
+      if (listMatch) {
+        const list = document.createElement(/\d/.test(listMatch[1]) ? "ol" : "ul");
+        while (i < lines.length && /^\s*([-*+]|\d+\.)\s+/.test(lines[i]) && list.children.length < 8) {
+          const li = document.createElement("li");
+          appendInline(li, lines[i].replace(/^\s*([-*+]|\d+\.)\s+/, ""));
+          list.appendChild(li);
+          used += li.textContent.length;
+          i++;
+        }
+        while (i < lines.length && /^\s*([-*+]|\d+\.)\s+/.test(lines[i])) i++;
+        container.appendChild(list);
+        continue;
+      }
+      const para = [];
+      while (i < lines.length && lines[i].trim() && !isBlockStart(lines[i]) && !/^\s*</.test(lines[i])) para.push(lines[i++].trim());
+      if (!para.length) { i++; continue; }
+      // Language switchers and link bars ("English · 简体中文 · ...") are navigation, not content
+      if ((para.join(" ").match(/ [·|•] /g) || []).length >= 2) continue;
+      const p = document.createElement("p");
+      appendInline(p, para.join(" "));
+      if (p.textContent.trim()) {
+        container.appendChild(p);
+        used += p.textContent.length;
+      }
+    }
+  }
+
+  async function loadRepoExtras(app) {
+    let data = null;
+    try {
+      data = await fetchGithubExtras(app);
+    } catch (e) {
+      data = null;
+    }
+    if (!data || state.detailApp !== app) return;
+    const notes = document.getElementById("detail-notes");
+    if (notes && data.notes) {
+      renderMarkdownInto(notes, data.notes, 700);
+      notes.hidden = notes.children.length === 0;
+    }
+    const section = document.getElementById("detail-readme-section");
+    const body = document.getElementById("detail-readme");
+    if (section && body && data.readme) {
+      renderMarkdownInto(body, data.readme, 1400);
+      section.hidden = body.children.length === 0;
+    }
   }
 
   function setSearchQuery(text) {
