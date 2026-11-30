@@ -1854,6 +1854,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Irvue](https://github.com/leonspok/Irvue-Screensaver) - Screensaver for macOS. — `Objective-C`
 - [Life Saver](https://github.com/amiantos/lifesaver) - An abstract screensaver based on Conway's Game of Life implemented with SpriteKit — `Swift`
 - [MinimalClock](https://github.com/mattiarossini/MinimalClock) - Simple and elegant screensaver that displays the time. ([Website](https://mattiarossini.github.io/MinimalClock/)) — `Swift`
+- - [Mistfall](https://github.com/dsomar/mistfall) - Free Mac screen saver that has a Matrix setting and also draws thousands of glowing particles murmurations. Built it as a tribute to Snoqualmie.
 - [Mosaic](https://github.com/vastunghia/mosaic-screensaver-revived) - The Mosaic screen saver from Mac OS X Leopard, rebuilt for macOS 15 and later, on your own photographs. ([Website](https://vastunghia.github.io/mosaic-screensaver-revived/)) — `Swift`
 - [MusaicFM](https://github.com/obrhoff/MusaicFM) - iTunes Screensaver Clone for Spotify and Last.fm — `Objective-C`
 - [Predator](https://github.com/vpeschenkov/Predator) - A predator-inspired clock screensaver for macOS — `Swift`
