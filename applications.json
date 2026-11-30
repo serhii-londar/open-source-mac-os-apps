@@ -589,6 +589,25 @@
     },
     {
       "categories" : [
+        "chat",
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alookai/alook/main/src/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-40x40@2x.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://alook.ai",
+      "repo_url" : "https://github.com/alookai/alook",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alookai/alook/main/assets/readme/overview.png"
+      ],
+      "short_description" : "Group chat where people and coding agents collaborate in shared rooms.",
+      "title" : "Alook"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "https://raw.githubusercontent.com/lwouis/alt-tab-macos/ec4f94a8b98a5b9df152af64f74aa4f9f811dd18/resources/icons/app/app.png",
