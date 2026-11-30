@@ -15783,6 +15783,24 @@
     },
     {
       "categories" : [
+        "development",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/desktop/icons/prod/128x128@2x.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://opencode.ai",
+      "repo_url" : "https://github.com/anomalyco/opencode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/app/e2e/screenshots/session-project-menu.png"
+      ],
+      "short_description" : "Open-source AI coding agent with a terminal UI and a beta desktop app for macOS (Apple Silicon and Intel), with build and plan agents for working on your code.",
+      "title" : "OpenCode"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
@@ -25710,24 +25728,6 @@
       ],
       "short_description" : "Keep an eye on what's happening on your machine and in the world. ",
       "title" : "Übersicht"
-    },
-    {
-      "categories" : [
-        "development",
-        "terminal"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/desktop/icons/prod/128x128@2x.png",
-      "languages" : [
-        "typescript",
-        "rust"
-      ],
-      "official_site" : "https://opencode.ai",
-      "repo_url" : "https://github.com/anomalyco/opencode",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/app/e2e/screenshots/session-project-menu.png"
-      ],
-      "short_description" : "Open-source AI coding agent with a terminal UI and a beta desktop app for macOS (Apple Silicon and Intel), with build and plan agents for working on your code.",
-      "title" : "OpenCode"
     }
   ]
 }

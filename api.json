@@ -7,7 +7,7 @@
     "chat" : 28,
     "cryptocurrency" : 6,
     "database" : 22,
-    "development" : 85,
+    "development" : 86,
     "development/git" : 25,
     "development/ios--macos" : 40,
     "development/json-parsing" : 4,
@@ -52,7 +52,7 @@
     "wallpaper" : 22,
     "window-management" : 41
   },
-  "generated_at" : "2026-11-29T16:43:20Z",
-  "total_apps" : 1474,
+  "generated_at" : "2026-11-30T09:24:09Z",
+  "total_apps" : 1475,
   "total_categories" : 53
 }
