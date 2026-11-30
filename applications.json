@@ -11150,6 +11150,23 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hollowbit-dev/lightshaper/main/assets/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://hollowbit.dev/lightshaper/",
+      "repo_url" : "https://github.com/hollowbit-dev/lightshaper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hollowbit-dev/lightshaper/main/screenshots/editor.webp",
+        "https://raw.githubusercontent.com/hollowbit-dev/lightshaper/main/screenshots/masks.webp"
+      ],
+      "short_description" : "Offline photo editor for RAW and JPEG with sliders, tone curve, masks, looks, Lightroom preset import and batch export. Originals are never changed.",
+      "title" : "Lightshaper"
+    },
+    {
+      "categories" : [
         "images",
         "graphics"
       ],
