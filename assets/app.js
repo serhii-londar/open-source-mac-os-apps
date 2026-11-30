@@ -699,9 +699,13 @@
         .filter((c) => !c.parent)
         .sort((a, b) => a.title.localeCompare(b.title));
 
-      roots.forEach((cat) => {
+      // While searching or filtering, hide categories with no matching apps instead of listing zeros
+      const narrowing = Boolean(state.query) || state.activeLanguages.size > 0 || state.filterHasScreenshots || state.filterHideArchived || state.filterFavorites;
+      const visible = (c) => !narrowing || c.id === state.activeCategory || categoryCount(c.id) > 0;
+
+      roots.filter(visible).forEach((cat) => {
         const children = (state.childrenByParent.get(cat.id) || [])
-          .slice()
+          .filter(visible)
           .sort((a, b) => a.title.localeCompare(b.title));
         const group = document.createElement("div");
         group.className = "cat-group";
