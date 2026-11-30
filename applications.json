@@ -3578,6 +3578,22 @@
     },
     {
       "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/didisouzacosta/CleanerXcode/main/resources/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/didisouzacosta/CleanerXcode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/didisouzacosta/CleanerXcode/main/resources/preview.gif"
+      ],
+      "short_description" : "Frees the disk space Xcode leaves behind, such as DerivedData, caches, archives, device support files, and old simulators and runtimes.",
+      "title" : "CleanerXcode"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
