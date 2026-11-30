@@ -24946,6 +24946,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ticodb/whoprrr/main/docs/brand/assets/whoprrr-icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://whoprrr.app/?from=github",
+      "repo_url" : "https://github.com/ticodb/whoprrr",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ticodb/whoprrr/main/docs/screenshots/recipes-dark.png",
+        "https://raw.githubusercontent.com/ticodb/whoprrr/main/docs/screenshots/menu-bar-light.png"
+      ],
+      "short_description" : "One menu bar app instead of six utilities: window snapping, clipboard history, key and mouse remaps, system EQ, a virtual mic and display control, with recipes that switch your setup when your gear changes. Apple Silicon.",
+      "title" : "Whoprrr"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
