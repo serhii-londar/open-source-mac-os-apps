@@ -2366,10 +2366,6 @@ main {
   white-space: nowrap;
 }
 
-.detail-stat.is-stars .detail-stat-value {
-  color: var(--stars-text);
-}
-
 .detail-stat-lang {
   display: inline-flex;
   align-items: center;
