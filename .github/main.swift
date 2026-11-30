@@ -325,6 +325,17 @@ class ReadmeGenerator {
             }
             
             print("📊 Total apps: \(validApplications.count), Invalid/skipped: \(applications.count - validApplications.count)")
+
+            // Point icons and screenshots at the image itself (see normalizeImageURL),
+            // and store each language under one spelling (see canonicalLanguageKey)
+            for app in validApplications {
+                app.iconURL = normalizeImageURL(app.iconURL)
+                app.screenshots = app.screenshots.map(normalizeImageURL)
+                var seenLanguages = Set<String>()
+                app.languages = app.languages
+                    .map(canonicalLanguageKey)
+                    .filter { !$0.isEmpty && seenLanguages.insert($0).inserted }
+            }
             
             // Build categories dynamically from applications
             let (categories, subcategories) = buildCategories(from: validApplications)
@@ -586,6 +597,68 @@ class ReadmeGenerator {
         }
         return html.replacingCharacters(in: start.upperBound..<end.lowerBound, with: "\n\(content)\n")
     }
+}
+
+// Language keys as stored in applications.json: lowercase, with the historical spellings for
+// C++, Objective-C, C# and CoffeeScript (the README generator and the site both read these)
+func canonicalLanguageKey(_ raw: String) -> String {
+    let key = raw.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+    switch key {
+    case "c++": return "cpp"
+    case "objective-c": return "objective_c"
+    case "c#", "csharp": return "c_sharp"
+    case "coffeescript": return "coffee_script"
+    case "golang": return "go"
+    case "free-pascal": return "pascal"
+    default: return key
+    }
+}
+
+// Image links that GitHub answers with an HTML page or an expiring proxy are rewritten to the image itself:
+// - https://github.com/<owner>/<repo>/blob/<ref>/<path>  ->  https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>
+// - https://camo.githubusercontent.com/<digest>/<hex-encoded original URL>  ->  the original URL
+func normalizeImageURL(_ raw: String) -> String {
+    var trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+    // Drop an empty query ("…/image.png?")
+    if trimmed.hasSuffix("?") {
+        trimmed.removeLast()
+    }
+    guard let components = URLComponents(string: trimmed), let host = components.host?.lowercased() else {
+        return trimmed
+    }
+    let parts = components.percentEncodedPath.split(separator: "/").map(String.init)
+
+    if host == "github.com" || host == "www.github.com", parts.count >= 5, parts[2] == "blob" {
+        let path = ([parts[0], parts[1]] + parts[3...]).joined(separator: "/")
+        return "https://raw.githubusercontent.com/\(path)"
+    }
+
+    // Legacy raw.github.com links redirect to raw.githubusercontent.com
+    if host == "raw.github.com", parts.count >= 3 {
+        return "https://raw.githubusercontent.com/\(parts.joined(separator: "/"))"
+    }
+
+    if host == "camo.githubusercontent.com", parts.count >= 2,
+       let decoded = decodeHex(parts[parts.count - 1]),
+       decoded.hasPrefix("http://") || decoded.hasPrefix("https://") {
+        return normalizeImageURL(decoded)
+    }
+
+    return trimmed
+}
+
+private func decodeHex(_ hex: String) -> String? {
+    guard !hex.isEmpty, hex.count % 2 == 0 else { return nil }
+    var bytes: [UInt8] = []
+    bytes.reserveCapacity(hex.count / 2)
+    var index = hex.startIndex
+    while index < hex.endIndex {
+        let next = hex.index(index, offsetBy: 2)
+        guard let byte = UInt8(hex[index..<next], radix: 16) else { return nil }
+        bytes.append(byte)
+        index = next
+    }
+    return String(bytes: bytes, encoding: .utf8)
 }
 
 private func escapeHTML(_ string: String) -> String {

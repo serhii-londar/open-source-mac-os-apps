@@ -2767,3 +2767,139 @@ main {
     display: none;
   }
 }
+
+/* ===== Submit form: suggestions and validation ===== */
+.submit-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.submit-suggestion {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev-solid);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submit-suggestion:hover {
+  border-color: rgba(var(--accent-rgb), 0.45);
+  color: var(--accent-text);
+}
+
+.submit-field input[aria-invalid="true"] {
+  border-color: var(--danger-text);
+}
+
+.submit-issues {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+}
+
+.submit-issue {
+  padding: 6px 10px 6px 28px;
+  border-radius: var(--radius-xs);
+  font-size: 12.5px;
+  line-height: 1.4;
+  position: relative;
+}
+
+.submit-issue::before {
+  position: absolute;
+  left: 10px;
+  top: 6px;
+  font-weight: 700;
+}
+
+.submit-issue.error {
+  background: rgba(255, 59, 48, 0.1);
+  color: var(--danger-text);
+}
+
+.submit-issue.error::before {
+  content: "!";
+}
+
+.submit-issue.warning {
+  background: rgba(255, 159, 10, 0.12);
+  color: var(--stars-text);
+}
+
+.submit-issue.warning::before {
+  content: "?";
+}
+
+/* ===== Analytics consent banner ===== */
+.consent-banner {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 80; /* above the page and popovers, below dialogs */
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev-solid);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.consent-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Both choices look the same: declining is as easy as allowing */
+.consent-actions .btn-secondary {
+  min-width: 88px;
+  padding: 7px 14px;
+  font-size: 13px;
+  border-radius: var(--radius-sm);
+}
+
+.footer-link-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.footer-link-btn:hover {
+  text-decoration: underline;
+}
+
+.footer-updated {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+@media (max-width: 580px) {
+  .consent-banner {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+}

@@ -303,7 +303,7 @@
     }
   }
 
-  function syncUrlState() {
+  function currentUrl() {
     const params = new URLSearchParams();
     if (state.activeCategory && state.activeCategory !== "all") {
       params.set("category", state.activeCategory);
@@ -332,12 +332,70 @@
     }
 
     const qs = params.toString();
-    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    return qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+  }
+
+  function syncUrlState() {
     try {
-      window.history.replaceState(null, "", newUrl);
+      window.history.replaceState(window.history.state, "", currentUrl());
     } catch (e) {
       /* ignore history errors in restricted contexts */
     }
+  }
+
+  // ===== Overlay history =====
+  // Opening the details panel or the lightbox adds a history entry, so the browser or phone
+  // back button closes the overlay instead of leaving the site.
+  const overlayHistory = { stack: [], ignorePops: 0 };
+
+  function pushOverlayEntry(name) {
+    try {
+      window.history.pushState({ overlay: name }, "", currentUrl());
+      overlayHistory.stack.push(name);
+    } catch (e) {
+      /* ignore history errors in restricted contexts */
+    }
+  }
+
+  // Removes the overlay's entry from our stack; returns false when it had none
+  function forgetOverlayEntry(name) {
+    const index = overlayHistory.stack.lastIndexOf(name);
+    if (index === -1) return false;
+    overlayHistory.stack.splice(index, 1);
+    return true;
+  }
+
+  // The overlay was closed from the page (close button, Escape, backdrop): step back past its entry
+  function leaveOverlayEntry(name) {
+    if (!forgetOverlayEntry(name)) {
+      syncUrlState();
+      return;
+    }
+    overlayHistory.ignorePops++;
+    window.history.back();
+  }
+
+  function setupOverlayHistory() {
+    window.addEventListener("popstate", () => {
+      if (overlayHistory.ignorePops > 0) {
+        // Our own history.back(); filters may have changed meanwhile, so rewrite the URL
+        overlayHistory.ignorePops--;
+        syncUrlState();
+        return;
+      }
+      const quicklook = document.getElementById("quicklook-modal");
+      const detail = document.getElementById("detail-modal");
+      if (!quicklook.hidden) {
+        closeQuickLook({ fromHistory: true });
+      } else if (!detail.hidden) {
+        closeDetail({ fromHistory: true });
+      } else {
+        // Forward button into an app entry
+        const slug = new URLSearchParams(window.location.search).get("app");
+        const app = slug && state.apps.find((a) => a._slug === slug);
+        if (app) openDetail(app, { fromHistory: true });
+      }
+    });
   }
 
   function buildAppShareUrl(app) {
@@ -481,6 +539,7 @@
     ]);
 
     const repoStats = (repoStatsData && repoStatsData.repos) || {};
+    renderDataUpdated(apiData.generated_at, repoStatsData && repoStatsData.generated_at);
     state.thumbs = new Set(Array.isArray(thumbsData.thumbs) ? thumbsData.thumbs : []);
     state.categories = (Array.isArray(apiData.categories) ? apiData.categories : [])
       .filter((cat) => cat && cat.id)
@@ -1777,7 +1836,7 @@
 
     state.quicklookApp = app;
     state.quicklookIndex = index;
-    syncUrlState();
+    pushOverlayEntry("quicklook");
 
     updateQuickLookView();
     showModal(document.getElementById("quicklook-modal"), document.getElementById("quicklook-close"));
@@ -1922,11 +1981,16 @@
     preload.src = targetSrc;
   }
 
-  function closeQuickLook() {
+  function closeQuickLook({ fromHistory = false } = {}) {
     quicklookLoadToken++;
     hideModal(document.getElementById("quicklook-modal"));
     state.quicklookApp = null;
-    syncUrlState();
+    if (fromHistory) {
+      forgetOverlayEntry("quicklook");
+      syncUrlState();
+    } else {
+      leaveOverlayEntry("quicklook");
+    }
   }
 
   function quickLookNext() {
@@ -1956,20 +2020,32 @@
   // ===== App Details Panel =====
   const EDIT_APPS_URL = "https://github.com/serhii-londar/open-source-mac-os-apps/edit/master/applications.json";
 
-  function openDetail(app) {
+  function openDetail(app, { fromHistory = false } = {}) {
+    const modal = document.getElementById("detail-modal");
+    const alreadyOpen = !modal.hidden;
     state.detailApp = app;
     state.detailIndex = 0;
     renderDetail();
-    syncUrlState();
-    const modal = document.getElementById("detail-modal");
-    if (modal.hidden) showModal(modal, document.getElementById("detail-close"));
+    if (fromHistory) {
+      overlayHistory.stack.push("detail"); // the entry already exists
+    } else if (alreadyOpen) {
+      syncUrlState();
+    } else {
+      pushOverlayEntry("detail");
+    }
+    if (!alreadyOpen) showModal(modal, document.getElementById("detail-close"));
     document.getElementById("detail-body").scrollTop = 0;
   }
 
-  function closeDetail() {
+  function closeDetail({ fromHistory = false } = {}) {
     hideModal(document.getElementById("detail-modal"));
     state.detailApp = null;
-    syncUrlState();
+    if (fromHistory) {
+      forgetOverlayEntry("detail");
+      syncUrlState();
+    } else {
+      leaveOverlayEntry("detail");
+    }
   }
 
   // Close the panel, apply a filter, and bring the results into view
@@ -2215,6 +2291,69 @@
   }
 
   // ===== Submit an App Modal Logic =====
+  // Language keys as stored in applications.json (mirrors canonicalLanguageKey in .github/main.swift)
+  const STORED_LANGUAGE_KEYS = { "c++": "cpp", "objective-c": "objective_c", "c#": "c_sharp", "coffeescript": "coffee_script" };
+
+  function storedLanguageKey(raw) {
+    const normalized = normalizeLanguage(raw);
+    return STORED_LANGUAGE_KEYS[normalized] || normalized;
+  }
+
+  function comparableRepoUrl(url) {
+    return String(url || "")
+      .trim()
+      .toLowerCase()
+      .replace(/^http:\/\//, "https://")
+      .replace(/^https:\/\/www\./, "https://")
+      .replace(/(\.git)?\/*$/, "");
+  }
+
+  function splitList(value) {
+    return String(value || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+  }
+
+  // Clickable suggestions under a comma-separated input; they complete the word being typed
+  function setupSuggestions(input, container, getOptions) {
+    function currentToken() {
+      const parts = input.value.split(",");
+      return parts[parts.length - 1].trim().toLowerCase();
+    }
+
+    function render() {
+      const token = currentToken();
+      const taken = new Set(splitList(input.value).map((s) => s.toLowerCase()));
+      const options = getOptions()
+        .filter((o) => !taken.has(o.value))
+        .filter((o) => !token || o.value.includes(token) || o.label.toLowerCase().includes(token))
+        .slice(0, 8);
+      container.replaceChildren(
+        ...options.map((o) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "submit-suggestion";
+          btn.innerHTML = o.html;
+          btn.setAttribute("aria-label", `Add ${o.label}`);
+          btn.addEventListener("click", () => {
+            const parts = input.value.split(",");
+            parts[parts.length - 1] = (parts.length > 1 ? " " : "") + o.value;
+            input.value = `${parts.join(",")}, `;
+            input.focus();
+            input.dispatchEvent(new Event("input", { bubbles: true }));
+          });
+          return btn;
+        })
+      );
+      container.hidden = options.length === 0;
+    }
+
+    input.addEventListener("input", render);
+    input.addEventListener("focus", render);
+    return render;
+  }
+
   function setupSubmitModal() {
     const modal = document.getElementById("submit-modal");
     const openBtn = document.getElementById("open-submit-modal");
@@ -2224,49 +2363,145 @@
     const closeBtn = document.getElementById("submit-close");
     const copyBtn = document.getElementById("copy-submit-json");
     const outputEl = document.getElementById("submit-json-output");
+    const issuesEl = document.getElementById("submit-issues");
+    const field = (id) => document.getElementById(id);
 
     const fields = ["sub-title", "sub-repo", "sub-categories", "sub-languages", "sub-desc", "sub-icon", "sub-site", "sub-screenshots"];
+    const touched = new Set();
+    let attemptedCopy = false;
 
-    function buildEntryJson() {
-      const title = document.getElementById("sub-title").value.trim() || "My Mac App";
-      const repo_url = document.getElementById("sub-repo").value.trim() || "https://github.com/username/my-mac-app";
-      const short_description = document.getElementById("sub-desc").value.trim() || "Short description of what the application does.";
-      const categories = document.getElementById("sub-categories").value
-        .split(",")
-        .map((s) => slugify(s))
-        .filter(Boolean);
-      const languages = document.getElementById("sub-languages").value
-        .split(",")
-        .map((s) => normalizeLanguage(s))
-        .filter(Boolean);
-      const icon_url = document.getElementById("sub-icon").value.trim();
-      const official_site = document.getElementById("sub-site").value.trim();
-      const screenshots = document.getElementById("sub-screenshots").value
-        .split(",")
-        .map((s) => s.trim())
-        .filter(Boolean);
-
-      const entry = {
-        title,
-        short_description,
-        categories: categories.length ? categories : ["utilities"],
-        repo_url,
+    function readForm() {
+      return {
+        title: field("sub-title").value.trim(),
+        repo: field("sub-repo").value.trim(),
+        desc: field("sub-desc").value.trim(),
+        categories: splitList(field("sub-categories").value).map(slugify),
+        languages: splitList(field("sub-languages").value).map(storedLanguageKey),
+        icon: field("sub-icon").value.trim(),
+        site: field("sub-site").value.trim(),
+        screenshots: splitList(field("sub-screenshots").value),
       };
-      if (icon_url) entry.icon_url = icon_url;
-      if (screenshots.length) entry.screenshots = screenshots;
-      if (official_site) entry.official_site = official_site;
-      entry.languages = languages.length ? languages : ["swift"];
-
-      return JSON.stringify(entry, null, 4);
     }
 
-    function updatePreview() {
-      outputEl.textContent = buildEntryJson();
+    // Each issue names its field, so it only shows once that field was edited (or Copy was pressed)
+    function validate(form) {
+      const issues = [];
+      const add = (fieldId, level, text) => issues.push({ field: fieldId, level, text });
+
+      if (!form.title) add("sub-title", "error", "Add the app name.");
+
+      if (!form.repo) {
+        add("sub-repo", "error", "Add the repository URL.");
+      } else if (!sanitizeUrl(form.repo)) {
+        add("sub-repo", "error", "The repository URL must be a full https:// address.");
+      } else {
+        const existing = state.apps.find((a) => comparableRepoUrl(a.repo_url) === comparableRepoUrl(form.repo));
+        if (existing) add("sub-repo", "error", `This repository is already listed as “${existing.title}”.`);
+      }
+
+      if (!form.desc) add("sub-desc", "error", "Add a short description.");
+      else if (form.desc.length > 200) add("sub-desc", "warning", `The description is ${form.desc.length} characters. Keep it to one short sentence.`);
+
+      if (!form.categories.length) add("sub-categories", "error", "Add at least one category.");
+      form.categories
+        .filter((id) => !state.categoryById.has(id))
+        .forEach((id) => add("sub-categories", "warning", `“${id}” would be a new category. Check the spelling or pick a suggestion.`));
+
+      if (!form.languages.length) add("sub-languages", "error", "Add at least one language.");
+      const knownLanguages = new Set(state.apps.flatMap((a) => (a.languages || []).map(storedLanguageKey)));
+      form.languages
+        .filter((lang) => !knownLanguages.has(lang) && !LANG_META[normalizeLanguage(lang)])
+        .forEach((lang) => add("sub-languages", "warning", `No listed app uses “${lang}” yet. Check the spelling.`));
+
+      const checkImage = (url, fieldId, label) => {
+        if (!sanitizeUrl(url)) {
+          add(fieldId, "error", `${label} must be a full https:// address.`);
+          return;
+        }
+        if (VIDEO_EXT_RE.test(url)) add(fieldId, "error", `${label} is a video. Use a PNG, JPG, GIF or WebP image.`);
+        if (/^http:\/\//i.test(url)) add(fieldId, "warning", `${label} uses http://. Use https:// so the image loads on the site.`);
+        if (/^https?:\/\/(www\.)?github\.com\/[^/]+\/[^/]+\/blob\//i.test(url)) {
+          add(fieldId, "warning", `${label} is a GitHub page link. It will be converted to its raw.githubusercontent.com address.`);
+        }
+      };
+      if (form.icon) checkImage(form.icon, "sub-icon", "The icon URL");
+      form.screenshots.forEach((url, i) => checkImage(url, "sub-screenshots", `Screenshot ${i + 1}`));
+      if (form.site && !sanitizeUrl(form.site)) add("sub-site", "error", "The website must be a full https:// address.");
+
+      return issues;
     }
+
+    // Same keys and order as entries in applications.json
+    function buildEntry(form) {
+      return {
+        categories: form.categories,
+        icon_url: form.icon,
+        languages: form.languages,
+        official_site: form.site,
+        repo_url: form.repo,
+        screenshots: form.screenshots,
+        short_description: form.desc,
+        title: form.title,
+      };
+    }
+
+    function render() {
+      const form = readForm();
+      outputEl.textContent = JSON.stringify(buildEntry(form), null, 2);
+
+      const issues = validate(form);
+      const visible = issues.filter((issue) => attemptedCopy || touched.has(issue.field));
+      issuesEl.replaceChildren(
+        ...visible.map((issue) => {
+          const li = document.createElement("li");
+          li.className = `submit-issue ${issue.level}`;
+          li.textContent = issue.text;
+          return li;
+        })
+      );
+      issuesEl.hidden = visible.length === 0;
+      fields.forEach((id) => {
+        const invalid = visible.some((issue) => issue.field === id && issue.level === "error");
+        if (invalid) field(id).setAttribute("aria-invalid", "true");
+        else field(id).removeAttribute("aria-invalid");
+      });
+      return issues;
+    }
+
+    const categoryOptions = () => {
+      const counts = new Map();
+      state.apps.forEach((app) => app._categoryList.forEach((id) => counts.set(id, (counts.get(id) || 0) + 1)));
+      return state.categories
+        .slice()
+        .sort((a, b) => (counts.get(b.id) || 0) - (counts.get(a.id) || 0))
+        .map((cat) => {
+          const parent = cat.parent ? state.categoryById.get(cat.parent) : null;
+          const label = `${parent ? parent.title + " › " : ""}${cat.title}`;
+          return { value: cat.id, label, html: `${cat.emoji ? `<span aria-hidden="true">${escapeHtml(cat.emoji)}</span> ` : ""}${escapeHtml(label)}` };
+        });
+    };
+    const languageOptions = () => {
+      const counts = new Map();
+      state.apps.forEach((app) => (app.languages || []).forEach((raw) => {
+        const key = storedLanguageKey(raw);
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }));
+      return Array.from(counts.entries())
+        .sort((a, b) => b[1] - a[1])
+        .map(([key]) => {
+          const display = normalizeLanguage(key);
+          const label = languageMeta(display).label;
+          return { value: key, label, html: `${langDotHtml(display)}${escapeHtml(label)}` };
+        });
+    };
+    const renderCategorySuggestions = setupSuggestions(field("sub-categories"), field("sub-categories-suggestions"), categoryOptions);
+    const renderLanguageSuggestions = setupSuggestions(field("sub-languages"), field("sub-languages-suggestions"), languageOptions);
 
     function openSubmit() {
-      updatePreview();
-      showModal(modal, document.getElementById("sub-title"));
+      render();
+      renderCategorySuggestions();
+      renderLanguageSuggestions();
+      showModal(modal, field("sub-title"));
     }
 
     function closeSubmit() {
@@ -2278,13 +2513,89 @@
     closeBtn.addEventListener("click", closeSubmit);
 
     fields.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener("input", updatePreview);
+      const el = field(id);
+      el.addEventListener("input", render);
+      el.addEventListener("blur", () => {
+        if (el.value.trim()) touched.add(id);
+        render();
+      });
     });
 
     copyBtn.addEventListener("click", () => {
-      copyTextToClipboard(buildEntryJson(), "Copied application JSON to clipboard");
+      attemptedCopy = true;
+      const errors = render().filter((issue) => issue.level === "error");
+      if (errors.length) {
+        field(errors[0].field).focus();
+        showToast("Fix the highlighted fields first");
+        return;
+      }
+      copyTextToClipboard(outputEl.textContent, "Copied application JSON to clipboard");
     });
+  }
+
+  // ===== Analytics consent =====
+  // Firebase Analytics (Google Analytics) sets cookies, so it is loaded only after the visitor allows it.
+  const CONSENT_KEY = "analytics_consent";
+
+  function readConsent() {
+    try {
+      return localStorage.getItem(CONSENT_KEY);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function writeConsent(value) {
+    try {
+      localStorage.setItem(CONSENT_KEY, value);
+    } catch (e) { /* storage unavailable: the choice lasts for this visit */ }
+  }
+
+  // The loader in index.html is a module script, so it may run after this file
+  function callAnalytics(fnName) {
+    if (typeof window[fnName] === "function") window[fnName]();
+    else window.addEventListener("analytics-loader-ready", () => window[fnName](), { once: true });
+  }
+
+  function setupConsent() {
+    const banner = document.getElementById("consent-banner");
+    if (!banner) return;
+    let consent = readConsent();
+    // Global Privacy Control counts as a refusal
+    if (!consent && navigator.globalPrivacyControl === true) consent = "denied";
+    if (consent === "granted") callAnalytics("startAnalytics");
+    banner.hidden = Boolean(consent);
+
+    document.getElementById("consent-allow").addEventListener("click", () => {
+      writeConsent("granted");
+      banner.hidden = true;
+      callAnalytics("startAnalytics");
+    });
+    document.getElementById("consent-decline").addEventListener("click", () => {
+      writeConsent("denied");
+      banner.hidden = true;
+      callAnalytics("stopAnalytics");
+    });
+    document.getElementById("consent-settings").addEventListener("click", () => {
+      banner.hidden = false;
+      document.getElementById("consent-decline").focus();
+    });
+  }
+
+  function formatLongDate(dateStr) {
+    const ts = Date.parse(dateStr || "");
+    if (Number.isNaN(ts)) return "";
+    return new Date(ts).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+  }
+
+  function renderDataUpdated(listDate, statsDate) {
+    const el = document.getElementById("data-updated");
+    if (!el) return;
+    const parts = [];
+    if (formatLongDate(listDate)) parts.push(`App list updated ${formatLongDate(listDate)}`);
+    if (formatLongDate(statsDate)) parts.push(`GitHub stats from ${formatLongDate(statsDate)}`);
+    el.textContent = parts.join(" · ");
+    el.hidden = parts.length === 0;
   }
 
   function handleDeepLinkedApp() {
@@ -2293,7 +2604,10 @@
     state.pendingAppSlug = null;
 
     const target = state.apps.find((a) => a._slug === slug || a._titleLower === slug);
-    if (target) openDetail(target);
+    if (!target) return;
+    // Record the list as the entry below the panel, so Back closes the panel instead of leaving the site
+    syncUrlState();
+    openDetail(target);
   }
 
   function setupKeyboardShortcuts() {
@@ -2378,7 +2692,9 @@
     setupSort();
     setupQuickLookModal();
     setupDetailPanel();
+    setupOverlayHistory();
     setupSubmitModal();
+    setupConsent();
     setupFilterMenu();
     setupLoadMore();
     setupKeyboardShortcuts();

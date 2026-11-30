@@ -106,14 +106,14 @@
       "categories" : [
         "extensions"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/b615bb7db1b9bc94567aec6e80a120c6f0bff13d64cc48e962ddf785cc7b18fd/68747470733a2f2f63646e2e616467756172642e636f6d2f7075626c69632f416467756172642f436f6d6d6f6e2f616467756172645f7361666172692e737667",
+      "icon_url" : "https://cdn.adguard.com/public/Adguard/Common/adguard_safari.svg",
       "languages" : [
         "javascript"
       ],
       "official_site" : "https://adguard.com/en/welcome.html",
       "repo_url" : "https://github.com/adguardteam/adguardforsafari",
       "screenshots" : [
-        "https://camo.githubusercontent.com/30d586bf934b280622aeac16949d86bb67184250b2b7902b9ea7fcf53e35ca39/68747470733a2f2f63646e2e616467756172642e636f6d2f7075626c69632f416467756172642f436f6d6d6f6e2f7361666172695f66696c746572732e706e673f"
+        "https://cdn.adguard.com/public/Adguard/Common/safari_filters.png"
       ],
       "short_description" : "The most advanced ad blocking extension for Safari",
       "title" : "AdGuard for Safari"
@@ -141,7 +141,7 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/a71922d7e707859df12b40be9c5b7f84b2c3562b55b1bc145986b119abb8d136/68747470733a2f2f616469756d2e696d2f696d616765732f6c6f676f2e706e67",
+      "icon_url" : "https://adium.im/images/logo.png",
       "languages" : [
         "c"
       ],
@@ -521,7 +521,7 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/653ba2421bda421e22443d9e2d9a6b314c0ad0367e71305e6b2ae40efc3f9b51/68747470733a2f2f6a6172692e6c6f6c2f725237364a3559736e552e706e67",
+      "icon_url" : "https://jari.lol/rR76J5YsnU.png",
       "languages" : [
         "swift",
         "python",
@@ -530,7 +530,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/jariz/Akku",
       "screenshots" : [
-        "https://camo.githubusercontent.com/0f9f9231ff083edead13ad239d7a73566e7b1933c3f176e11ce04e7e624bb24a/68747470733a2f2f6a6172692e6c6f6c2f384f516d4c6e794b72752e706e67"
+        "https://jari.lol/8OQmLnyKru.png"
       ],
       "short_description" : "The missing macOS bluetooth headset battery indicator app.",
       "title" : "Akku"
@@ -943,15 +943,15 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://github.com/barseghyanartur/app-menu/blob/main/ApplicationMenu/Assets.xcassets/AppIcon.appiconset/icon_32x32.png",
+      "icon_url" : "https://raw.githubusercontent.com/barseghyanartur/app-menu/main/ApplicationMenu/Assets.xcassets/AppIcon.appiconset/icon_32x32.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/barseghyanartur/app-menu",
       "screenshots" : [
-        "https://github.com/barseghyanartur/app-menu/blob/main/Docs/app_menu_screenshot.jpg",
-        "https://github.com/barseghyanartur/app-menu/blob/main/Docs/app_menu_configuration_dir_access.jpg"
+        "https://raw.githubusercontent.com/barseghyanartur/app-menu/main/Docs/app_menu_screenshot.jpg",
+        "https://raw.githubusercontent.com/barseghyanartur/app-menu/main/Docs/app_menu_configuration_dir_access.jpg"
       ],
       "short_description" : "The missing Applications Menu for macOS.",
       "title" : "app-menu"
@@ -1926,7 +1926,7 @@
       "categories" : [
         "database"
       ],
-      "icon_url" : "https://github.com/bdash-app/bdash/blob/master/build/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/bdash-app/bdash/master/build/icon.png",
       "languages" : [
         "javascript"
       ],
@@ -1943,7 +1943,7 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/478e09adfdb2790ecc9f164fe60aba74852bb7a388bba8fbd0d7a0142724f496/68747470733a2f2f626561676c652e696d2f696d672f73657276696365732f6461726b4f724c696768742e706e67",
+      "icon_url" : "https://beagle.im/img/services/darkOrLight.png",
       "languages" : [
         "swift"
       ],
@@ -1966,7 +1966,6 @@
       "official_site" : "",
       "repo_url" : "https://github.com/beakerbrowser/beaker",
       "screenshots" : [
-        "http://nerdist.com/wp-content/uploads/2016/05/the-mad-king-game-of-thrones.jpg",
         "https://raw.githubusercontent.com/beakerbrowser/beaker/master/build/icons/256x256.png"
       ],
       "short_description" : "Beaker is an experimental peer-to-peer Web browser.  ",
@@ -2133,16 +2132,16 @@
         "blockchain",
         "finance"
       ],
-      "icon_url" : "https://github.com/bitcoin-core/bitcoincore.org/blob/master/assets/images/bitcoin_core_logo_colored_reversed.png",
+      "icon_url" : "https://raw.githubusercontent.com/bitcoin-core/bitcoincore.org/master/assets/images/bitcoin_core_logo_colored_reversed.png",
       "languages" : [
-        "C++",
-        "Python",
-        "Shell"
+        "cpp",
+        "python",
+        "shell"
       ],
       "official_site" : "https://bitcoincore.org/",
       "repo_url" : "https://github.com/bitcoin/bitcoin",
       "screenshots" : [
-        "https://github.com/bitcoin-core/bitcoincore.org/blob/master/assets/images/releases/fee-bump-menu.png"
+        "https://raw.githubusercontent.com/bitcoin-core/bitcoincore.org/master/assets/images/releases/fee-bump-menu.png"
       ],
       "short_description" : "Official Bitcoin Core software for running a full Bitcoin node.",
       "title" : "Bitcoin Core"
@@ -2206,7 +2205,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://github.com/jnsdrtlf/bitwarden-menubar/blob/main/Bitwarden/Assets.xcassets/AppIcon.appiconset/icon%40128.png",
+      "icon_url" : "https://raw.githubusercontent.com/jnsdrtlf/bitwarden-menubar/main/Bitwarden/Assets.xcassets/AppIcon.appiconset/icon%40128.png",
       "languages" : [
         "typescript",
         "swift"
@@ -2896,7 +2895,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://github.com/kovidgoyal/calibre/blob/master/resources/images/lt.png ",
+      "icon_url" : "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png",
       "languages" : [
         "python"
       ],
@@ -3026,7 +3025,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/gielcobben/caption",
       "screenshots" : [
-        "https://camo.githubusercontent.com/be0c821b4a653eae2a039484841338d3b035cf17/68747470733a2f2f6769656c636f6262656e2e636f6d2f6769746875622f63617074696f6e2f6769746875625f636f7665722e706e67"
+        "https://gielcobben.com/github/caption/github_cover.png"
       ],
       "short_description" : "Caption takes the effort out of finding and setting up the right subtitles. ",
       "title" : "Caption"
@@ -3191,7 +3190,7 @@
         "finder",
         "terminal"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/6bb146cdbf2dc86f51291252a023706f54187374/68747470733a2f2f7261772e6769746875622e636f6d2f6a6274756c652f6364746f2f6d61737465722f67726170686963732f6c696f6e2e706e67",
+      "icon_url" : "https://raw.githubusercontent.com/jbtule/cdto/master/graphics/lion.png",
       "languages" : [
         "objective_c"
       ],
@@ -3259,7 +3258,7 @@
       ],
       "icon_url" : "https://opensource.apple.com/source/Chess/Chess-410.4.1/MBChess/Images.xcassets/AppIcon.appiconset/icon_256x256.png",
       "languages" : [
-        "objective-c"
+        "objective_c"
       ],
       "official_site" : "https://www.apple.com/",
       "repo_url" : "https://opensource.apple.com/source/Chess/Chess-410.4.1/",
@@ -3667,7 +3666,7 @@
         "development/ios--macos",
         "productivity"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/c63c8927ca2496caf5952a76c4d6989f388a583bc4225d05fd5aa4b7e4dfbf29/68747470733a2f2f6973332d73736c2e6d7a7374617469632e636f6d2f696d6167652f7468756d622f507572706c653132342f76342f30662f34642f33312f30663464333138352d636633372d633938352d343633312d6135623134623732646261302f41707049636f6e2d302d31785f55303037656d61726b6574696e672d302d31302d302d38352d3232302e706e672f3233307830772e77656270",
+      "icon_url" : "https://is3-ssl.mzstatic.com/image/thumb/Purple124/v4/0f/4d/31/0f4d3185-cf37-c985-4631-a5b14b72dba0/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/230x0w.webp",
       "languages" : [
         "swift"
       ],
@@ -3871,7 +3870,7 @@
       "official_site" : "https://adequate.systems/",
       "repo_url" : "https://github.com/spieglt/cloaker",
       "screenshots" : [
-        "https://github.com/spieglt/Cloaker/blob/master/demo.gif"
+        "https://raw.githubusercontent.com/spieglt/Cloaker/master/demo.gif"
       ],
       "short_description" : "simple drag-and-drop, password-based file encryption.",
       "title" : "Cloaker"
@@ -5154,8 +5153,8 @@
       ],
       "icon_url" : "https://nandai.org/assets/icons/destiny-lovebird-v7-512.png",
       "languages" : [
-        "Shell",
-        "Python"
+        "shell",
+        "python"
       ],
       "official_site" : "https://nandai.org/opensource",
       "repo_url" : "https://github.com/karany97/destiny",
@@ -5521,14 +5520,14 @@
         "window-management",
         "productivity"
       ],
-      "icon_url" : "https://github.com/XiCheng148/Dockit/blob/main/Resources/dmg-icon.svg?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/XiCheng148/Dockit/main/Resources/dmg-icon.svg",
       "languages" : [
         "swift"
       ],
       "official_site" : "[official site](https://dockit-docs.pages.dev/?s=open-sourse-mac-os-apps)",
       "repo_url" : "https://github.com/xicheng148/Dockit",
       "screenshots" : [
-        "https://github.com/XiCheng148/Dockit/blob/main/Resources/preview.gif?raw=true"
+        "https://raw.githubusercontent.com/XiCheng148/Dockit/main/Resources/preview.gif"
       ],
       "short_description" : "An application that can dock any window to the edge of the screen.",
       "title" : "Dockit"
@@ -6150,7 +6149,7 @@
       "official_site" : "https://equinoxmac.com",
       "repo_url" : "https://github.com/rlxone/Equinox",
       "screenshots" : [
-        "https://github.com/rlxone/Equinox/blob/main/repo/screen1.jpg"
+        "https://raw.githubusercontent.com/rlxone/Equinox/main/repo/screen1.jpg"
       ],
       "short_description" : "Equinox is an application that allows you to create macOS dynamic wallpapers. ",
       "title" : "Equinox"
@@ -6260,7 +6259,7 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "https://github.com/subhra74/xdm/blob/master/app/src/main/resources/icons/xhdpi/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/subhra74/xdm/master/app/src/main/resources/icons/xhdpi/icon.png",
       "languages" : [
         "java"
       ],
@@ -6577,7 +6576,7 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "c++"
+        "cpp"
       ],
       "official_site" : "https://filezilla-project.org",
       "repo_url" : "https://sourceforge.net/projects/filezilla/",
@@ -7040,7 +7039,7 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "c++",
+        "cpp",
         "python"
       ],
       "official_site" : "https://www.freecad.org/",
@@ -7383,7 +7382,7 @@
       "icon_url" : "https://raw.githubusercontent.com/geany/geany/master/icons/48x48/geany.png",
       "languages" : [
         "c",
-        "c++"
+        "cpp"
       ],
       "official_site" : "https://www.geany.org/",
       "repo_url" : "https://github.com/geany/geany",
@@ -7639,7 +7638,7 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "https://github.com/maoyama/GitBlamePR/blob/master/GitBlamePR/Assets.xcassets/AppIcon.appiconset/gitblamepr1024.png",
+      "icon_url" : "https://raw.githubusercontent.com/maoyama/GitBlamePR/master/GitBlamePR/Assets.xcassets/AppIcon.appiconset/gitblamepr1024.png",
       "languages" : [
         "swift"
       ],
@@ -7791,7 +7790,7 @@
       "official_site" : "https://www.gitify.io/",
       "repo_url" : "https://github.com/manosim/gitify",
       "screenshots" : [
-        "https://github.com/manosim/gitify/blob/main/assets/images/press.png"
+        "https://raw.githubusercontent.com/manosim/gitify/main/assets/images/press.png"
       ],
       "short_description" : "Your GitHub notifications on your menu bar.",
       "title" : "Gitify"
@@ -8567,14 +8566,14 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://github.com/dwarvesf/hidden/blob/master/hidden/Assets.xcassets/AppIcon.appiconset/1024x1024.png?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/dwarvesf/hidden/master/hidden/Assets.xcassets/AppIcon.appiconset/1024x1024.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/dwarvesf/hidden",
       "screenshots" : [
-        "https://github.com/dwarvesf/hidden/blob/develop/img/tutorial.gif"
+        "https://raw.githubusercontent.com/dwarvesf/hidden/develop/img/tutorial.gif"
       ],
       "short_description" : "An ultra-light MacOS utility that helps hide menu bar icons",
       "title" : "Hidden Bar"
@@ -8662,7 +8661,7 @@
       "official_site" : "https://brew.sh/",
       "repo_url" : "https://github.com/Homebrew/homebrew-cask",
       "screenshots" : [
-        "https://camo.githubusercontent.com/e0232f054269f4da8df572c3dea4f08def189df3/68747470733a2f2f692e696d6775722e636f6d2f626a723855785a2e676966"
+        "https://i.imgur.com/bjr8UxZ.gif"
       ],
       "short_description" : "A CLI workflow for the administration of macOS applications distributed as binaries",
       "title" : "homebrew-cask"
@@ -9160,7 +9159,7 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/WerWolv/ImHex/master/resources/dist/windows/icon.ico",
       "languages" : [
-        "c++"
+        "cpp"
       ],
       "official_site" : "https://imhex.werwolv.net/",
       "repo_url" : "https://github.com/WerWolv/ImHex/",
@@ -9209,7 +9208,7 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "c++"
+        "cpp"
       ],
       "official_site" : "https://inkscape.org/",
       "repo_url" : "https://gitlab.com/inkscape/inkscape",
@@ -9242,7 +9241,7 @@
         "utilities",
         "development/ios--macos"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/858c5c213d9937d100e0837f6f37f67652457acada5fd1f17253060da568e5e1/68747470733a2f2f696e707574736f757263652e70726f2f696d672f6170702d69636f6e2e706e67",
+      "icon_url" : "https://inputsource.pro/img/app-icon.png",
       "languages" : [
         "swift"
       ],
@@ -9559,7 +9558,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/alberti42/iTunes-Volume-Control",
       "screenshots" : [
-        "https://camo.githubusercontent.com/0e72c553e7a1078295948921350e923e03f9a8f4/68747470733a2f2f7261772e6769746875622e636f6d2f616c626572746934322f6954756e65732d566f6c756d652d436f6e74726f6c2f6d61737465722f6954756e6573253230566f6c756d65253230436f6e74726f6c2f496d616765732f73637265656e73686f742e706e67"
+        "https://raw.githubusercontent.com/alberti42/iTunes-Volume-Control/master/iTunes%20Volume%20Control/Images/screenshot.png"
       ],
       "short_description" : "This app allows you to control the iTunes volume using volume up and volume down hotkeys. ",
       "title" : "iTunes-Volume-Control"
@@ -10014,14 +10013,14 @@
         "audio",
         "music"
       ],
-      "icon_url" : "https://github.com/bhj/KaraokeEternal/blob/master/assets/app.png?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/bhj/KaraokeEternal/master/assets/app.png",
       "languages" : [
         "javascript"
       ],
       "official_site" : "https://www.karaoke-eternal.com/",
       "repo_url" : "https://github.com/bhj/KaraokeEternal",
       "screenshots" : [
-        "https://github.com/bhj/KaraokeEternal/blob/master/docs/assets/images/README.jpg?raw=true"
+        "https://raw.githubusercontent.com/bhj/KaraokeEternal/master/docs/assets/images/README.jpg"
       ],
       "short_description" : "Host awesome karaoke parties where everyone can queue songs from their phone's browser. Plays MP3+G and MP4 with WebGL visualizations.",
       "title" : "Karaoke Forever"
@@ -10184,12 +10183,12 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "Objective-C"
+        "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/keycastr/keycastr",
       "screenshots" : [
-        "https://github.com/keycastr/keycastr/blob/5a9a9e5b498aad7f3bc26e3c2c95862359dbf3e4/assets/preview.png"
+        "https://raw.githubusercontent.com/keycastr/keycastr/5a9a9e5b498aad7f3bc26e3c2c95862359dbf3e4/assets/preview.png"
       ],
       "short_description" : "Keystroke visualizer.",
       "title" : "Keycastr"
@@ -10825,7 +10824,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/yuhua-chen/LayerX",
       "screenshots" : [
-        "http://img.youtube.com/vi/35KixjZBDjY/0.jpg"
+        "https://img.youtube.com/vi/35KixjZBDjY/0.jpg"
       ],
       "short_description" : "Intuitive app to display transparent images on screen. ",
       "title" : "LayerX"
@@ -11002,7 +11001,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/klaaspieter/letters",
       "screenshots" : [
-        "https://camo.githubusercontent.com/9a6e15d41e4976c204add53b0ee9ac95e97ad86f/687474703a2f2f692e67697068792e636f6d2f336f365a73536b78743056326e37396b546d2e676966",
+        "https://i.giphy.com/3o6ZsSkxt0V2n79kTm.gif",
         "https://user-images.githubusercontent.com/98880/35166585-a81ed35e-fd52-11e7-87e1-9e82a03cc36d.jpg",
         "https://user-images.githubusercontent.com/98880/35166588-a90e5c12-fd52-11e7-8fcc-45679328392c.jpg",
         "https://user-images.githubusercontent.com/98880/35166586-a85293c4-fd52-11e7-80d9-ea13dd5e8038.jpg"
@@ -11048,9 +11047,9 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "https://github.com/LibreCAD/LibreCAD/blob/master/desktop/media/logo/librecad_logo.svg",
+      "icon_url" : "https://raw.githubusercontent.com/LibreCAD/LibreCAD/master/desktop/media/logo/librecad_logo.svg",
       "languages" : [
-        "c++",
+        "cpp",
         "c"
       ],
       "official_site" : "https://librecad.org",
@@ -11109,8 +11108,8 @@
       "repo_url" : "https://github.com/amiantos/lifesaver",
       "screenshots" : [
         "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/screensaver/lifesaver-screenshots-1.1.png",
-        "https://github.com/amiantos/lifesaver/blob/master/Design/tvos/tvos-ss-1.png",
-        "https://github.com/amiantos/lifesaver/blob/master/Design/tvos/tvos-ss-2.png"
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-1.png",
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-2.png"
       ],
       "short_description" : "An abstract screensaver based on Conway's Game of Life implemented with SpriteKit",
       "title" : "Life Saver"
@@ -11192,7 +11191,7 @@
         "notes",
         "editors/markdown"
       ],
-      "icon_url" : "https://github.com/lostdesign/linked/blob/master/appIcon/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/lostdesign/linked/master/appIcon/icon.png",
       "languages" : [
         "javascript",
         "vue",
@@ -12358,7 +12357,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/dragstor/mac-sound-fix",
       "screenshots" : [
-        "https://camo.githubusercontent.com/2ec00a08b476bb6b62b64b1813e0b608dd819d6d/68747470733a2f2f692e696d6775722e636f6d2f483338735073662e706e67"
+        "https://i.imgur.com/H38sPsf.png"
       ],
       "short_description" : "Mac Sound Re-Enabler. ",
       "title" : "mac-sound-fix"
@@ -12623,7 +12622,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/MacPass/MacPass",
       "screenshots" : [
-        "https://camo.githubusercontent.com/768f015c1f8777b78ceb2c75bf880133a3668061/68747470733a2f2f7261772e6769746875622e636f6d2f6d737461726b652f4d6163506173732f6d61737465722f4173736574732f53637265656e73686f74732f4d6163506173732e706e67"
+        "https://raw.githubusercontent.com/mstarke/MacPass/master/Assets/Screenshots/MacPass.png"
       ],
       "short_description" : "Native macOS KeePass client. ",
       "title" : "MacPass"
@@ -12917,9 +12916,9 @@
       "official_site" : "https://markedit.app/",
       "repo_url" : "https://github.com/MarkEdit-app/MarkEdit",
       "screenshots" : [
-        "https://github.com/MarkEdit-app/MarkEdit/blob/main/Screenshots/01.png",
+        "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Screenshots/01.png",
         "https://github.com/MarkEdit-app/MarkEdit/raw/main/Screenshots/02.png",
-        "https://github.com/MarkEdit-app/MarkEdit/blob/main/Screenshots/03.png"
+        "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Screenshots/03.png"
       ],
       "short_description" : "MarkEdit is a free and open-source Markdown editor, for macOS. It's just like TextEdit on Mac but dedicated to Markdown.",
       "title" : "MarkEdit"
@@ -13071,7 +13070,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/luin/medis",
       "screenshots" : [
-        "https://camo.githubusercontent.com/94bf1d9f514351e5064e6bf9245fc3a48e2a5a8c/687474703a2f2f6765746d656469732e636f6d2f73637265656e2e706e67"
+        "https://getmedis.com/screen.png"
       ],
       "short_description" : "💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.",
       "title" : "Medis"
@@ -13386,7 +13385,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/artginzburg/MiddleClick-Ventura",
       "screenshots" : [
-        "https://github.com/artginzburg/MiddleClick-Ventura/blob/master/demo.png"
+        "https://raw.githubusercontent.com/artginzburg/MiddleClick-Ventura/master/demo.png"
       ],
       "short_description" : "Emulate a scroll wheel click with three finger Click or Tap on MacBook trackpad and Magic Mouse",
       "title" : "Middleclick"
@@ -13488,7 +13487,7 @@
       "official_site" : "https://mattiarossini.github.io/MinimalClock/",
       "repo_url" : "https://github.com/mattiarossini/MinimalClock",
       "screenshots" : [
-        "https://github.com/mattiarossini/MinimalClock/blob/master/Screenshot.gif"
+        "https://raw.githubusercontent.com/mattiarossini/MinimalClock/master/Screenshot.gif"
       ],
       "short_description" : "Simple and elegant screensaver that displays the time.",
       "title" : "MinimalClock"
@@ -13497,7 +13496,7 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://github.com/okwasniewski/MiniSim/blob/main/MiniSim/Assets.xcassets/AppIcon.appiconset/256.png",
+      "icon_url" : "https://raw.githubusercontent.com/okwasniewski/MiniSim/main/MiniSim/Assets.xcassets/AppIcon.appiconset/256.png",
       "languages" : [
         "swift"
       ],
@@ -13672,7 +13671,7 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "Swift"
+        "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/tidiemme/monitorbar",
@@ -13808,7 +13807,7 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "https://github.com/agalwood/Motrix/blob/master/build/256x256.png",
+      "icon_url" : "https://raw.githubusercontent.com/agalwood/Motrix/master/build/256x256.png",
       "languages" : [
         "javascript"
       ],
@@ -14183,17 +14182,17 @@
         "editors",
         "editors/text"
       ],
-      "icon_url" : "https://github.com/maxnd/mxMarkEdit/blob/main/icon128.png",
+      "icon_url" : "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/icon128.png",
       "languages" : [
-        "free-pascal"
+        "pascal"
       ],
       "official_site" : "https://github.com/maxnd/mxMarkEdit",
       "repo_url" : "https://github.com/maxnd/mxMarkEdit",
       "screenshots" : [
-        "https://github.com/maxnd/mxMarkEdit/blob/main/screenshots/screenshot1.png",
-        "https://github.com/maxnd/mxMarkEdit/blob/main/screenshots/screenshot2.png",
-        "https://github.com/maxnd/mxMarkEdit/blob/main/screenshots/screenshot3.png",
-        "https://github.com/maxnd/mxMarkEdit/blob/main/screenshots/screenshot4.png"
+        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot1.png",
+        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot2.png",
+        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot3.png",
+        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot4.png"
       ],
       "short_description" : "A visual editor of Markdown document, tasks and tables.",
       "title" : "mxMarkEdit"
@@ -14527,7 +14526,7 @@
       "icon_url" : "https://raw.githubusercontent.com/fratayaydn/nightkeys/main/docs/icon.png",
       "languages" : [
         "swift",
-        "objective-c"
+        "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/fratayaydn/nightkeys",
@@ -14618,7 +14617,7 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "c++",
+        "cpp",
         "shell",
         "nix"
       ],
@@ -14775,7 +14774,7 @@
       "icon_url" : "https://raw.githubusercontent.com/siliconile/Nook/main/docs/icon.png",
       "languages" : [
         "swift",
-        "objective-c"
+        "objective_c"
       ],
       "official_site" : "https://github.com/siliconile/Nook",
       "repo_url" : "https://github.com/siliconile/Nook",
@@ -15077,7 +15076,7 @@
         "notes",
         "editors/text"
       ],
-      "icon_url" : "https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/icon.png?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/streetwriters/notesnook/master/fastlane/metadata/android/en-US/images/icon.png",
       "languages" : [
         "javascript",
         "typescript"
@@ -15237,7 +15236,7 @@
       "official_site" : "https://numi.app/",
       "repo_url" : "https://github.com/nikolaeu/numi",
       "screenshots" : [
-        "https://camo.githubusercontent.com/8ae63f55d6518e83f9b5782eda1b5d998c5d86313a594ded060a26d4442d9a3d/68747470733a2f2f6e756d692e6170702f696d616765732f6e756d692d73637265656e73686f742d79656c6c6f772e706e67"
+        "https://numi.app/images/numi-screenshot-yellow.png"
       ],
       "short_description" : "Beautiful calculator app for macOS",
       "title" : "Numi"
@@ -15681,7 +15680,7 @@
         "utilities",
         "sharing-files"
       ],
-      "icon_url" : "https://github.com/ganeshrvel/openmtp/blob/master/app/app.icns",
+      "icon_url" : "https://raw.githubusercontent.com/ganeshrvel/openmtp/master/app/app.icns",
       "languages" : [
         "javascript"
       ],
@@ -15793,7 +15792,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/OpenEmu/OpenEmu",
       "screenshots" : [
-        "http://openemu.org/img/intro-md.png"
+        "https://openemu.org/img/intro-md.png"
       ],
       "short_description" : "Retro video game emulation for macOS. ",
       "title" : "OpenEmu"
@@ -15949,7 +15948,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/OpenRCT2/OpenRCT2",
       "screenshots" : [
-        "https://camo.githubusercontent.com/888d993a9716208446bd0d5a762977d6b7993058/68747470733a2f2f692e696d6775722e636f6d2f6537434b3553632e706e67"
+        "https://i.imgur.com/e7CK5Sc.png"
       ],
       "short_description" : "Re-implementation of RollerCoaster Tycoon 2. ",
       "title" : "OpenRCT2"
@@ -16293,7 +16292,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/OtterBrowser/otter-browser",
       "screenshots" : [
-        "https://camo.githubusercontent.com/050724a64db6ea50c8dd28144b26942b76883752/68747470733a2f2f6f747465722d62726f777365722e6f72672f73637265656e73686f74732f312e706e67"
+        "https://otter-browser.org/screenshots/1.png"
       ],
       "short_description" : "Otter Browser aims to recreate the best aspects of the classic Opera (12.x) UI using Qt5.  ",
       "title" : "otter-browser"
@@ -16441,7 +16440,7 @@
         "menubar",
         "security"
       ],
-      "icon_url" : "https://github.com/ParetoSecurity/pareto-mac/blob/main/assets/icon.png?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/ParetoSecurity/pareto-mac/main/assets/icon.png",
       "languages" : [
         "swift"
       ],
@@ -16605,10 +16604,10 @@
       "official_site" : "",
       "repo_url" : "https://github.com/kamranahmedse/pennywise",
       "screenshots" : [
-        "https://camo.githubusercontent.com/275d176aeaab2b9cf09701a091c8fb7ecfe6256a/68747470733a2f2f692e696d6775722e636f6d2f753766415439392e706e67",
-        "https://camo.githubusercontent.com/71ba8a4a28624f1f102272685f72a80fe70a2c03/68747470733a2f2f692e696d6775722e636f6d2f43654c596f75782e706e673f31",
-        "https://camo.githubusercontent.com/601c0dc538bad004c231201e8fe86e16ed3729d0/68747470733a2f2f692e696d6775722e636f6d2f4262715a6d634b2e706e67",
-        "https://camo.githubusercontent.com/26049b84b4b5d62b95e841d225a493992c78e62f/68747470733a2f2f692e696d6775722e636f6d2f586137696e54592e706e67"
+        "https://i.imgur.com/u7fAT99.png",
+        "https://i.imgur.com/CeLYoux.png?1",
+        "https://i.imgur.com/BbqZmcK.png",
+        "https://i.imgur.com/Xa7inTY.png"
       ],
       "short_description" : "Pennywise opens any website or media in a small floating window that remains on top of all other applications. It's a great alternative to Helium.",
       "title" : "Pennywise"
@@ -16934,8 +16933,8 @@
       "repo_url" : "https://github.com/lukakerr/Pine",
       "screenshots" : [
         "https://i.imgur.com/ptzSBmo.jpg",
-        "https://camo.githubusercontent.com/14fd8828c4ab0e59f62cd7457fff295fe8113f26/68747470733a2f2f692e696d6775722e636f6d2f767841614e65582e706e67",
-        "https://camo.githubusercontent.com/77b139742c8d23e154de89331b5fcfd3672878bf/68747470733a2f2f692e696d6775722e636f6d2f354c51314c6c342e706e67"
+        "https://i.imgur.com/vxAaNeX.png",
+        "https://i.imgur.com/5LQ1Ll4.png"
       ],
       "short_description" : "A modern MacOS markdown editor. ",
       "title" : "Pine"
@@ -17246,14 +17245,14 @@
       "categories" : [
         "touch-bar"
       ],
-      "icon_url" : "https://camo.githubusercontent.com/bfb3abeb24e585e9121ce6440167ac2c9f06aeca/68747470733a2f2f706f636b2e6465762f6173736574732f696d672f6272616e642f7765622d69636f6e2d626c61636b2e706e67",
+      "icon_url" : "https://pock.dev/assets/img/brand/web-icon-black.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://pock.app/",
       "repo_url" : "https://github.com/pock/pock",
       "screenshots" : [
-        "https://camo.githubusercontent.com/51a17fe9599c84dddda6aa5540e8cdbebedfce83/68747470733a2f2f706f636b2e6465762f6173736574732f696d672f707265766965772f706f636b5f776964676574732e706e67"
+        "https://pock.dev/assets/img/preview/pock_widgets.png"
       ],
       "short_description" : "Display macOS Dock in Touch Bar.",
       "title" : "Pock"
@@ -18709,7 +18708,7 @@
       "categories" : [
         "database"
       ],
-      "icon_url" : "https://github.com/cmushroom/redis-pro/blob/main/redis-pro/Assets.xcassets/AppIcon.appiconset/redis%40256.png",
+      "icon_url" : "https://raw.githubusercontent.com/cmushroom/redis-pro/main/redis-pro/Assets.xcassets/AppIcon.appiconset/redis%40256.png",
       "languages" : [
         "swift"
       ],
@@ -18996,7 +18995,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/b3z/reventlou",
       "screenshots" : [
-        "https://github.com/b3z/reventlou/blob/master/assets/screenshot.png"
+        "https://raw.githubusercontent.com/b3z/reventlou/master/assets/screenshot.png"
       ],
       "short_description" : "Personal database as an information management system.",
       "title" : "reventlou"
@@ -19164,7 +19163,7 @@
       "official_site" : "https://swiftyfinch.github.io/en/2021-03-09-rugby-story/",
       "repo_url" : "https://github.com/swiftyfinch/Rugby",
       "screenshots" : [
-        "https://github.com/swiftyfinch/Rugby/blob/main/Assets/Preview.jpg"
+        "https://raw.githubusercontent.com/swiftyfinch/Rugby/main/Assets/Preview.jpg"
       ],
       "short_description" : "🏈 Cache CocoaPods for faster rebuild and indexing Xcode project.",
       "title" : "Rugby"
@@ -19568,9 +19567,9 @@
       "official_site" : "https://screenhint.com",
       "repo_url" : "https://github.com/salemhilal/ScreenHint",
       "screenshots" : [
-        "https://github.com/salemhilal/screenhint-site/blob/main/src/static/img/features/screenhint-in-action.png?raw=true",
-        "https://github.com/salemhilal/screenhint-site/blob/main/src/static/img/features/code-hints.png?raw=true",
-        "https://github.com/salemhilal/screenhint-site/blob/main/src/static/img/features/bike-ride-hints.png?raw=true"
+        "https://raw.githubusercontent.com/salemhilal/screenhint-site/main/src/static/img/features/screenhint-in-action.png",
+        "https://raw.githubusercontent.com/salemhilal/screenhint-site/main/src/static/img/features/code-hints.png",
+        "https://raw.githubusercontent.com/salemhilal/screenhint-site/main/src/static/img/features/bike-ride-hints.png"
       ],
       "short_description" : "A simple screenshotting utility for thinking clearly.",
       "title" : "ScreenHint"
@@ -19908,7 +19907,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/alichtman/shallow-backup",
       "screenshots" : [
-        "https://github.com/alichtman/shallow-backup/blob/main/img/shallow-backup-demo.gif"
+        "https://raw.githubusercontent.com/alichtman/shallow-backup/main/img/shallow-backup-demo.gif"
       ],
       "short_description" : "Easily create lightweight documentation of installed applications, dotfiles, and more. ",
       "title" : "shallow-backup"
@@ -20735,8 +20734,8 @@
       "official_site" : "",
       "repo_url" : "https://github.com/salomvary/soundcleod",
       "screenshots" : [
-        "https://camo.githubusercontent.com/a29d773a5a06dcca271d137ab82b46b8609bade4/68747470733a2f2f7261772e6769746875622e636f6d2f73616c6f6d766172792f736f756e64636c656f642f6d61737465722f73637265656e73686f742e6a7067s",
-        "https://camo.githubusercontent.com/8c4c858d36597bca72f9eea033f42f6882efc048/68747470733a2f2f7261772e6769746875622e636f6d2f73616c6f6d766172792f736f756e64636c656f642f6d61737465722f73637265656e73686f742d6461726b2e6a7067"
+        "https://raw.githubusercontent.com/salomvary/soundcleod/master/screenshot.jpg",
+        "https://raw.githubusercontent.com/salomvary/soundcleod/master/screenshot-dark.jpg"
       ],
       "short_description" : "SoundCloud for macOS and Windows. ",
       "title" : "SoundCleod"
@@ -20835,7 +20834,7 @@
       "official_site" : "https://apps.apple.com/app/speed-reader/id1258448209",
       "repo_url" : "https://github.com/LumingYin/SpeedReader",
       "screenshots" : [
-        "https://github.com/LumingYin/SpeedReader/blob/master/speedreader_dark.gif"
+        "https://raw.githubusercontent.com/LumingYin/SpeedReader/master/speedreader_dark.gif"
       ],
       "short_description" : "Read faster with the power of silencing vocalization with SpeedReader.",
       "title" : "Speed Reader"
@@ -20933,7 +20932,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/fabiusBile/Spotify4BigSur",
       "screenshots" : [
-        "https://github.com/fabiusBile/Spotify4BigSur/blob/master/medium_light.png?raw=true"
+        "https://raw.githubusercontent.com/fabiusBile/Spotify4BigSur/master/medium_light.png"
       ],
       "short_description" : "Spotify widget for Notification Center.",
       "title" : "Spotify4BigSur"
@@ -20977,7 +20976,7 @@
         "utilities",
         "system"
       ],
-      "icon_url" : "https://github.com/spotter-application/spotter/blob/main/preview/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/spotter-application/spotter/main/preview/icon.png",
       "languages" : [
         "typescript",
         "swift"
@@ -21276,7 +21275,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/exelban/stats",
       "screenshots" : [
-        "https://camo.githubusercontent.com/0e25eeb8b466356b0bcd847d064da3084baa5aed9bf53fab3bad2f0f0fbd1ee9/68747470733a2f2f7365726869792e73332e65752d63656e7472616c2d312e616d617a6f6e6177732e636f6d2f4769746875625f7265706f2f73746174732f706f7075707325334676322e332e322e706e673f7633"
+        "https://serhiy.s3.eu-central-1.amazonaws.com/Github_repo/stats/popups%3Fv2.3.2.png?v3"
       ],
       "short_description" : "macOS system monitor in your menu bar",
       "title" : "Stats"
@@ -21352,12 +21351,11 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://github.com/Stirling-Tools/Stirling-PDF/blob/main/app/core/src/main/resources/static/favicon.png",
+      "icon_url" : "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/core/src/main/resources/static/favicon.png",
       "languages" : [
         "java",
         "html",
-        "javascript",
-        "html"
+        "javascript"
       ],
       "official_site" : "stirlingpdf.com",
       "repo_url" : "https://github.com/Stirling-Tools/Stirling-PDF",
@@ -21450,8 +21448,8 @@
       "official_site" : "https://khrykin.github.io/StrategrDesktop/",
       "repo_url" : "https://github.com/khrykin/StrategrDesktop",
       "screenshots" : [
-        "https://camo.githubusercontent.com/0aab0a8a9be68c3f98628a5c7dc2a09da176ea7a/68747470733a2f2f6b6872796b696e2e6769746875622e696f2f73747261746567722f7265736f75726365732f6d61635f6d61696e5f6f726967696e616c2e706e67",
-        "https://camo.githubusercontent.com/1e9cc6df1bafd86c7f619cca3d4b3c30f9917398/68747470733a2f2f6b6872796b696e2e6769746875622e696f2f73747261746567722f7265736f75726365732f6d61635f626c61636b5f6d61696e2e706e67"
+        "https://khrykin.github.io/strategr/resources/mac_main_original.png",
+        "https://khrykin.github.io/strategr/resources/mac_black_main.png"
       ],
       "short_description" : "No-fuss time management.",
       "title" : "Strategr"
@@ -21745,14 +21743,14 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "https://github.com/SwiftcordApp/Swiftcord/blob/main/Swiftcord/Assets.xcassets/AppIcon.appiconset/app-256.png",
+      "icon_url" : "https://raw.githubusercontent.com/SwiftcordApp/Swiftcord/main/Swiftcord/Assets.xcassets/AppIcon.appiconset/app-256.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/SwiftcordApp/Swiftcord",
       "screenshots" : [
-        "https://github.com/SwiftcordApp/Swiftcord/blob/main/README_Resources/heroScreenshot.png"
+        "https://raw.githubusercontent.com/SwiftcordApp/Swiftcord/main/README_Resources/heroScreenshot.png"
       ],
       "short_description" : "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU.",
       "title" : "Swiftcord"
@@ -21828,7 +21826,7 @@
       "categories" : [
         "other"
       ],
-      "icon_url" : "https://github.com/s00d/switchshuttle/blob/main/icons/128x128.png?raw=true",
+      "icon_url" : "https://raw.githubusercontent.com/s00d/switchshuttle/main/icons/128x128.png",
       "languages" : [
         "rust"
       ],
@@ -23177,7 +23175,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/ptsochantaris/trailer",
       "screenshots" : [
-        "http://ptsochantaris.github.io/trailer/images/ipadscreenshot-820-1.png"
+        "https://ptsochantaris.github.io/trailer/images/ipadscreenshot-820-1.png"
       ],
       "short_description" : "Managing Pull Requests and Issues For GitHub & GitHub Enterprise. ",
       "title" : "Trailer"
@@ -23632,7 +23630,7 @@
       "official_site" : "https://ueli.app/",
       "repo_url" : "https://github.com/oliverschwendener/ueli",
       "screenshots" : [
-        "https://github.com/oliverschwendener/ueli/blob/dev/assets/feature-simple-folder-search.png?raw=true"
+        "https://raw.githubusercontent.com/oliverschwendener/ueli/dev/assets/feature-simple-folder-search.png"
       ],
       "short_description" : "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred.",
       "title" : "Ueli"
@@ -23753,8 +23751,8 @@
       "official_site" : "https://unshaky.nestederror.com/",
       "repo_url" : "https://github.com/aahung/Unshaky",
       "screenshots" : [
-        "https://github.com/aahung/Unshaky/blob/master/README/menubar.png",
-        "https://github.com/aahung/Unshaky/blob/master/README/how-unshaky-works.png"
+        "https://raw.githubusercontent.com/aahung/Unshaky/master/README/menubar.png",
+        "https://raw.githubusercontent.com/aahung/Unshaky/master/README/how-unshaky-works.png"
       ],
       "short_description" : "A software attempt to address the \"double key press\" issue on Apple's butterfly keyboard ",
       "title" : "Unshaky"
@@ -24151,8 +24149,8 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "C",
-        "Vim script"
+        "c",
+        "vim script"
       ],
       "official_site" : "https://www.vim.org/",
       "repo_url" : "https://github.com/vim/vim",
@@ -24912,7 +24910,7 @@
       ],
       "icon_url" : "https://www.widelands.org/static/img/logo.png",
       "languages" : [
-        "c++",
+        "cpp",
         "python",
         "lua",
         "javascript"
@@ -25022,11 +25020,11 @@
       "official_site" : "https://getstream.io/winds/",
       "repo_url" : "https://github.com/GetStream/Winds",
       "screenshots" : [
-        "https://camo.githubusercontent.com/a632526f284f114b74e16c393ce5ccac4ddefa48e168d7f81f5b3fa0be6abe5e/68747470733a2f2f692e696d6775722e636f6d2f573166706f77562e706e67",
-        "https://camo.githubusercontent.com/6041b4f4b94786f08926fb72b1a99c4f72031d104c3100bf1a360ff9dc90276d/68747470733a2f2f692e696d6775722e636f6d2f416c56674454672e706e67",
-        "https://camo.githubusercontent.com/2c483da82086b0b3b34ca830bef20c369bc2dad69cf821160139c6bc16cf62fb/68747470733a2f2f692e696d6775722e636f6d2f7a6157744e66562e706e67",
-        "https://camo.githubusercontent.com/22169746bd679f718abc946763175a2d7d9ee37dcab67289748a7cfb6f8aaae1/68747470733a2f2f692e696d6775722e636f6d2f746832343772412e706e67",
-        "https://camo.githubusercontent.com/cda2850aa41cf19f52977012b205864b713b8acd71e2de27fbce37bb37e36ecc/68747470733a2f2f692e696d6775722e636f6d2f443377743757332e706e67"
+        "https://i.imgur.com/W1fpowV.png",
+        "https://i.imgur.com/AlVgDTg.png",
+        "https://i.imgur.com/zaWtNfV.png",
+        "https://i.imgur.com/th247rA.png",
+        "https://i.imgur.com/D3wt7W3.png"
       ],
       "short_description" : "A Beautiful Open Source RSS & Podcast App Powered by Getstream.io",
       "title" : "Winds"
@@ -25222,7 +25220,7 @@
         "productivity",
         "utilities"
       ],
-      "icon_url" : "https://github.com/xournalpp/xournalpp/blob/master/mac-setup/icon/Icon1024.png",
+      "icon_url" : "https://raw.githubusercontent.com/xournalpp/xournalpp/master/mac-setup/icon/Icon1024.png",
       "languages" : [
         "cpp",
         "lua",

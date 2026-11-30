@@ -381,14 +381,16 @@
             <span>GitHub Repository URL *</span>
             <input type="url" id="sub-repo" placeholder="https://github.com/rxhanson/Rectangle" autocomplete="off">
           </label>
-          <label class="submit-field">
-            <span>Categories (comma-separated) *</span>
+          <div class="submit-field">
+            <label for="sub-categories">Categories (comma-separated) *</label>
             <input type="text" id="sub-categories" placeholder="window-management, utilities" autocomplete="off">
-          </label>
-          <label class="submit-field">
-            <span>Languages (comma-separated) *</span>
-            <input type="text" id="sub-languages" placeholder="swift, objective-c" autocomplete="off">
-          </label>
+            <div class="submit-suggestions" id="sub-categories-suggestions" role="group" aria-label="Category suggestions"></div>
+          </div>
+          <div class="submit-field">
+            <label for="sub-languages">Languages (comma-separated) *</label>
+            <input type="text" id="sub-languages" placeholder="swift, objective_c" autocomplete="off">
+            <div class="submit-suggestions" id="sub-languages-suggestions" role="group" aria-label="Language suggestions"></div>
+          </div>
           <label class="submit-field submit-field-full">
             <span>Short Description *</span>
             <input type="text" id="sub-desc" placeholder="Move and resize windows on macOS with keyboard shortcuts and snap areas." autocomplete="off">
@@ -406,6 +408,7 @@
             <input type="text" id="sub-screenshots" placeholder="https://raw.githubusercontent.com/.../screenshot.png" autocomplete="off">
           </label>
         </div>
+        <ul class="submit-issues" id="submit-issues" aria-live="polite"></ul>
         <div class="submit-preview-wrap">
           <div class="submit-preview-header">
             <span>Generated JSON Entry</span>
@@ -428,6 +431,14 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
+<section id="consent-banner" class="consent-banner" aria-label="Analytics consent" hidden>
+  <p>Can we count your visit with Google Analytics (through Firebase)? It sets cookies. Nothing is loaded unless you allow it.</p>
+  <div class="consent-actions">
+    <button type="button" class="btn-secondary" id="consent-decline">Decline</button>
+    <button type="button" class="btn-secondary" id="consent-allow">Allow</button>
+  </div>
+</section>
+
 <button id="scroll-top" class="scroll-top" aria-label="Scroll to top" hidden>↑</button>
 
 <footer class="site-footer">
@@ -441,14 +452,14 @@
     <a href="https://www.patreon.com/serhiilondar" target="_blank" rel="noopener noreferrer">Support on Patreon</a>
     <span aria-hidden="true">·</span>
     <a href="api.json">JSON API</a>
+    <span aria-hidden="true">·</span>
+    <button type="button" class="footer-link-btn" id="consent-settings">Analytics settings</button>
   </p>
+  <p class="footer-updated" id="data-updated" hidden></p>
 </footer>
 
-<!-- Firebase App & Analytics -->
+<!-- Firebase Analytics: loaded only after the visitor allows it in the consent banner (see setupConsent in assets/app.js) -->
 <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-analytics.js";
-
   const firebaseConfig = {
     apiKey: "AIzaSyDqpoTXYD5F-JyGTEEbBcDd1oOowfsRxWw",
     authDomain: "open-source-mac-os-apps.firebaseapp.com",
@@ -459,8 +470,24 @@
     measurementId: "G-CLMJ65NG2Y"
   };
 
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
+  let started = false;
+  window.startAnalytics = async () => {
+    window[`ga-disable-${firebaseConfig.measurementId}`] = false;
+    if (started) return;
+    started = true;
+    try {
+      const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js");
+      const { getAnalytics } = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-analytics.js");
+      getAnalytics(initializeApp(firebaseConfig));
+    } catch (e) {
+      started = false; // blocked or offline; the site works without analytics
+    }
+  };
+  // Turning consent off later stops further tracking for the rest of the visit
+  window.stopAnalytics = () => {
+    window[`ga-disable-${firebaseConfig.measurementId}`] = true;
+  };
+  window.dispatchEvent(new Event("analytics-loader-ready"));
 </script>
 <script src="assets/app.js"></script>
 </body>
