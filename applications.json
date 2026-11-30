@@ -17189,6 +17189,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/klar-run/plenty/main/Resources/Brand/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://plenty.klar.run",
+      "repo_url" : "https://github.com/klar-run/plenty",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/klar-run/plenty/main/docs/screenshots/overview.jpg",
+        "https://raw.githubusercontent.com/klar-run/plenty/main/docs/screenshots/memory.jpg",
+        "https://raw.githubusercontent.com/klar-run/plenty/main/docs/screenshots/cleanup.jpg"
+      ],
+      "short_description" : "Honest Mac cleaner that measures disk, memory and CPU with real numbers instead of a score, fixes only what's actually wrong, and moves what it cleans to the Trash so every cleanup can be undone.",
+      "title" : "Plenty"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities"
