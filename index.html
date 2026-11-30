@@ -284,6 +284,8 @@
       </div>
     </div>
 
+    <div id="discover" class="discover" hidden></div>
+
     <div id="app-grid" class="app-grid view-grid"></div>
     <div id="scroll-sentinel" class="scroll-sentinel" aria-hidden="true"></div>
     <div class="load-more-wrap">
@@ -307,16 +309,23 @@
 <div id="detail-modal" class="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-title">
   <div class="detail-backdrop" id="detail-backdrop"></div>
   <aside class="detail-panel">
-    <header class="detail-header">
-      <div class="detail-icon" id="detail-icon"></div>
-      <div class="detail-heading">
-        <h2 id="detail-title" class="detail-title"></h2>
-        <div class="detail-cats" id="detail-cats"></div>
-      </div>
+    <div class="detail-controls">
       <button type="button" class="fav-btn detail-fav" id="detail-fav"></button>
       <button type="button" class="icon-btn" id="detail-close" aria-label="Close details">✕</button>
-    </header>
-    <div class="detail-body" id="detail-body"></div>
+    </div>
+    <div class="detail-scroll" id="detail-scroll">
+      <header class="detail-header">
+        <div class="detail-hero">
+          <div class="detail-icon" id="detail-icon"></div>
+          <div class="detail-heading">
+            <h2 id="detail-title" class="detail-title"></h2>
+            <div class="detail-cats" id="detail-cats"></div>
+          </div>
+        </div>
+        <div class="detail-cta" id="detail-cta"></div>
+      </header>
+      <div class="detail-body" id="detail-body"></div>
+    </div>
   </aside>
 </div>
 

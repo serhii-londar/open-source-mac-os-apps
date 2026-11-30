@@ -46,6 +46,10 @@
     quicklookApp: null,
     quicklookIndex: 0,
     pendingAppSlug: null,
+
+    // Discover home
+    browseAll: false,
+    discoverBuilt: false,
   };
 
   const LANG_ALIASES = {
@@ -297,6 +301,10 @@
       state.filterFavorites = true;
     }
 
+    if (params.get("view") === "all") {
+      state.browseAll = true;
+    }
+
     const appParam = params.get("app");
     if (appParam) {
       state.pendingAppSlug = appParam.trim().toLowerCase();
@@ -325,6 +333,9 @@
     }
     if (state.filterFavorites) {
       params.set("favs", "1");
+    }
+    if (state.browseAll) {
+      params.set("view", "all");
     }
     const linkedApp = state.quicklookApp || state.detailApp;
     if (linkedApp) {
@@ -673,6 +684,11 @@
     rebuildPreservingFocus(nav, () => {
       const fragment = document.createDocumentFragment();
 
+      const discoverRow = document.createElement("div");
+      discoverRow.className = "cat-row";
+      discoverRow.appendChild(makeCategoryButton({ id: "discover", title: "Discover", emoji: "🧭" }, false, null));
+      fragment.appendChild(discoverRow);
+
       const allCount = state.apps.filter(matchesNonCategoryFilters).length;
       const allRow = document.createElement("div");
       allRow.className = "cat-row";
@@ -734,18 +750,20 @@
   function makeCategoryButton(cat, isChild, knownCount) {
     const btn = document.createElement("button");
     btn.type = "button";
-    const count = typeof knownCount === "number" ? knownCount : categoryCount(cat.id);
-    const active = state.activeCategory === cat.id;
+    const isDiscoverItem = cat.id === "discover";
+    const count = typeof knownCount === "number" ? knownCount : isDiscoverItem ? 0 : categoryCount(cat.id);
+    const discoverNow = isDiscoverView();
+    const active = isDiscoverItem ? discoverNow : state.activeCategory === cat.id && !(cat.id === "all" && discoverNow);
     btn.className =
       "cat-item" +
       (isChild ? " child" : "") +
       (active ? " active" : "") +
-      (count === 0 ? " empty-cat" : "");
+      (count === 0 && !isDiscoverItem ? " empty-cat" : "");
     btn.setAttribute("data-focus-key", `item:${cat.id}`);
     btn.setAttribute("aria-pressed", String(active));
     const emoji = cat.emoji ? `<span class="cat-emoji" aria-hidden="true">${escapeHtml(cat.emoji)}</span>` : "";
-    btn.innerHTML = `<span class="cat-label">${emoji}<span class="cat-name">${escapeHtml(cat.title)}</span></span><span class="count">${count}</span>`;
-    btn.addEventListener("click", () => selectCategory(cat.id));
+    btn.innerHTML = `<span class="cat-label">${emoji}<span class="cat-name">${escapeHtml(cat.title)}</span></span>${isDiscoverItem ? "" : `<span class="count">${count}</span>`}`;
+    btn.addEventListener("click", () => (isDiscoverItem ? goDiscover() : selectCategory(cat.id)));
     return btn;
   }
 
@@ -772,6 +790,7 @@
 
   function selectCategory(id) {
     state.activeCategory = id;
+    if (id === "all") state.browseAll = true;
     expandForCategory(id);
     renderSidebar();
     renderLanguageFilter();
@@ -1357,6 +1376,13 @@
     state.filteredApps = sortApps(state.apps.filter(matchesFilters));
     syncUrlState();
 
+    const discover = isDiscoverView();
+    toggleDiscoverUI(discover);
+    if (discover) {
+      renderDiscover();
+      return;
+    }
+
     const grid = document.getElementById("app-grid");
     const empty = document.getElementById("empty-state");
     const resultCount = document.getElementById("result-count");
@@ -1522,6 +1548,7 @@
   }
 
   function resetAllFilters() {
+    state.browseAll = false;
     state.activeCategory = "all";
     state.activeLanguages.clear();
     state.filterHasScreenshots = false;
@@ -1637,7 +1664,7 @@
     setView(state.viewMode);
   }
 
-  const sortMenu = { close() {}, isOpen: () => false };
+  const sortMenu = { close() {}, isOpen: () => false, sync() {} };
 
   function setupSort() {
     const select = document.getElementById("sort-select");
@@ -1677,6 +1704,7 @@
     }
 
     sortMenu.close = close;
+    sortMenu.sync = syncSortUI;
     sortMenu.isOpen = () => Boolean(panel && !panel.hidden);
 
     syncSortUI();
@@ -2034,7 +2062,7 @@
       pushOverlayEntry("detail");
     }
     if (!alreadyOpen) showModal(modal, document.getElementById("detail-close"));
-    document.getElementById("detail-body").scrollTop = 0;
+    document.getElementById("detail-scroll").scrollTop = 0;
   }
 
   function closeDetail({ fromHistory = false } = {}) {
@@ -2071,14 +2099,41 @@
     return section;
   }
 
+  function detailStat(value, label, extraClass) {
+    const cell = document.createElement("div");
+    cell.className = "detail-stat" + (extraClass ? ` ${extraClass}` : "");
+    const top = document.createElement("div");
+    top.className = "detail-stat-label";
+    top.textContent = label;
+    const main = document.createElement("div");
+    main.className = "detail-stat-value";
+    if (value instanceof Node) main.appendChild(value);
+    else main.textContent = value;
+    cell.append(top, main);
+    return cell;
+  }
+
+  function detailInfoRow(label, value) {
+    const row = document.createElement("div");
+    row.className = "detail-info-row";
+    const dt = document.createElement("dt");
+    dt.textContent = label;
+    const dd = document.createElement("dd");
+    if (value instanceof Node) dd.appendChild(value);
+    else dd.textContent = value;
+    row.append(dt, dd);
+    return row;
+  }
+
   function renderDetail() {
     const app = state.detailApp;
     if (!app) return;
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
     const title = app.title || "Untitled";
+    const release = releaseInfo(app, repoUrl);
 
-    // Header
+    // Hero: icon, name, categories, main actions
     document.getElementById("detail-icon").replaceChildren(buildAppIcon(app, "detail-app-icon"));
     document.getElementById("detail-title").textContent = title;
     const cats = document.getElementById("detail-cats");
@@ -2099,6 +2154,29 @@
     favBtn.onclick = () => toggleFavorite(app);
     updateFavoritesUI();
 
+    const cta = document.getElementById("detail-cta");
+    cta.replaceChildren();
+    if (release) {
+      const dl = createLink(
+        release.url,
+        "detail-get",
+        `${downloadIconSvg()}<span>Download${release.tag.length <= 10 ? ` ${escapeHtml(release.tag)}` : ""}</span>`,
+        `Download ${title} ${release.tag}`
+      );
+      if (release.date) dl.title = `${release.tag} · released ${release.date}`;
+      cta.appendChild(dl);
+    } else if (repoUrl || siteUrl) {
+      cta.appendChild(createLink(repoUrl || siteUrl, "detail-get", `${repoUrl ? githubIconSvg() : globeIconSvg()}<span>${repoUrl ? "View source" : "Visit website"}</span>`));
+    }
+    if (repoUrl && release) cta.appendChild(createLink(repoUrl, "detail-secondary", `${githubIconSvg()}<span>Source</span>`));
+    if (siteUrl && siteUrl !== repoUrl) cta.appendChild(createLink(siteUrl, "detail-secondary", `${globeIconSvg()}<span>Website</span>`));
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "detail-secondary";
+    copyBtn.innerHTML = `${shareIconSvg()}<span>Share</span>`;
+    copyBtn.addEventListener("click", () => copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${title}`));
+    cta.appendChild(copyBtn);
+
     const body = document.getElementById("detail-body");
     body.replaceChildren();
 
@@ -2109,11 +2187,50 @@
       body.appendChild(notice);
     }
 
+    // Stat strip, like the ratings row of a store page
+    const stats = document.createElement("div");
+    stats.className = "detail-stats";
+    if (typeof app._stars === "number") stats.appendChild(detailStat(formatStars(app._stars), "Stars", "is-stars"));
+    if (typeof app._forks === "number") stats.appendChild(detailStat(formatStars(app._forks), "Forks"));
+    if (app._license) stats.appendChild(detailStat(app._license, "License"));
+    if (app._pushedAt) stats.appendChild(detailStat(formatRelativeDate(app._pushedAt), "Updated"));
+    if (app._languages.length) {
+      const lang = document.createElement("span");
+      lang.className = "detail-stat-lang";
+      lang.innerHTML = `${langDotHtml(app._languages[0])}${escapeHtml(languageMeta(app._languages[0]).label)}`;
+      stats.appendChild(detailStat(lang, "Language"));
+    }
+    if (stats.children.length) body.appendChild(stats);
+
+    // Screenshots: a scrolling strip, each opens the lightbox
     if (app._hasScreenshots) {
-      const gallery = document.createElement("div");
-      gallery.className = "detail-gallery";
-      body.appendChild(gallery);
-      renderDetailGallery(gallery, app);
+      const section = detailSection("Preview");
+      const strip = document.createElement("div");
+      strip.className = "detail-strip";
+      strip.tabIndex = 0;
+      strip.setAttribute("role", "group");
+      strip.setAttribute("aria-label", `${title} screenshots`);
+      app.screenshots.forEach((src, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "detail-shot";
+        btn.setAttribute("aria-label", `Open screenshot ${i + 1} of ${app.screenshots.length} full size`);
+        const img = document.createElement("img");
+        img.referrerPolicy = "no-referrer";
+        img.decoding = "async";
+        img.loading = i < 2 ? "eager" : "lazy";
+        img.alt = `${title} screenshot ${i + 1}`;
+        img.onerror = () => {
+          btn.remove();
+          if (!strip.children.length) section.remove();
+        };
+        img.src = src;
+        btn.appendChild(img);
+        btn.addEventListener("click", () => openQuickLook(app, i));
+        strip.appendChild(btn);
+      });
+      section.appendChild(strip);
+      body.appendChild(section);
     }
 
     if (app.short_description) {
@@ -2123,62 +2240,29 @@
       body.appendChild(desc);
     }
 
-    // Actions
-    const actions = document.createElement("div");
-    actions.className = "detail-actions";
-    const release = releaseInfo(app, repoUrl);
     if (release) {
-      const dl = createLink(
-        release.url,
-        "btn-action btn-download-release",
-        `${downloadIconSvg()}<span>Download ${escapeHtml(formatReleaseTag(release.tag))}</span>`,
-        `Download ${title} ${release.tag}`
-      );
-      if (release.date) dl.title = `Released ${release.date}`;
-      actions.appendChild(dl);
+      const news = detailSection("What’s new");
+      const row = document.createElement("a");
+      row.className = "detail-release";
+      row.href = release.url;
+      row.target = "_blank";
+      row.rel = "noopener noreferrer";
+      const tag = document.createElement("strong");
+      tag.textContent = release.tag;
+      const when = document.createElement("span");
+      when.textContent = release.date ? `${formatRelativeDate(release.date)} · ${release.date}` : "Latest release";
+      const go = document.createElement("span");
+      go.className = "detail-release-go";
+      go.textContent = "Release notes ↗";
+      row.append(tag, when, go);
+      news.appendChild(row);
+      body.appendChild(news);
     }
-    if (repoUrl) actions.appendChild(createLink(repoUrl, "btn-action", `${githubIconSvg()}<span>Source code</span>`));
-    if (siteUrl && siteUrl !== repoUrl) actions.appendChild(createLink(siteUrl, "btn-action", `${globeIconSvg()}<span>Website</span>`));
-    const copyBtn = document.createElement("button");
-    copyBtn.type = "button";
-    copyBtn.className = "btn-action";
-    copyBtn.innerHTML = `${linkIconSvg()}<span>Copy link</span>`;
-    copyBtn.addEventListener("click", () => copyTextToClipboard(buildAppShareUrl(app), `Copied link to ${title}`));
-    actions.appendChild(copyBtn);
-    body.appendChild(actions);
 
-    // Repository facts
-    const facts = [];
-    if (typeof app._stars === "number") facts.push(["Stars", app._stars.toLocaleString()]);
-    if (typeof app._forks === "number") facts.push(["Forks", app._forks.toLocaleString()]);
-    if (app._license) facts.push(["License", app._license]);
-    if (app._pushedAt) facts.push(["Last commit", `${formatRelativeDate(app._pushedAt)} · ${app._pushedAt.slice(0, 10)}`]);
-    if (release) facts.push(["Latest release", release.date ? `${formatReleaseTag(release.tag)} · ${release.date}` : formatReleaseTag(release.tag)]);
-    if (app._createdAt) facts.push(["Created", formatMonthYear(app._createdAt)]);
-    const factsSection = detailSection("Repository");
-    if (facts.length) {
-      const dl = document.createElement("dl");
-      dl.className = "detail-facts";
-      facts.forEach(([label, value]) => {
-        const item = document.createElement("div");
-        const dt = document.createElement("dt");
-        dt.textContent = label;
-        const dd = document.createElement("dd");
-        dd.textContent = value;
-        item.append(dt, dd);
-        dl.appendChild(item);
-      });
-      factsSection.appendChild(dl);
-    } else {
-      const note = document.createElement("p");
-      note.className = "detail-muted";
-      note.textContent = "Repository statistics are available for GitHub projects only.";
-      factsSection.appendChild(note);
-    }
-    body.appendChild(factsSection);
-
+    // Information list
+    const info = document.createElement("dl");
+    info.className = "detail-info";
     if (app._languages.length) {
-      const langSection = detailSection("Languages");
       const chips = document.createElement("div");
       chips.className = "detail-chips";
       app._languages.forEach((lang) => {
@@ -2194,9 +2278,24 @@
         );
         chips.appendChild(chip);
       });
-      langSection.appendChild(chips);
-      body.appendChild(langSection);
+      info.appendChild(detailInfoRow(app._languages.length > 1 ? "Languages" : "Language", chips));
     }
+    if (app._license) info.appendChild(detailInfoRow("License", app._license));
+    if (typeof app._stars === "number") info.appendChild(detailInfoRow("Stars", app._stars.toLocaleString()));
+    if (typeof app._forks === "number") info.appendChild(detailInfoRow("Forks", app._forks.toLocaleString()));
+    if (app._pushedAt) info.appendChild(detailInfoRow("Last commit", `${formatRelativeDate(app._pushedAt)} · ${app._pushedAt.slice(0, 10)}`));
+    if (app._createdAt) info.appendChild(detailInfoRow("Created", formatMonthYear(app._createdAt)));
+    if (repoUrl) info.appendChild(detailInfoRow("Repository", extractRepoSlug(repoUrl) || repoUrl));
+    const infoSection = detailSection("Information");
+    if (info.children.length) {
+      infoSection.appendChild(info);
+    } else {
+      const note = document.createElement("p");
+      note.className = "detail-muted";
+      note.textContent = "Repository statistics are available for GitHub projects only.";
+      infoSection.appendChild(note);
+    }
+    body.appendChild(infoSection);
 
     if (app._topics.length) {
       const topicSection = detailSection("Topics");
@@ -2221,60 +2320,6 @@
     body.appendChild(footer);
   }
 
-  function renderDetailGallery(gallery, app) {
-    rebuildPreservingFocus(gallery, () => {
-      gallery.replaceChildren();
-      const total = app.screenshots.length;
-      const index = Math.min(state.detailIndex, total - 1);
-      const title = app.title || "App";
-
-      const main = document.createElement("button");
-      main.type = "button";
-      main.className = "detail-shot";
-      main.setAttribute("data-focus-key", "shot");
-      main.setAttribute("aria-label", `Open screenshot ${index + 1} of ${total} full size`);
-      const img = document.createElement("img");
-      img.referrerPolicy = "no-referrer";
-      img.decoding = "async";
-      img.alt = `${title} screenshot ${index + 1}`;
-      img.onerror = () => {
-        const error = document.createElement("div");
-        error.className = "detail-shot-error";
-        error.textContent = "This screenshot couldn’t be loaded.";
-        img.replaceWith(error);
-      };
-      img.src = app.screenshots[index];
-      main.appendChild(img);
-      main.addEventListener("click", () => openQuickLook(app, state.detailIndex));
-      gallery.appendChild(main);
-
-      if (total > 1) {
-        const thumbs = document.createElement("div");
-        thumbs.className = "detail-thumbs";
-        app.screenshots.forEach((src, i) => {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "detail-thumb" + (i === index ? " active" : "");
-          btn.setAttribute("data-focus-key", `thumb:${i}`);
-          btn.setAttribute("aria-label", `Show screenshot ${i + 1} of ${total}`);
-          btn.setAttribute("aria-pressed", String(i === index));
-          const thumbImg = document.createElement("img");
-          thumbImg.src = thumbnailFor(src) || src;
-          thumbImg.alt = "";
-          thumbImg.loading = "lazy";
-          thumbImg.referrerPolicy = "no-referrer";
-          btn.appendChild(thumbImg);
-          btn.addEventListener("click", () => {
-            state.detailIndex = i;
-            renderDetailGallery(gallery, app);
-          });
-          thumbs.appendChild(btn);
-        });
-        gallery.appendChild(thumbs);
-      }
-    });
-  }
-
   function setSearchQuery(text) {
     const input = document.getElementById("search");
     input.value = text;
@@ -2288,6 +2333,416 @@
   function setupDetailPanel() {
     document.getElementById("detail-backdrop").addEventListener("click", closeDetail);
     document.getElementById("detail-close").addEventListener("click", closeDetail);
+  }
+
+  // ===== Discover home =====
+  // Store-style landing page shown while no search, category, language or filter is active.
+  // Featured picks rotate daily; the other rows are computed from the repo statistics.
+  const DAY_MS = 86400000;
+
+  function isDiscoverView() {
+    return (
+      !state.browseAll &&
+      state.activeCategory === "all" &&
+      state.activeLanguages.size === 0 &&
+      !state.query &&
+      state.sort === "stars-desc" &&
+      !state.filterHasScreenshots &&
+      !state.filterHideArchived &&
+      !state.filterFavorites
+    );
+  }
+
+  function dailySeed() {
+    const d = new Date();
+    return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  }
+
+  // Deterministic shuffle (mulberry32), so a day's picks stay the same across reloads
+  function seededShuffle(list, seed) {
+    const out = list.slice();
+    let t = seed >>> 0;
+    const rand = () => {
+      t = (t + 0x6d2b79f5) >>> 0;
+      let r = Math.imul(t ^ (t >>> 15), 1 | t);
+      r ^= r + Math.imul(r ^ (r >>> 7), 61 | r);
+      return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+    };
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  function ageInDays(dateStr) {
+    const ts = Date.parse(dateStr || "");
+    return Number.isNaN(ts) ? Infinity : (Date.now() - ts) / DAY_MS;
+  }
+
+  function primaryCategoryTitle(app) {
+    const cat = state.categoryById.get(app._categoryList[0]);
+    return cat ? cat.title : "";
+  }
+
+  function goBrowse(sort) {
+    state.browseAll = true;
+    if (sort) state.sort = sort;
+    sortMenu.sync();
+    renderSidebar();
+    renderActiveFilters();
+    applyFilters();
+    scrollToTop();
+  }
+
+  function goDiscover() {
+    state.sort = "stars-desc";
+    sortMenu.sync();
+    resetAllFilters();
+    scrollToTop();
+  }
+
+  // A tile opens the details panel; links and buttons inside it keep their own action
+  function makeOpenable(el, app, labelEl) {
+    el.addEventListener("click", (e) => {
+      if (e.target.closest("a, button") && e.target.closest("a, button") !== labelEl) return;
+      openDetail(app);
+    });
+    labelEl.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openDetail(app);
+    });
+  }
+
+  function titleButton(app, className) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = className;
+    btn.textContent = app.title || "Untitled";
+    btn.setAttribute("aria-haspopup", "dialog");
+    return btn;
+  }
+
+  function getAction(app, className) {
+    const repoUrl = sanitizeUrl(app.repo_url);
+    const siteUrl = sanitizeUrl(app.official_site);
+    const release = releaseInfo(app, repoUrl);
+    if (release) return createLink(release.url, className, "Get", `Download ${app.title} ${release.tag}`);
+    const target = repoUrl || siteUrl;
+    return target ? createLink(target, className, "View", `Open ${app.title}`) : null;
+  }
+
+  // Screenshot as an <img>, falling back to thumbnail → original → banner
+  function discoverImage(media, app, className, eager) {
+    const original = app.screenshots[0];
+    const thumb = thumbnailFor(original);
+    let usingThumb = Boolean(thumb);
+    const img = document.createElement("img");
+    img.className = className;
+    img.loading = eager ? "eager" : "lazy";
+    img.decoding = "async";
+    img.referrerPolicy = "no-referrer";
+    img.alt = "";
+    img.onerror = () => {
+      if (usingThumb) {
+        usingThumb = false;
+        img.src = original;
+        return;
+      }
+      img.remove();
+      media.classList.add("is-fallback");
+      media.style.setProperty("--app-accent", avatarColor(app.title || "?"));
+    };
+    img.src = thumb || original;
+    media.appendChild(img);
+  }
+
+  function buildHero(app, label) {
+    const card = document.createElement("article");
+    card.className = "hero-card";
+    card.style.setProperty("--app-accent", avatarColor(app.title || "?"));
+    const media = document.createElement("div");
+    media.className = "hero-media";
+    if (app._hasScreenshots) discoverImage(media, app, "hero-shot", true);
+    else media.classList.add("is-fallback");
+    card.appendChild(media);
+
+    const copy = document.createElement("div");
+    copy.className = "hero-copy";
+    const eyebrow = document.createElement("div");
+    eyebrow.className = "hero-eyebrow";
+    eyebrow.textContent = [label, primaryCategoryTitle(app)].filter(Boolean).join(" · ");
+    const head = document.createElement("div");
+    head.className = "hero-head";
+    head.appendChild(buildAppIcon(app, "hero-icon"));
+    const title = titleButton(app, "hero-title");
+    head.appendChild(title);
+    const desc = document.createElement("p");
+    desc.className = "hero-desc";
+    desc.textContent = (app.short_description || "").trim();
+    const actions = document.createElement("div");
+    actions.className = "hero-actions";
+    const get = getAction(app, "hero-get");
+    if (get) actions.appendChild(get);
+    if (typeof app._stars === "number") {
+      const stars = document.createElement("span");
+      stars.className = "hero-stars";
+      stars.innerHTML = `${starIconSvg(true)} ${escapeHtml(formatStars(app._stars))}`;
+      actions.appendChild(stars);
+    }
+    copy.append(eyebrow, head, desc, actions);
+    card.appendChild(copy);
+    makeOpenable(card, app, title);
+    return card;
+  }
+
+  function buildShotCard(app, meta) {
+    const card = document.createElement("article");
+    card.className = "disc-card";
+    const media = document.createElement("div");
+    media.className = "disc-media";
+    media.style.setProperty("--app-accent", avatarColor(app.title || "?"));
+    if (app._hasScreenshots) discoverImage(media, app, "disc-shot");
+    else media.classList.add("is-fallback");
+    media.appendChild(buildAppIcon(app, "disc-fallback-icon")); // shown only when there is no usable screenshot
+    card.appendChild(media);
+    const row = document.createElement("div");
+    row.className = "disc-row";
+    row.appendChild(buildAppIcon(app, "disc-icon"));
+    const text = document.createElement("div");
+    text.className = "disc-text";
+    const title = titleButton(app, "disc-title");
+    const sub = document.createElement("div");
+    sub.className = "disc-sub";
+    sub.textContent = meta;
+    text.append(title, sub);
+    row.appendChild(text);
+    const get = getAction(app, "get-pill");
+    if (get) row.appendChild(get);
+    card.appendChild(row);
+    makeOpenable(card, app, title);
+    return card;
+  }
+
+  function buildChartRow(app, rank, meta) {
+    const row = document.createElement("article");
+    row.className = "chart-row";
+    const num = document.createElement("span");
+    num.className = "chart-rank";
+    num.textContent = rank == null ? "" : String(rank);
+    if (rank == null) num.hidden = true;
+    row.appendChild(num);
+    row.appendChild(buildAppIcon(app, "chart-icon"));
+    const text = document.createElement("div");
+    text.className = "chart-text";
+    const title = titleButton(app, "chart-title");
+    const sub = document.createElement("div");
+    sub.className = "chart-sub";
+    sub.textContent = meta;
+    text.append(title, sub);
+    row.appendChild(text);
+    const get = getAction(app, "get-pill");
+    if (get) row.appendChild(get);
+    makeOpenable(row, app, title);
+    return row;
+  }
+
+  function discoverSection(title, subtitle, onSeeAll, scrollRow) {
+    const section = document.createElement("section");
+    section.className = "disc-section";
+    const head = document.createElement("div");
+    head.className = "disc-head";
+    const text = document.createElement("div");
+    const h2 = document.createElement("h2");
+    h2.className = "disc-heading";
+    h2.textContent = title;
+    text.appendChild(h2);
+    if (subtitle) {
+      const p = document.createElement("p");
+      p.className = "disc-subheading";
+      p.textContent = subtitle;
+      text.appendChild(p);
+    }
+    head.appendChild(text);
+    const tools = document.createElement("div");
+    tools.className = "disc-tools";
+    if (onSeeAll) {
+      const see = document.createElement("button");
+      see.type = "button";
+      see.className = "disc-see-all";
+      see.textContent = "See all";
+      see.addEventListener("click", onSeeAll);
+      tools.appendChild(see);
+    }
+    if (scrollRow) {
+      ["prev", "next"].forEach((dir) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "disc-arrow";
+        b.setAttribute("aria-label", dir === "prev" ? `Scroll ${title} back` : `Scroll ${title} forward`);
+        b.innerHTML = `<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="${dir === "prev" ? "10 3 5 8 10 13" : "6 3 11 8 6 13"}"/></svg>`;
+        b.addEventListener("click", () => {
+          const row = section.querySelector(".disc-row-scroll, .hero-row");
+          if (row) row.scrollBy({ left: (dir === "prev" ? -1 : 1) * row.clientWidth * 0.8, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+        });
+        tools.appendChild(b);
+      });
+    }
+    head.appendChild(tools);
+    section.appendChild(head);
+    return section;
+  }
+
+  function renderDiscover() {
+    const root = document.getElementById("discover");
+    if (!root || state.discoverBuilt || !state.apps.length) return;
+    state.discoverBuilt = true;
+
+    const seed = dailySeed();
+    const live = state.apps.filter((a) => !a._archived);
+    const picked = new Set();
+    const take = (list, n) => {
+      const out = [];
+      for (const app of list) {
+        if (out.length >= n) break;
+        out.push(app);
+      }
+      return out;
+    };
+    const fragment = document.createDocumentFragment();
+
+    // Featured: well-known apps with screenshots, a new selection every day
+    const featured = take(
+      seededShuffle(live.filter((a) => a._hasScreenshots && (a._stars || 0) >= 1500 && (a._pushedAt ? ageInDays(a._pushedAt) < 400 : true)), seed),
+      6
+    );
+    featured.forEach((a) => picked.add(a));
+    if (featured.length) {
+      const heroSection = document.createElement("section");
+      heroSection.className = "disc-section disc-hero-section";
+      const heroHead = document.createElement("div");
+      heroHead.className = "disc-head";
+      heroHead.innerHTML = '<div><h2 class="disc-heading">Featured</h2><p class="disc-subheading">Hand-picked by the day. Come back tomorrow for new picks.</p></div>';
+      heroSection.appendChild(heroHead);
+      const row = document.createElement("div");
+      row.className = "hero-row";
+      row.tabIndex = 0;
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", "Featured apps");
+      featured.forEach((app) => row.appendChild(buildHero(app, "Featured")));
+      heroSection.appendChild(row);
+      fragment.appendChild(heroSection);
+    }
+
+    // Top rated: most starred, laid out in ranked columns like a store chart
+    const top = take(live.slice().sort((a, b) => (b._stars ?? -1) - (a._stars ?? -1)), 12);
+    const topSection = discoverSection("Top Rated", "The most starred apps on GitHub.", () => goBrowse("stars-desc"));
+    const chart = document.createElement("div");
+    chart.className = "chart-grid";
+    top.forEach((app, i) => chart.appendChild(buildChartRow(app, i + 1, [primaryCategoryTitle(app), `★ ${formatStars(app._stars)}`].filter(Boolean).join(" · "))));
+    topSection.appendChild(chart);
+    fragment.appendChild(topSection);
+
+    // New & noteworthy: repositories created in the last year that already have traction
+    const fresh = take(
+      live
+        .filter((a) => a._createdAt && ageInDays(a._createdAt) <= 365 && (a._stars || 0) >= 50)
+        .sort((a, b) => (b._stars ?? -1) - (a._stars ?? -1)),
+      12
+    );
+    if (fresh.length >= 3) {
+      const section = discoverSection("New & Noteworthy", "Fresh projects from the last year that are already gaining stars.", () => goBrowse("created-desc"), true);
+      const row = document.createElement("div");
+      row.className = "disc-row-scroll";
+      fresh.forEach((app) => row.appendChild(buildShotCard(app, `${primaryCategoryTitle(app)} · ★ ${formatStars(app._stars)} · ${formatRelativeDate(app._createdAt)}`.replace(/^ · /, ""))));
+      section.appendChild(row);
+      fragment.appendChild(section);
+    }
+
+    // Just released: newest tagged releases of popular apps
+    const released = take(
+      live
+        .filter((a) => a._latestRelease && a._latestRelease.published_at && ageInDays(a._latestRelease.published_at) <= 60 && (a._stars || 0) >= 300)
+        .sort((a, b) => b._latestRelease.published_at.localeCompare(a._latestRelease.published_at)),
+      12
+    );
+    if (released.length >= 3) {
+      const section = discoverSection("Just Released", "Popular apps with a new version in the last two months.", () => goBrowse("updated-desc"));
+      const grid = document.createElement("div");
+      grid.className = "chart-grid";
+      released.forEach((app) => grid.appendChild(buildChartRow(app, null, `${formatReleaseTag(app._latestRelease.tag)} · ${formatRelativeDate(app._latestRelease.published_at)}`)));
+      section.appendChild(grid);
+      fragment.appendChild(section);
+    }
+
+    // Hidden gems: smaller projects with screenshots, reshuffled daily
+    const gems = take(
+      seededShuffle(
+        live.filter((a) => !picked.has(a) && a._hasScreenshots && (a._stars || 0) >= 50 && (a._stars || 0) < 1500 && (a._pushedAt ? ageInDays(a._pushedAt) < 365 : false)),
+        seed + 7
+      ),
+      10
+    );
+    if (gems.length >= 3) {
+      const section = discoverSection("Hidden Gems", "Smaller, actively maintained apps worth a look.", null, true);
+      const row = document.createElement("div");
+      row.className = "disc-row-scroll";
+      gems.forEach((app) => row.appendChild(buildShotCard(app, [primaryCategoryTitle(app), `★ ${formatStars(app._stars)}`].filter(Boolean).join(" · "))));
+      section.appendChild(row);
+      fragment.appendChild(section);
+    }
+
+    // Categories
+    const roots = state.categories
+      .filter((c) => !c.parent)
+      .map((c) => ({ cat: c, count: state.apps.filter((a) => a._categorySet.has(c.id) || (state.childrenByParent.get(c.id) || []).some((ch) => a._categorySet.has(ch.id))).length }))
+      .filter((x) => x.count > 0)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 12);
+    const catSection = discoverSection("Browse by Category", "", () => goBrowse());
+    const catGrid = document.createElement("div");
+    catGrid.className = "cat-tiles";
+    roots.forEach(({ cat, count }) => {
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "cat-tile";
+      tile.innerHTML = `<span class="cat-tile-emoji" aria-hidden="true">${escapeHtml(cat.emoji || "📦")}</span><span class="cat-tile-name">${escapeHtml(cat.title)}</span><span class="cat-tile-count">${count} apps</span>`;
+      tile.addEventListener("click", () => {
+        selectCategory(cat.id);
+        scrollToTop();
+      });
+      catGrid.appendChild(tile);
+    });
+    catSection.appendChild(catGrid);
+    fragment.appendChild(catSection);
+
+    const all = document.createElement("div");
+    all.className = "disc-all";
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "btn-primary";
+    allBtn.textContent = `Browse all ${state.apps.length} apps`;
+    allBtn.addEventListener("click", () => goBrowse());
+    all.appendChild(allBtn);
+    fragment.appendChild(all);
+
+    root.replaceChildren(fragment);
+  }
+
+  function toggleDiscoverUI(discover) {
+    const root = document.getElementById("discover");
+    if (root) root.hidden = !discover;
+    const toolbar = document.querySelector(".toolbar");
+    const sentinel = document.getElementById("scroll-sentinel");
+    const loadMoreWrap = document.querySelector(".load-more-wrap");
+    [toolbar, sentinel, loadMoreWrap].forEach((el) => {
+      if (el) el.hidden = discover;
+    });
+    if (discover) {
+      document.getElementById("app-grid").hidden = true;
+      document.getElementById("empty-state").hidden = true;
+      if (state.observer) state.observer.disconnect();
+    }
   }
 
   // ===== Submit an App Modal Logic =====
