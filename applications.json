@@ -519,24 +519,6 @@
     },
     {
       "categories" : [
-        "menubar"
-      ],
-      "icon_url" : "https://jari.lol/rR76J5YsnU.png",
-      "languages" : [
-        "swift",
-        "python",
-        "ruby"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/jariz/Akku",
-      "screenshots" : [
-        "https://jari.lol/8OQmLnyKru.png"
-      ],
-      "short_description" : "The missing macOS bluetooth headset battery indicator app.",
-      "title" : "Akku"
-    },
-    {
-      "categories" : [
         "audio",
         "productivity"
       ],
