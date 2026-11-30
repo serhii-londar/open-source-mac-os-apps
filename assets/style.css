@@ -470,13 +470,9 @@ body {
   transition: background-color 0.12s ease, color 0.12s ease;
 }
 
-.cat-row.has-children .cat-item {
-  padding-right: 4px;
-}
-
-/* Rows without a chevron reserve its space so every count lines up (4 + 2 gap + 26 + 4 margin) */
+/* The chevron sits before the icon; rows without one reserve its slot so all icons line up */
 .cat-row:not(.has-children) .cat-item {
-  padding-right: 36px;
+  padding-left: 36px;
 }
 
 .cat-children .cat-item:hover {
@@ -511,9 +507,9 @@ body {
 }
 
 .cat-toggle {
-  width: 26px;
+  width: 22px;
   height: 28px;
-  margin-right: 4px;
+  margin-left: 2px;
   border-radius: var(--radius-xs);
   border: none;
   background: transparent;
@@ -552,7 +548,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin: 2px 0 6px 12px;
+  margin: 2px 0 6px 36px;
   padding-left: 6px;
   border-left: 1px solid var(--border-strong);
 }
@@ -562,7 +558,7 @@ body {
 }
 
 .cat-item.child {
-  padding: 6px 36px 6px 8px; /* same count column as the parent rows */
+  padding: 6px 10px;
   font-size: 12.5px;
   color: var(--text-secondary);
 }
@@ -2709,6 +2705,16 @@ main {
 
   .cat-item.child {
     padding-left: 10px;
+  }
+
+  /* In the horizontal strip the chevron stays after the label and no icon slot is needed */
+  .cat-row:not(.has-children) .cat-item {
+    padding-left: 10px;
+  }
+
+  .cat-toggle {
+    order: 2;
+    margin: 0 2px;
   }
 
   .toolbar {

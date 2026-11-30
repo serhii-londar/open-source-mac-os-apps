@@ -728,7 +728,7 @@
             else state.expandedCategories.add(cat.id);
             renderSidebar();
           });
-          row.appendChild(toggle);
+          row.insertBefore(toggle, row.firstChild); // chevron before the icon
 
           const list = document.createElement("div");
           list.className = "cat-children";
