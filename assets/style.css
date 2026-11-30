@@ -3744,3 +3744,121 @@ main {
     margin: 0 -18px;
   }
 }
+
+/* ===== Hide / customize sidebar categories ===== */
+.cat-row,
+.cat-subrow {
+  position: relative;
+}
+
+.cat-hide {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-xs);
+  background: var(--bg-elev-solid);
+  color: var(--text-secondary);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px var(--border);
+  transition: opacity 0.12s ease;
+}
+
+.cat-hide:hover {
+  color: var(--accent-text);
+}
+
+/* The count steps aside for the button instead of shifting the layout */
+.cat-row:hover .cat-hide,
+.cat-subrow:hover .cat-hide,
+.cat-hide:focus-visible,
+.sidebar.is-editing .cat-hide {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cat-row:hover .cat-item .count,
+.cat-subrow:hover .cat-item .count,
+.cat-row:focus-within .cat-item .count,
+.cat-subrow:focus-within .cat-item .count,
+.sidebar.is-editing .cat-item .count {
+  opacity: 0;
+}
+
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--border);
+  position: sticky;
+  bottom: -12px;
+  background: var(--bg-elev-solid);
+}
+
+.sidebar-footer-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  padding: 0 4px;
+}
+
+.hidden-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hidden-cat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px dashed var(--border-strong);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.hidden-cat:hover {
+  border-color: var(--accent-text);
+  color: var(--accent-text);
+}
+
+.cat-customize {
+  align-self: flex-start;
+  border: none;
+  background: none;
+  padding: 4px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent-text);
+  cursor: pointer;
+  border-radius: var(--radius-xs);
+}
+
+.cat-customize:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .sidebar-footer,
+  .cat-hide {
+    display: none;
+  }
+}

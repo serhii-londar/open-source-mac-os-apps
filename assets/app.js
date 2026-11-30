@@ -50,6 +50,10 @@
     // Discover home
     browseAll: false,
     discoverBuilt: false,
+
+    // Sidebar customization (stored in this browser)
+    hiddenCategories: new Set(),
+    editingCategories: false,
   };
 
   const LANG_ALIASES = {
@@ -442,6 +446,11 @@
         const arr = JSON.parse(savedFavs);
         if (Array.isArray(arr)) state.favorites = new Set(arr);
       }
+      const savedHidden = localStorage.getItem("hidden_categories");
+      if (savedHidden) {
+        const arr = JSON.parse(savedHidden);
+        if (Array.isArray(arr)) state.hiddenCategories = new Set(arr.filter((id) => typeof id === "string"));
+      }
       const savedView = localStorage.getItem("app_view_mode");
       if (savedView === "grid" || savedView === "compact") {
         state.viewMode = savedView;
@@ -701,7 +710,11 @@
 
       // While searching or filtering, hide categories with no matching apps instead of listing zeros
       const narrowing = Boolean(state.query) || state.activeLanguages.size > 0 || state.filterHasScreenshots || state.filterHideArchived || state.filterFavorites;
-      const visible = (c) => !narrowing || c.id === state.activeCategory || categoryCount(c.id) > 0;
+      const isActiveBranch = (c) =>
+        c.id === state.activeCategory || (state.childrenByParent.get(c.id) || []).some((ch) => ch.id === state.activeCategory);
+      const visible = (c) =>
+        (isActiveBranch(c) || !state.hiddenCategories.has(c.id)) &&
+        (!narrowing || c.id === state.activeCategory || categoryCount(c.id) > 0);
 
       roots.filter(visible).forEach((cat) => {
         const children = (state.childrenByParent.get(cat.id) || [])
@@ -712,6 +725,7 @@
         const row = document.createElement("div");
         row.className = "cat-row";
         row.appendChild(makeCategoryButton(cat, false));
+        row.appendChild(makeHideButton(cat));
         group.appendChild(row);
 
         if (children.length > 0) {
@@ -740,7 +754,12 @@
           list.setAttribute("role", "group");
           list.setAttribute("aria-label", `${cat.title} subcategories`);
           list.hidden = !expanded;
-          children.forEach((child) => list.appendChild(makeCategoryButton(child, true)));
+          children.forEach((child) => {
+            const sub = document.createElement("div");
+            sub.className = "cat-subrow";
+            sub.append(makeCategoryButton(child, true), makeHideButton(child));
+            list.appendChild(sub);
+          });
           group.appendChild(list);
         }
         fragment.appendChild(group);
@@ -748,7 +767,79 @@
 
       nav.replaceChildren(fragment);
     });
+    renderSidebarFooter();
     revealActiveCategory();
+  }
+
+  function saveHiddenCategories() {
+    try {
+      localStorage.setItem("hidden_categories", JSON.stringify(Array.from(state.hiddenCategories)));
+    } catch (e) { /* storage unavailable: hidden for this visit only */ }
+  }
+
+  function makeHideButton(cat) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cat-hide";
+    btn.setAttribute("data-focus-key", `hide:${cat.id}`);
+    btn.setAttribute("aria-label", `Hide ${cat.title} from the sidebar`);
+    btn.title = "Hide from sidebar";
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      state.hiddenCategories.add(cat.id);
+      saveHiddenCategories();
+      showToast(`Hid ${cat.title}. Use Customize to bring it back.`);
+      renderSidebar();
+    });
+    return btn;
+  }
+
+  // "Customize" toggles edit mode; hidden categories can be restored from here
+  function renderSidebarFooter() {
+    const footer = document.getElementById("sidebar-footer");
+    if (!footer) return;
+    const sidebar = document.getElementById("sidebar");
+    sidebar.classList.toggle("is-editing", state.editingCategories);
+    footer.replaceChildren();
+
+    if (state.editingCategories && state.hiddenCategories.size > 0) {
+      const title = document.createElement("div");
+      title.className = "sidebar-footer-title";
+      title.textContent = "Hidden categories";
+      const list = document.createElement("div");
+      list.className = "hidden-cats";
+      Array.from(state.hiddenCategories)
+        .map((id) => state.categoryById.get(id))
+        .filter(Boolean)
+        .sort((a, b) => a.title.localeCompare(b.title))
+        .forEach((cat) => {
+          const chip = document.createElement("button");
+          chip.type = "button";
+          chip.className = "hidden-cat";
+          chip.setAttribute("aria-label", `Show ${cat.title} in the sidebar`);
+          chip.innerHTML = `<span aria-hidden="true">+</span> ${escapeHtml(cat.title)}`;
+          chip.addEventListener("click", () => {
+            state.hiddenCategories.delete(cat.id);
+            saveHiddenCategories();
+            renderSidebar();
+          });
+          list.appendChild(chip);
+        });
+      footer.append(title, list);
+    }
+
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "cat-customize";
+    toggle.setAttribute("aria-pressed", String(state.editingCategories));
+    const hiddenCount = state.hiddenCategories.size;
+    toggle.textContent = state.editingCategories ? "Done" : hiddenCount ? `Customize · ${hiddenCount} hidden` : "Customize";
+    toggle.addEventListener("click", () => {
+      state.editingCategories = !state.editingCategories;
+      renderSidebar();
+    });
+    footer.appendChild(toggle);
   }
 
   function makeCategoryButton(cat, isChild, knownCount) {
