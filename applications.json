@@ -3682,6 +3682,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "keyboard",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bananapie228/click-sound/main/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/bananapie228/click-sound",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that plays real mechanical keyboard switch recordings as you type, with per-app mute and automatic mute during calls.",
+      "title" : "ClickSound"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
