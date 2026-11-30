@@ -10454,6 +10454,24 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://resource.powersoftware.app/product_cover_picture/1/fb46ef1c5f377371cb57b47876a1ead6.png",
+      "languages" : [
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+      "repo_url" : "https://github.com/powersoftware-app/Klaruvo",
+      "screenshots" : [
+        "https://resource.powersoftware.app/product_cover_picture/1/fb46ef1c5f377371cb57b47876a1ead6.png"
+      ],
+      "short_description" : "Remove watermarks and unwanted objects, make cutouts and upscale photos entirely on your own Mac, with no upload and no account.",
+      "title" : "Klaruvo"
+    },
+    {
+      "categories" : [
         "notes",
         "productivity"
       ],
