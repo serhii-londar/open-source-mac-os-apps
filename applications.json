@@ -2169,16 +2169,15 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/bitwarden/brand/master/icons/256x256.png",
+      "icon_url" : "https://cdn.rawgit.com/cozy/cozy-guidelines/master/templates/cozy_logo_small.svg",
       "languages" : [
-        "typescript"
+        "typescript",
+        "javascript"
       ],
       "official_site" : "https://bitwarden.com/",
-      "repo_url" : "https://github.com/bitwarden/desktop",
+      "repo_url" : "https://github.com/cozy/cozy-pass-web",
       "screenshots" : [
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/desktop-macos-vault.png",
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/mobile-ios-myvault.png",
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/cli-macos.png"
+        "https://raw.githubusercontent.com/cozy/cozy-pass-web/master/stores/cozy/screenshots/en/screenshot01.png"
       ],
       "short_description" : "Cross-platform password management solutions for individuals, teams, and business organizations. ",
       "title" : "Bitwarden"
