@@ -3166,7 +3166,7 @@
     const issuesEl = document.getElementById("submit-issues");
     const field = (id) => document.getElementById(id);
 
-    const fields = ["sub-title", "sub-repo", "sub-categories", "sub-languages", "sub-desc", "sub-icon", "sub-site", "sub-screenshots"];
+    const fields = ["sub-title", "sub-repo", "sub-categories", "sub-languages", "sub-desc", "sub-icon", "sub-site", "sub-appstore", "sub-screenshots"];
     const touched = new Set();
     let attemptedCopy = false;
 
