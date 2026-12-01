@@ -23199,6 +23199,27 @@
     },
     {
       "categories" : [
+        "notes",
+        "productivity",
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/r3dbars/transcripted/main/docs/assets/app-icon-options/website/icon-light.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://transcripted.app",
+      "repo_url" : "https://github.com/r3dbars/transcripted",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/r3dbars/transcripted/main/docs/screenshots/launch/transcripted-meetings.png",
+        "https://raw.githubusercontent.com/r3dbars/transcripted/main/docs/screenshots/launch/transcripted-dictations.png",
+        "https://raw.githubusercontent.com/r3dbars/transcripted/main/docs/screenshots/launch/transcripted-agent.png"
+      ],
+      "short_description" : "Local-first Mac menubar app for meeting notes and hold-to-talk dictation, saved as plain Markdown, with a read-only MCP server.",
+      "title" : "Transcripted"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/wiltodelta/translate-like-me/main/Resources/appicon_1024.png",
