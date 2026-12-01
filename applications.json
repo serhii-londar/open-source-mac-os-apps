@@ -15730,6 +15730,26 @@
     },
     {
       "categories" : [
+        "video",
+        "subtitles"
+      ],
+      "icon_url" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/a0/f9/e0a0f9e4-422b-f654-45ab-40200d464eec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://opencaptions.app",
+      "repo_url" : "https://github.com/leogaudin/opencaptions",
+      "screenshots" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/fkM9wCifCfzC0ROSUvJy2g/1280x800bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/93hMVLKXd01stbtI3DHLwQ/1280x800bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/H_U4qbSSNsuMdEW--27pVg/1280x800bb.png"
+      ],
+      "short_description" : "Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded.",
+      "title" : "OpenCaptions"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
