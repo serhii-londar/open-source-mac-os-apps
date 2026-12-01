@@ -12,7 +12,7 @@
     <a href="https://t.me/opensourcemacosapps"><img alt="Telegram Channel" src="https://img.shields.io/badge/Telegram-Channel-blue.svg" /></a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Apps-1472-blue" alt="Total Apps"/>
+    <img src="https://img.shields.io/badge/Total%20Apps-1471-blue" alt="Total Apps"/>
     <img src="https://img.shields.io/badge/Categories-53-green" alt="Categories"/>
     <img src="https://img.shields.io/badge/Last%20Updated-December%201,%202026-orange" alt="Last Updated"/>
   </p>
@@ -44,9 +44,9 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 | Metric | Count |
 |--------|-------|
-| 📱 Total Applications | 1472 |
+| 📱 Total Applications | 1471 |
 | 📂 Categories | 53 |
-| 🔝 Top Languages | Swift: 834 • TypeScript: 199 • Rust: 165 • JavaScript: 156 • Objective-C: 145 |
+| 🔝 Top Languages | Swift: 834 • TypeScript: 199 • Rust: 165 • JavaScript: 156 • Objective-C: 144 |
 
 ## Contents
 - [AI](#ai)
@@ -2129,7 +2129,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="utilities"/>
 
-### 🛠️ Utilities (417)
+### 🛠️ Utilities (416)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - Open-source automated time tracker that tracks how you spend time on your devices. ([Website](https://activitywatch.net)) — `Python` `TypeScript`
 - [Adieu](https://github.com/lijunyu726/adieu) - Free uninstaller and cleaner that explains why each item can be removed. Also reviews app leftovers, large files, developer caches and Git worktrees. ([Website](https://adieu.lijunyu.com.cn)) — `Swift`
@@ -2196,7 +2196,6 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Claudoscope](https://github.com/cordwainersmith/claudoscope) - Menu bar app for Claude Code session analytics with real-time secret detection, config health linting, and token/cost tracking. ([Website](https://claudoscope.com/)) — `Swift`
 - [ClawTank](https://github.com/HMAKT99/ClawTank) - RDP server for macOS: connect to your Mac, including a headless Mac mini, from Windows App, mstsc, iPad or FreeRDP with hardware H.264 video, a virtual display sized to the client window, audio, clipboard and file copy. — `Rust` `Swift`
 - [Cleanzo](https://github.com/echoVic/cleanzo) - Open-source cleaner for macOS and Windows that shows system and disk usage and clears caches, large files and idle build output after review. ([Website](https://cleanzo.echovic.com/en/)) — `Go` `TypeScript`
-- [Clear Clipboard Text Format](https://github.com/LumingYin/ClipboardClear) - Easily clear the format of your clipboard text with Clear Clipboard Text Format. ([Website](https://apps.apple.com/app/clear-clipboard-text-format/id1322855232)) — `Objective-C`
 - [Clipbara](https://github.com/mobrava/Clipbara) - Paste-like clipboard manager with pinboards, Quick Look previews, search, and one-click copying. ([Website](https://github.com/mobrava/Clipbara)) — `Swift`
 - [Clipboard Router](https://github.com/ibrolord/clipboard-router) - Native macOS clipboard manager with searchable history, text transforms, paste queues, reviewed actions, and an encrypted Vault. ([Website](https://ibrolord.github.io/clipboard-router-releases/)) — `Swift`
 - [ClipFlow](https://github.com/praneeth552/clipflow) - Clipboard history manager for macOS with terminal-style navigation, image previews, and cursor-following popup. ([Website](https://github.com/praneeth552/clipflow)) — `Swift`
