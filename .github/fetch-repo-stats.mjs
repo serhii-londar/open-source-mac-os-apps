@@ -203,6 +203,16 @@ function readApps() {
   return JSON.parse(rawText).applications || [];
 }
 
+// generated_at is the time of the last full refresh: --missing-only runs keep it, so the workflow
+// can tell when the stored stats are stale and a full refresh is due
+function readGeneratedAt() {
+  try {
+    return JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).generated_at || new Date().toISOString();
+  } catch {
+    return new Date().toISOString();
+  }
+}
+
 function readExistingRepos() {
   if (!fs.existsSync(STATS_PATH)) return {};
   try {
@@ -235,13 +245,7 @@ async function main() {
   const wantedKeys = new Set(uniqueMap.keys());
 
   if (process.argv.includes("--reformat-only")) {
-    let generatedAt = new Date().toISOString();
-    try {
-      generatedAt = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).generated_at || generatedAt;
-    } catch {
-      /* keep current time */
-    }
-    const count = writeStats(existingRepos, wantedKeys, generatedAt);
+    const count = writeStats(existingRepos, wantedKeys, readGeneratedAt());
     console.log(`Reformatted repo-stats.json (${count} repositories)`);
     return;
   }
@@ -253,17 +257,12 @@ async function main() {
   }
 
   const missingOnly = process.argv.includes("--missing-only");
+  const previousGeneratedAt = readGeneratedAt();
   const allItems = Array.from(uniqueMap.values()).filter((item) => !missingOnly || !existingRepos[item.key]);
 
   if (missingOnly && allItems.length === 0) {
-    // Nothing new: keep the stored timestamp so the file only changes when a repository was added or dropped
-    let generatedAt = new Date().toISOString();
-    try {
-      generatedAt = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).generated_at || generatedAt;
-    } catch {
-      /* keep current time */
-    }
-    const count = writeStats(existingRepos, wantedKeys, generatedAt);
+    // Nothing new: the file only changes when a repository was dropped
+    const count = writeStats(existingRepos, wantedKeys, readGeneratedAt());
     console.log(`No new repositories, kept ${count} entries in repo-stats.json`);
     return;
   }
@@ -311,7 +310,7 @@ async function main() {
   }
 
   // Repositories no longer listed in applications.json are dropped
-  const count = writeStats(results, wantedKeys, new Date().toISOString());
+  const count = writeStats(results, wantedKeys, missingOnly ? previousGeneratedAt : new Date().toISOString());
   console.log(`Saved metadata for ${count} repositories to repo-stats.json`);
 }
 

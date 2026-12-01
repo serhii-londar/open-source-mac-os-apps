@@ -78,9 +78,7 @@ jobs:
       - name: Generate files and push
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          # Pushes only add repositories that are missing from repo-stats.json. The daily schedule
-          # (and a manual run with full_refresh) refreshes the stars, releases etc. of all of them.
-          STATS_ARGS: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.full_refresh)) && '--missing-only' || '' }}
+          FULL_REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.full_refresh) }}
         run: |
           set -euo pipefail
           git config user.name "serhii-londar"
@@ -93,7 +91,15 @@ jobs:
           keep="$RUNNER_TEMP/keep"
           mkdir -p "$keep"
           cp -R thumbs "$keep/thumbs"
-          node ./.github/fetch-repo-stats.mjs ${STATS_ARGS}
+          # Pushes only add repositories missing from repo-stats.json. The stars, releases etc. of all
+          # repositories are refreshed by the daily schedule, a manual full_refresh run, or, so that a
+          # refresh is never lost when GitHub drops a queued run in favour of a newer push, by any run
+          # once the last full refresh (generated_at) is more than 20 hours old.
+          stats_args="--missing-only"
+          if [ "$FULL_REFRESH" = "true" ] || [ "$(node -p "(Date.now() - Date.parse(require('./repo-stats.json').generated_at)) / 36e5 > 20")" = "true" ]; then
+            stats_args=""
+          fi
+          node ./.github/fetch-repo-stats.mjs ${stats_args}
           cp repo-stats.json "$keep/repo-stats.json"
 
           for attempt in 1 2 3 4 5; do
