@@ -15496,7 +15496,8 @@
       "official_site" : "https://olympus.marsnext.in",
       "repo_url" : "https://github.com/martianacademy/olympus-coder",
       "screenshots" : [
-        "https://raw.githubusercontent.com/martianacademy/olympus-coder/main/docs/screenshots/unified-panels-dark.png"
+        "https://raw.githubusercontent.com/martianacademy/olympus-coder/main/docs/screenshots/hero-code-mode.png",
+        "https://raw.githubusercontent.com/martianacademy/olympus-coder/main/docs/screenshots/phone-chat.png"
       ],
       "short_description" : "Desktop workbench for running Claude Code, Codex and other ACP coding agents with shared project memory, git worktrees and per-turn checkpoints.",
       "title" : "Olympus Coder"
