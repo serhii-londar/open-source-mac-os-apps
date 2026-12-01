@@ -15692,7 +15692,8 @@
       ],
       "short_description" : "Free Advanced Android File Transfer Application for macOS",
       "title" : "Open mtp"
-    }     {
+    },
+    {
       "categories" : [
         "utilities",
         "system"
@@ -15710,7 +15711,7 @@
       ],
       "short_description" : "Cross-platform open-source app store built on top of GitHub Releases with 204+ curated FOSS apps, SHA-256 verification, and one-click updates.",
       "title" : "Open Source Store"
-    }, ,
+    }, 
     {
       "categories" : [
         "productivity"
