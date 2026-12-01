@@ -29,7 +29,7 @@
     "keyboard" : 21,
     "mail" : 14,
     "medical" : 2,
-    "menubar" : 159,
+    "menubar" : 160,
     "music" : 20,
     "news" : 5,
     "notes" : 33,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-11-30T18:56:17Z",
-  "total_apps" : 1472,
+  "generated_at" : "2026-12-01T09:33:20Z",
+  "total_apps" : 1473,
   "total_categories" : 53
 }
