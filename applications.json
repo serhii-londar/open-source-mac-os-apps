@@ -6847,16 +6847,22 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/spieglt/FlyingCarpet/master/icons/Windows/fc.ico",
+      "icon_url" : "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/Apple/macOS/FlyingCarpet/Assets.xcassets/AppIcon.appiconset/fc1024.png",
       "languages" : [
-        "go"
+        "rust",
+        "swift",
+        "kotlin"
       ],
       "official_site" : "https://adequate.systems/",
       "repo_url" : "https://github.com/spieglt/flyingcarpet",
       "screenshots" : [
-        "https://raw.githubusercontent.com/spieglt/FlyingCarpet/master/pictures/macDemo.png"
+        "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/windows.png",
+        "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/android.png",
+        "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/ios.png",
+        "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/linux.png",
+        "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/mac.png"
       ],
-      "short_description" : "cross-platform file transfer over ad-hoc wifi, like AirDrop but for Mac/Windows/Linux.",
+      "short_description" : "Cross-platform AirDrop. File transfer between Android, iOS, Linux, macOS, and Windows over ad hoc WiFi. No network infrastructure required, just two devices with WiFi chips (and optionally Bluetooth).",
       "title" : "Flying Carpet"
     },
     {
