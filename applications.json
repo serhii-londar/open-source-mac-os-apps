@@ -3577,22 +3577,6 @@
     },
     {
       "categories" : [
-        "utilities"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "objective_c"
-      ],
-      "official_site" : "https://apps.apple.com/app/clear-clipboard-text-format/id1322855232",
-      "repo_url" : "https://github.com/LumingYin/ClipboardClear",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/LumingYin/ClipboardClear/master/screenshot.jpg"
-      ],
-      "short_description" : "Easily clear the format of your clipboard text with Clear Clipboard Text Format.",
-      "title" : "Clear Clipboard Text Format"
-    },
-    {
-      "categories" : [
         "security"
       ],
       "icon_url" : "https://raw.githubusercontent.com/craigjbass/clearancekit/main/docs/logo.png",
