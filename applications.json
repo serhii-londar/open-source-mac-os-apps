@@ -25672,6 +25672,24 @@
       ],
       "short_description" : "Keep an eye on what's happening on your machine and in the world. ",
       "title" : "Übersicht"
+    },
+    {
+      "categories" : [
+        "video",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AmirS2411/agentcut/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/AmirS2411/agentcut",
+      "repo_url" : "https://github.com/AmirS2411/agentcut",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/AmirS2411/agentcut/main/docs/cover.png",
+        "https://raw.githubusercontent.com/AmirS2411/agentcut/main/docs/live-render.jpg"
+      ],
+      "short_description" : "Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide.",
+      "title" : "AgentCut"
     }
   ]
 }
