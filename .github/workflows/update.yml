@@ -32,7 +32,7 @@ permissions:
 env:
   # Quiet period after the last push to master before anything is generated.
   # Merging several pull requests in a row therefore results in one run, not one per merge.
-  DEBOUNCE_SECONDS: 300
+  DEBOUNCE_SECONDS: 180
 
 jobs:
   # Waits for the quiet period. A newer push cancels this job (and so the `update` job that needs it),
