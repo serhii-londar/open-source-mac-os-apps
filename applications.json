@@ -1471,7 +1471,7 @@
         "python",
         "javascript"
       ],
-      "official_site" : "https://fabriziodegni.com/AudioEnhancerMAX/",
+      "official_site" : "https://www.fabriziodegni.com/AudioEnhancerMAX/",
       "repo_url" : "https://github.com/sev7enITA/AudioEnhancerMAX",
       "screenshots" : [
         "https://raw.githubusercontent.com/sev7enITA/AudioEnhancerMAX/main/web/img/governance/03-precision-editor.png",
@@ -3599,7 +3599,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://craigjbass.github.io/clearancekit",
+      "official_site" : "https://craigjbass.github.io/clearancekit/",
       "repo_url" : "https://github.com/craigjbass/clearancekit",
       "screenshots" : [
 
@@ -3616,7 +3616,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://bysiber.github.io/cleardisk",
+      "official_site" : "https://bysiber.github.io/cleardisk/",
       "repo_url" : "https://github.com/bysiber/cleardisk",
       "screenshots" : [
         "https://raw.githubusercontent.com/bysiber/cleardisk/main/assets/showcase.png"
@@ -7769,7 +7769,7 @@
       "languages" : [
         "javascript"
       ],
-      "official_site" : "https://www.gitify.io/",
+      "official_site" : "https://gitify.io/",
       "repo_url" : "https://github.com/manosim/gitify",
       "screenshots" : [
         "https://raw.githubusercontent.com/manosim/gitify/main/assets/images/press.png"
@@ -7892,7 +7892,7 @@
         "rust",
         "swift"
       ],
-      "official_site" : "https://github.com/NeoPanic/Glim",
+      "official_site" : "https://github.com/glimapp/glim",
       "repo_url" : "https://github.com/NeoPanic/Glim",
       "screenshots" : [
         "https://raw.githubusercontent.com/NeoPanic/Glim/main/assets/readme/workspace.png"
@@ -8694,7 +8694,7 @@
         "typescript",
         "go"
       ],
-      "official_site" : "https://gethopp.app/",
+      "official_site" : "https://www.gethopp.app/",
       "repo_url" : "https://github.com/gethopp/hopp",
       "screenshots" : [
         "https://docs.gethopp.app/_astro/screenshare.w05eQI3z_7tfaK.webp"
@@ -9622,7 +9622,7 @@
         "typescript",
         "vue"
       ],
-      "official_site" : "https://jet-pilot.app",
+      "official_site" : "https://www.jet-pilot.app/",
       "repo_url" : "https://github.com/unxsist/jet-pilot",
       "screenshots" : [
         "https://www.jet-pilot.app/images/app/clusters-hub-dark-1280.webp",
@@ -11600,7 +11600,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://schlaubischlump.github.io/LocationSimulator",
+      "official_site" : "https://schlaubischlump.github.io/LocationSimulator/",
       "repo_url" : "https://github.com/Schlaubischlump/LocationSimulator",
       "screenshots" : [
         "https://raw.githubusercontent.com/Schlaubischlump/LocationSimulator/master/Preview/screenshot.png"
@@ -14884,7 +14884,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://www.notch.website/",
+      "official_site" : "https://notch.website/",
       "repo_url" : "https://github.com/cyrus-cai/notchi",
       "screenshots" : [
         "https://raw.githubusercontent.com/cyrus-cai/notchi/master/.github/shots/verb-ask.jpg",
@@ -15737,7 +15737,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://getopenclip.app",
+      "official_site" : "https://www.getopenclip.app/",
       "repo_url" : "https://github.com/ganeshmshetty/openclip",
       "screenshots" : [
         "https://raw.githubusercontent.com/ganeshmshetty/openclip/main/assets/search-palette.png",
@@ -15929,7 +15929,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://larryxiao.github.io/openquack",
+      "official_site" : "https://larryxiao.github.io/openquack/",
       "repo_url" : "https://github.com/larryxiao/openquack",
       "screenshots" : [
         "https://raw.githubusercontent.com/larryxiao/openquack/main/docs/images/banner.png"
@@ -19581,7 +19581,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://screenhint.com",
+      "official_site" : "https://www.screenhint.com/",
       "repo_url" : "https://github.com/salemhilal/ScreenHint",
       "screenshots" : [
         "https://raw.githubusercontent.com/salemhilal/screenhint-site/main/src/static/img/features/screenhint-in-action.png",
@@ -19855,7 +19855,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://seshka.dev",
+      "official_site" : "https://www.seshka.dev/",
       "repo_url" : "https://github.com/jigjoy-ai/seshka",
       "screenshots" : [
         "https://raw.githubusercontent.com/jigjoy-ai/seshka/main/docs/screenshot.png"
@@ -19955,7 +19955,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://ssbun.github.io/Shark",
+      "official_site" : "https://ssbun.github.io/Shark/",
       "repo_url" : "https://github.com/SSBun/Shark",
       "screenshots" : [
 
@@ -20164,7 +20164,7 @@
       "languages" : [
         "rust"
       ],
-      "official_site" : "https://shuffleapp.co",
+      "official_site" : "https://www.shuffleapp.co/",
       "repo_url" : "https://github.com/WizenPainter/shuffle",
       "screenshots" : [
 
@@ -21356,7 +21356,7 @@
         "rust",
         "typescript"
       ],
-      "official_site" : "https://stik.ink",
+      "official_site" : "https://www.stik.ink/",
       "repo_url" : "https://github.com/0xMassi/stik_app",
       "screenshots" : [
 
@@ -22036,7 +22036,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://talkflow.live",
+      "official_site" : "https://www.talkflow.live/",
       "repo_url" : "https://github.com/saamirkhrl/talkflow",
       "screenshots" : [
 
@@ -22175,7 +22175,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://tbd.yt/",
+      "official_site" : "https://www.tbd.yt/",
       "repo_url" : "https://github.com/eliorpom-cmd/to-be-downloaded",
       "screenshots" : [
         "https://raw.githubusercontent.com/eliorpom-cmd/to-be-downloaded/main/docs/assets/hero.png",
@@ -24563,7 +24563,7 @@
         "swift"
       ],
       "macos_version" : "14.0",
-      "official_site" : "https://jipika.github.io/WaifuX",
+      "official_site" : "https://jipika.github.io/WaifuX/",
       "repo_url" : "https://github.com/jipika/WaifuX",
       "screenshots" : [
         "https://raw.githubusercontent.com/jipika/WaifuX/main/screenshots/home.png",
@@ -24787,7 +24787,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://whatcable.uk",
+      "official_site" : "https://www.whatcable.uk/",
       "repo_url" : "https://github.com/darrylmorley/whatcable",
       "screenshots" : [
         "https://raw.githubusercontent.com/darrylmorley/whatcable/main/docs/screenshot.webp"
