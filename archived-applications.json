@@ -37,6 +37,24 @@
       ],
       "short_description" : "Easily clear the format of your clipboard text with Clear Clipboard Text Format.",
       "title" : "Clear Clipboard Text Format"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-01",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "ruby"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/diogosantos/WallpaperMenu",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS menubar application for navigation through beautiful pictures on the web and set them up as your desktop image. ",
+      "title" : "WallpaperMenu"
     }
   ]
 }
