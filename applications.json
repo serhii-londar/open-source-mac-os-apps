@@ -25309,6 +25309,24 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/lls-hcr/yamoxy/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://mizuki.ch/documentation/yamoxy/",
+      "repo_url" : "https://github.com/lls-hcr/yamoxy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/lls-hcr/yamoxy/main/Sources/KidSafeCore/Resources/shot-en-menu.png",
+        "https://raw.githubusercontent.com/lls-hcr/yamoxy/main/Sources/KidSafeCore/Resources/shot-en-social.jpg",
+        "https://raw.githubusercontent.com/lls-hcr/yamoxy/main/Sources/KidSafeCore/Resources/shot-en-dashboard.png"
+      ],
+      "short_description" : "Menu bar parental control for the whole Mac, built on Privoxy: blocks unwanted websites and schedules social networks.",
+      "title" : "Yamoxy"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
