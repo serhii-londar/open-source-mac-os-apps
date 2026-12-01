@@ -1145,6 +1145,10 @@
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>';
   }
 
+  function appStoreIconSvg() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>';
+  }
+
   function shareIconSvg() {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
   }
@@ -1245,6 +1249,7 @@
 
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
+    const storeUrl = sanitizeUrl(app.app_store_url);
     const title = app.title || "Untitled";
 
     // Media: first screenshot (opens Quick Look) or a banner
@@ -1443,6 +1448,9 @@
       links.appendChild(repo);
     } else if (siteUrl) {
       links.appendChild(createLink(siteUrl, "btn-action btn-repo", `${globeIconSvg()}<span class="btn-label">Website</span>`, `${title} website`));
+    }
+    if (storeUrl) {
+      links.appendChild(createLink(storeUrl, "btn-action btn-repo", `${appStoreIconSvg()}<span class="btn-label">App Store</span>`, `${title} on the Mac App Store`));
     }
     const detailsBtn = document.createElement("button");
     detailsBtn.type = "button";
@@ -2031,6 +2039,7 @@
     actionsEl.innerHTML = "";
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
+    const storeUrl = sanitizeUrl(app.app_store_url);
 
     if (app._latestRelease && app._latestRelease.tag) {
       const releaseUrl = sanitizeUrl(app._latestRelease.url) || (repoUrl ? `${repoUrl.replace(/\/$/, "")}/releases/latest` : null);
@@ -2070,6 +2079,14 @@
       a.target = "_blank";
       a.rel = "noopener noreferrer";
       a.innerHTML = `${globeIconSvg()}<span>Website</span>`;
+      actionsEl.appendChild(a);
+    }
+    if (storeUrl) {
+      const a = document.createElement("a");
+      a.href = storeUrl;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.innerHTML = `${appStoreIconSvg()}<span>App Store</span>`;
       actionsEl.appendChild(a);
     }
 
@@ -2225,6 +2242,7 @@
     if (!app) return;
     const repoUrl = sanitizeUrl(app.repo_url);
     const siteUrl = sanitizeUrl(app.official_site);
+    const storeUrl = sanitizeUrl(app.app_store_url);
     const title = app.title || "Untitled";
     const release = releaseInfo(app, repoUrl);
 
@@ -2262,9 +2280,12 @@
       cta.appendChild(dl);
     } else if (repoUrl || siteUrl) {
       cta.appendChild(createLink(repoUrl || siteUrl, "detail-get", `${repoUrl ? githubIconSvg() : globeIconSvg()}<span>${repoUrl ? "View source" : "Visit website"}</span>`));
+    } else if (storeUrl) {
+      cta.appendChild(createLink(storeUrl, "detail-get", `${appStoreIconSvg()}<span>Get on App Store</span>`));
     }
     if (repoUrl && release) cta.appendChild(createLink(repoUrl, "detail-secondary", `${githubIconSvg()}<span>Source</span>`));
     if (siteUrl && siteUrl !== repoUrl) cta.appendChild(createLink(siteUrl, "detail-secondary", `${globeIconSvg()}<span>Website</span>`));
+    if (storeUrl && (repoUrl || siteUrl)) cta.appendChild(createLink(storeUrl, "detail-secondary", `${appStoreIconSvg()}<span>App Store</span>`));
     const copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "detail-secondary";
@@ -2752,7 +2773,7 @@
     const siteUrl = sanitizeUrl(app.official_site);
     const release = releaseInfo(app, repoUrl);
     if (release) return createLink(release.url, className, "Get", `Download ${app.title} ${release.tag}`);
-    const target = repoUrl || siteUrl;
+    const target = repoUrl || siteUrl || sanitizeUrl(app.app_store_url);
     return target ? createLink(target, className, "View", `Open ${app.title}`) : null;
   }
 
@@ -3158,6 +3179,7 @@
         languages: splitList(field("sub-languages").value).map(storedLanguageKey),
         icon: field("sub-icon").value.trim(),
         site: field("sub-site").value.trim(),
+        appStore: field("sub-appstore").value.trim(),
         screenshots: splitList(field("sub-screenshots").value),
       };
     }
@@ -3206,13 +3228,18 @@
       if (form.icon) checkImage(form.icon, "sub-icon", "The icon URL");
       form.screenshots.forEach((url, i) => checkImage(url, "sub-screenshots", `Screenshot ${i + 1}`));
       if (form.site && !sanitizeUrl(form.site)) add("sub-site", "error", "The website must be a full https:// address.");
+      if (form.appStore) {
+        if (!sanitizeUrl(form.appStore)) add("sub-appstore", "error", "The App Store link must be a full https:// address.");
+        else if (!/^https:\/\/(apps|itunes)\.apple\.com\//i.test(form.appStore)) add("sub-appstore", "warning", "This does not look like an apps.apple.com link. Use the official website field for other sites.");
+      }
 
       return issues;
     }
 
     // Same keys and order as entries in applications.json
     function buildEntry(form) {
-      return {
+      const entry = {
+        app_store_url: form.appStore,
         categories: form.categories,
         icon_url: form.icon,
         languages: form.languages,
@@ -3222,6 +3249,8 @@
         short_description: form.desc,
         title: form.title,
       };
+      if (!entry.app_store_url) delete entry.app_store_url;
+      return entry;
     }
 
     function render() {

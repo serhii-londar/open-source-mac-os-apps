@@ -17,6 +17,7 @@ Please ensure your pull request adheres to the following guidelines:
                 "Language name"
             ],
             "official_site": "Official site link",
+            "app_store_url": "Optional Mac App Store link (apps.apple.com)",
             "repo_url": "Link to repository",
             "screenshots": [
                 "Screenshot url 1",
@@ -26,6 +27,7 @@ Please ensure your pull request adheres to the following guidelines:
             "title": "Name of application"
         }
 ```
+- `app_store_url` is optional. Use it for the Mac App Store page of the app; keep `official_site` for the project's own website.
 - Categories are generated automatically from the `categories` field in [applications.json](https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/applications.json). To use a child category (subcategory), use the `parent/child` format (e.g. `"development/git"`, `"development/ios--macos"` or `"development/ios/macos"`, `"editors/markdown"`). New categories or improvements to existing categorization are welcome!
 - Keep descriptions short and simple, but descriptive.
 - End all descriptions with a full stop/period.
