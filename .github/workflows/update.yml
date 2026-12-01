@@ -2,8 +2,9 @@ name: Update README and Stats
 
 # One job regenerates everything derived from applications.json, in order:
 #   1. repo-stats.json   (.github/fetch-repo-stats.mjs)
-#   2. thumbs/           (.github/generate-thumbnails.mjs)
-#   3. README.md, api.json, index.html, applications.json (.github/main.swift, reads repo-stats.json)
+#   2. README.md, api.json, index.html, applications.json (.github/main.swift, reads repo-stats.json
+#      and normalizes screenshot URLs in applications.json)
+#   3. thumbs/           (.github/generate-thumbnails.mjs, keyed by the normalized screenshot URLs, so after step 2)
 # and pushes them as a single commit.
 on:
   push:
@@ -62,6 +63,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          # The newest master, not the revision that triggered the run: a push queued behind a
+          # full refresh must start from the refreshed repo-stats.json, not from an older one
+          ref: master
           fetch-depth: 0
 
       - uses: actions/setup-node@v4
@@ -84,25 +88,27 @@ jobs:
 
           generated=(README.md api.json applications.json index.html repo-stats.json thumbs)
 
-          # Step 1 + 2: the slow, network-bound part. Done once, and kept in $RUNNER_TEMP
-          # so a rejected push can start over from the newest master without refetching.
+          # The slow, network-bound parts are kept in $RUNNER_TEMP, so a rejected push can start
+          # over from the newest master without fetching or downloading everything again.
+          keep="$RUNNER_TEMP/keep"
+          mkdir -p "$keep"
+          cp -R thumbs "$keep/thumbs"
           node ./.github/fetch-repo-stats.mjs ${STATS_ARGS}
-          node ./.github/generate-thumbnails.mjs
-          mkdir -p "$RUNNER_TEMP/keep"
-          cp repo-stats.json "$RUNNER_TEMP/keep/"
-          rm -rf "$RUNNER_TEMP/keep/thumbs" && cp -R thumbs "$RUNNER_TEMP/keep/thumbs"
+          cp repo-stats.json "$keep/repo-stats.json"
 
           for attempt in 1 2 3 4 5; do
-            # Step 3: README, api.json, site blocks. Always built from the newest master, so the
-            # generated files can never be committed on top of an outdated applications.json.
+            # Always built from the newest master, so the generated files can never be committed
+            # on top of an outdated applications.json.
             git fetch --quiet origin master
             git reset --hard --quiet origin/master
-            cp "$RUNNER_TEMP/keep/repo-stats.json" repo-stats.json
-            rm -rf thumbs && cp -R "$RUNNER_TEMP/keep/thumbs" thumbs
+            cp "$keep/repo-stats.json" repo-stats.json
             # Drop stats of repositories removed from applications.json since the fetch, add new ones
             node ./.github/fetch-repo-stats.mjs --missing-only
-            node ./.github/generate-thumbnails.mjs
             swift ./.github/main.swift
+            # After main.swift: thumbnails are keyed by the screenshot URLs it normalized
+            rm -rf thumbs && cp -R "$keep/thumbs" thumbs
+            node ./.github/generate-thumbnails.mjs
+            rm -rf "$keep/thumbs" && cp -R thumbs "$keep/thumbs"
 
             git add -A -- "${generated[@]}"
             if git diff --cached --quiet; then
