@@ -16668,6 +16668,23 @@
     {
       "categories" : [
         "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mossfinch/perch/main/perch-logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/mossfinch/perch",
+      "repo_url" : "https://github.com/mossfinch/perch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mossfinch/perch/main/perch-demo.gif"
+      ],
+      "short_description" : "Shows coding agent status in the MacBook notch and suggests 30-second stretches while agents work.",
+      "title" : "Perch"
+    },
+    {
+      "categories" : [
+        "menubar",
         "system"
       ],
       "icon_url" : "",
