@@ -4,7 +4,7 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "https://play0ad.com/wp-content/themes/nova/images/logo.png",
+      "icon_url" : "",
       "languages" : [
         "cpp"
       ],
@@ -19271,16 +19271,16 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/SabakiHQ/Sabaki/master/logo.png",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "http://sabaki.yichuanshen.de",
+      "official_site" : "https://sabaki.yichuanshen.de/",
       "repo_url" : "https://github.com/SabakiHQ/Sabaki",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/SabakiHQ/Sabaki/master/screenshot.png"
       ],
-      "short_description" : "An elegant Go/Baduk/Weiqi board and SGF editor for a more civilized age.",
+      "short_description" : "An elegant Go board and SGF editor for a more civilized age.",
       "title" : "Sabaki"
     },
     {
@@ -20989,17 +20989,17 @@
         "utilities",
         "system"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/spotter-application/spotter/main/preview/icon.png",
+      "icon_url" : "",
       "languages" : [
-        "typescript",
-        "swift"
+        "dart",
+        "cpp"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/spotter-application/spotter",
       "screenshots" : [
 
       ],
-      "short_description" : "Productivity tool, the main function is to search and launch external application actions and applications themselves, so you can stay focused on your current task. Kind of spotlight or alfred alternative.",
+      "short_description" : "🔭 Productivity tool to launch everything.",
       "title" : "Spotter"
     },
     {
@@ -24502,16 +24502,17 @@
       "categories" : [
         "ide"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/VSCodium/vscodium/master/icons/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/VSCodium/vscodium/master/icons/stable/codium_cnl.svg",
       "languages" : [
-        "typescript"
+        "shell",
+        "xslt"
       ],
       "official_site" : "https://vscodium.com/",
       "repo_url" : "https://github.com/VSCodium/vscodium",
       "screenshots" : [
 
       ],
-      "short_description" : "VSCodium is a community-driven, freely-licensed binary distribution of Microsoft's VS Code with all telemetry removed. ",
+      "short_description" : "Binary releases of VS Code without MS branding/telemetry/licensing.",
       "title" : "VSCodium"
     },
     {
@@ -24587,22 +24588,6 @@
       ],
       "short_description" : "Native live wallpaper app that plays Wallpaper Engine scene, video and web wallpapers, with Steam Workshop browsing built in.",
       "title" : "WallpaperMachine"
-    },
-    {
-      "categories" : [
-        "wallpaper"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "ruby"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/diogosantos/WallpaperMenu",
-      "screenshots" : [
-
-      ],
-      "short_description" : "macOS menubar application for navigation through beautiful pictures on the web and set them up as your desktop image. ",
-      "title" : "WallpaperMenu"
     },
     {
       "categories" : [
