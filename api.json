@@ -9,7 +9,7 @@
     "database" : 22,
     "development" : 86,
     "development/git" : 25,
-    "development/ios--macos" : 40,
+    "development/ios--macos" : 41,
     "development/json-parsing" : 4,
     "development/other-development" : 14,
     "development/web-development" : 16,
@@ -49,7 +49,7 @@
     "utilities" : 159,
     "video" : 36,
     "vpn--proxy" : 13,
-    "wallpaper" : 22,
+    "wallpaper" : 21,
     "window-management" : 41
   },
   "categories" : [
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-01T19:15:34Z",
+  "generated_at" : "2026-12-01T22:52:01Z",
   "total_apps" : 1471,
   "total_categories" : 53
 }
