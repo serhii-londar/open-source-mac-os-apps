@@ -17,6 +17,8 @@
  * Usage:
  *   node .github/fetch-repo-stats.mjs                  # fetch and write
  *   node .github/fetch-repo-stats.mjs --reformat-only  # rewrite the existing file in the current format, no network
+ *   node .github/fetch-repo-stats.mjs --missing-only   # fetch only repositories not yet in repo-stats.json (and drop unlisted ones);
+ *                                                      # cheap enough to run on every push, the daily run refreshes everything
  */
 
 import fs from "node:fs";
@@ -250,8 +252,23 @@ async function main() {
     process.exit(1);
   }
 
-  const allItems = Array.from(uniqueMap.values());
-  console.log(`Fetching metadata for ${allItems.length} unique GitHub repositories...`);
+  const missingOnly = process.argv.includes("--missing-only");
+  const allItems = Array.from(uniqueMap.values()).filter((item) => !missingOnly || !existingRepos[item.key]);
+
+  if (missingOnly && allItems.length === 0) {
+    // Nothing new: keep the stored timestamp so the file only changes when a repository was added or dropped
+    let generatedAt = new Date().toISOString();
+    try {
+      generatedAt = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).generated_at || generatedAt;
+    } catch {
+      /* keep current time */
+    }
+    const count = writeStats(existingRepos, wantedKeys, generatedAt);
+    console.log(`No new repositories, kept ${count} entries in repo-stats.json`);
+    return;
+  }
+
+  console.log(`Fetching metadata for ${allItems.length} ${missingOnly ? "new" : "unique"} GitHub repositories...`);
 
   const results = { ...existingRepos };
   const missingForRest = [];
