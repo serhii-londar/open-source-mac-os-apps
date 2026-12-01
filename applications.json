@@ -8615,6 +8615,24 @@
     },
     {
       "categories" : [
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/priyevsingh/hmunmawi/main/docs/images/icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.escapethematrix.app/#open-source",
+      "repo_url" : "https://github.com/priyevsingh/hmunmawi",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/priyevsingh/hmunmawi/main/docs/images/menubar-popover.png",
+        "https://raw.githubusercontent.com/priyevsingh/hmunmawi/main/docs/images/today-live.png"
+      ],
+      "short_description" : "A free, open-source command center for indie makers: what you won, what to watch, and what to do next, from the menu bar.",
+      "title" : "Hmunmawi"
+    },
+    {
+      "categories" : [
         "menubar",
         "security"
       ],
