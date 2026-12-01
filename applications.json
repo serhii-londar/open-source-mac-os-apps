@@ -6932,6 +6932,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/OptiGTO/ForceLookupAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/OptiGTO/ForceLookupAI/main/docs/demo-preview.png"
+      ],
+      "short_description" : "Native Swift menu bar app that turns macOS Force Click into an instant AI lookup popover backed by any local AI CLI (Claude Code, Codex, Ollama, Gemini CLI, OpenCode, or custom scripts) with 3-tier context extraction and optional Vision OCR.",
+      "title" : "ForceLookupAI"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hoangphi01/fotollection/main/src-tauri/icons/128x128.png",
