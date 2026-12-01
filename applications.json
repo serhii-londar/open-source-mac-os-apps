@@ -25673,6 +25673,24 @@
       ],
       "short_description" : "Keep an eye on what's happening on your machine and in the world. ",
       "title" : "Übersicht"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/dc/db/7ddcdb7e-4f45-71b8-2966-963f5325c85d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://oralo.fun",
+      "repo_url" : "https://github.com/CH563/oralo",
+      "screenshots" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/42/a2/ba42a251-5468-c53f-a5e0-be2eb7201838/01-voice-following.png/1600x1000bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/5f/26/275f26e6-9825-c86d-3078-f4f7bcc582b6/03-near-camera.png/1600x1000bb.jpg"
+      ],
+      "short_description" : "AI teleprompter for macOS that follows your voice on-device, with a floating prompt window near the camera for presentations and recordings.",
+      "title" : "Oralo"
     }
   ]
 }
