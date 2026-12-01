@@ -6622,6 +6622,23 @@
     {
       "categories" : [
         "finder",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Thominho/finder-address-bar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Thominho/finder-address-bar/main/docs/screenshot.png"
+      ],
+      "short_description" : "Windows Explorer-style editable address bar for every Finder window: type or paste a path and press Enter to go there.",
+      "title" : "Finder Address Bar"
+    },
+    {
+      "categories" : [
+        "finder",
         "terminal"
       ],
       "icon_url" : "",
