@@ -15692,7 +15692,25 @@
       ],
       "short_description" : "Free Advanced Android File Transfer Application for macOS",
       "title" : "Open mtp"
-    },
+    }     {
+      "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://marlonferreira1800-hue.github.io/open-source-store/",
+      "repo_url" : "https://github.com/marlonferreira1800-hue/open-source-store",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png",
+        "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/02-detalhes-app.png"
+      ],
+      "short_description" : "Cross-platform open-source app store built on top of GitHub Releases with 204+ curated FOSS apps, SHA-256 verification, and one-click updates.",
+      "title" : "Open Source Store"
+    }, ,
     {
       "categories" : [
         "productivity"
