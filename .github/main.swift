@@ -117,7 +117,7 @@ class JSONApplication: Codable {
     // Optional metadata for richer README rendering
     var homebrewCask: String?
     var macOSVersion: String?  // Minimum macOS version required
-    var appStoreID: String?    // Mac App Store ID for direct linking
+    var appStoreURL: String?   // Optional Mac App Store link (apps.apple.com), separate from the official site
     var deprecated: Bool?      // Mark if app is no longer maintained
     var sourceAvailable: Bool? // Mark if the license is source-available, not OSI open source
     
@@ -132,12 +132,12 @@ class JSONApplication: Codable {
         case officialSite = "official_site"
         case homebrewCask = "homebrew_cask"
         case macOSVersion = "macos_version"
-        case appStoreID = "app_store_id"
+        case appStoreURL = "app_store_url"
         case deprecated
         case sourceAvailable = "source_available"
     }
     
-    init(title: String, iconURL: String, repoURL: String, shortDescription: String, languages: [String], screenshots: [String], categories: [String], officialSite: String, homebrewCask: String? = nil, macOSVersion: String? = nil, appStoreID: String? = nil, deprecated: Bool? = nil, sourceAvailable: Bool? = nil) {
+    init(title: String, iconURL: String, repoURL: String, shortDescription: String, languages: [String], screenshots: [String], categories: [String], officialSite: String, homebrewCask: String? = nil, macOSVersion: String? = nil, appStoreURL: String? = nil, deprecated: Bool? = nil, sourceAvailable: Bool? = nil) {
         self.title = title
         self.iconURL = iconURL
         self.repoURL = repoURL
@@ -148,7 +148,7 @@ class JSONApplication: Codable {
         self.officialSite = officialSite
         self.homebrewCask = homebrewCask
         self.macOSVersion = macOSVersion
-        self.appStoreID = appStoreID
+        self.appStoreURL = appStoreURL
         self.deprecated = deprecated
         self.sourceAvailable = sourceAvailable
     }
@@ -732,11 +732,13 @@ extension JSONApplication {
         let macOSBadge = self.macOSVersion.map { " `(macOS \($0)+)`" } ?? ""
         let cleanSite = self.officialSite.trimmingCharacters(in: .whitespacesAndNewlines)
         let websiteLink = cleanSite.isEmpty ? "" : " ([Website](\(cleanSite)))"
+        let cleanStore = (self.appStoreURL ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        let appStoreLink = cleanStore.isEmpty ? "" : " ([App Store](\(cleanStore)))"
         let cleanDesc = self.shortDescription.trimmingCharacters(in: .whitespacesAndNewlines)
         let languageTags = self.languages.map { "`\(normalizeLanguageName($0))`" }.joined(separator: " ")
         let languagesSuffix = languageTags.isEmpty ? "" : " — \(languageTags)"
         
-        return "- [\(self.title)](\(self.repoURL))\(deprecatedIndicator)\(sourceAvailableIndicator)\(macOSBadge) - \(cleanDesc)\(websiteLink)\(languagesSuffix)\n"
+        return "- [\(self.title)](\(self.repoURL))\(deprecatedIndicator)\(sourceAvailableIndicator)\(macOSBadge) - \(cleanDesc)\(websiteLink)\(appStoreLink)\(languagesSuffix)\n"
     }
 }
 

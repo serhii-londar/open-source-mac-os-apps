@@ -3628,6 +3628,7 @@
       "title" : "Clementine"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/clendar-a-calendar-app/id1548102041",
       "categories" : [
         "development/ios--macos",
         "productivity"
@@ -3636,7 +3637,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://apps.apple.com/us/app/clendar-a-calendar-app/id1548102041",
+      "official_site" : "",
       "repo_url" : "https://github.com/vinhnx/Clendar",
       "screenshots" : [
         "https://user-images.githubusercontent.com/1097578/143703321-bb867392-e0c5-4f67-93a0-e299164b0acf.png",
@@ -4817,6 +4818,7 @@
       "title" : "Dao Browser"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/dartpdf/id6780083686?platform=mac",
       "categories" : [
         "editors",
         "productivity"
@@ -4825,7 +4827,7 @@
       "languages" : [
         "dart"
       ],
-      "official_site" : "https://apps.apple.com/app/dartpdf/id6780083686?platform=mac",
+      "official_site" : "",
       "repo_url" : "https://github.com/ben-milanko/dart-pdf",
       "screenshots" : [
         "https://raw.githubusercontent.com/ben-milanko/dart-pdf/a613e93fe74856adcb1b289134e5d8cbb47fbe0c/doc/screenshots/app/macos/02-editor.png"
@@ -8942,6 +8944,7 @@
       "title" : "Iconizer"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/iconology/id1463452867",
       "categories" : [
         "images",
         "development/ios--macos"
@@ -8950,7 +8953,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://apps.apple.com/us/app/iconology/id1463452867",
+      "official_site" : "",
       "repo_url" : "https://github.com/liamrosenfeld/Iconology",
       "screenshots" : [
         "https://raw.githubusercontent.com/liamrosenfeld/Iconology/main/Iconology/Assets.xcassets/Logo.imageset/logo-long-black.svg"
@@ -10802,6 +10805,7 @@
       "title" : "LayerX"
     },
     {
+      "app_store_url" : "https://apps.apple.com/nl/app/layout-designer/id1507238011?l=en&mt=12",
       "categories" : [
         "development",
         "productivity",
@@ -10811,7 +10815,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://apps.apple.com/nl/app/layout-designer/id1507238011?l=en&mt=12",
+      "official_site" : "",
       "repo_url" : "https://github.com/amirdew/CollectionViewPagingLayout",
       "screenshots" : [
         "https://amir.app/git/layout_designer_preview.gif"
@@ -13991,7 +13995,7 @@
       "title" : "MultiScreenDock"
     },
     {
-      "app_store_id" : "6799577992",
+      "app_store_url" : "https://apps.apple.com/app/id6799577992",
       "categories" : [
         "wallpaper",
         "player"
@@ -18079,6 +18083,7 @@
       "title" : "Quest for Duskara"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/quick-caption/id1363610340",
       "categories" : [
         "video"
       ],
@@ -18086,7 +18091,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://apps.apple.com/app/quick-caption/id1363610340",
+      "official_site" : "",
       "repo_url" : "https://github.com/LumingYin/Caption",
       "screenshots" : [
         "https://raw.githubusercontent.com/LumingYin/Caption/master/screenshot.jpg"
@@ -20831,6 +20836,7 @@
       "title" : "SpecWithCode"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/speed-reader/id1258448209",
       "categories" : [
         "productivity"
       ],
@@ -20838,7 +20844,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://apps.apple.com/app/speed-reader/id1258448209",
+      "official_site" : "",
       "repo_url" : "https://github.com/LumingYin/SpeedReader",
       "screenshots" : [
         "https://raw.githubusercontent.com/LumingYin/SpeedReader/master/speedreader_dark.gif"
@@ -21930,6 +21936,7 @@
       "title" : "TablePro"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/table-tool/id1122008420",
       "categories" : [
         "editors/csv"
       ],
@@ -21937,7 +21944,7 @@
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "https://apps.apple.com/app/table-tool/id1122008420",
+      "official_site" : "",
       "repo_url" : "https://github.com/jakob/TableTool",
       "screenshots" : [
 

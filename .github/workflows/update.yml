@@ -1,0 +1,137 @@
+name: Update README and Stats
+
+# One job regenerates everything derived from applications.json, in order:
+#   1. repo-stats.json   (.github/fetch-repo-stats.mjs)
+#   2. README.md, api.json, index.html, applications.json (.github/main.swift, reads repo-stats.json
+#      and normalizes screenshot URLs in applications.json)
+#   3. thumbs/           (.github/generate-thumbnails.mjs, keyed by the normalized screenshot URLs, so after step 2)
+# and pushes them as a single commit.
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "applications.json"
+      - "archived-applications.json"
+      - "index.html"
+      - ".github/main.swift"
+      - ".github/fetch-repo-stats.mjs"
+      - ".github/generate-thumbnails.mjs"
+      - ".github/workflows/update.yml"
+  schedule:
+    - cron: "0 6 * * *" # Every day at 06:00 UTC: full refresh of all repository stats
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Refresh stats for every repository, not only new ones"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+env:
+  # Quiet period after the last push to master before anything is generated.
+  # Merging several pull requests in a row therefore results in one run, not one per merge.
+  DEBOUNCE_SECONDS: 180
+
+jobs:
+  # Waits for the quiet period. A newer push cancels this job (and so the `update` job that needs it),
+  # which means only the last push of a burst gets past this point.
+  debounce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: update-debounce
+      cancel-in-progress: true
+    steps:
+      - name: Wait for further pushes
+        if: github.event_name == 'push'
+        run: |
+          echo "Waiting ${DEBOUNCE_SECONDS}s for more pushes to master..."
+          sleep "${DEBOUNCE_SECONDS}"
+
+  update:
+    needs: debounce
+    runs-on: macos-latest
+    timeout-minutes: 45
+    # Never cancelled mid-run (it ends with a push). A run that starts while another one is
+    # in progress waits, and only the newest waiting run is kept; it regenerates from the latest master.
+    concurrency:
+      group: update-generated-files
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # The newest master, not the revision that triggered the run: a push queued behind a
+          # full refresh must start from the refreshed repo-stats.json, not from an older one
+          ref: master
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install thumbnail dependencies
+        run: npm install --no-save --no-package-lock sharp@0.33.5
+
+      - name: Generate files and push
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          FULL_REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.full_refresh) }}
+        run: |
+          set -euo pipefail
+          git config user.name "serhii-londar"
+          git config user.email "serhii.londar@gmail.com"
+
+          generated=(README.md api.json applications.json index.html repo-stats.json thumbs)
+
+          # The slow, network-bound parts are kept in $RUNNER_TEMP, so a rejected push can start
+          # over from the newest master without fetching or downloading everything again.
+          keep="$RUNNER_TEMP/keep"
+          mkdir -p "$keep"
+          cp -R thumbs "$keep/thumbs"
+          # Pushes only add repositories missing from repo-stats.json. The stars, releases etc. of all
+          # repositories are refreshed by the daily schedule, a manual full_refresh run, or, so that a
+          # refresh is never lost when GitHub drops a queued run in favour of a newer push, by any run
+          # once the last full refresh (generated_at) is more than 20 hours old.
+          stats_args="--missing-only"
+          if [ "$FULL_REFRESH" = "true" ] || [ "$(node -p "(Date.now() - Date.parse(require('./repo-stats.json').generated_at)) / 36e5 > 20")" = "true" ]; then
+            stats_args=""
+          fi
+          node ./.github/fetch-repo-stats.mjs ${stats_args}
+          cp repo-stats.json "$keep/repo-stats.json"
+
+          for attempt in 1 2 3 4 5; do
+            # Always built from the newest master, so the generated files can never be committed
+            # on top of an outdated applications.json.
+            git fetch --quiet origin master
+            git reset --hard --quiet origin/master
+            cp "$keep/repo-stats.json" repo-stats.json
+            # Drop stats of repositories removed from applications.json since the fetch, add new ones
+            node ./.github/fetch-repo-stats.mjs --missing-only
+            swift ./.github/main.swift
+            # After main.swift: thumbnails are keyed by the screenshot URLs it normalized
+            rm -rf thumbs && cp -R "$keep/thumbs" thumbs
+            node ./.github/generate-thumbnails.mjs
+            rm -rf "$keep/thumbs" && cp -R thumbs "$keep/thumbs"
+
+            git add -A -- "${generated[@]}"
+            if git diff --cached --quiet; then
+              echo "Generated files are already up to date"
+              exit 0
+            fi
+
+            git commit --quiet -m "Update README, repo stats and thumbnails"
+
+            if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:master; then
+              echo "Pushed on attempt ${attempt}"
+              exit 0
+            fi
+
+            echo "::warning::Push rejected on attempt ${attempt} (master moved), retrying from the latest master"
+            sleep 5
+          done
+
+          echo "::error::Could not push the generated files after 5 attempts"
+          exit 1
