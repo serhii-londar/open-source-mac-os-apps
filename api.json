@@ -1,7 +1,7 @@
 {
   "apps_by_category" : {
     "ai" : 4,
-    "audio" : 113,
+    "audio" : 114,
     "backup" : 11,
     "browser" : 24,
     "chat" : 28,
@@ -43,7 +43,7 @@
     "social-networking" : 9,
     "streaming" : 2,
     "subtitles" : 3,
-    "system" : 59,
+    "system" : 60,
     "terminal" : 37,
     "touch-bar" : 6,
     "utilities" : 161,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T17:34:41Z",
-  "total_apps" : 1493,
+  "generated_at" : "2026-12-02T18:02:29Z",
+  "total_apps" : 1495,
   "total_categories" : 53
 }
