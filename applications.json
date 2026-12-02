@@ -24040,6 +24040,23 @@
     },
     {
       "categories" : [
+        "player",
+        "video"
+      ],
+      "icon_url" : "https://tuvora.co/icon.png",
+      "languages" : [
+        "kotlin"
+      ],
+      "official_site" : "https://tuvora.co",
+      "repo_url" : "https://github.com/paradox-kush/TuvoraDesktop",
+      "screenshots" : [
+
+      ],
+      "short_description" : "IPTV player for your own M3U, Xtream Codes and Stalker playlists, with an EPG guide, catch-up, movies and series.",
+      "title" : "Tuvora"
+    },
+    {
+      "categories" : [
         "utilities",
         "finder"
       ],
