@@ -8296,6 +8296,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://github.com/Enzoo404/gravitybox",
+      "repo_url" : "https://github.com/Enzoo404/gravitybox",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing.",
+      "title" : "GravityBox"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
