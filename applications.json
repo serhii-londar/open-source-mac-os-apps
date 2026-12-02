@@ -20442,6 +20442,28 @@
     },
     {
       "categories" : [
+        "music",
+        "utilities",
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/team-spotube/spotube/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024-dark.png",
+      "languages" : [
+        "kotlin"
+      ],
+      "official_site" : "https://spotube.org/",
+      "repo_url" : "https://github.com/team-spotube/spotube",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/team-spotube/spotube/master/assets/screenshots/devices-desktop-dark.png",
+        "https://raw.githubusercontent.com/team-spotube/spotube/master/assets/screenshots/downloads-desktop-light.png",
+        "https://raw.githubusercontent.com/team-spotube/spotube/master/assets/screenshots/group-jam-desktop-dark.png",
+        "https://raw.githubusercontent.com/team-spotube/spotube/master/assets/screenshots/home-desktop-dark.png",
+        "https://raw.githubusercontent.com/team-spotube/spotube/master/assets/screenshots/home-desktop-light.png"
+      ],
+      "short_description" : "🎧 Open source music streaming app! Available for both desktop & mobile.",
+      "title" : "spotube"
+    },
+    {
+      "categories" : [
         "wallpaper"
       ],
       "icon_url" : "https://raw.githubusercontent.com/spreadpaper/SpreadPaper/main/.github/assets/app-icon-256.png",
