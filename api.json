@@ -1,7 +1,7 @@
 {
   "apps_by_category" : {
     "ai" : 4,
-    "audio" : 112,
+    "audio" : 113,
     "backup" : 11,
     "browser" : 24,
     "chat" : 28,
@@ -29,7 +29,7 @@
     "keyboard" : 21,
     "mail" : 14,
     "medical" : 2,
-    "menubar" : 162,
+    "menubar" : 163,
     "music" : 20,
     "news" : 5,
     "notes" : 35,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T14:34:00Z",
-  "total_apps" : 1491,
+  "generated_at" : "2026-12-02T17:34:41Z",
+  "total_apps" : 1493,
   "total_categories" : 53
 }
