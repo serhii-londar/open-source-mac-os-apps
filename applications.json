@@ -89,7 +89,7 @@
         "productivity",
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/ActivityWatch/activitywatch/master/media/logo/logo.png",
+      "icon_url" : "",
       "languages" : [
         "python",
         "typescript"
@@ -148,7 +148,7 @@
       "official_site" : "https://adium.im/",
       "repo_url" : "https://github.com/adium/adium",
       "screenshots" : [
-        "https://adiumx.com/blog/uploads/2009/03/twitter-full.png"
+
       ],
       "short_description" : "Instant messaging application that can connect to XMPP (Jabber), IRC and more.",
       "title" : "Adium"
@@ -797,7 +797,7 @@
       "official_site" : "https://getannotator.app",
       "repo_url" : "https://github.com/dorlugasigal/annotator",
       "screenshots" : [
-        "https://raw.githubusercontent.com/dorlugasigal/annotator/main/website/public/demo/showcase-arrow.jpg"
+
       ],
       "short_description" : "Draw arrows, boxes, highlights, spotlight, zoom and blur over any app during demos, code reviews and lessons; marks stay editable.",
       "title" : "Annotator"
@@ -814,7 +814,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/Zfinix/another",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Zfinix/another/main/shot.png"
+
       ],
       "short_description" : "Mirror and control Android phones from your Mac, with an MCP server that lets AI agents drive the phone.",
       "title" : "Another"
@@ -893,7 +893,7 @@
         "ide",
         "development"
       ],
-      "icon_url" : "https://netbeans.apache.org/images/apache-netbeans.svg",
+      "icon_url" : "",
       "languages" : [
         "java"
       ],
@@ -966,9 +966,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation",
       "screenshots" : [
-        "https://raw.githubusercontent.com/getappbox/Home/master/Images/UploadIPA-Dark.png",
-        "https://raw.githubusercontent.com/getappbox/Home/master/Images/Dashboard-Dark.png",
-        "https://raw.githubusercontent.com/getappbox/Home/master/Images/AppURL.png"
+
       ],
       "short_description" : "Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dropbox account. ",
       "title" : "AppBox"
@@ -1406,7 +1404,7 @@
       "official_site" : "https://www.audacityteam.org/",
       "repo_url" : "https://github.com/audacity/audacity",
       "screenshots" : [
-        "https://www.audacityteam.org/wp-content/uploads/2017/12/Audacity-220-Mac-normal.png"
+
       ],
       "short_description" : "Free, open source, cross-platform audio software",
       "title" : "Audacity"
@@ -1750,15 +1748,14 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/ThijmenDam/BarTranslate/master/assets/BarTranslateIcon.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://thijmendam.github.io/BarTranslate/",
       "repo_url" : "https://github.com/ThijmenDam/BarTranslate",
       "screenshots" : [
-        "https://github.com/ThijmenDam/BarTranslate/raw/master/promo/BarTranslate-AppStore-promo-1.png",
-        "https://github.com/ThijmenDam/BarTranslate/raw/master/promo/BarTranslate-AppStore-promo-2.png"
+
       ],
       "short_description" : "A handy (native) menu bar translator app that supports Google Translate.",
       "title" : "BarTranslate"
@@ -1768,7 +1765,7 @@
         "notes",
         "productivity"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/Pointa-Labs/basehalf/main/vscode-base/src/vs/workbench/basehalf/shell/browser/media/basehalf-icon.png",
+      "icon_url" : "",
       "languages" : [
         "typescript"
       ],
@@ -2089,15 +2086,10 @@
         "cpp",
         "python"
       ],
-      "official_site" : "https://www.blender.org",
+      "official_site" : "",
       "repo_url" : "https://projects.blender.org/",
       "screenshots" : [
-        "https://www.blender.org/wp-content/uploads/2019/07/blender_render-1280x720.jpg?x94097",
-        "https://www.blender.org/wp-content/uploads/2019/07/blender_vfx-1280x720.jpg?x94097",
-        "https://www.blender.org/wp-content/uploads/2019/07/modeling02-1280x720.jpg?x94097",
-        "https://www.blender.org/wp-content/uploads/2019/07/hero_p31_screenshot-1280x720.jpg?x94097",
-        "https://www.blender.org/wp-content/uploads/2019/07/vse_custom_grade-1280x720.jpg?x94097",
-        "https://www.blender.org/wp-content/uploads/2019/07/animation01-1280x720.jpg?x94097"
+
       ],
       "short_description" : "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline: modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing.",
       "title" : "Blender"
@@ -2553,7 +2545,7 @@
         "utilities",
         "productivity"
       ],
-      "icon_url" : "https://github.com/user-attachments/assets/33bfcf78-0bd0-42b1-999b-a5b09b729526",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
@@ -2767,7 +2759,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/gielcobben/caption",
       "screenshots" : [
-        "https://gielcobben.com/github/caption/github_cover.png"
+
       ],
       "short_description" : "Caption takes the effort out of finding and setting up the right subtitles. ",
       "title" : "Caption"
@@ -3016,7 +3008,7 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "https://opensource.apple.com/source/Chess/Chess-410.4.1/MBChess/Images.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "icon_url" : "",
       "languages" : [
         "objective_c"
       ],
@@ -3511,7 +3503,7 @@
       "official_site" : "https://clipnest.echovic.com/en/",
       "repo_url" : "https://github.com/echoVic/clipnest",
       "screenshots" : [
-        "https://clipnest.echovic.com/assets/clipnest/panel-light.png"
+
       ],
       "short_description" : "Open-source clipboard history for macOS and Windows with keyboard-first search, pinned panels and on-device text recognition for screenshots.",
       "title" : "Clipnest"
@@ -3546,8 +3538,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/Clipy/Clipy",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Clipy/Clipy/master/Resources/clipy_logo.png",
-        "https://clipy-app.com/img/screenshot1.png"
+        "https://raw.githubusercontent.com/Clipy/Clipy/master/Resources/clipy_logo.png"
       ],
       "short_description" : "Clipy is a Clipboard extension app for macOS. ",
       "title" : "Clipy"
@@ -3593,7 +3584,7 @@
       "categories" : [
         "security"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/spieglt/Cloaker/master/gui/cloaker/cloaker.ico",
+      "icon_url" : "",
       "languages" : [
         "rust"
       ],
@@ -4843,7 +4834,7 @@
       "official_site" : "https://deploylight.andrewkim.me/",
       "repo_url" : "https://github.com/andrewk17/deploylight",
       "screenshots" : [
-        "https://raw.githubusercontent.com/andrewk17/deploylight/main/vercel-menu-bar-deployment-status-macos.png"
+
       ],
       "short_description" : "Vercel and Cloudflare deploy status in your Mac menu bar.",
       "title" : "Deploylight"
@@ -4938,7 +4929,7 @@
         "development",
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/mathdevie/devie-ai-quota-tracker/main/docs/logo/app-icon.png",
+      "icon_url" : "",
       "languages" : [
         "rust",
         "typescript"
@@ -4946,9 +4937,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/mathdevie/devie-ai-quota-tracker",
       "screenshots" : [
-        "https://raw.githubusercontent.com/mathdevie/devie-ai-quota-tracker/main/docs/screenshots/theme-light.png",
-        "https://raw.githubusercontent.com/mathdevie/devie-ai-quota-tracker/main/docs/screenshots/popover.png",
-        "https://raw.githubusercontent.com/mathdevie/devie-ai-quota-tracker/main/docs/screenshots/menu-bar.jpg"
+
       ],
       "short_description" : "Dashboard and macOS menu bar for tracking AI subscription quotas in one place (Claude Code, Codex, Gemini CLI, GitHub Copilot, and Cursor). Supports multi-accounts, notifications, and session-timer start optimization.",
       "title" : "Devie AI Quota Tracker"
@@ -5127,8 +5116,7 @@
       "official_site" : "https://github.com/DreamOfXM/diskwise",
       "repo_url" : "https://github.com/DreamOfXM/diskwise",
       "screenshots" : [
-        "https://raw.githubusercontent.com/DreamOfXM/diskwise/main/docs/screenshots/en/01-overview.png",
-        "https://raw.githubusercontent.com/DreamOfXM/diskwise/main/docs/screenshots/en/07-caches.png"
+        "https://raw.githubusercontent.com/DreamOfXM/diskwise/main/docs/screenshots/en/01-overview.png"
       ],
       "short_description" : "Disk cleaner that moves everything it removes to the Trash and keeps it undoable, covering app caches, node_modules, Xcode DerivedData and Docker usage.",
       "title" : "DiskWise"
@@ -5178,7 +5166,7 @@
       "official_site" : "https://www.getdnote.com/",
       "repo_url" : "https://github.com/dnote/dnote",
       "screenshots" : [
-        "https://raw.githubusercontent.com/dnote/dnote/master/assets/cli.gif"
+
       ],
       "short_description" : "A simple command line notebook with multi-device sync and web interface.",
       "title" : "Dnote"
@@ -5924,9 +5912,7 @@
       "official_site" : "https://exifcleaner.com",
       "repo_url" : "https://github.com/szTheory/exifcleaner",
       "screenshots" : [
-        "https://exifcleaner.com/images/screenshot.png",
-        "https://exifcleaner.com/images/batchprocessing.png",
-        "https://exifcleaner.com/images/darkmode.png"
+
       ],
       "short_description" : "Remove image metadata with drag and drop, multi-core batch processing, and dark mode.",
       "title" : "ExifCleaner"
@@ -5951,7 +5937,7 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/subhra74/xdm/master/app/src/main/resources/icons/xhdpi/icon.png",
+      "icon_url" : "",
       "languages" : [
         "java"
       ],
@@ -6128,7 +6114,7 @@
       "languages" : [
         "rust"
       ],
-      "official_site" : "https://crates.io/crates/featherbar",
+      "official_site" : "",
       "repo_url" : "https://github.com/nim444/featherbar",
       "screenshots" : [
         "https://raw.githubusercontent.com/nim444/featherbar/main/assets/menubar.png"
@@ -6797,7 +6783,7 @@
       "official_site" : "https://www.freecad.org/",
       "repo_url" : "https://github.com/FreeCAD/FreeCAD",
       "screenshots" : [
-        "https://www.freecad.org/images/feature-03.jpg"
+
       ],
       "short_description" : "FreeCAD is an open-source 3D parametric modeler",
       "title" : "FreeCAD"
@@ -6880,7 +6866,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://frink.dev",
+      "official_site" : "",
       "repo_url" : "https://github.com/benord-labs/frink",
       "screenshots" : [
         "https://raw.githubusercontent.com/benord-labs/frink/main/docs/assets/readme/overview.jpg"
@@ -6965,8 +6951,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/glushchenko/fsnotes",
       "screenshots" : [
-        "https://raw.githubusercontent.com/glushchenko/fsnotes/master/code.png",
-        "https://f001.backblazeb2.com/file/og-files/ios.png"
+        "https://raw.githubusercontent.com/glushchenko/fsnotes/master/code.png"
       ],
       "short_description" : "Notes manager for macOS/iOS: modern notational velocity (nvALT) on steroids. ",
       "title" : "FSNotes"
@@ -7354,7 +7339,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/gingko/client",
       "screenshots" : [
-        "https://raw.githubusercontent.com/gingko/client/master/docs/images/screenshot-alien-screenplay.png"
+
       ],
       "short_description" : "Tree-structured markdown editor for macOS, Windows, and Linux. ",
       "title" : "Gingko"
@@ -7549,7 +7534,7 @@
       "official_site" : "https://gitify.io/",
       "repo_url" : "https://github.com/manosim/gitify",
       "screenshots" : [
-        "https://raw.githubusercontent.com/manosim/gitify/main/assets/images/press.png"
+
       ],
       "short_description" : "Your GitHub notifications on your menu bar.",
       "title" : "Gitify"
@@ -7672,7 +7657,7 @@
       "official_site" : "https://github.com/glimapp/glim",
       "repo_url" : "https://github.com/NeoPanic/Glim",
       "screenshots" : [
-        "https://raw.githubusercontent.com/NeoPanic/Glim/main/assets/readme/workspace.png"
+
       ],
       "short_description" : "Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.",
       "title" : "Glim"
@@ -7819,7 +7804,7 @@
       "languages" : [
         "python"
       ],
-      "official_site" : "https://gramps-project.org",
+      "official_site" : "",
       "repo_url" : "https://github.com/gramps-project/gramps",
       "screenshots" : [
 
@@ -8119,7 +8104,7 @@
         "system",
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/shm11C3/HardwareVisualizer/develop/app-icon.png",
+      "icon_url" : "",
       "languages" : [
         "rust",
         "typescript"
@@ -8271,7 +8256,6 @@
       "repo_url" : "https://github.com/mickaphd/Helix",
       "screenshots" : [
         "https://raw.githubusercontent.com/mickaphd/Helix/main/docs/screenshot.png",
-        "https://www.helix-desktop.com/resources/screenshots/05-box-violin.webp",
         "https://www.helix-desktop.com/resources/screenshots/07-volcano.webp"
       ],
       "short_description" : "Free, open-source and private alternative to GraphPad Prism for scientific statistics and publication-ready graphs, powered by R.",
@@ -8316,14 +8300,14 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/dwarvesf/hidden/master/hidden/Assets.xcassets/AppIcon.appiconset/1024x1024.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/dwarvesf/hidden",
       "screenshots" : [
-        "https://raw.githubusercontent.com/dwarvesf/hidden/develop/img/tutorial.gif"
+
       ],
       "short_description" : "An ultra-light MacOS utility that helps hide menu bar icons",
       "title" : "Hidden Bar"
@@ -8405,15 +8389,14 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/holzcloud/holzBar/main/holzBar/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://holzcloud.ch/holzbar",
       "repo_url" : "https://github.com/holzcloud/holzBar",
       "screenshots" : [
-        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/shelf.png",
-        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/hub-overview.png"
+
       ],
       "short_description" : "Menu bar manager for macOS 14 to 27, a fork of Ice: hide and reveal menu bar icons, with profiles, hotkeys, automation, widgets, system readouts and a notch hub; never connects to the network.",
       "title" : "holzBar"
@@ -8483,7 +8466,7 @@
       "official_site" : "https://www.gethopp.app/",
       "repo_url" : "https://github.com/gethopp/hopp",
       "screenshots" : [
-        "https://docs.gethopp.app/_astro/screenshare.w05eQI3z_7tfaK.webp"
+
       ],
       "short_description" : "Remote pair programming app.",
       "title" : "Hopp"
@@ -8567,9 +8550,7 @@
       "official_site" : "https://httptoolkit.com/",
       "repo_url" : "https://github.com/httptoolkit/httptoolkit-desktop",
       "screenshots" : [
-        "https://raw.githubusercontent.com/httptoolkit/httptoolkit.tech/master/src/images/inspect-screenshot.png",
-        "https://raw.githubusercontent.com/httptoolkit/httptoolkit.tech/master/src/images/intercept-screenshot.png",
-        "https://raw.githubusercontent.com/httptoolkit/httptoolkit.tech/master/src/images/edit-screenshot.png"
+
       ],
       "short_description" : "HTTP Toolkit is a cross-platform tool to intercept, debug & mock HTTP. ",
       "title" : "HTTP Toolkit"
@@ -9139,8 +9120,7 @@
       "official_site" : "https://github.com/Re13orn/IPA-Decrypt",
       "repo_url" : "https://github.com/Re13orn/IPA-Decrypt",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Re13orn/IPA-Decrypt/main/docs/images/macos-search.jpg",
-        "https://raw.githubusercontent.com/Re13orn/IPA-Decrypt/main/docs/images/macos-app-details.jpg"
+
       ],
       "short_description" : "Download App Store and TestFlight IPAs and decrypt them locally with FairPlay, with credential management for iOS devices.",
       "title" : "IPA-Decrypt"
@@ -9416,7 +9396,7 @@
         "swift",
         "python"
       ],
-      "official_site" : "https://joexk1.github.io/joebro/",
+      "official_site" : "",
       "repo_url" : "https://github.com/joexk1/JoeBro",
       "screenshots" : [
         "https://raw.githubusercontent.com/joexk1/JoeBro/main/README_assets/tools.png",
@@ -9632,7 +9612,7 @@
       "categories" : [
         "development"
       ],
-      "icon_url" : "https://github.com/kaphacius/just-tags/raw/main/JustTags/Assets.xcassets/AppIcon.appiconset/icon_512_256x2.png?raw=true",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
@@ -10205,7 +10185,7 @@
       "official_site" : "https://www.koru.do/en",
       "repo_url" : "https://github.com/koruworks/mono",
       "screenshots" : [
-        "https://raw.githubusercontent.com/koruworks/mono/main/.github/readme/koru-workspace.webp"
+
       ],
       "short_description" : "Local-first workspace for notes, docs and files with terminal tabs and a local MCP server. No account required; imports Evernote, Notion, OneNote, Google Docs and Markdown.",
       "title" : "Koru"
@@ -10241,7 +10221,7 @@
       "official_site" : "https://krita.org/en/",
       "repo_url" : "https://invent.kde.org/graphics/krita",
       "screenshots" : [
-        "https://krita.org/wp-content/uploads/2019/08/krita-ui-40.png"
+
       ],
       "short_description" : "Krita is a cross-platform application for creating digital art files from scratch like illustrations, concept art, matte painting, textures, comics and animations.",
       "title" : "Krita"
@@ -11438,7 +11418,7 @@
       "official_site" : "https://lokii.huangy.top",
       "repo_url" : "https://github.com/huangy7/lokii",
       "screenshots" : [
-        "https://raw.githubusercontent.com/huangy7/lokii/main/assets/screenshot-main.png"
+
       ],
       "short_description" : "Sub-millisecond native instant file search tool for macOS powered by a Rust engine and AppKit.",
       "title" : "Lokii"
@@ -11482,14 +11462,14 @@
         "audio",
         "video"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/mifi/lossless-cut/master/src/icon.svg",
+      "icon_url" : "",
       "languages" : [
         "javascript"
       ],
       "official_site" : "https://losslesscut.app/",
       "repo_url" : "https://github.com/mifi/lossless-cut",
       "screenshots" : [
-        "https://raw.githubusercontent.com/mifi/lossless-cut/master/main_screenshot.jpg"
+
       ],
       "short_description" : "The swiss army knife of lossless video/audio editing without re-encoding.",
       "title" : "LosslessCut"
@@ -11820,9 +11800,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/ateymoori/lyricglow",
       "screenshots" : [
-        "https://raw.githubusercontent.com/ateymoori/lyricglow/main/screenshots/lyricglow-synchronized-lyrics-english.png",
-        "https://raw.githubusercontent.com/ateymoori/lyricglow/main/screenshots/lyricglow-artist-images-album-covers.png",
-        "https://raw.githubusercontent.com/ateymoori/lyricglow/main/screenshots/lyricglow-rtl-lyrics-persian.png"
+
       ],
       "short_description" : "macOS application displaying synchronized lyrics with animated word-by-word glow effects for Spotify, Apple Music, and YouTube Music.",
       "title" : "LyricGlow"
@@ -11916,9 +11894,7 @@
       "official_site" : "https://github.com/Mcourtyard/m-courtyard",
       "repo_url" : "https://github.com/Mcourtyard/m-courtyard",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/docs/screenshots/dashboard.png",
-        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/docs/screenshots/data-preparation.png",
-        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/docs/screenshots/training-progress.png"
+
       ],
       "short_description" : "Desktop app for fine-tuning LLMs on Apple Silicon Macs with zero code. Import documents, generate training datasets with AI, LoRA fine-tune, test, and export to Ollama — entirely offline.",
       "title" : "M-Courtyard"
@@ -12307,7 +12283,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://macpacker.app/icon_512x512@2x.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
@@ -12440,7 +12416,7 @@
       "official_site" : "https://writronic.com/macursor/",
       "repo_url" : "https://github.com/writronic/MaCursor",
       "screenshots" : [
-        "https://github.com/writronic/MaCursor/raw/main/screenshot.png"
+
       ],
       "short_description" : "Custom cursor themes for macOS. Replace any system cursor with custom artwork, with 75+ ready-to-apply themes and Windows .cur/.ani import.",
       "title" : "MaCursor"
@@ -12671,14 +12647,14 @@
         "menubar",
         "development"
       ],
-      "icon_url" : "https://mcpock.com/assets/icons/icon-dark.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://mcpock.com",
       "repo_url" : "https://github.com/aka-kika/mcpock",
       "screenshots" : [
-        "https://raw.githubusercontent.com/aka-kika/mcpock/main/docs/images/mcpock-servers.png"
+
       ],
       "short_description" : "Menu bar app that checks every MCP server your AI agents use and shows which are broken, slow, waiting for a sign-in, or set up differently.",
       "title" : "mcpock"
@@ -13073,7 +13049,7 @@
         "extensions",
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/artginzburg/MiddleClick-Ventura/master/MiddleClick/Images.xcassets/AppIcon.appiconset/mouse128x128.png",
+      "icon_url" : "",
       "languages" : [
         "c"
       ],
@@ -13089,14 +13065,14 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/NullPointerDepressiveDisorder/MiddleDrag/main/Assets.xcassets/AppIcon.appiconset/Icon-256.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/NullPointerDepressiveDisorder/MiddleDrag",
       "screenshots" : [
-        "https://raw.githubusercontent.com/NullPointerDepressiveDisorder/MiddleDrag/main/Screenshots/MiddleDrag-Demo.gif"
+
       ],
       "short_description" : "Three-finger trackpad gestures for middle-click and middle-drag.",
       "title" : "MiddleDrag"
@@ -13423,8 +13399,7 @@
       "official_site" : "https://monny.moduix.dev",
       "repo_url" : "https://github.com/Blinks44/monny",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Blinks44/monny/main/apps/website/src/assets/product/popover.png",
-        "https://raw.githubusercontent.com/Blinks44/monny/main/apps/website/src/assets/product/overview.png"
+
       ],
       "short_description" : "Menu bar system monitor with process lookup and a battery charge limit.",
       "title" : "Monny"
@@ -13440,7 +13415,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/IngmarStein/Monolingual",
       "screenshots" : [
-        "https://ingmarstein.github.io/Monolingual/images/Monolingual-1.6.7-en.png"
+
       ],
       "short_description" : "Remove unnecessary language resources from macOS ",
       "title" : "Monolingual"
@@ -13618,7 +13593,7 @@
       "official_site" : "https://mpv.io",
       "repo_url" : "https://github.com/mpv-player/mpv",
       "screenshots" : [
-        "https://mpv.io/images/mpv-screenshot-34cd36ae.jpg"
+
       ],
       "short_description" : "Lightweight, highly configurable media player.",
       "title" : "MPV"
@@ -13795,8 +13770,7 @@
       "official_site" : "https://github.com/drumandbytes/music-router",
       "repo_url" : "https://github.com/drumandbytes/music-router",
       "screenshots" : [
-        "https://raw.githubusercontent.com/drumandbytes/music-router/main/docs/img/menu-light.png",
-        "https://raw.githubusercontent.com/drumandbytes/music-router/main/docs/img/settings-light.png"
+        "https://raw.githubusercontent.com/drumandbytes/music-router/main/docs/img/menu-light.png"
       ],
       "short_description" : "Menu-bar utility that stops Music.app from auto-launching and routes media keys to the app you actually use, like Spotify.",
       "title" : "Music Router"
@@ -14226,9 +14200,7 @@
       "official_site" : "https://delphi-dolphin.com/nightwatch",
       "repo_url" : "https://github.com/rsutcliffe/nightwatch",
       "screenshots" : [
-        "https://raw.githubusercontent.com/rsutcliffe/nightwatch/main/docs/images/screenshot-popover-clear-night.png",
-        "https://raw.githubusercontent.com/rsutcliffe/nightwatch/main/docs/images/screenshot-target.jpg",
-        "https://raw.githubusercontent.com/rsutcliffe/nightwatch/main/docs/images/screenshot-dark-sites.png"
+        "https://raw.githubusercontent.com/rsutcliffe/nightwatch/main/docs/images/screenshot-target.jpg"
       ],
       "short_description" : "Menu-bar app for amateur astronomers that says when tonight will be clear enough for a long imaging session, and what to point at.",
       "title" : "Nightwatch"
@@ -14280,7 +14252,7 @@
       "languages" : [
         "cpp"
       ],
-      "official_site" : "https://nitroshare.net",
+      "official_site" : "",
       "repo_url" : "https://github.com/nitroshare/nitroshare-desktop",
       "screenshots" : [
 
@@ -14565,7 +14537,6 @@
       "official_site" : "https://notch.website/",
       "repo_url" : "https://github.com/cyrus-cai/notchi",
       "screenshots" : [
-        "https://raw.githubusercontent.com/cyrus-cai/notchi/master/.github/shots/verb-ask.jpg",
         "https://raw.githubusercontent.com/cyrus-cai/notchi/master/.github/shots/agent-compose.jpg"
       ],
       "short_description" : "Turn the MacBook notch into a place to ask AI, save notes, set reminders, or run coding agents.",
@@ -14744,7 +14715,7 @@
       "official_site" : "https://notesnook.com",
       "repo_url" : "https://github.com/streetwriters/notesnook",
       "screenshots" : [
-        "https://notesnook.com/_next/static/images/hero-image-dark-1920@1x-6aeda670e2531cef9a81e47766eb6cbf.webp"
+
       ],
       "short_description" : "A fully open source and end-to-end encrypted note taking alternative to Evernote.",
       "title" : "Notesnook"
@@ -15307,14 +15278,14 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "https://www.jacklandrin.com/wp-content/uploads/2021/12/only_switch_256.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://www.jacklandrin.com/2021/12/01/onlyswitch/",
+      "official_site" : "",
       "repo_url" : "https://github.com/jacklandrin/OnlySwitch",
       "screenshots" : [
-        "https://www.jacklandrin.com/wp-content/uploads/2022/01/onlySwitch_17.png"
+
       ],
       "short_description" : "All-in-One status bar button, hide MacBook Pro's notch, dark mode, AirPods, Shortcuts",
       "title" : "OnlySwitch"
@@ -15510,7 +15481,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/01wil/OpenGestures",
       "screenshots" : [
-        "https://raw.githubusercontent.com/01wil/OpenGestures/main/docs/images/gestures-light.png"
+
       ],
       "short_description" : "Free trackpad gestures mapped to window, app, shortcut and script actions, set up in a visual editor and one config file.",
       "title" : "OpenGestures"
@@ -16716,7 +16687,7 @@
         "music",
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/gkudva96/pitchtap/main/docs/logo.png",
+      "icon_url" : "",
       "languages" : [
         "swift",
         "cpp",
@@ -16725,7 +16696,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/gkudva96/pitchtap",
       "screenshots" : [
-        "https://raw.githubusercontent.com/gkudva96/pitchtap/main/docs/menu.png"
+
       ],
       "short_description" : "Menu bar app that changes the key of any app's audio live, such as Spotify or Apple Music, without changing the tempo.",
       "title" : "PitchTap"
@@ -16743,7 +16714,7 @@
       "official_site" : "https://geragaraza.com/apps/pixlift/",
       "repo_url" : "https://github.com/geragarazagh/pixlift",
       "screenshots" : [
-        "https://raw.githubusercontent.com/geragarazagh/pixlift/main/docs/scene.webp"
+
       ],
       "short_description" : "Screenshots and screen recording, plus text and color from the screen; each capture is saved, copied to the clipboard, or both.",
       "title" : "Pixlift"
@@ -17504,7 +17475,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/bazalp/pulp",
       "screenshots" : [
-        "https://raw.githubusercontent.com/bazalp/pulp/main/assets/img/app-pulp.png"
+
       ],
       "short_description" : "Audio Sample manager.",
       "title" : "Pulp"
@@ -17771,13 +17742,10 @@
       "official_site" : "",
       "repo_url" : "https://github.com/sindresorhus/quick-look-plugins",
       "screenshots" : [
-        "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QLColorCode.png",
         "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QLStephen.png",
         "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QLMarkdown.png",
         "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QuickLookJSON.png",
-        "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/qlImageSize.png",
         "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/SuspiciousPackage.png",
-        "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QuickLookASE.png",
         "https://raw.githubusercontent.com/sindresorhus/quick-look-plugins/master/screenshots/QLVideo.png"
       ],
       "short_description" : "List of useful Quick Look plugins for developers.",
@@ -18233,7 +18201,6 @@
       "repo_url" : "https://github.com/readest/readest",
       "screenshots" : [
         "https://raw.githubusercontent.com/readest/readest/main/data/screenshots/annotations.png",
-        "https://raw.githubusercontent.com/readest/readest/main/data/screenshots/tts_control.png",
         "https://raw.githubusercontent.com/readest/readest/main/data/screenshots/wikipedia_vertical.png",
         "https://raw.githubusercontent.com/readest/readest/main/data/screenshots/dark_mode.png",
         "https://raw.githubusercontent.com/readest/readest/main/data/screenshots/theming_dark_mode.png"
@@ -18270,8 +18237,7 @@
       "official_site" : "https://rebind.moduix.dev",
       "repo_url" : "https://github.com/Blinks44/rebind",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Blinks44/rebind/main/apps/website/src/assets/product/keyboard.png",
-        "https://raw.githubusercontent.com/Blinks44/rebind/main/apps/website/src/assets/product/mouse.png"
+
       ],
       "short_description" : "Remap keys, mouse buttons and trackpad gestures to shortcuts and system actions.",
       "title" : "Rebind"
@@ -18538,7 +18504,7 @@
       "categories" : [
         "development/web-development"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/requestly/requestly/master/app/public/favicon.png",
+      "icon_url" : "",
       "languages" : [
         "javascript"
       ],
@@ -18782,7 +18748,7 @@
       "official_site" : "https://swiftyfinch.github.io/en/2021-03-09-rugby-story/",
       "repo_url" : "https://github.com/swiftyfinch/Rugby",
       "screenshots" : [
-        "https://raw.githubusercontent.com/swiftyfinch/Rugby/main/Assets/Preview.jpg"
+
       ],
       "short_description" : "🏈 Cache CocoaPods for faster rebuild and indexing Xcode project.",
       "title" : "Rugby"
@@ -18918,8 +18884,7 @@
       "official_site" : "https://sanebar.com",
       "repo_url" : "https://github.com/sane-apps/SaneBar",
       "screenshots" : [
-        "https://raw.githubusercontent.com/sane-apps/SaneBar/main/docs/images/icon-panel.png",
-        "https://raw.githubusercontent.com/sane-apps/SaneBar/main/docs/images/second-menu-bar.png"
+
       ],
       "short_description" : "Privacy-first menu bar manager with Touch ID lock, Always-Hidden Zone, and automation triggers.",
       "title" : "SaneBar"
@@ -18993,7 +18958,6 @@
       "repo_url" : "https://github.com/sane-apps/SaneSales",
       "screenshots" : [
         "https://raw.githubusercontent.com/sane-apps/SaneSales/main/docs/images/screenshot-mac-dashboard.png",
-        "https://raw.githubusercontent.com/sane-apps/SaneSales/main/docs/images/screenshot-mac-charts.png",
         "https://raw.githubusercontent.com/sane-apps/SaneSales/main/docs/images/screenshot-iphone-dashboard.png"
       ],
       "short_description" : "Universal indie sales tracker for LemonSqueezy, Gumroad, and Stripe with on-device privacy.",
@@ -19206,7 +19170,7 @@
       "official_site" : "https://screenpipe.com/",
       "repo_url" : "https://github.com/screenpipe/screenpipe",
       "screenshots" : [
-        "https://screenpi.pe/og-image.png"
+
       ],
       "short_description" : "24/7 screen and audio recording with AI-powered search. Local-first, privacy-focused rewind alternative.",
       "title" : "Screenpipe"
@@ -19819,7 +19783,7 @@
       "official_site" : "https://sikemux.com",
       "repo_url" : "https://github.com/nodelike/sikemux",
       "screenshots" : [
-        "https://raw.githubusercontent.com/nodelike/sikemux/main/docs/screenshots/sikemux-hero.png"
+
       ],
       "short_description" : "A native app that runs Claude Code, Codex, OpenCode and other coding agents as one team, each with its own terminals, Git and browser tabs.",
       "title" : "Sikemux"
@@ -20040,8 +20004,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/AlexPerathoner/SlimHUD",
       "screenshots" : [
-        "https://raw.githubusercontent.com/AlexPerathoner/SlimHUD/master/Screens/Animations/animations.gif",
-        "https://raw.githubusercontent.com/AlexPerathoner/SlimHUD/master/Screens/settingsWindow.png"
+
       ],
       "short_description" : "Replacement for MacOS' volume, brightness and keyboard backlight HUDs.",
       "title" : "SlimHUD - Cyanocitta"
@@ -20453,7 +20416,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/kmikiy/SpotMenu",
       "screenshots" : [
-        "https://raw.githubusercontent.com/kmikiy/SpotMenu/master/Demo/demo.gif"
+
       ],
       "short_description" : "Spotify and iTunes in your menu bar.",
       "title" : "SpotMenu"
@@ -20772,7 +20735,7 @@
         "utilities",
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/exelban/stats/master/Stats/Supporting%20Files/Assets.xcassets/AppIcon.appiconset/256.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
@@ -20839,7 +20802,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/core/src/main/resources/static/favicon.png",
+      "icon_url" : "",
       "languages" : [
         "java",
         "html",
@@ -20936,8 +20899,7 @@
       "official_site" : "https://khrykin.github.io/StrategrDesktop/",
       "repo_url" : "https://github.com/khrykin/StrategrDesktop",
       "screenshots" : [
-        "https://khrykin.github.io/strategr/resources/mac_main_original.png",
-        "https://khrykin.github.io/strategr/resources/mac_black_main.png"
+
       ],
       "short_description" : "No-fuss time management.",
       "title" : "Strategr"
@@ -20953,7 +20915,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/jamieweavis/streaker",
       "screenshots" : [
-        "https://raw.githubusercontent.com/jamieweavis/streaker/main/.github/screenshot.png"
+
       ],
       "short_description" : "GitHub contribution streak tracking menubar app. ",
       "title" : "Streaker"
@@ -21136,7 +21098,7 @@
       "official_site" : "https://super-productivity.com",
       "repo_url" : "https://github.com/johannesjo/super-productivity",
       "screenshots" : [
-        "https://raw.githubusercontent.com/johannesjo/super-productivity/master/screens/screen_standard.png"
+
       ],
       "short_description" : "Free to do list & time tracker for programmers & designers with Jira integration.",
       "title" : "Super Productivity"
@@ -21215,14 +21177,14 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/SwiftcordApp/Swiftcord/main/Swiftcord/Assets.xcassets/AppIcon.appiconset/app-256.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/SwiftcordApp/Swiftcord",
       "screenshots" : [
-        "https://raw.githubusercontent.com/SwiftcordApp/Swiftcord/main/README_Resources/heroScreenshot.png"
+
       ],
       "short_description" : "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU.",
       "title" : "Swiftcord"
@@ -21231,7 +21193,7 @@
       "categories" : [
         "security"
       ],
-      "icon_url" : "https://getswifty.pro/images/brand@2x.png",
+      "icon_url" : "",
       "languages" : [
         "javascript"
       ],
@@ -21383,7 +21345,7 @@
       "categories" : [
         "database"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/TableProApp/TablePro/main/TablePro/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
@@ -21731,15 +21693,14 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/maoyama/Tempo/refs/heads/main/GitClient/Assets.xcassets/AppIcon.appiconset/icon1024.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/maoyama/Tempo",
       "screenshots" : [
-        "https://raw.githubusercontent.com/maoyama/Tempo/refs/heads/main/Screenshots/Screenshot.png",
-        "https://raw.githubusercontent.com/maoyama/Tempo/refs/heads/main/Screenshots/Screenshot2.png"
+
       ],
       "short_description" : "Replace the Git CLI with a clear UI and AI assist.",
       "title" : "Tempo"
@@ -21911,10 +21872,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/Codeux-Software/Textual",
       "screenshots" : [
-        "https://www.codeux.com/textual/private/images/v600media/YosemiteDarkFullscreen.png",
-        "https://www.codeux.com/textual/private/images/v600media/YosemiteDarkThumbnail.png",
-        "https://www.codeux.com/textual/private/images/v600media/YosemiteLightFullscreen.png",
-        "https://www.codeux.com/textual/private/images/v600media/YosemiteLightThumbnail.png"
+
       ],
       "short_description" : "Textual is an IRC client for macOS. ",
       "title" : "Textual"
@@ -22058,8 +22016,7 @@
       "repo_url" : "https://hg.mozilla.org/mozilla-central",
       "screenshots" : [
         "https://www.thunderbird.net/media/img/l10n/en-US/thunderbird/landing/screenshot-mac.png",
-        "https://www.thunderbird.net/media/img/l10n/en-US/thunderbird/calendar/screenshot-mac.png",
-        "https://www.thunderbird.net/media/img/thunderbird/features/addon-manager.png"
+        "https://www.thunderbird.net/media/img/l10n/en-US/thunderbird/calendar/screenshot-mac.png"
       ],
       "short_description" : "Backed by Mozilla, Thunderbird is an extensible email, newsfeed, chat, and calendaring client.",
       "title" : "Thunderbird"
@@ -22293,8 +22250,7 @@
       "official_site" : "https://github.com/tancheng33/tingo",
       "repo_url" : "https://github.com/tancheng33/tingo",
       "screenshots" : [
-        "https://raw.githubusercontent.com/tancheng33/tingo/main/docs/screenshots/detail.png",
-        "https://raw.githubusercontent.com/tancheng33/tingo/main/docs/screenshots/fishbone.png"
+
       ],
       "short_description" : "Local-first meeting notes: records any call, transcribes it and tells speakers apart on device, and writes minutes whose every point links back to the original audio, using the LLM you choose.",
       "title" : "Tingo"
@@ -22892,7 +22848,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://billthefarmer.github.io/ctuner/ ",
+      "official_site" : "",
       "repo_url" : "https://github.com/billthefarmer/ctuner",
       "screenshots" : [
         "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Tuner-swift.png",
@@ -23066,7 +23022,7 @@
       "official_site" : "https://ueli.app/",
       "repo_url" : "https://github.com/oliverschwendener/ueli",
       "screenshots" : [
-        "https://raw.githubusercontent.com/oliverschwendener/ueli/dev/assets/feature-simple-folder-search.png"
+
       ],
       "short_description" : "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred.",
       "title" : "Ueli"
@@ -23370,15 +23326,14 @@
       "categories" : [
         "browser"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/notnaki/vane/main/docs/icon.png",
+      "icon_url" : "",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://vane.so/",
       "repo_url" : "https://github.com/notnaki/vane",
       "screenshots" : [
-        "https://raw.githubusercontent.com/notnaki/vane/main/docs/media/vane-display-spaces.png",
-        "https://raw.githubusercontent.com/notnaki/vane/main/docs/media/vane-display-split.png"
+
       ],
       "short_description" : "Native WebKit browser with sidebar tabs, Spaces, and Split View, in early development for macOS 26 or later.",
       "title" : "Vane"
@@ -23478,10 +23433,9 @@
         "swift",
         "c"
       ],
-      "official_site" : "https://szeremeta1.github.io/Vespertine/",
+      "official_site" : "",
       "repo_url" : "https://github.com/szeremeta1/Vespertine",
       "screenshots" : [
-        "https://raw.githubusercontent.com/szeremeta1/Vespertine/main/docs/screenshots/bit-perfect-fiio-24-96.png",
         "https://raw.githubusercontent.com/szeremeta1/Vespertine/main/docs/screenshots/spatial-audio-airpods-max.png",
         "https://raw.githubusercontent.com/szeremeta1/Vespertine/main/docs/screenshots/fake-hi-res-detection.png"
       ],
@@ -23568,7 +23522,7 @@
       "official_site" : "https://www.vim.org/",
       "repo_url" : "https://github.com/vim/vim",
       "screenshots" : [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Vim-search-copen-quickfix.png/640px-Vim-search-copen-quickfix.png"
+
       ],
       "short_description" : "ubiquitous text editor",
       "title" : "Vim"
@@ -24054,8 +24008,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/TailorDev/Watson",
       "screenshots" : [
-        "https://tailordev.github.io/Watson/img/logo-watson-600px.png",
-        "https://tailordev.github.io/Watson/img/watson-demo.gif"
+
       ],
       "short_description" : "A CLI application for time tracking. ",
       "title" : "Watson"
@@ -24908,7 +24861,7 @@
         "ide",
         "editors"
       ],
-      "icon_url" : "https://zed.dev/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo_square_36_white.1fd89961.png&w=48&q=75",
+      "icon_url" : "",
       "languages" : [
         "rust"
       ],
