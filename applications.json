@@ -5728,6 +5728,23 @@
     },
     {
       "categories" : [
+        "games",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hollowbit-dev/dropexe/main/assets/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://hollowbit.dev/dropexe/",
+      "repo_url" : "https://github.com/hollowbit-dev/dropexe",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hollowbit-dev/dropexe/main/screenshots/dropexe-library.png"
+      ],
+      "short_description" : "Launcher for Windows games and apps on Apple silicon Macs, built on Wine, with one-click Steam setup and automatic fixes.",
+      "title" : "DropExe"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
