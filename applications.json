@@ -671,7 +671,7 @@
         "swift",
         "objective_c"
       ],
-      "official_site" : "https://ariessciences.com/highlight?product=tic-tac-toe",
+      "official_site" : "",
       "repo_url" : "https://github.com/Aries-Sciences-LLC/Tic-Tac-Toe",
       "screenshots" : [
         "https://raw.githubusercontent.com/Aries-Sciences-LLC/Tic-Tac-Toe/master/ScreenShots/previews/inGameDemos.png",
@@ -1640,7 +1640,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://auroraeditor.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/AuroraEditor/AuroraEditor",
       "screenshots" : [
         "https://user-images.githubusercontent.com/63672227/187914690-2277654c-6cab-4738-b151-1c85947bea8b.jpg"
@@ -3872,7 +3872,7 @@
       "languages" : [
         "rust"
       ],
-      "official_site" : "https://adequate.systems/",
+      "official_site" : "",
       "repo_url" : "https://github.com/spieglt/cloaker",
       "screenshots" : [
         "https://raw.githubusercontent.com/spieglt/Cloaker/master/demo.gif"
@@ -5934,7 +5934,7 @@
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "https://ariessciences.com/highlight?product=easy-share-uploader",
+      "official_site" : "",
       "repo_url" : "https://github.com/Aries-Sciences-LLC/Easy-Share-Uploader",
       "screenshots" : [
         "https://raw.githubusercontent.com/Aries-Sciences-LLC/Easy-Share-Uploader/master/Screenshots/finished/Screen%20Shot%202021-02-19%20at%2010.36.10%20PM.png",
@@ -6986,7 +6986,7 @@
         "swift",
         "kotlin"
       ],
-      "official_site" : "https://adequate.systems/",
+      "official_site" : "",
       "repo_url" : "https://github.com/spieglt/flyingcarpet",
       "screenshots" : [
         "https://raw.githubusercontent.com/spieglt/flyingcarpet/main/screenshots/windows.png",
@@ -8366,7 +8366,7 @@
         "javascript",
         "typescript"
       ],
-      "official_site" : "https://gridfy.astroon.pro/",
+      "official_site" : "",
       "repo_url" : "https://github.com/Slllava/gridfy",
       "screenshots" : [
         "https://raw.githubusercontent.com/Slllava/gridfy/refs/heads/main/media/pr-01.png",
@@ -13074,7 +13074,7 @@
       "languages" : [
         "javascript"
       ],
-      "official_site" : "https://getmailspring.com/",
+      "official_site" : "",
       "repo_url" : "https://github.com/Foundry376/Mailspring",
       "screenshots" : [
 
@@ -13600,7 +13600,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/rsms/fb-mac-messenger",
       "screenshots" : [
-        "https://fbmacmessenger.rsms.me/screenshot.png"
+
       ],
       "short_description" : "macOS app wrapping Facebook's Messenger for desktop. ",
       "title" : "Messenger"
@@ -15904,7 +15904,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://omniprompt.app/",
+      "official_site" : "",
       "repo_url" : "https://github.com/nsmet/omniprompt-gpt-mac-app",
       "screenshots" : [
 
@@ -18557,7 +18557,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://ariessciences.com/highlight?product=quick-weather",
+      "official_site" : "",
       "repo_url" : "https://github.com/Aries-Sciences-LLC/Quick-Weather",
       "screenshots" : [
         "https://raw.githubusercontent.com/Aries-Sciences-LLC/Quick-Weather/master/ScreenShots/Previews/page1.png",
@@ -19130,14 +19130,14 @@
       "categories" : [
         "database"
       ],
-      "icon_url" : "https://rdm.dev//static/css/favicon.png?v=2020",
+      "icon_url" : "",
       "languages" : [
         "cpp"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/uglide/RedisDesktopManager",
       "screenshots" : [
-        "https://rdm.dev/static/img/features/all.png?v=20202"
+
       ],
       "short_description" : "Cross-platform open source database management tool for Redis ®",
       "title" : "Redis Desktop Manager"
@@ -19647,14 +19647,14 @@
         "utilities",
         "menubar"
       ],
-      "icon_url" : "https://rustcast.umangsurana.com/icon.png",
+      "icon_url" : "",
       "languages" : [
         "rust"
       ],
-      "official_site" : "https://rustcast.umangsurana.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/unsecretised/rustcast",
       "screenshots" : [
-        "https://rustcast.umangsurana.com/rustcast-v0-5-0.png"
+
       ],
       "short_description" : "Blazingly fast, customisable multi tool, application launcher",
       "title" : "RustCast"
@@ -19970,7 +19970,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/crilleengvall/Screenbar",
       "screenshots" : [
-        "https://www.screenbar.net/assets/images/screenbar-window.png"
+
       ],
       "short_description" : "macOS menubar app for automating screenshots. ",
       "title" : "Screenbar"
@@ -20223,8 +20223,7 @@
       "official_site" : "",
       "repo_url" : "https://github.com/sequelpro/sequelpro",
       "screenshots" : [
-        "https://sequelpro.com/images/logo.png",
-        "https://sequelpro.com/images/browse.png"
+
       ],
       "short_description" : "MySQL/MariaDB database management for macOS.  ",
       "title" : "Sequel Pro"
@@ -21060,12 +21059,12 @@
       "categories" : [
         "sharing-files"
       ],
-      "icon_url" : "https://soduto.com/images/site-logo.png",
+      "icon_url" : "",
       "languages" : [
         "swift",
         "objective_c"
       ],
-      "official_site" : "https://soduto.com/",
+      "official_site" : "",
       "repo_url" : "https://github.com/soduto/Soduto",
       "screenshots" : [
 
@@ -22221,8 +22220,7 @@
       "official_site" : "https://getswifty.pro",
       "repo_url" : "https://github.com/swiftyapp/swifty",
       "screenshots" : [
-        "https://alchaplinsky.com/images/misc/swifty_screen_01.png",
-        "https://alchaplinsky.com/images/misc/swifty_screen_02.png"
+
       ],
       "short_description" : "Free and offline password manager. ",
       "title" : "Swifty"
@@ -23789,7 +23787,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://trex.ameba.co/",
+      "official_site" : "",
       "repo_url" : "https://github.com/amebalabs/TRex",
       "screenshots" : [
         "https://raw.githubusercontent.com/amebalabs/TRex/main/Resources/screenshot.png",
@@ -25239,7 +25237,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://wechsel.weise.io",
+      "official_site" : "",
       "repo_url" : "https://github.com/friedrichweise/wechsel",
       "screenshots" : [
         "https://raw.githubusercontent.com/friedrichweise/wechsel/master/screenshot.jpg"
@@ -25889,7 +25887,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://yippy.mattdavo.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/mattDavo/Yippy",
       "screenshots" : [
         "https://github.com/mattDavo/Yippy/raw/master/images/screenshot.jpg"
