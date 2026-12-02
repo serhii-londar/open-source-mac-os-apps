@@ -6630,6 +6630,23 @@
     },
     {
       "categories" : [
+        "finder",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/depthsky2016/filewise/main/assets/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://filewise.gatheon.com",
+      "repo_url" : "https://github.com/depthsky2016/filewise",
+      "screenshots" : [
+        "https://filewise.gatheon.com/assets/shots/filewise-case-2-organized-zh.webp"
+      ],
+      "short_description" : "File manager that reads file contents on-device and suggests readable names, with a preview table and undo.",
+      "title" : "Filewise"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "https://raw.githubusercontent.com/BRF-Tech/filex/main/docs/logo.png",
