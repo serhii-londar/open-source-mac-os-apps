@@ -8694,25 +8694,6 @@
     },
     {
       "categories" : [
-        "other"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/mickaphd/Helix/main/src-tauri/icons/icon.png",
-      "languages" : [
-        "typescript",
-        "rust"
-      ],
-      "official_site" : "https://www.helix-desktop.com",
-      "repo_url" : "https://github.com/mickaphd/Helix",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/mickaphd/Helix/main/docs/screenshot.png",
-        "https://www.helix-desktop.com/resources/screenshots/05-box-violin.webp",
-        "https://www.helix-desktop.com/resources/screenshots/07-volcano.webp"
-      ],
-      "short_description" : "Free, open-source and private alternative to GraphPad Prism for scientific statistics and publication-ready graphs, powered by R.",
-      "title" : "Helix"
-    },
-    {
-      "categories" : [
         "editors/markdown",
         "editors"
       ],
@@ -23346,6 +23327,23 @@
       ],
       "short_description" : "Lightweight screen recorder for screens, windows, apps, system audio and a connected iPhone or iPad; a maintained fork of QuickRecorder.",
       "title" : "TinyRecorder"
+    },
+    {
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/smitpatel316/Titer/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://titer.smitpatel.net",
+      "repo_url" : "https://github.com/smitpatel316/Titer",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Scientific data analysis, simplified. A free, open-source and private alternative to GraphPad Prism for macOS.",
+      "title" : "Titer"
     },
     {
       "categories" : [
