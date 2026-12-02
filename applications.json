@@ -9538,6 +9538,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jono-shaw/iRemote",
+      "screenshots" : [
+        "https://freight.cargo.site/t/original/i/Z2943808062866321635938509201264/iRemote-hero.png"
+      ],
+      "short_description" : "Turns the first-generation Apple TV Siri Remote into a push-to-talk dictation microphone and trackpad, with on-device transcription by whisper.cpp.",
+      "title" : "iRemote"
+    },
+    {
+      "categories" : [
         "screensaver"
       ],
       "icon_url" : "",
