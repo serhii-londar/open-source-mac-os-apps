@@ -22142,6 +22142,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sssflow/switchstation-rail-mac/main/docs/images/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://switchstation.sssflow.com/rail",
+      "repo_url" : "https://github.com/sssflow/switchstation-rail-mac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sssflow/switchstation-rail-mac/main/docs/images/hero.jpg",
+        "https://raw.githubusercontent.com/sssflow/switchstation-rail-mac/main/docs/images/rail-state-mode.png"
+      ],
+      "short_description" : "Menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you, done or working, and brings its window to the front in one click.",
+      "title" : "SwitchStation Rail"
+    },
+    {
+      "categories" : [
         "finder",
         "menubar",
         "utilities"
