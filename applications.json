@@ -25673,3 +25673,18 @@
     }
   ]
 }
+,
+    {
+      "categories" : [
+        "security"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/aixisstudio/Wiretap",
+      "screenshots" : [],
+      "short_description" : "Cross-platform network monitor and application firewall that correlates outbound flows with user presence, with traffic-DNA drift detection and offline GeoIP.",
+      "title" : "Wiretap"
+    }
