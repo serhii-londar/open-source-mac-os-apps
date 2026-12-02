@@ -3067,6 +3067,24 @@
     },
     {
       "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/stepn1k/CapyBar/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "27.0",
+      "official_site" : "",
+      "repo_url" : "https://github.com/stepn1k/CapyBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stepn1k/CapyBar/main/docs/demo.gif",
+        "https://raw.githubusercontent.com/stepn1k/CapyBar/main/docs/keyboard.gif"
+      ],
+      "short_description" : "Lightweight menu bar manager for macOS 27 that hides the icons you pick, including ones behind the notch, and keeps them one click away.",
+      "title" : "CapyBar"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "productivity"
