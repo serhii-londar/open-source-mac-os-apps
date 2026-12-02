@@ -250,6 +250,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Insourcia/agent-companion/main/Resources/icon/AppIcon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://agentcompanion.app",
+      "repo_url" : "https://github.com/Insourcia/agent-companion",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Insourcia/agent-companion/main/docs/screenshots/sessions.png",
+        "https://raw.githubusercontent.com/Insourcia/agent-companion/main/docs/screenshots/popover.png"
+      ],
+      "short_description" : "Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory.",
+      "title" : "Agent Companion"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
