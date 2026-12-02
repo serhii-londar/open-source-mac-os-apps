@@ -2877,23 +2877,6 @@
     },
     {
       "categories" : [
-        "productivity",
-        "utilities"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/varol/Calculeta",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Calculator for macOS which working on statusbar.",
-      "title" : "Calculeta"
-    },
-    {
-      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png",
@@ -3421,22 +3404,6 @@
       ],
       "short_description" : "Keeps coding agents running on a closed MacBook: drives the fans by CPU temperature, locks the screen, and lets the Mac sleep before the battery runs low or it gets too hot.",
       "title" : "ClamDown"
-    },
-    {
-      "categories" : [
-        "vpn--proxy"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/yichengchen/clashX",
-      "screenshots" : [
-
-      ],
-      "short_description" : "A rule based custom proxy with GUI for Mac base on clash. ",
-      "title" : "clashX"
     },
     {
       "categories" : [
@@ -5205,24 +5172,6 @@
       ],
       "short_description" : "Win / Linux / macOS tool for managing and cycling desktop wallpapers. ",
       "title" : "Desktop Wallpaper Switcher"
-    },
-    {
-      "categories" : [
-        "security",
-        "development/other-development"
-      ],
-      "icon_url" : "https://nandai.org/assets/icons/destiny-lovebird-v7-512.png",
-      "languages" : [
-        "shell",
-        "python"
-      ],
-      "official_site" : "https://nandai.org/opensource",
-      "repo_url" : "https://github.com/karany97/destiny",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Open-source MIT CLI for offline macOS Developer ID notarization, Sparkle Ed25519 signature, and CycloneDX 1.6 SBOM verification.",
-      "title" : "Destiny Release Verifier"
     },
     {
       "categories" : [
@@ -14502,27 +14451,6 @@
     },
     {
       "categories" : [
-        "editors/markdown",
-        "editors",
-        "editors/text"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/icon128.png",
-      "languages" : [
-        "pascal"
-      ],
-      "official_site" : "https://github.com/maxnd/mxMarkEdit",
-      "repo_url" : "https://github.com/maxnd/mxMarkEdit",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot1.png",
-        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot2.png",
-        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot3.png",
-        "https://raw.githubusercontent.com/maxnd/mxMarkEdit/main/screenshots/screenshot4.png"
-      ],
-      "short_description" : "A visual editor of Markdown document, tasks and tables.",
-      "title" : "mxMarkEdit"
-    },
-    {
-      "categories" : [
         "development",
         "utilities"
       ],
@@ -23497,22 +23425,6 @@
       ],
       "short_description" : "Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill.",
       "title" : "TopOff"
-    },
-    {
-      "categories" : [
-        "chat"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "objective_c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/javerous/TorChat-Mac",
-      "screenshots" : [
-
-      ],
-      "short_description" : "TorChat for Mac is a macOS native and unofficial port of torchat. ",
-      "title" : "Torchat-Mac"
     },
     {
       "categories" : [
