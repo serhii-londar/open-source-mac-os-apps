@@ -1,6 +1,6 @@
 {
   "apps_by_category" : {
-    "ai" : 2,
+    "ai" : 4,
     "audio" : 112,
     "backup" : 11,
     "browser" : 24,
@@ -25,7 +25,7 @@
     "games" : 19,
     "graphics" : 24,
     "ide" : 18,
-    "images" : 36,
+    "images" : 37,
     "keyboard" : 21,
     "mail" : 14,
     "medical" : 2,
@@ -46,7 +46,7 @@
     "system" : 59,
     "terminal" : 37,
     "touch-bar" : 6,
-    "utilities" : 161,
+    "utilities" : 162,
     "video" : 37,
     "vpn--proxy" : 13,
     "wallpaper" : 21,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T10:31:39Z",
-  "total_apps" : 1493,
+  "generated_at" : "2026-12-02T10:52:27Z",
+  "total_apps" : 1497,
   "total_categories" : 53
 }
