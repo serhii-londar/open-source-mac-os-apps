@@ -14078,6 +14078,24 @@
     },
     {
       "categories" : [
+        "music",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Yvsleyen00941/Needle/main/docs/icon.webp",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://yorben.me/needle/",
+      "repo_url" : "https://github.com/Yvsleyen00941/Needle",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Yvsleyen00941/Needle/main/docs/corner.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Needle/main/docs/card.webp"
+      ],
+      "short_description" : "Shows what's playing in the empty corner beside the Dock: the cover, with the title in its own colour.",
+      "title" : "Needle"
+    },
+    {
+      "categories" : [
         "extensions"
       ],
       "icon_url" : "https://raw.githubusercontent.com/bow-swift/bow-art/master/assets/nef-brand-xcode-shadow.png",
