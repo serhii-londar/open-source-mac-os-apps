@@ -6813,6 +6813,26 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/gfazioli/floppeek/main/docs/icons/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://gfazioli.github.io/floppeek/",
+      "repo_url" : "https://github.com/gfazioli/floppeek",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/gfazioli/floppeek/main/docs/screenshots/finder.png",
+        "https://raw.githubusercontent.com/gfazioli/floppeek/main/docs/screenshots/preview-work-disk.png",
+        "https://raw.githubusercontent.com/gfazioli/floppeek/main/docs/screenshots/preview-picture-hires.png",
+        "https://raw.githubusercontent.com/gfazioli/floppeek/main/docs/screenshots/preview-sound.png"
+      ],
+      "short_description" : "Quick Look for Amiga files: an .adf disk opens as a Workbench window listing every drawer, an IFF picture shows with its palette and an 8SVX sound plays.",
+      "title" : "Floppeek"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
