@@ -5605,6 +5605,7 @@
       "title" : "Easy Write"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/easyalias/id6794944241",
       "categories" : [
         "terminal",
         "development/other-development"
@@ -5615,7 +5616,6 @@
         "typescript"
       ],
       "official_site" : "https://easyalias.org",
-      "app_store_url" : "https://apps.apple.com/app/easyalias/id6794944241",
       "repo_url" : "https://github.com/hannesgnann-hub/easyalias",
       "screenshots" : [
         "https://raw.githubusercontent.com/hannesgnann-hub/easyalias/main/docs/assets/readme/aliases.png",

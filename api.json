@@ -30,7 +30,7 @@
     "mail" : 13,
     "medical" : 2,
     "menubar" : 159,
-    "music" : 19,
+    "music" : 20,
     "news" : 3,
     "notes" : 34,
     "other" : 26,
@@ -44,7 +44,7 @@
     "streaming" : 2,
     "subtitles" : 2,
     "system" : 57,
-    "terminal" : 37,
+    "terminal" : 38,
     "touch-bar" : 5,
     "utilities" : 151,
     "video" : 35,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T21:40:15Z",
-  "total_apps" : 1427,
+  "generated_at" : "2026-12-02T22:29:03Z",
+  "total_apps" : 1429,
   "total_categories" : 53
 }
