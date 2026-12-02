@@ -5964,6 +5964,27 @@
     },
     {
       "categories" : [
+        "terminal",
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hannesgnann-hub/easyalias/main/mac_src/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://easyalias.org",
+      "app_store_url" : "https://apps.apple.com/app/easyalias/id6794944241",
+      "repo_url" : "https://github.com/hannesgnann-hub/easyalias",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hannesgnann-hub/easyalias/main/docs/assets/readme/aliases.png",
+        "https://raw.githubusercontent.com/hannesgnann-hub/easyalias/main/docs/assets/readme/automations.png",
+        "https://raw.githubusercontent.com/hannesgnann-hub/easyalias/main/docs/assets/readme/templates.png"
+      ],
+      "short_description" : "Manage shell aliases and multi-step terminal automations with schedules and global hotkeys.",
+      "title" : "EasyAlias"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
