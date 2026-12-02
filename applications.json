@@ -7204,6 +7204,24 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AlexSergey/fresher/main/assets/logo.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://getfresher.app",
+      "repo_url" : "https://github.com/AlexSergey/fresher",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/AlexSergey/fresher/main/assets/demo/cleanup.gif"
+      ],
+      "short_description" : "Disk cleaner for developers that explains each category in plain English with a danger level, moves removals to the Trash and makes no network requests.",
+      "title" : "Fresher"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
