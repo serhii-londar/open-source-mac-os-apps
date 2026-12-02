@@ -13648,6 +13648,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Disconnecter/MicStatusAI/main/MicStatusAI/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/Disconnecter/MicStatusAI",
+      "repo_url" : "https://github.com/Disconnecter/MicStatusAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Disconnecter/MicStatusAI/main/ScreenShots/status-panel.png",
+        "https://raw.githubusercontent.com/Disconnecter/MicStatusAI/main/ScreenShots/settings.png"
+      ],
+      "short_description" : "Native macOS menu bar utility showing the default microphone's mute state and input volume, with mute controls and a configurable global hotkey.",
+      "title" : "MicStatusAI"
+    },
+    {
+      "categories" : [
         "productivity",
         "extensions",
         "utilities"
