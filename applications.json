@@ -12230,6 +12230,25 @@
     },
     {
       "categories" : [
+        "images",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ziago/Lumerist/main/Resources/Icon/icon-1024.png",
+      "languages" : [
+        "swift",
+        "lua"
+      ],
+      "official_site" : "https://github.com/ziago/Lumerist",
+      "repo_url" : "https://github.com/ziago/Lumerist",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ziago/Lumerist/main/docs/images/screenshot-develop.png",
+        "https://raw.githubusercontent.com/ziago/Lumerist/main/docs/images/screenshot-import.png"
+      ],
+      "short_description" : "Hold a key and turn the mouse wheel or swipe on the trackpad to move a Lightroom Classic Develop slider.",
+      "title" : "Lumerist"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
