@@ -2169,6 +2169,23 @@
       "categories" : [
         "utilities"
       ],
+      "icon_url" : "https://cdn.rawgit.com/cozy/cozy-guidelines/master/templates/cozy_logo_small.svg",
+      "languages" : [
+        "typescript",
+        "javascript"
+      ],
+      "official_site" : "https://bitwarden.com/",
+      "repo_url" : "https://github.com/cozy/cozy-pass-web",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cozy/cozy-pass-web/master/stores/cozy/screenshots/en/screenshot01.png"
+      ],
+      "short_description" : "The desktop vault (Windows, macOS, & Linux).",
+      "title" : "Bitwarden"
+    },
+    {
+      "categories" : [
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/jnsdrtlf/bitwarden-menubar/main/Bitwarden/Assets.xcassets/AppIcon.appiconset/icon%40128.png",
       "languages" : [
         "typescript",
@@ -4495,23 +4512,6 @@
       ],
       "short_description" : "Open-source desktop AI agent for files, browser and chat-app tasks that works with your own API keys or local models through Ollama and MLX.",
       "title" : "CoWork OS"
-    },
-    {
-      "categories" : [
-        "utilities"
-      ],
-      "icon_url" : "https://cdn.rawgit.com/cozy/cozy-guidelines/master/templates/cozy_logo_small.svg",
-      "languages" : [
-        "typescript",
-        "javascript"
-      ],
-      "official_site" : "https://bitwarden.com/",
-      "repo_url" : "https://github.com/cozy/cozy-pass-web",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/cozy/cozy-pass-web/master/stores/cozy/screenshots/en/screenshot01.png"
-      ],
-      "short_description" : "Cross-platform password management solutions for individuals, teams, and business organizations. ",
-      "title" : "Cozy Pass"
     },
     {
       "categories" : [
