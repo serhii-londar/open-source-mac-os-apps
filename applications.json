@@ -1808,7 +1808,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/balena-io/etcher/master/assets/icon.png",
       "languages" : [
         "typescript"
       ],
@@ -9769,22 +9769,6 @@
       ],
       "short_description" : "macOS app to visualise your iTunes library as graphs. ",
       "title" : "iTunes Graphs"
-    },
-    {
-      "categories" : [
-        "audio"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "objective_c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/alberti42/iTunes-Volume-Control",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/alberti42/iTunes-Volume-Control/master/iTunes%20Volume%20Control/Images/screenshot.png"
-      ],
-      "short_description" : "This app allows you to control the iTunes volume using volume up and volume down hotkeys. ",
-      "title" : "iTunes-Volume-Control"
     },
     {
       "categories" : [
@@ -22243,22 +22227,6 @@
     },
     {
       "categories" : [
-        "extensions"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://jintin.github.io/Swimat/",
-      "repo_url" : "https://github.com/Jintin/Swimat",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/Jintin/Swimat/master/README/preview.gif"
-      ],
-      "short_description" : "Swimat is an Xcode plug-in to format your Swift code.",
-      "title" : "Swimat"
-    },
-    {
-      "categories" : [
         "browser",
         "menubar"
       ],
@@ -24887,6 +24855,28 @@
     },
     {
       "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alberti42/Volume-Control/main/User%20interface/Media.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/alberti42/Volume-Control",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/HUD_screenshot.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/app_menu_screenshot.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_dark_2x.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Automation.jpg",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_dark_1x.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability.jpg",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_bright_1x.png"
+      ],
+      "short_description" : "This app allows you to control the iTunes volume using volume up and volume down hotkeys. ",
+      "title" : "Volume-Control"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
@@ -25614,24 +25604,6 @@
       ],
       "short_description" : "Win+V style clipboard history with search, filters, pins and instant paste into the app you were typing in.",
       "title" : "WolfClip"
-    },
-    {
-      "categories" : [
-        "editors/markdown",
-        "editors/text",
-        "terminal"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/aakashns/writui/main/site/static/icon-512.png",
-      "languages" : [
-        "rust"
-      ],
-      "official_site" : "https://writui.com",
-      "repo_url" : "https://github.com/aakashns/writui",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/aakashns/writui/main/site/static/demo.png"
-      ],
-      "short_description" : "A terminal Markdown writing app with a local encrypted vault, automatic saving, and named versions.",
-      "title" : "writui"
     },
     {
       "categories" : [

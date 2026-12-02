@@ -139,6 +139,24 @@
       "title" : "mxMarkEdit"
     },
     {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "extensions"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://jintin.github.io/Swimat/",
+      "repo_url" : "https://github.com/Jintin/Swimat",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Jintin/Swimat/master/README/preview.gif"
+      ],
+      "short_description" : "Swimat is an Xcode plug-in to format your Swift code.",
+      "title" : "Swimat"
+    },
+    {
       "archive_reason" : "Repository no longer exists.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -173,6 +191,26 @@
       ],
       "short_description" : "macOS menubar application for navigation through beautiful pictures on the web and set them up as your desktop image. ",
       "title" : "WallpaperMenu"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "editors/markdown",
+        "editors/text",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aakashns/writui/main/site/static/icon-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://writui.com",
+      "repo_url" : "https://github.com/aakashns/writui",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aakashns/writui/main/site/static/demo.png"
+      ],
+      "short_description" : "A terminal Markdown writing app with a local encrypted vault, automatic saving, and named versions.",
+      "title" : "writui"
     }
   ]
 }
