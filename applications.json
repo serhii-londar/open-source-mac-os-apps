@@ -4908,6 +4908,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dgruhin-hrizn/dashledge/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://dashledge.com",
+      "repo_url" : "https://github.com/dgruhin-hrizn/dashledge",
+      "screenshots" : [
+        "https://dashledge.com/desktop/work.jpg",
+        "https://dashledge.com/guide/edge-system.jpg"
+      ],
+      "short_description" : "Live widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen.",
+      "title" : "Dashledge"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "",
