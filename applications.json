@@ -16522,6 +16522,23 @@
     },
     {
       "categories" : [
+        "downloader",
+        "finance"
+      ],
+      "icon_url" : "https://paperpull.net/img/icon-256.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://paperpull.net",
+      "repo_url" : "https://github.com/rheeloaded/paperpull",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rheeloaded/paperpull/main/docs/panel.png"
+      ],
+      "short_description" : "Downloads years of statements and receipts from banks, cards, stores and utilities as PDFs, signing in through a real browser and never paying or changing anything.",
+      "title" : "PaperPull"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
