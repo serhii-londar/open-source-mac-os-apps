@@ -2206,24 +2206,6 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/bitwarden/brand/master/icons/256x256.png",
-      "languages" : [
-        "typescript"
-      ],
-      "official_site" : "https://bitwarden.com/",
-      "repo_url" : "https://github.com/bitwarden/desktop",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/desktop-macos-vault.png",
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/mobile-ios-myvault.png",
-        "https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/cli-macos.png"
-      ],
-      "short_description" : "Cross-platform password management solutions for individuals, teams, and business organizations. ",
-      "title" : "Bitwarden"
-    },
-    {
-      "categories" : [
-        "utilities"
-      ],
       "icon_url" : "https://raw.githubusercontent.com/jnsdrtlf/bitwarden-menubar/main/Bitwarden/Assets.xcassets/AppIcon.appiconset/icon%40128.png",
       "languages" : [
         "typescript",
@@ -3053,16 +3035,16 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Zkffkah/CaptuocrToy/master/Captuocr/Assets.xcassets/AppIcon.appiconset/icon-256.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
-      "repo_url" : "https://github.com/sfragrance/CaptuocrToy",
+      "repo_url" : "https://github.com/Zkffkah/CaptuocrToy",
       "screenshots" : [
-        "https://raw.githubusercontent.com/gragrance/CaptuocrToy/master/screenshot.gif"
+        "https://raw.githubusercontent.com/Zkffkah/CaptuocrToy/master/screenshot.gif"
       ],
-      "short_description" : "Tool to capture screenshot and recognize text by online ocr apis. ",
+      "short_description" : "A modify version of CaptuocrToy to enable one key ocr to clipboard function.",
       "title" : "CaptuocrToy"
     },
     {
@@ -4127,17 +4109,17 @@
       "categories" : [
         "cryptocurrency"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/wingoo/CoinBar/master/CoinBar/Assets.xcassets/AppIcon.appiconset/512.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
-      "repo_url" : "https://github.com/adamwaite/CoinBar",
+      "repo_url" : "https://github.com/wingoo/CoinBar",
       "screenshots" : [
-        "https://raw.githubusercontent.com/adamwaite/CoinBar/master/resources/04.png",
-        "https://raw.githubusercontent.com/adamwaite/CoinBar/master/resources/01.png",
-        "https://raw.githubusercontent.com/adamwaite/CoinBar/master/resources/02.png",
-        "https://raw.githubusercontent.com/adamwaite/CoinBar/master/resources/03.png"
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/01.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/02.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/03.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/04.png"
       ],
       "short_description" : "macOS menu bar application for tracking crypto coin prices. ",
       "title" : "CoinBar"
@@ -5374,14 +5356,15 @@
       ],
       "icon_url" : "https://devutils.com/favicon.png",
       "languages" : [
-        "swift"
+        "swift",
+        "objective_c"
       ],
       "official_site" : "https://devutils.com",
-      "repo_url" : "https://github.com/DevUtilsApp/DevUtils-app",
+      "repo_url" : "https://github.com/devnoname120/DevUtils-app",
       "screenshots" : [
         "https://devutils.com/screenshot-dark.png"
       ],
-      "short_description" : "Developer Utilities for macOS, helps you with your tiny daily tasks with just a single click! i.e., JSON Formatter, UUID Generator...",
+      "short_description" : "DevUtils.app Developer Utilities for macOS.",
       "title" : "DevUtils.app"
     },
     {
@@ -22668,19 +22651,23 @@
       "title" : "teebe"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/telegram-lite/id946399090?mt=12",
       "categories" : [
         "chat"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/Telegram/Images.xcassets/Icon.appiconset/icon512.png",
       "languages" : [
-        "swift"
+        "cpp"
       ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/overtake/TelegramSwift",
+      "official_site" : "https://desktop.telegram.org/",
+      "repo_url" : "https://github.com/telegramdesktop/tdesktop",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/preview.png",
+        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/slide.01.jpg",
+        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/slide.02.jpg",
+        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/slide.03.jpg"
       ],
-      "short_description" : "Source code of Telegram for macOS on Swift. ",
+      "short_description" : "Telegram Desktop messaging app.",
       "title" : "Telegram"
     },
     {
