@@ -1683,7 +1683,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/balena-io/etcher/master/assets/icon.png",
       "languages" : [
         "typescript"
       ],
@@ -23799,6 +23799,28 @@
       ],
       "short_description" : "Push-to-talk dictation that inserts text at the cursor, with on-device or cloud speech recognition, optional AI polish, a personal dictionary and an Android phone that can act as the microphone.",
       "title" : "Voltip"
+    },
+    {
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alberti42/Volume-Control/main/User%20interface/Media.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/alberti42/Volume-Control",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/HUD_screenshot.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/app_menu_screenshot.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_dark_2x.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Automation.jpg",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_dark_1x.png",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability.jpg",
+        "https://raw.githubusercontent.com/alberti42/Volume-Control/main/Images/Accessability_bright_1x.png"
+      ],
+      "short_description" : "This app allows you to control the iTunes volume using volume up and volume down hotkeys. ",
+      "title" : "Volume-Control"
     },
     {
       "categories" : [
