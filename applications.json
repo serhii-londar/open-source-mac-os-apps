@@ -21316,6 +21316,22 @@
       "categories" : [
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/Camponotus-vagus/Squeeze7z/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Camponotus-vagus/Squeeze7z",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Camponotus-vagus/Squeeze7z/main/docs/images/queue.png"
+      ],
+      "short_description" : "Packs folders and repacks zip, rar, tar and 7z archives into smaller 7z files, picking a 7-Zip method for each file type and checking every file before keeping the result.",
+      "title" : "Squeeze7z"
+    },
+    {
+      "categories" : [
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/adileo/squirreldisk/main/assets/icon/icon-256.png",
       "languages" : [
         "rust"
