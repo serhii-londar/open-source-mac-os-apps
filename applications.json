@@ -23255,6 +23255,27 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities",
+        "menubar",
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/utmapp/UTM/main/Platform/Assets.xcassets/AppIcon.appiconset/icon_512pt.png",
+      "languages" : [
+        "swift",
+        "objective_c"
+      ],
+      "official_site" : "https://getutm.app",
+      "repo_url" : "https://github.com/utmapp/UTM",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/utmapp/UTM/main/screen.png",
+        "https://raw.githubusercontent.com/utmapp/UTM/main/screenmac.png"
+      ],
+      "short_description" : "Virtual machines for iOS and macOS.",
+      "title" : "UTM"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "",
