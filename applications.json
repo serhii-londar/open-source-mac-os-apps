@@ -23340,7 +23340,8 @@
       "official_site" : "https://titer.smitpatel.net",
       "repo_url" : "https://github.com/smitpatel316/Titer",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/smitpatel316/Titer/refs/heads/main/docs/hero-dose-response.png",
+        "https://raw.githubusercontent.com/smitpatel316/Titer/main/docs/analysis-4pl-fit.png"
       ],
       "short_description" : "Scientific data analysis, simplified. A free, open-source and private alternative to GraphPad Prism for macOS.",
       "title" : "Titer"
