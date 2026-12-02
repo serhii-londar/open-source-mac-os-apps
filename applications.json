@@ -13868,6 +13868,23 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/0xZKnw/mlxl3/main/apps/MLXL3Studio/Resources/AppIcon.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://mlxl3.0xzknw.tech/",
+      "repo_url" : "https://github.com/0xZKnw/mlxl3",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/0xZKnw/mlxl3/main/docs/desktop/assets/mlxl3-ascii.png"
+      ],
+      "short_description" : "Run EXL3-quantized LLMs locally on Apple Silicon, with an agent that works in your folders, image generation and an OpenAI-compatible server.",
+      "title" : "MLXL3"
+    },
+    {
+      "categories" : [
         "audio",
         "notes",
         "productivity"
