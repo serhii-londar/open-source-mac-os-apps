@@ -10865,6 +10865,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/StopBanning/larynx/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://larynx.cc",
+      "repo_url" : "https://github.com/StopBanning/larynx",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/StopBanning/larynx/main/docs/images/history.png",
+        "https://raw.githubusercontent.com/StopBanning/larynx/main/docs/images/settings-general.png"
+      ],
+      "short_description" : "Free, fully offline push-to-talk dictation on the Neural Engine that types clean text in any app and learns your words.",
+      "title" : "Larynx"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
