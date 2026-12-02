@@ -10916,8 +10916,8 @@
       "official_site" : "https://lapsewerk.de/en/",
       "repo_url" : "https://github.com/t-kramarczyk/lapsewerk",
       "screenshots" : [
-        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step2.png",
-        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/compare.png"
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/step2.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/compare.png"
       ],
       "short_description" : "Turns RAW photo series into time-lapse videos: finds exposure ramps, removes flicker, keyframes and astro tools, exports ProRes or HEVC.",
       "title" : "Lapsewerk"
