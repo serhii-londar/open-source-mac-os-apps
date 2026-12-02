@@ -15932,6 +15932,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/0xTaoZ/onebrain-rooms/main/frontend/public/logos/onebrain-logo.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://tzheng.dev/projects/onebrain/",
+      "repo_url" : "https://github.com/0xTaoZ/onebrain-rooms",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/0xTaoZ/onebrain-rooms/main/docs/assets/demo/group-chat.png",
+        "https://raw.githubusercontent.com/0xTaoZ/onebrain-rooms/main/docs/assets/demo/team-brain.png"
+      ],
+      "short_description" : "Local-first macOS workspace where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory on existing CLI subscriptions.",
+      "title" : "OneBrain Rooms"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
