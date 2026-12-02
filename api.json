@@ -1,7 +1,7 @@
 {
   "apps_by_category" : {
     "ai" : 5,
-    "audio" : 110,
+    "audio" : 111,
     "backup" : 11,
     "browser" : 21,
     "chat" : 25,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T22:29:03Z",
-  "total_apps" : 1429,
+  "generated_at" : "2026-12-02T23:01:59Z",
+  "total_apps" : 1430,
   "total_categories" : 53
 }
