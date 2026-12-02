@@ -100,6 +100,51 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/kartik-venugopal/aural-player",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/mainDemo.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/playerView.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ABLoop.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/UsingFXUnit.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfo.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/WindowLayout.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/PlaylistSearch.gif",
+        "https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ChaptersDemo.gif"
+      ],
+      "short_description" : "Aural Player is a audio player application for the macOS platform. Inspired by the classic Winamp player for Windows, it is designed to be to-the-point and easy to use. ",
+      "title" : "Aural Player"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "ide",
+        "editors",
+        "editors/text"
+      ],
+      "icon_url" : "https://avatars.githubusercontent.com/u/106490518",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/AuroraEditor/AuroraEditor",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/63672227/187914690-2277654c-6cab-4738-b151-1c85947bea8b.jpg"
+      ],
+      "short_description" : "Lightweight Code Editor (IDE) for macOS. ",
+      "title" : "AuroraEditor"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "backup"
       ],
       "icon_url" : "",
@@ -113,6 +158,24 @@
       ],
       "short_description" : "Tiny multiprocessing utility for file backups.",
       "title" : "backy"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "browser"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/beakerbrowser/beaker",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/beakerbrowser/beaker/master/build/icons/256x256.png"
+      ],
+      "short_description" : "Beaker is an experimental peer-to-peer Web browser.  ",
+      "title" : "Beaker Browser"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -175,6 +238,60 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "notes"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/BoostIO/BoostNote-Legacy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/BoostIO/Boostnote/master/resources/repository/top.png"
+      ],
+      "short_description" : "Note-taking application made for programmers just like you. ",
+      "title" : "Boostnote"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "browser"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/will-stone/browserosaurus",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS tool that prompts you to choose a browser when opening a link. ",
+      "title" : "browserosaurus"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/buttercup/buttercup-desktop",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/3869469/35880367-6bd58770-0b86-11e8-879f-d1f9136274a9.png"
+      ],
+      "short_description" : "Secure password manager for mac and other platforms. ",
+      "title" : "Buttercup Desktop"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "",
@@ -229,6 +346,43 @@
       ],
       "short_description" : "A rule based custom proxy with GUI for Mac base on clash. ",
       "title" : "clashX"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Kevin-De-Koninck/Clean-Me",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Kevin-De-Koninck/Clean-Me/master/resources/Cleam-Me-image1.png",
+        "https://raw.githubusercontent.com/Kevin-De-Koninck/Clean-Me/master/resources/Cleam-Me-image2.png"
+      ],
+      "short_description" : "Small macOS app that acts as a system cleaner (logs, cache, ...). ",
+      "title" : "Clean-Me"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/waylybaye/XcodeCleaner",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Cleaner for Xcode.app built with react-native-macOS. ",
+      "title" : "Cleaner for Xcode"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -311,6 +465,24 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Eun/DisableMonitor",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Easily disable or enable a monitor on your Mac. ",
+      "title" : "DisableMonitor"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "news"
       ],
       "icon_url" : "",
@@ -342,6 +514,24 @@
       ],
       "short_description" : "Dynamic Dark Mode is the app you are looking for to power up Dark Mode on macOS Mojave and beyond.",
       "title" : "Dynamic Dark Mode"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "chat"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/geeeeeeeeek/electronic-wechat",
+      "screenshots" : [
+        "https://cloud.githubusercontent.com/assets/7262715/14876747/ff691ade-0d49-11e6-8435-cb1fac91b3c2.png"
+      ],
+      "short_description" : "Better WeChat on macOS and Linux. ",
+      "title" : "Electronic WeChat"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -419,6 +609,25 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/JadenGeller/Helium",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Floating browser window for macOS.",
+      "title" : "Helium"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "images"
       ],
       "icon_url" : "",
@@ -433,6 +642,25 @@
       ],
       "short_description" : "Mac GUI for pngquant, pngnq and posterizer.",
       "title" : "ImageAlpha"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/devcxm/iOS-Images-Extractor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/devcxm/iOS-Images-Extractor/master/iOSImagesExtractor/iOSImagesExtractor/Images.xcassets/AppIcon.appiconset/AppIcon-256.png",
+        "https://cloud.githubusercontent.com/assets/8568955/7927878/874f0594-0918-11e5-9fe3-452372f5affd.gif"
+      ],
+      "short_description" : "iOS Images Extractor is a Mac app to normalize, decode, and extract images from iOS apps. ",
+      "title" : "iOS Images Extractor"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -476,6 +704,25 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "keyboard"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "cpp",
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/tekezo/Karabiner",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Karabiner (KeyRemap4MacBook) is a powerful utility for keyboard customization.",
+      "title" : "Karabiner"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
@@ -489,6 +736,27 @@
       ],
       "short_description" : "Simple macOS app to preview animations created with Facebook's keyframes framework. ",
       "title" : "Keyframes Player"
+    },
+    {
+      "app_store_url" : "https://apps.apple.com/nl/app/layout-designer/id1507238011?l=en&mt=12",
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "development",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/amirdew/CollectionViewPagingLayout",
+      "screenshots" : [
+        "https://amir.app/git/layout_designer_preview.gif"
+      ],
+      "short_description" : "A simple but powerful tool that helps you make complex layouts for UICollectionView.",
+      "title" : "Layout Designer for UICollectionView"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -662,6 +930,25 @@
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
+        "ide"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/onivim/oni",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Oni is a modern take on modal editing code editor focused on developer productivity. ",
+      "title" : "Oni"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
@@ -750,6 +1037,44 @@
       ],
       "short_description" : "Transcribe and generate caption files (SRT, ASS and FCPXML) without manually entering time codes.",
       "title" : "Quick Caption"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "mail"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript",
+        "css"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ramboxapp/community-edition",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Cross Platform messaging and emailing app that combines common web applications into one.",
+      "title" : "Rambox"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "social-networking"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript",
+        "css"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/terkelg/ramme",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Unofficial Instagram Desktop App.",
+      "title" : "Ramme"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -847,6 +1172,42 @@
       "title" : "Specht"
     },
     {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "vpn--proxy"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zhuhaow/SpechtLite",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Rule-based proxy app for macOS. ",
+      "title" : "SpechtLite"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "window-management"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/eczarny/spectacle",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Spectacle allows you to organize your windows without using a mouse. ",
+      "title" : "Spectacle"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/app/speed-reader/id1258448209",
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
@@ -920,6 +1281,60 @@
       "title" : "Sub-It"
     },
     {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "extensions"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://jintin.github.io/Swimat/",
+      "repo_url" : "https://github.com/Jintin/Swimat",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Jintin/Swimat/master/README/preview.gif"
+      ],
+      "short_description" : "Swimat is an Xcode plug-in to format your Swift code.",
+      "title" : "Swimat"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/stacks-network/blockstack-browser",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Blockstack is an internet for decentralized apps where users own their data. The Blockstack Browser allows you to explore the Blockstack internet. ",
+      "title" : "The Blockstack Browser"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/toggl-open-source/toggldesktop",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Toggl Desktop app for Windows, Mac and Linux. ",
+      "title" : "Toggl Desktop"
+    },
+    {
       "archive_reason" : "Repository no longer exists.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -936,6 +1351,42 @@
       ],
       "short_description" : "TorChat for Mac is a macOS native and unofficial port of torchat. ",
       "title" : "Torchat-Mac"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "touch-bar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/sindresorhus/touch-bar-simulator",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Use the Touch Bar on any Mac. ",
+      "title" : "Touch Bar Simulator"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "downloader"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/FaisalUmair/udemy-downloader-gui",
+      "screenshots" : [
+
+      ],
+      "short_description" : "desktop application for downloading Udemy Courses. ",
+      "title" : "udemy-downloader-gui"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -997,6 +1448,29 @@
       ],
       "short_description" : "manage bluetooth connections with your keyboard.",
       "title" : "wechsel"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-02",
+      "categories" : [
+        "news",
+        "podcast"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/GetStream/Winds/23c0e6d44cf57d65960094c5b238820e502b16b1/app/public/favicons/favicon-256x256.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://getstream.io/blog/winds-rss/",
+      "repo_url" : "https://github.com/GetStream/Winds",
+      "screenshots" : [
+        "https://i.imgur.com/W1fpowV.png",
+        "https://i.imgur.com/AlVgDTg.png",
+        "https://i.imgur.com/zaWtNfV.png",
+        "https://i.imgur.com/th247rA.png",
+        "https://i.imgur.com/D3wt7W3.png"
+      ],
+      "short_description" : "A Beautiful Open Source RSS & Podcast App Powered by Getstream.io",
+      "title" : "Winds"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
