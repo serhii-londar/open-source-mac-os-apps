@@ -21605,6 +21605,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://carlostapiacl.github.io/subele/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://carlostapiacl.github.io/subele/",
+      "repo_url" : "https://github.com/carlostapiacl/subele",
+      "screenshots" : [
+        "https://carlostapiacl.github.io/subele/screenshot-menu.png",
+        "https://carlostapiacl.github.io/subele/screenshot-ecualizador.png"
+      ],
+      "short_description" : "Raises the system volume past 100% from the menu bar without an audio driver, using the macOS 14.2 process tap API and a lookahead limiter so it does not clip.",
+      "title" : "Subele"
+    },
+    {
+      "categories" : [
         "editors/text"
       ],
       "icon_url" : "",
