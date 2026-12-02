@@ -10454,6 +10454,26 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/kurtcz/KeyFlag",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kurtcz/KeyFlag/main/Screenshots/waving-menubar.gif",
+        "https://raw.githubusercontent.com/kurtcz/KeyFlag/main/Screenshots/waving.gif",
+        "https://raw.githubusercontent.com/kurtcz/KeyFlag/main/Screenshots/Screenshot-DropDown.png",
+        "https://raw.githubusercontent.com/kurtcz/KeyFlag/main/Screenshots/Screenshot-CoatOfArms-DropDown.png"
+      ],
+      "short_description" : "Shows the current keyboard layout as a flag, waving flag or coat of arms, and can remember the layout for each app.",
+      "title" : "KeyFlag"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
