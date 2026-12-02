@@ -7353,7 +7353,9 @@
       "repo_url" : "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup",
       "screenshots" : [
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview.png",
-        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-tiger.png"
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-tiger.png",
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-history.png",
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png"
       ],
       "short_description" : "Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.",
       "title" : "GDrive Backup Tiger"
