@@ -21,7 +21,7 @@
     "editors/tex" : 2,
     "editors/text" : 8,
     "extensions" : 12,
-    "finder" : 29,
+    "finder" : 30,
     "games" : 18,
     "graphics" : 24,
     "ide" : 18,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T06:29:33Z",
-  "total_apps" : 1471,
+  "generated_at" : "2026-12-02T08:55:15Z",
+  "total_apps" : 1472,
   "total_categories" : 53
 }
