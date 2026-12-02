@@ -459,7 +459,7 @@
         "go",
         "swift"
       ],
-      "official_site" : "https://au.sergeybaus.com",
+      "official_site" : "https://www.sergeybaus.com/ai-usage",
       "repo_url" : "https://github.com/neoromantic/ai-usage",
       "screenshots" : [
         "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/menubar.png"
@@ -897,7 +897,7 @@
       "languages" : [
         "java"
       ],
-      "official_site" : "https://netbeans.apache.org/",
+      "official_site" : "https://netbeans.apache.org/front/main/index.html",
       "repo_url" : "https://github.com/apache/netbeans",
       "screenshots" : [
         "https://www.dropbox.com/s/r9ewe87xer4nypj/netbeans_dark.png?dl=0",
@@ -1098,15 +1098,15 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "https://aerolite.dev/img/applite/AppliteIcon512.png",
+      "icon_url" : "https://milanvarady.dev/",
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://aerolite.dev/applite",
+      "official_site" : "https://applite.app/",
       "repo_url" : "https://github.com/milanvarady/Applite",
       "screenshots" : [
-        "https://aerolite.dev/img/applite/discover-page.png",
-        "https://aerolite.dev/img/applite/productivity.png"
+        "https://milanvarady.dev/",
+        "https://milanvarady.dev/"
       ],
       "short_description" : "User-friendly GUI app for Homebrew Casks. Install, update, and uninstall apps with a single click.",
       "title" : "Applite"
@@ -1812,7 +1812,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://www.balena.io/etcher",
+      "official_site" : "https://etcher.balena.io",
       "repo_url" : "https://github.com/balena-io/etcher",
       "screenshots" : [
 
@@ -5006,18 +5006,18 @@
         "javascript",
         "typescript"
       ],
-      "official_site" : "https://dbgate.org",
+      "official_site" : "https://www.dbgate.io/",
       "repo_url" : "https://github.com/dbgate/dbgate",
       "screenshots" : [
-        "https://dbgate.org/assets/screenshots/datagrid.png",
-        "https://dbgate.org/assets/screenshots/query.png",
-        "https://dbgate.org/assets/screenshots/diagram.png",
-        "https://dbgate.org/assets/screenshots/redis.png",
-        "https://dbgate.org/assets/screenshots/export.png",
-        "https://dbgate.org/assets/screenshots/darkmode.png",
-        "https://dbgate.org/assets/screenshots/querydesigner.png",
-        "https://dbgate.org/assets/screenshots/mongosave.png",
-        "https://dbgate.org/assets/screenshots/dbcompare.png"
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/",
+        "https://www.dbgate.io/"
       ],
       "short_description" : "Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application.",
       "title" : "DbGate"
@@ -5132,7 +5132,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://deploylight.akim.workers.dev/",
+      "official_site" : "https://deploylight.andrewkim.me/",
       "repo_url" : "https://github.com/andrewk17/deploylight",
       "screenshots" : [
         "https://raw.githubusercontent.com/andrewk17/deploylight/main/vercel-menu-bar-deployment-status-macos.png"
@@ -6742,7 +6742,7 @@
         "rust",
         "cpp"
       ],
-      "official_site" : "https://www.mozilla.org/en-US/firefox/browsers/",
+      "official_site" : "https://www.firefox.com/en-US/",
       "repo_url" : "https://hg.mozilla.org/mozilla-central/",
       "screenshots" : [
 
@@ -6810,7 +6810,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://flickbar.github.io/",
+      "official_site" : "https://flickbar.parsakp.com/",
       "repo_url" : "https://github.com/flickbar/flickbar",
       "screenshots" : [
         "https://raw.githubusercontent.com/flickbar/flickbar/main/docs/images/settings-gestures.png",
@@ -7008,7 +7008,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://dev.adityarajsingh.com/folderglass/",
+      "official_site" : "https://adityarajsingh.com/folderglass/",
       "repo_url" : "https://github.com/justadityaraj/folderglass",
       "screenshots" : [
         "https://raw.githubusercontent.com/justadityaraj/folderglass/main/docs/repo-readme.png",
@@ -8033,7 +8033,7 @@
         "rust",
         "typescript"
       ],
-      "official_site" : "https://tryglimpse.cc/",
+      "official_site" : "https://sayglimpse.com/",
       "repo_url" : "https://github.com/glimpse-hq/Glimpse",
       "screenshots" : [
         "https://raw.githubusercontent.com/glimpse-hq/Glimpse/main/assets/readme/home.png",
@@ -8785,7 +8785,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://holeberryapp.com",
+      "official_site" : "https://github.com/pedrovieira/Holeberry",
       "repo_url" : "https://github.com/pedrovieira/Holeberry",
       "screenshots" : [
         "https://raw.githubusercontent.com/pedrovieira/Holeberry/main/Assets/README%20header.png",
@@ -10083,7 +10083,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://justmd.nuta.life/",
+      "official_site" : "https://justmd.istomin.app/",
       "repo_url" : "https://github.com/yuraist/just-md",
       "screenshots" : [
         "https://raw.githubusercontent.com/yuraist/just-md/master/marketing/screenshots/appstore-1-editor.png",
@@ -10387,7 +10387,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://halitsever.github.io/keycream/",
+      "official_site" : "https://projects.halit.org/keycream/",
       "repo_url" : "https://github.com/halitsever/keycream",
       "screenshots" : [
 
@@ -10699,7 +10699,7 @@
       "languages" : [
         "rust"
       ],
-      "official_site" : "https://www.koru.do",
+      "official_site" : "https://www.koru.do/en",
       "repo_url" : "https://github.com/koruworks/mono",
       "screenshots" : [
         "https://raw.githubusercontent.com/koruworks/mono/main/.github/readme/koru-workspace.webp"
@@ -11813,17 +11813,17 @@
         "images",
         "video"
       ],
-      "icon_url" : "https://herrei.github.io/localsr/press/localsr-icon.png",
+      "icon_url" : "https://localsr.com/press/localsr-icon.png",
       "languages" : [
         "rust",
         "typescript",
         "python"
       ],
-      "official_site" : "https://herrei.github.io/localsr/",
+      "official_site" : "https://localsr.com/",
       "repo_url" : "https://github.com/HerRei/local-upscale",
       "screenshots" : [
-        "https://herrei.github.io/localsr/press/localsr-window.webp",
-        "https://herrei.github.io/localsr/press/localsr-model-library.webp"
+        "https://localsr.com/press/localsr-window.webp",
+        "https://localsr.com/press/localsr-model-library.webp"
       ],
       "short_description" : "Upscale, denoise and restore photos and videos on your own computer with current AI models.",
       "title" : "LocalSR"
@@ -12018,7 +12018,7 @@
       "languages" : [
         "javascript"
       ],
-      "official_site" : "https://mifi.no/losslesscut/",
+      "official_site" : "https://losslesscut.app/",
       "repo_url" : "https://github.com/mifi/lossless-cut",
       "screenshots" : [
         "https://raw.githubusercontent.com/mifi/lossless-cut/master/main_screenshot.jpg"
@@ -12859,10 +12859,10 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://macpacker.app/",
+      "official_site" : "https://macpacker.app/en",
       "repo_url" : "https://github.com/sarensw/MacPacker/",
       "screenshots" : [
-        "https://macpacker.app/main.png"
+        "https://macpacker.app/img/en/stage-window.webp"
       ],
       "short_description" : "Archive manager for macOS. Preview (nested) archives without extracting them. Extract single files.",
       "title" : "MacPacker"
@@ -13169,7 +13169,7 @@
         "swift",
         "typescript"
       ],
-      "official_site" : "https://markedit.app/",
+      "official_site" : "https://annexedit.com/",
       "repo_url" : "https://github.com/MarkEdit-app/MarkEdit",
       "screenshots" : [
         "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Screenshots/01.png",
@@ -13410,7 +13410,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://menew.web.app",
+      "official_site" : "https://menew.pururucos.com.br/",
       "repo_url" : "https://github.com/Quost/menew",
       "screenshots" : [
         "https://raw.githubusercontent.com/Quost/menew/main/docs/assets/panel0-light.png",
@@ -13521,15 +13521,15 @@
       "categories" : [
         "browser"
       ],
-      "icon_url" : "https://undermove.github.io/meridian-browser/icon.png",
+      "icon_url" : "https://meridianbrowser.app/icon.png",
       "languages" : [
         "cpp",
         "typescript"
       ],
-      "official_site" : "https://undermove.github.io/meridian-browser/",
+      "official_site" : "https://meridianbrowser.app/",
       "repo_url" : "https://github.com/Undermove/meridian-browser",
       "screenshots" : [
-        "https://undermove.github.io/meridian-browser/screenshot.jpg"
+        "https://meridianbrowser.app/screenshot.jpg"
       ],
       "short_description" : "Open-source Arc-style browser built on Chromium with spaces, pinned tabs, a command bar, one-click import from Arc and Chrome, and a built-in MCP server for AI agents.",
       "title" : "Meridian"
@@ -14554,7 +14554,7 @@
         "rust",
         "javascript"
       ],
-      "official_site" : "https://niyongsheng.github.io/mythpen/index.html",
+      "official_site" : "https://mythpen.looplooptech.com/index.html",
       "repo_url" : "https://github.com/niyongsheng/mythpen",
       "screenshots" : [
         "https://github.com/user-attachments/assets/87ba980c-492b-4bd2-af75-e14faa3cec68"
@@ -14873,7 +14873,7 @@
         "shell",
         "nix"
       ],
-      "official_site" : "https://nixos.org/explore.html",
+      "official_site" : "https://nixos.org/explore/",
       "repo_url" : "https://github.com/NixOS/nix",
       "screenshots" : [
 
@@ -17586,14 +17586,14 @@
       "categories" : [
         "touch-bar"
       ],
-      "icon_url" : "https://pock.dev/assets/img/brand/web-icon-black.png",
+      "icon_url" : "https://apps.apple.com/fr/app/tabletopy-ttrpg-soundboard/id6757836546?mt=12",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://pock.app/",
       "repo_url" : "https://github.com/pock/pock",
       "screenshots" : [
-        "https://pock.dev/assets/img/preview/pock_widgets.png"
+        "https://apps.apple.com/fr/app/tabletopy-ttrpg-soundboard/id6757836546?mt=12"
       ],
       "short_description" : "Display macOS Dock in Touch Bar.",
       "title" : "Pock"
@@ -17966,7 +17966,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://somalabs.me/prism",
+      "official_site" : "https://www.somalabs.me/karla-health",
       "repo_url" : "https://github.com/soma-intelligence/prism",
       "screenshots" : [
         "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
@@ -18171,7 +18171,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://www.puppyone.ai",
+      "official_site" : "https://www.puppyone.ai/en",
       "repo_url" : "https://github.com/puppyone-ai/puppyone-desktop",
       "screenshots" : [
         "https://raw.githubusercontent.com/puppyone-ai/puppyone-desktop/main/public/assets/media/screenshots/puppyone-editor-overview.png"
@@ -19926,7 +19926,7 @@
         "rust",
         "typescript"
       ],
-      "official_site" : "https://screenpi.pe",
+      "official_site" : "https://screenpipe.com/",
       "repo_url" : "https://github.com/screenpipe/screenpipe",
       "screenshots" : [
         "https://screenpi.pe/og-image.png"
@@ -20296,7 +20296,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://shark.andronasef.com",
+      "official_site" : "https://andronasef.com/p/shark/",
       "repo_url" : "https://github.com/andronasef/shark",
       "screenshots" : [
         "https://raw.githubusercontent.com/andronasef/shark/main/docs/screenshots/tabs-and-split.png",
@@ -21157,7 +21157,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://specwithcode.com",
+      "official_site" : "https://spec-weave.com/code/",
       "repo_url" : "https://github.com/anton-abyzov/specwithcode",
       "screenshots" : [
         "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/app-window.webp"
@@ -22168,11 +22168,11 @@
         "browser",
         "menubar"
       ],
-      "icon_url" : "https://dev.adityarajsingh.com/switchboard/icon.png",
+      "icon_url" : "https://adityarajsingh.com/switchboard/icon.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://dev.adityarajsingh.com/switchboard/",
+      "official_site" : "https://adityarajsingh.com/switchboard/",
       "repo_url" : "https://github.com/justadityaraj/switchboard-browser-picker",
       "screenshots" : [
         "https://raw.githubusercontent.com/justadityaraj/switchboard-browser-picker/main/docs/picker.png",
@@ -22993,7 +22993,7 @@
       "languages" : [
         "python"
       ],
-      "official_site" : "https://realallensong.github.io/ThunderTalk/",
+      "official_site" : "https://thundertalk.entropinia.com/",
       "repo_url" : "https://github.com/realAllenSong/ThunderTalk",
       "screenshots" : [
         "https://raw.githubusercontent.com/realAllenSong/ThunderTalk/main/assets/demo.gif"
@@ -24257,7 +24257,7 @@
         "swift",
         "objective_c"
       ],
-      "official_site" : "https://mac.getutm.app/",
+      "official_site" : "https://getutm.app/",
       "repo_url" : "https://github.com/utmapp/",
       "screenshots" : [
         "https://raw.githubusercontent.com/utmapp/UTM/main/screenmac.png"
@@ -24325,7 +24325,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://notnaki.github.io/vane/",
+      "official_site" : "https://vane.so/",
       "repo_url" : "https://github.com/notnaki/vane",
       "screenshots" : [
         "https://raw.githubusercontent.com/notnaki/vane/main/docs/media/vane-display-spaces.png",
@@ -24384,7 +24384,7 @@
         "c",
         "cpp"
       ],
-      "official_site" : "https://www.veracrypt.fr",
+      "official_site" : "https://veracrypt.io//",
       "repo_url" : "https://github.com/veracrypt/VeraCrypt",
       "screenshots" : [
 
@@ -25406,7 +25406,7 @@
       "languages" : [
         "javascript"
       ],
-      "official_site" : "https://getstream.io/winds/",
+      "official_site" : "https://getstream.io/blog/winds-rss/",
       "repo_url" : "https://github.com/GetStream/Winds",
       "screenshots" : [
         "https://i.imgur.com/W1fpowV.png",
