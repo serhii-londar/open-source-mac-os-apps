@@ -46,7 +46,7 @@
     "system" : 59,
     "terminal" : 37,
     "touch-bar" : 6,
-    "utilities" : 162,
+    "utilities" : 161,
     "video" : 37,
     "vpn--proxy" : 13,
     "wallpaper" : 21,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-02T10:52:27Z",
-  "total_apps" : 1497,
+  "generated_at" : "2026-12-02T14:13:45Z",
+  "total_apps" : 1496,
   "total_categories" : 53
 }
