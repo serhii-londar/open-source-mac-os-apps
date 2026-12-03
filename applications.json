@@ -11001,6 +11001,23 @@
     },
     {
       "categories" : [
+        "downloader"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Suryansh-Codes2209/Macget/main/Macget/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://macget.suryansh.work/",
+      "repo_url" : "https://github.com/Suryansh-Codes2209/Macget",
+      "screenshots" : [
+        "https://macget.suryansh.work/screenshots/macget-demo-queue.png",
+        "https://macget.suryansh.work/screenshots/macget-inspector-panel.png"
+      ],
+      "short_description" : "Native download manager that learns each host's connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent.",
+      "title" : "MacGet"
+    },
+    {
+      "categories" : [
         "backup"
       ],
       "icon_url" : "",
