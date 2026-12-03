@@ -14437,6 +14437,23 @@
     },
     {
       "categories" : [
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/openwickhq/OpenWick/main/electron/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://openwick.netlify.app",
+      "repo_url" : "https://github.com/openwickhq/OpenWick",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/chart.png",
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/journal.png"
+      ],
+      "short_description" : "Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; runs locally with no account.",
+      "title" : "OpenWick"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
