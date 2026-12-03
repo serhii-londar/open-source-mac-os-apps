@@ -23417,23 +23417,6 @@
     },
     {
       "categories" : [
-        "development"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "swift",
-        "objective_c"
-      ],
-      "official_site" : "https://getutm.app/",
-      "repo_url" : "https://github.com/utmapp/",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/utmapp/UTM/main/screenmac.png"
-      ],
-      "short_description" : "Virtualization for other operating systems.",
-      "title" : "utmapp"
-    },
-    {
-      "categories" : [
         "vpn--proxy",
         "menubar"
       ],
