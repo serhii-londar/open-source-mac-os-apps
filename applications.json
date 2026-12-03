@@ -1881,6 +1881,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/lhz56/bento/main/build/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://takeitapart.app",
+      "repo_url" : "https://github.com/lhz56/bento",
+      "screenshots" : [
+        "https://takeitapart.app/media/atlas.jpg",
+        "https://takeitapart.app/media/idea.jpg",
+        "https://takeitapart.app/media/start.jpg"
+      ],
+      "short_description" : "Learn how software works: lessons whose code runs, and any GitHub repo as one picture in plain words, using the AI plan you already have.",
+      "title" : "Bento"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/berry-apps/berrydb-desktop/main/webapp/public/images/berrydb-logo.png",
