@@ -24943,6 +24943,23 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ZigaoWang/zigzag/main/Zigzag/Resources/Assets.xcassets/AppIcon.appiconset/icon_512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://zigzagbrowser.com",
+      "repo_url" : "https://github.com/ZigaoWang/zigzag",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ZigaoWang/zigzag/main/site/assets/clips/spaces.jpg",
+        "https://raw.githubusercontent.com/ZigaoWang/zigzag/main/site/assets/clips/split.jpg"
+      ],
+      "short_description" : "Lightweight native browser built on WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions.",
+      "title" : "Zigzag"
+    },
+    {
+      "categories" : [
         "finder",
         "terminal",
         "utilities"
