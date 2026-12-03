@@ -7,7 +7,7 @@
     "chat" : 24,
     "cryptocurrency" : 6,
     "database" : 21,
-    "development" : 89,
+    "development" : 88,
     "development/git" : 25,
     "development/ios--macos" : 38,
     "development/json-parsing" : 4,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-03T10:00:44Z",
-  "total_apps" : 1439,
+  "generated_at" : "2026-12-03T10:11:07Z",
+  "total_apps" : 1438,
   "total_categories" : 53
 }
