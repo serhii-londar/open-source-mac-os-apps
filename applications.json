@@ -3954,6 +3954,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://cublet.cc/apple-touch-icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://cublet.cc/",
+      "repo_url" : "https://github.com/Undertone0809/Cublet",
+      "screenshots" : [
+        "https://cublet.cc/images/cublet-space.webp",
+        "https://cublet.cc/images/cublet-growth.webp"
+      ],
+      "short_description" : "Open-source macOS disk space analyzer with treemap explorer, scan-to-scan Growth diffs backed by a Rust scanner and local SQLite index, app leftover review, and a local stdio MCP server for coding agents.",
+      "title" : "Cublet"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
