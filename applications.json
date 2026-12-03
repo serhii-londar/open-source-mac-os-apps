@@ -12498,6 +12498,30 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/icon-256.png",
+      "languages" : [
+        "go",
+        "javascript"
+      ],
+      "official_site" : "https://usemagpie.ai",
+      "repo_url" : "https://github.com/yetone/magpie",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yetone/magpie/main/docs/screenshots/font-settings.png",
+        "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/usage-light.png",
+        "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/agents-light.png",
+        "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/panel-light.png",
+        "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/picker-light.png",
+        "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/masking-light.png"
+      ],
+      "short_description" : "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "title" : "magpie"
+    },
+    {
+      "categories" : [
         "mail"
       ],
       "icon_url" : "",
