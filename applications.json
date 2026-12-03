@@ -9208,7 +9208,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Local-first 2D spatial AI knowledge space with embedded LanceDB vector search, infinite canvas, and on-device Whisper transcription.",
+      "short_description" : "Local-first desktop workspace for research: notes, PDFs, webpages, recordings and video in one place, with AI answers that cite the exact page, paragraph or timestamp they came from.",
       "title" : "Knovum"
     },
     {
