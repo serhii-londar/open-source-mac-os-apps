@@ -13,7 +13,7 @@
     "development/json-parsing" : 4,
     "development/other-development" : 14,
     "development/web-development" : 16,
-    "downloader" : 15,
+    "downloader" : 16,
     "editors" : 9,
     "editors/csv" : 2,
     "editors/json" : 3,
@@ -329,7 +329,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-03T10:11:07Z",
-  "total_apps" : 1438,
+  "generated_at" : "2026-12-03T11:21:32Z",
+  "total_apps" : 1439,
   "total_categories" : 53
 }
