@@ -24716,6 +24716,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "terminal",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sxyazi/yazi/main/assets/logo.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://yazi-rs.github.io",
+      "repo_url" : "https://github.com/sxyazi/yazi",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/warpdotdev/brand-assets/main/Github/Sponsor/Warp-Github-LG-02.png"
+      ],
+      "short_description" : "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "title" : "Yazi"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
