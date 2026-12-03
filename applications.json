@@ -235,6 +235,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bottomless/agent-duel/main/packages/desktop/assets/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://agentduel.com",
+      "repo_url" : "https://github.com/bottomless/agent-duel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/1-prompt.png",
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/3-compare.png",
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/5-result.png"
+      ],
+      "short_description" : "Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard.",
+      "title" : "Agent Duel"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
