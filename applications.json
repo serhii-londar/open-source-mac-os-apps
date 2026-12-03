@@ -19154,6 +19154,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://stenografista.com/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://stenografista.com",
+      "repo_url" : "https://github.com/pantafive/stenografista",
+      "screenshots" : [
+        "https://stenografista.com/shot-transcript-light.png",
+        "https://stenografista.com/shot-summary-light.png",
+        "https://stenografista.com/shot-speakers-light.png"
+      ],
+      "short_description" : "Records calls from any app and turns them into searchable transcripts with speaker labels and summaries, processed on-device, with a local MCP server for AI agents.",
+      "title" : "Stenografista"
+    },
+    {
+      "categories" : [
         "notes"
       ],
       "icon_url" : "",
