@@ -4110,6 +4110,27 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/images/dashai-isotype.svg",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "https://www.dash-ai.com/",
+      "repo_url" : "https://github.com/DashAISoftware/dashAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/home.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/dataset_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/notebook_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/model_session_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/inference_ui.png"
+      ],
+      "short_description" : "Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation.",
+      "title" : "dashAI"
+    },
+    {
+      "categories" : [
         "utilities",
         "productivity"
       ],
