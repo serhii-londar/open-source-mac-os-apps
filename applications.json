@@ -20168,6 +20168,28 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/logos/raw/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://sniffnet.app",
+      "repo_url" : "https://github.com/GyulyVGC/sniffnet",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/pages/overview.png",
+        "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/pages/inspect.png",
+        "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/pages/notifications.png",
+        "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/pages/deep_cosmos.png",
+        "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/pages/thumbnail.png"
+      ],
+      "short_description" : "Comfortably monitor your network traffic 🕵️‍♂️.",
+      "title" : "sniffnet"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
