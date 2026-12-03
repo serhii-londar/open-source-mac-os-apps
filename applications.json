@@ -22917,6 +22917,25 @@
     },
     {
       "categories" : [
+        "security",
+        "vpn--proxy"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/appicon.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://irbis.sh/zen/",
+      "repo_url" : "https://github.com/irbis-sh/zen-desktop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/screenshots/main-light.png",
+        "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/screenshots/regional-light.png"
+      ],
+      "short_description" : "System-wide ad-blocker and privacy guard that works in many apps, not just the browser.",
+      "title" : "Zen"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
