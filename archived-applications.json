@@ -1,6 +1,43 @@
 {
   "applications" : [
     {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/markcheeky/500-mac-wallpaper",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple macOS app for the status bar to automatically download photos from 500px.com to a local folder that can be set as a source of wallpapers. ",
+      "title" : "500-mac-wallpaper"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/CocoaHeadsBrasil/MuteUnmuteMic",
+      "screenshots" : [
+        "https://cloud.githubusercontent.com/assets/235208/10419593/143171fc-704a-11e5-8270-374ca898685b.gif"
+      ],
+      "short_description" : "macOS app to mute & unmute the input volume of your microphone. Perfect for podcasters.",
+      "title" : "[Un]MuteMic"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-11-30",
       "categories" : [
@@ -19,6 +56,62 @@
       ],
       "short_description" : "The missing macOS bluetooth headset battery indicator app.",
       "title" : "Akku"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Aries-Sciences-LLC/Tic-Tac-Toe/master/Icon.iconset/AppIcon.png",
+      "languages" : [
+        "swift",
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Aries-Sciences-LLC/Tic-Tac-Toe",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Aries-Sciences-LLC/Tic-Tac-Toe/master/ScreenShots/previews/inGameDemos.png",
+        "https://raw.githubusercontent.com/Aries-Sciences-LLC/Tic-Tac-Toe/master/ScreenShots/previews/multiplayerModes.png"
+      ],
+      "short_description" : "Fun Tic Tac Toe game equipped with multiplayer (local and online) and leveled single player available on the App Store.",
+      "title" : "Amazing Tic Tac Toe"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "keyboard"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/msvisser/AnnePro-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS application for controlling AnnePro keyboard over bluetooth. ",
+      "title" : "AnnePro-mac"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "images"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/shgodoroja/APNGb",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS app which assembles and disassembles animated png files. ",
+      "title" : "APNGb"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -61,6 +154,25 @@
       "title" : "AppleEvents"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/arbel03/AppStoreReviewTimes",
+      "screenshots" : [
+        "https://i.imgur.com/Y0jr8lF.png",
+        "https://i.imgur.com/rwBYris.png"
+      ],
+      "short_description" : "Gives you indication about the average iOS / macOS app stores review times. ",
+      "title" : "AppStoreReviewTimes"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -77,6 +189,63 @@
       ],
       "short_description" : "Mounts archives like disk images.",
       "title" : "ArchiveMounter"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/NghiaTranUIT/artify-macos",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/NghiaTranUIT/artify-macos/master/images/the-starry-night.jpg",
+        "https://raw.githubusercontent.com/NghiaTranUIT/artify-macos/master/images/logo.png",
+        "https://raw.githubusercontent.com/NghiaTranUIT/artify-macos/master/images/red-vineyards-at-arles-1888.jpg",
+        "https://raw.githubusercontent.com/NghiaTranUIT/artify-macos/master/images/1440_900_the_wanderer_above_the_sea_of_fog.jpg"
+      ],
+      "short_description" : "A macOS application for bringing dedicatedly 18th century Arts to everyone ",
+      "title" : "Artify"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/JustinFincher/ASWP-for-macOS",
+      "screenshots" : [
+
+      ],
+      "short_description" : "ArtStation set as wallpapers from artwork.rss",
+      "title" : "ArtWall"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/e7711bbear/Assets",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Assets is a macOS app that manages assets for your development projects (Xcode, web, etc). ",
+      "title" : "Assets"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -142,6 +311,42 @@
       "title" : "AuroraEditor"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/angelvasa/AVXCAssets-Generator",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Takes path for your assets images and creates appiconset and imageset for you in just one click. ",
+      "title" : "AVXCAssets Generator"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/RafalWilinski/s3-uploader",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/RafalWilinski/s3-uploader/master/upload_anim.gif"
+      ],
+      "short_description" : "Simple macOS app for uploading files to Amazon Web Services. ",
+      "title" : "aws-s3-uploader"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -178,6 +383,24 @@
       "title" : "Beaker Browser"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/beardedspice/beardedspice",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Control web based media players with the media keys found on Mac keyboards. ",
+      "title" : "BeardedSpice"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -194,6 +417,25 @@
       ],
       "short_description" : "Use native picture-in-picture with browsers such as Google Chrome for HTML5 videos. ",
       "title" : "BetterPiP"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/pengsrc/BingPaper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/pengsrc/BingPaper/master/Screenshots/BingPaper_v0.9.7_en_US.jpg",
+        "https://raw.githubusercontent.com/pengsrc/BingPaper/master/Screenshots/BingPaper_v0.9.7_zh_CN.jpg"
+      ],
+      "short_description" : "Use Bing daily photo as your wallpaper on macOS. ",
+      "title" : "BingPaper"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -233,6 +475,26 @@
       ],
       "short_description" : "Bitwarden Password Manager in your menu bar",
       "title" : "Bitwarden Menu"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/JustinFincher/BoardForGitHub",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/JustinFincher/BoardForGitHub/master/DemoImgs/1.jpg",
+        "https://raw.githubusercontent.com/JustinFincher/BoardForGitHub/master/DemoImgs/2.jpg",
+        "https://raw.githubusercontent.com/JustinFincher/BoardForGitHub/master/DemoImgs/Banner.jpg"
+      ],
+      "short_description" : "Small application to monitor your GitHub project web page in a native macOS app :octocat:! ",
+      "title" : "Board For GitHub"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -330,6 +592,100 @@
       "title" : "Calculeta"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/hanayik/CAM",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hanayik/CAM/master/gh-screenshots/1.png",
+        "https://raw.githubusercontent.com/hanayik/CAM/master/gh-screenshots/2.png",
+        "https://raw.githubusercontent.com/hanayik/CAM/master/gh-screenshots/3.png",
+        "https://raw.githubusercontent.com/hanayik/CAM/master/gh-screenshots/4.png"
+      ],
+      "short_description" : "macOS camera recording using ffmpeg ",
+      "title" : "CAM"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dhennessy/OpenCashew",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Cashew macOS Github Issue Tracker.",
+      "title" : "Cashew"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Yasumoto/ChefInspector",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Yasumoto/ChefInspector/master/screenshot.png"
+      ],
+      "short_description" : "Node and Attribute viewer for Chef ",
+      "title" : "ChefInspector"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "chat"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/stonesam92/ChitChat",
+      "screenshots" : [
+        "https://i.imgur.com/riXrTvx.jpg"
+      ],
+      "short_description" : "Native Mac app wrapper for WhatsApp Web. ",
+      "title" : "ChitChat"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "music"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/cemolcay/ChordDetector",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Tiny menu bar app that listens iTunes and Spotify to detect chords of songs! ",
+      "title" : "ChordDetector"
+    },
+    {
       "archive_reason" : "Repository no longer exists.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -403,6 +759,24 @@
       "title" : "Clear Clipboard Text Format"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/naotaka/ClipMenu",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/naotaka/ClipMenu/master/screenshot.jpg"
+      ],
+      "short_description" : "Clipboard manager for macOS. ",
+      "title" : "ClipMenu"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -419,6 +793,135 @@
       ],
       "short_description" : "Simple menu bar macOS application for displaying lists of your iCloud Tabs and Reading List. ",
       "title" : "CloudyTabs"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "cryptocurrency"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wingoo/CoinBar/master/CoinBar/Assets.xcassets/AppIcon.appiconset/512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/wingoo/CoinBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/01.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/02.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/03.png",
+        "https://raw.githubusercontent.com/wingoo/CoinBar/master/resources/04.png"
+      ],
+      "short_description" : "macOS menu bar application for tracking crypto coin prices. ",
+      "title" : "CoinBar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zagahr/Conferences.digital",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zagahr/Conferences.digital/master/.github/screenshot.png"
+      ],
+      "short_description" : "Best way to watch the latest and greatest videos from your favourite developer conferences for free on your Mac.",
+      "title" : "Conferences.digital"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/macmade/Console",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/macmade/Console/master/Assets/MainWindow.png"
+      ],
+      "short_description" : "macOS console application. ",
+      "title" : "Console"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/TheNewNormal/corectl.app",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TheNewNormal/corectl.app/master/corectl_app.png"
+      ],
+      "short_description" : "Corectl App is a macOS Status bar App which works like a wrapper around the corectl command line tool corectld to control the server runtime process. ",
+      "title" : "Corectl App for macOS"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/TheNewNormal/coreos-osx",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TheNewNormal/coreos-osx/master/coreos-osx.png"
+      ],
+      "short_description" : "CoreOS VM is macOS status bar app which allows in an easy way to control CoreOS VM on your Mac. ",
+      "title" : "CoreOS VM"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ekreutz/CornerCal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ekreutz/CornerCal/master/screenshot-01.png"
+      ],
+      "short_description" : "Simple, clean calendar and clock app for macOS. ",
+      "title" : "CornerCal"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "mail"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/amitmerchant1990/correo",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menubar/taskbar Gmail App for Windows and macOS. ",
+      "title" : "Correo"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -440,6 +943,98 @@
       ],
       "short_description" : "Crypter is an innovative, convenient and secure cross-platform crypto app that simplifies secure password generation and management by requiring you to only remember one bit, the MasterPass. ",
       "title" : "Crypter"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "cryptocurrency"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/geraldoramos/crypto-bar",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS menu bar application built with Electron. ",
+      "title" : "Crypto Bar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/maelswarm/Datamosh",
+      "screenshots" : [
+        "https://media.giphy.com/media/13bMkBsTQ7mh32/giphy.gif"
+      ],
+      "short_description" : "Datamosh your videos on macOS. ",
+      "title" : "Datamosh"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "mail"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "cpp",
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dinhvh/dejalu",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dinhviethoa/dejalu/master/screenshot.jpg"
+      ],
+      "short_description" : "Fast and Simple Email Client.",
+      "title" : "dejalu"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "window-management"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mamiksik/Desktop-Profiles",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mamiksik/Desktop-Profiles/master/doc_assets/Themes.gif",
+        "https://raw.githubusercontent.com/mamiksik/Desktop-Profiles/master/doc_assets/iTerm.gif"
+      ],
+      "short_description" : "An innovative desktop/window manager for macOS",
+      "title" : "Desktop Profiles"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/VioletGiraffe/desktop-wallpaper-switcher",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Win / Linux / macOS tool for managing and cycling desktop wallpapers. ",
+      "title" : "Desktop Wallpaper Switcher"
     },
     {
       "archive_reason" : "Repository no longer exists.",
@@ -480,6 +1075,24 @@
       "title" : "DisableMonitor"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Kwpolska/DisplayMenu",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple (bare-bones) macOS menubar extra to apply display presets. ",
+      "title" : "DisplayMenu"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -496,6 +1109,25 @@
       ],
       "short_description" : "Basic/Classic Hacker News app, used as a Cocoa & Swift learning platform. ",
       "title" : "Diurna"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/powerwolf543/DuplicateFinder",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/16394562/94992308-bc3bf000-05bb-11eb-95a9-907ec334c660.png"
+      ],
+      "short_description" : "It's a useful tool that would help you to find all duplicate files which have the same names in the specific folder.",
+      "title" : "Duplicate Finder"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -516,6 +1148,24 @@
       "title" : "Dynamic Dark Mode"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/josejuanqm/ECheck",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Small tool to validate epub files for macOS. ",
+      "title" : "ECheck"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -532,6 +1182,79 @@
       ],
       "short_description" : "Better WeChat on macOS and Linux. ",
       "title" : "Electronic WeChat"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "screensaver"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/chrstphrknwtn/epoch-flip-clock-screensaver",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/chrstphrknwtn/epoch-flip-clock/master/epochFlipClock.png"
+      ],
+      "short_description" : "Unix epoch timestamp flip clock screensaver.",
+      "title" : "Epoch Flip Clock Screensaver"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/xiaohk/FaceData",
+      "screenshots" : [
+        "https://i.imgur.com/FEVY2Pu.png",
+        "https://raw.githubusercontent.com/xiaohk/FaceData/master/result.gif"
+      ],
+      "short_description" : "macOS application used to auto-annotate landmarks from a video. ",
+      "title" : "Face Data"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/KrisYu/FilterShop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/KrisYu/FilterShop/master/showcase.png"
+      ],
+      "short_description" : "macOS App to explore CoreImage Filters. ",
+      "title" : "FilterShop"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "cryptocurrency"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/kaunteya/FloatCoin",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kaunteya/FloatCoin/master/Images/Banner.png"
+      ],
+      "short_description" : "Native menu bar app with floating window and support for many Exchanges. ",
+      "title" : "Float coin"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -552,6 +1275,24 @@
       "title" : "Freehand"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/thecatalinstan/Funky",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Easily toggle the function key on your Mac on a per app basis.",
+      "title" : "Funky"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -568,6 +1309,147 @@
       ],
       "short_description" : "Native macOS video/audio downloader. Think of it as a youtube downloader that works on many sites. ",
       "title" : "Get It"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "graphics"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "haskell"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lettier/gifcurry",
+      "screenshots" : [
+        "https://i.imgur.com/KFZyEqq.png",
+        "https://i.imgur.com/ByyCNuk.gif"
+      ],
+      "short_description" : "Video to GIF maker with a graphical interface capable of cropping, adding text, seeking, and trimming. ",
+      "title" : "Gifcurry"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 12 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/vdel26/gifted",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Turn any short video into an animated GIF quickly and easily. ",
+      "title" : "Gifted"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Nightonke/Gitee",
+      "screenshots" : [
+        "https://img.shields.io/github/v/release/nightonke/gitee.svg",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/notification_1.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_pie_1.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_profile.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_pie_2.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_trending.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/status_bar.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_trend_1.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/notification_2.png",
+        "https://img.shields.io/badge/Developer-Nightonke-red.svg",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/image_github_w1920.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_trend_2.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/tab_notification.png",
+        "https://raw.githubusercontent.com/Nightonke/Gitee/master/Pictures/vc_settings.png"
+      ],
+      "short_description" : "Gitee, macOS status bar application for Github.",
+      "title" : "Gitee"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/remirobert/Github-contributions",
+      "screenshots" : [
+        "https://cloud.githubusercontent.com/assets/3276768/19214602/f39af4c0-8d87-11e6-8b3d-3d9c7b94d57c.png"
+      ],
+      "short_description" : "GitHub contributions app, for iOS, WatchOS, and macOS. ",
+      "title" : "Github contributions"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ad/GithubListener",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ad/GithubListener/master/notifyexample.png"
+      ],
+      "short_description" : "Simple app that will notify about new commits to watched repositories. ",
+      "title" : "GithubListener"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/erik/github-notify",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple macOS app to alert you when you have unread GitHub notifications. ",
+      "title" : "GithubNotify"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/eonist/GitSync",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stylekit/img/master/Element210-01.png"
+      ],
+      "short_description" : "Minimalistic Git client for Mac. ",
+      "title" : "GitSync"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -588,6 +1470,26 @@
       "title" : "Google Allo for Desktop"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://user-images.githubusercontent.com/12229032/78544116-48d94180-7817-11ea-9612-7a596f897e02.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/rkbhochalya/grayscale-mode",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/12229032/78544215-6b6b5a80-7817-11ea-8b80-12bbbfc16053.jpg",
+        "https://user-images.githubusercontent.com/12229032/78544289-84740b80-7817-11ea-9092-e76fcb027702.jpg"
+      ],
+      "short_description" : "Manage grayscale mode from menu bar.",
+      "title" : "Grayscale Mode"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -604,6 +1506,24 @@
       ],
       "short_description" : "macOS status bar app that allows control over the gpu on dual gpu macbooks. ",
       "title" : "gSwitch"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "news"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/owenthereal/hacker-menu",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jingweno/hacker-menu/master/images/screenshot.png"
+      ],
+      "short_description" : "Hacker News Delivered to Desktop. ",
+      "title" : "hacker-menu"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -625,6 +1545,42 @@
       "title" : "Helium"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/specialunderwear/Hosts.prefpane",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Cocoa GUI for /etc/hosts. ",
+      "title" : "Hosts"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "screensaver"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ved62/Image-As-Wallpaper",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Utility application helps with selection of images for using as desktop wallpaper or in screensaver on Mac computers. ",
+      "title" : "Image-As-Wallpaper"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -644,6 +1600,24 @@
       "title" : "ImageAlpha"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "graphics"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/CleanCocoa/InfiniteCanvas",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/CleanCocoa/InfiniteCanvas/master/assets/title-sketch.png"
+      ],
+      "short_description" : "Proof of concept Mac drawing application. ",
+      "title" : "InfiniteCanvas"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -661,6 +1635,26 @@
       ],
       "short_description" : "iOS Images Extractor is a Mac app to normalize, decode, and extract images from iOS apps. ",
       "title" : "iOS Images Extractor"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/alessiomaffeis/iOScanX",
+      "screenshots" : [
+        "https://i.imgur.com/4zx0UvT.png",
+        "https://i.imgur.com/0vEOyar.png"
+      ],
+      "short_description" : "Cocoa application for semi-automated iOS app analysis and evaluation.",
+      "title" : "iOScanX"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -683,6 +1677,25 @@
       "title" : "Irvue"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "music"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Zac-Garby/iTunes-Graphs",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Zac-Garby/iTunes-Graphs/master/screenshot2.png",
+        "https://raw.githubusercontent.com/Zac-Garby/iTunes-Graphs/master/screenshot.png"
+      ],
+      "short_description" : "macOS app to visualise your iTunes library as graphs. ",
+      "title" : "iTunes Graphs"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -699,6 +1712,79 @@
       ],
       "short_description" : "This app allows you to control the iTunes volume using volume up and volume down hotkeys. ",
       "title" : "iTunes-Volume-Control"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/trulyronak/itunesconnect",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS app to let you access iTunesConnect. ",
+      "title" : "iTunesConnect"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "editors/json"
+      ],
+      "icon_url" : "https://user-images.githubusercontent.com/1403842/73547507-70f89d00-4482-11ea-9559-545e5f82459a.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/fand/json-editor-app",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/1403842/73547401-2ecf5b80-4482-11ea-8b03-753c1621c116.png"
+      ],
+      "short_description" : "Dead simple JSON editor using josdejong/jsoneditor",
+      "title" : "JSON Editor"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/json-parsing"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/AppCraft-LLC/json-mapper",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple macOS app to generate Swift Object Mapper classes from JSON. ",
+      "title" : "JSON Mapper"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "editors/json"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/wellsjo/JSON-Splora",
+      "screenshots" : [
+        "https://i.imgur.com/CiXIrrg.gif",
+        "https://raw.githubusercontent.com/wellsjo/JSON-Splora/master/app/assets/logos/logo.png"
+      ],
+      "short_description" : "GUI for editing, visualizing, and manipulating JSON data. ",
+      "title" : "JSON-Splora"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -738,6 +1824,78 @@
       "title" : "Keyframes Player"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Daniel-Sanche/KubeMonitor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DanSanche/KubeMonitor/master/Screenshot.png"
+      ],
+      "short_description" : "KubeMonitor is a macOS app that displays information about your active Kubernetes cluster in your menu bar. ",
+      "title" : "KubeMonitor"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/nsriram/KubeSwitch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nsriram/KubeSwitch/master/screenshot.png"
+      ],
+      "short_description" : "KubeSwitch lists the available kubernetes cluster contexts on the mac, in Mac's Menu bar.",
+      "title" : "KubeSwitch"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/vishaltelangre/Kyapchar",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple screen and microphone audio recorder for macOS. ",
+      "title" : "Kyapchar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/yuhua-chen/LayerX",
+      "screenshots" : [
+        "https://img.youtube.com/vi/35KixjZBDjY/0.jpg"
+      ],
+      "short_description" : "Intuitive app to display transparent images on screen. ",
+      "title" : "LayerX"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/nl/app/layout-designer/id1507238011?l=en&mt=12",
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
@@ -759,6 +1917,45 @@
       "title" : "Layout Designer for UICollectionView"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/klaaspieter/letters",
+      "screenshots" : [
+        "https://i.giphy.com/3o6ZsSkxt0V2n79kTm.gif",
+        "https://user-images.githubusercontent.com/98880/35166585-a81ed35e-fd52-11e7-87e1-9e82a03cc36d.jpg",
+        "https://user-images.githubusercontent.com/98880/35166588-a90e5c12-fd52-11e7-8fcc-45679328392c.jpg",
+        "https://user-images.githubusercontent.com/98880/35166586-a85293c4-fd52-11e7-80d9-ea13dd5e8038.jpg"
+      ],
+      "short_description" : "Teach your kids the alphabet and how to type.",
+      "title" : "Letters"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/fespinoza/LinkedIdeas",
+      "screenshots" : [
+        "https://i.imgur.com/uqb1x43.png"
+      ],
+      "short_description" : "macOS application to write down and connect ideas. ",
+      "title" : "Linked Ideas"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -775,6 +1972,230 @@
       ],
       "short_description" : "Cross-platform development IDE.",
       "title" : "LiveCode"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/BonzaiThePenguin/Loading",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/BonzaiThePenguin/Loading/master/README/en.jpg"
+      ],
+      "short_description" : "Simple network activity monitor for macOS. ",
+      "title" : "Loading"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/cristibaluta/Localizable.strings",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Mac app to localize your iOS and macOS projects. ",
+      "title" : "Localizable.strings"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/e7711bbear/Localizations",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Localizations is an macOS app that manages your Xcode project localization files (.strings). ",
+      "title" : "Localizations"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lyc2345/Lyricism",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/lyc2345/Lyricism/master/screenshot/Screen%20Shot%202016-09-20%20at%209.23.34%20AM.jpg",
+        "https://raw.githubusercontent.com/lyc2345/Lyricism/master/screenshot/Screen%20Shot%202016-07-21%20at%204.34.33%20PM.jpg",
+        "https://raw.githubusercontent.com/lyc2345/Lyricism/master/screenshot/Screen%20Shot%202016-09-20%20at%209.22.59%20AM.jpg"
+      ],
+      "short_description" : "macOS app to show you lyric what currently iTunes or Spotify is playing. ",
+      "title" : "Lyricism"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "music"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mamal72/lyricsify-mac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mamal72/lyricsify-mac/master/screenshots/en.png",
+        "https://raw.githubusercontent.com/mamal72/lyricsify-mac/master/screenshots/fa.png"
+      ],
+      "short_description" : "Simple Spotify lyrics viewer menu bar app for macOS in Swift. ",
+      "title" : "lyricsify"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/instance01/mac-screenshot-tracker",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/instance01/mac-screenshot-tracker/master/.github/screen1.png",
+        "https://raw.githubusercontent.com/instance01/mac-screenshot-tracker/master/.github/screen2.png"
+      ],
+      "short_description" : "An open source, free and hackable screenshot tracker. Re-watch what you've been working on!",
+      "title" : "Mac Screenshot Tracker"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "sharing-files"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mileswd/mac2imgur",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple Mac app designed to make uploading images and screenshots to Imgur quick and effortless. ",
+      "title" : "mac2imgur"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Bunn/macGist",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Simple app to send pasteboard items to GitHub's Gist. ",
+      "title" : "macGist"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dcsch/macho-browser",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Browser for macOS Mach-O binaries.  ",
+      "title" : "macho-browser"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "player"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/emoRaivis/MacMorpheus",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/emoRaivis/MacMorpheus/master/wiring_diagram.png"
+      ],
+      "short_description" : "3D 180/360 video player for macOS for PSVR with head tracking. ",
+      "title" : "MacMorpheus"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/shubhambatra3019/macOrganizer",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS app for organizing files or removing unnecessary files. ",
+      "title" : "macOrganizer"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "system",
+        "utilities",
+        "security",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "shell"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/wynioux/macOS-GateKeeper-Helper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wynioux/macOS-GateKeeper-Helper/master/screenshot.png"
+      ],
+      "short_description" : "Simple macOS GateKeeper script. It helps you to control your GateKeeper.",
+      "title" : "macOS GateKeeper Helper"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -831,6 +2252,80 @@
       "title" : "Market Bar"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/MemeMaker/Meme-Maker-Mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Meme Maker macOS application for meme creation. ",
+      "title" : "Meme Maker"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lucasbento/menubar-brightness",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS app to change the screen brightness on the menubar. ",
+      "title" : "Menubar Brightness"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "database"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jeromelebel/MongoHub-Mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Add another lightweight Mac Native MongoDB client.",
+      "title" : "MongoHub"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "player"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "haskell"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lettier/movie-monad",
+      "screenshots" : [
+        "https://i.imgur.com/r1btBMF.gif",
+        "https://i.imgur.com/gdsyIMv.png"
+      ],
+      "short_description" : "Desktop video player built with Haskell that uses GStreamer and GTK+. ",
+      "title" : "Movie Monad"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -847,6 +2342,42 @@
       ],
       "short_description" : "iTunes Screensaver Clone for Spotify and Last.fm ",
       "title" : "MusaicFM"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "touch-bar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/xzzz9097/Muse",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/xzzz9097/Muse/master/Screenshots/Window2.png"
+      ],
+      "short_description" : "Spotify controller with TouchBar support. ",
+      "title" : "Muse"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/naman14/Muzei-macOS",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Muzei wallpaper app for macOS. ",
+      "title" : "Muzei"
     },
     {
       "archive_reason" : "Repository no longer exists.",
@@ -909,6 +2440,60 @@
       "title" : "Nocturnal"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/vsaravind007/nodeScratchpad",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Evaluate Nodejs/JS code snippets from Menubar. ",
+      "title" : "nodeScratchpad"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "notes"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/SauvageP/Notes",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Notes is a macOS application built to create notes, using text amongst other formats: images, videos, contacts, and etc. ",
+      "title" : "Notes"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "notes"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/insidegui/NoteTaker",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/insidegui/NoteTaker/master/screenshot.png"
+      ],
+      "short_description" : "Simple note taking app for macOS and iOS which uses Realm and CloudKit for syncing. ",
+      "title" : "NoteTaker"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -925,6 +2510,25 @@
       ],
       "short_description" : "Receive Android notifications on your mac (with PushBullet). ",
       "title" : "Noti"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "editors/text"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/brunophilipe/noto",
+      "screenshots" : [
+        "https://i.imgur.com/BlqwbV7.png",
+        "https://i.imgur.com/SXh8o7n.png"
+      ],
+      "short_description" : "Plain text editor for macOS with customizable themes. ",
+      "title" : "Noto"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -965,6 +2569,26 @@
       "title" : "Paperless Desktop"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "downloader"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Pjirlip/Pillager",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Pjirlip/Pillager/master/docu/pillagerpreview.png",
+        "https://raw.githubusercontent.com/Pjirlip/Pillager/master/docu/useffmpeg.gif"
+      ],
+      "short_description" : "macOS Video Downloader written in Swift and Objective-C.",
+      "title" : "Pillager"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1002,6 +2626,24 @@
       "title" : "Plain Pasta"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "podcast"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/insidegui/PodcastMenu",
+      "screenshots" : [
+
+      ],
+      "short_description" : "PodcastMenu is a simple app which puts [Overcast](https://overcast.fm/) on your Mac's menu bar so you can listen to your favorite podcasts while you work. ",
+      "title" : "PodcastMenu"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1018,6 +2660,80 @@
       ],
       "short_description" : "share and discover your favorite new products and applications. ",
       "title" : "Product Hunt"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/nikhilsh/PSIBar",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Quickly hacked up PSI macOS status bar app. ",
+      "title" : "PSIBar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 14 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/IngoMeyer441/pyDailyChanger",
+      "screenshots" : [
+
+      ],
+      "short_description" : "pyDailyChanger is a program that changes your wallpaper daily. ",
+      "title" : "pyDailyChanger"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "editors/tex"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/qilin-editor/qilin-app",
+      "screenshots" : [
+        "https://i.imgur.com/VOGLGv5.png",
+        "https://i.imgur.com/LYzVw99.png",
+        "https://i.imgur.com/utXxWLf.png"
+      ],
+      "short_description" : "Text editor for exact sciences with built-in KaTeX/AsciiMath support. ",
+      "title" : "Qilin Editor"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Esqarrouth/QorumLogs",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Swift Logging Utility for Xcode & Google Docs. ",
+      "title" : "QorumLogs"
     },
     {
       "app_store_url" : "https://apps.apple.com/app/quick-caption/id1363610340",
@@ -1037,6 +2753,43 @@
       ],
       "short_description" : "Transcribe and generate caption files (SRT, ASS and FCPXML) without manually entering time codes.",
       "title" : "Quick Caption"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Aries-Sciences-LLC/Quick-Weather/master/Icon.iconset/main_icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Aries-Sciences-LLC/Quick-Weather",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Aries-Sciences-LLC/Quick-Weather/master/ScreenShots/Previews/page1.png",
+        "https://raw.githubusercontent.com/Aries-Sciences-LLC/Quick-Weather/master/ScreenShots/Previews/page3.png"
+      ],
+      "short_description" : "Simple and elegant menubar weather app on the App Store.",
+      "title" : "Quick Weather"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/alexrosenfeld10/Quickeys",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alexrosenfeld10/Quickeys/master/Images/Quickeys.png"
+      ],
+      "short_description" : "A mac menu bar app that provides note taking functionality though a quick dropdown menu. ",
+      "title" : "Quickeys"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1077,6 +2830,42 @@
       "title" : "Ramme"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/InjoyDeng/ResignTool",
+      "screenshots" : [
+        "https://i.imgur.com/H8kRoPf.png"
+      ],
+      "short_description" : "This is an app for macOS that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device. ",
+      "title" : "ResignTool"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/onurgenes/Resizr",
+      "screenshots" : [
+
+      ],
+      "short_description" : "MacOS application for creating AppIcon for iOS and Android apps.",
+      "title" : "Resizr"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1098,6 +2887,117 @@
       "title" : "reventlou"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/woofwoofinc/rktmachine",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/woofwoofinc/rktmachine/master/docs/assets/title.png",
+        "https://raw.githubusercontent.com/woofwoofinc/rktmachine/master/docs/assets/screenshot.png"
+      ],
+      "short_description" : "Menu bar macOS app for running rkt in a macOS hypervisor CoreOS VM. ",
+      "title" : "RktMachine"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "vpn--proxy"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/riboseinc/cryptode-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Ribose VPN Client macOS Menu App. ",
+      "title" : "rvc-mac"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "images"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/crilleengvall/Screenbar",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS menubar app for automating screenshots. ",
+      "title" : "Screenbar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript",
+        "css"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/maxogden/screencat",
+      "screenshots" : [
+
+      ],
+      "short_description" : "ScreenCat is a screen sharing + remote collaboration application.",
+      "title" : "ScreenCat"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 11 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "games"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/AaronRandall/Screentendo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/AaronRandall/Screentendo/master/Screentendo/Screentendo.gif"
+      ],
+      "short_description" : "Turn your screen into a playable level of Mario. ",
+      "title" : "Screentendo"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "graphics"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c",
+        "css"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/duyquoc/ScreenToLayers",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/duyquoc/ScreenToLayers/master/Others/presentation.png"
+      ],
+      "short_description" : "ScreenToLayers is a macOS application to easily capture your screen as a layered PSD file.",
+      "title" : "ScreenToLayers for macOS"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1114,6 +3014,25 @@
       ],
       "short_description" : "A truly native [Matrix](https://matrix.org/blog/home/) client for macOS. ",
       "title" : "Seaglass"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "social-networking"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/KeliCheng/Simpo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/KeliCheng/Simpo/master/preview.png",
+        "https://raw.githubusercontent.com/KeliCheng/Simpo/master/donate.png"
+      ],
+      "short_description" : "macOS menubar app to post status quickly. ",
+      "title" : "Simpo"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1133,6 +3052,42 @@
       ],
       "short_description" : "App icon assets generator written in SwiftUI",
       "title" : "Slime"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dteoh/SlowQuitApps",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Add a global delay to Command-Q to stop accidental app quits. ",
+      "title" : "SlowQuitApps"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 11 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/sonoramac/Sonora",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sonoramac/Sonora/master/screenshot.png"
+      ],
+      "short_description" : "Minimal, beautifully designed music player for macOS. ",
+      "title" : "Sonora"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1227,6 +3182,24 @@
       "title" : "Speed Reader"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/fabiusBile/Spotify4BigSur",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fabiusBile/Spotify4BigSur/master/medium_light.png"
+      ],
+      "short_description" : "Spotify widget for Notification Center.",
+      "title" : "Spotify4BigSur"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1281,6 +3254,60 @@
       "title" : "Sub-It"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "subtitles"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lucijafrkovic/Subtitlr/tree/master",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Subtitlr is macOS application used to find and download subtitles easily. ",
+      "title" : "Subtitlr"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "wallpaper"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/davidcelis/Sunscreen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/davidcelis/Sunscreen/master/images/icon.png"
+      ],
+      "short_description" : "Sunscreen is a fun, lightweight application that changes your desktop wallpaper based on sunrise and sunset. ",
+      "title" : "Sunscreen"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Sunnyyoung/Suohai",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Sunnyyoung/Suohai/master/Screenshot/0x01.png"
+      ],
+      "short_description" : "Audio input/output source lock for macOS. ",
+      "title" : "Suohai"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1299,6 +3326,61 @@
       "title" : "Swimat"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "backup"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zenangst/Syncalicious",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Keeping multiple macOS preferences in sync can be painful, but it shouldn't be.",
+      "title" : "Syncalicious"
+    },
+    {
+      "app_store_url" : "https://apps.apple.com/app/table-tool/id1122008420",
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "editors/csv"
+      ],
+      "icon_url" : "https://github.com/jakob/TableTool/raw/master/Table%20Tool/Images.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jakob/TableTool",
+      "screenshots" : [
+
+      ],
+      "short_description" : "A simple CSV editor for macOS.",
+      "title" : "TableTool"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/marcinreliga/TeamStatus-for-GitHub",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/marcinreliga/TeamStatus-for-GitHub/master/doc/preview.png"
+      ],
+      "short_description" : "macOS status bar application for tracking code review process within the team. ",
+      "title" : "TeamStatus-for-GitHub"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1315,6 +3397,43 @@
       ],
       "short_description" : "Blockstack is an internet for decentralized apps where users own their data. The Blockstack Browser allows you to explore the Blockstack internet. ",
       "title" : "The Blockstack Browser"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "screensaver"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/winterbe/github-matrix-screensaver",
+      "screenshots" : [
+        "https://winterbe.com/image/matrix-has-you.gif",
+        "https://winterbe.com/image/matrix.png"
+      ],
+      "short_description" : "The GitHub Matrix Screensaver for macOS. ",
+      "title" : "The GitHub Matrix Screensaver"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/joaomoreno/thyme",
+      "screenshots" : [
+
+      ],
+      "short_description" : "The task timer for OS X. ",
+      "title" : "Thyme"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1353,6 +3472,42 @@
       "title" : "Torchat-Mac"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zenangst/ToTheTop",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Small macOS application to help you scroll to the top. ",
+      "title" : "ToTheTop"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "touch-bar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/touchbar/Touch-Bar-Preview",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Small application to display your designs on the Touch Bar of the new MacBook Pro. ",
+      "title" : "Touch Bar Preview"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1371,6 +3526,61 @@
       "title" : "Touch Bar Simulator"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "touch-bar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ilyalesik/touch-emoji",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/lm-a/touch-emoji/master/touch-emoji-icon-screenshot.png",
+        "https://raw.githubusercontent.com/lm-a/touch-emoji/master/touch-emoji-recent-screenshot.png"
+      ],
+      "short_description" : "Emoji picker for MacBook Pro Touch Bar. ",
+      "title" : "Touch Emoji"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/iseebi/TransporterPad",
+      "screenshots" : [
+
+      ],
+      "short_description" : "iOS/Android app deployment tool for macOS. ",
+      "title" : "TransporterPad"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jlong/TrelloApp",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Unofficial wrapper application for Trello.com written in Swift. This is almost a \"Hello World\" for a site specific browser. ",
+      "title" : "TrelloApp"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1387,6 +3597,62 @@
       ],
       "short_description" : "desktop application for downloading Udemy Courses. ",
       "title" : "udemy-downloader-gui"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "extensions",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Swift-open-source/UltraTabSaver",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Swift-open-source/UltraTabSaver/main/Ultra-TabSaver.gif"
+      ],
+      "short_description" : "Ultra TabSaver is an open-source Tab Manager for Safari",
+      "title" : "Ultra TabSaver"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jeffhodnett/Unused",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Mac app for checking Xcode projects for unused resources.  ",
+      "title" : "Unused"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 6 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/lanayotech/vagrant-manager",
+      "screenshots" : [
+        "https://i.imgur.com/1NTsz6S.gif"
+      ],
+      "short_description" : "Manage your vagrant machines in one place with Vagrant Manager for macOS.  ",
+      "title" : "Vagrant Manager"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1414,6 +3680,42 @@
       "title" : "vegvisir"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 5 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/DeromirNeves/DockSeparator",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DeromirNeves/VerticalBar/master/img/screenshot.png"
+      ],
+      "short_description" : "macOS application to add a vertical bar to Dock. ",
+      "title" : "VerticalBar"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 9 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/sahil-a/vidquizcreator",
+      "screenshots" : [
+
+      ],
+      "short_description" : "macOS application to insert quizzes within video playback and play those videos to receiving devices using the LISNR API. ",
+      "title" : "Vid Quiz Creator"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-01",
       "categories" : [
@@ -1432,6 +3734,25 @@
       "title" : "WallpaperMenu"
     },
     {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "images"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/1000ch/WebPonize",
+      "screenshots" : [
+
+      ],
+      "short_description" : "WebPonize is a macOS App for converting PNG, JPEG, animated (or not) GIF images into WebP.",
+      "title" : "WebPonize"
+    },
+    {
       "archive_reason" : "Repository is archived on GitHub.",
       "archived_at" : "2026-12-02",
       "categories" : [
@@ -1448,6 +3769,26 @@
       ],
       "short_description" : "manage bluetooth connections with your keyboard.",
       "title" : "wechsel"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 8 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "chat"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/aldychris/WhatsAppBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aldychris/WhatsAppBar/master/Resource/AppScreenshoot.png",
+        "https://raw.githubusercontent.com/aldychris/WhatsAppBar/master/Resource/WaPref.png",
+        "https://raw.githubusercontent.com/aldychris/WhatsAppBar/master/Resource/WhatsAppBarGif.gif"
+      ],
+      "short_description" : "Send WhatsApp message from menu bar. ",
+      "title" : "WhatsAppBar"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
@@ -1491,6 +3832,42 @@
       ],
       "short_description" : "A terminal Markdown writing app with a local encrypted vault, automatic saving, and named versions.",
       "title" : "writui"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 7 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/novemberfiveco/xib2Storyboard",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Tool to convert Xcode .xib to .storyboard files. ",
+      "title" : "xib2Storyboard"
+    },
+    {
+      "archive_reason" : "No longer maintained. Last push 10 years ago.",
+      "archived_at" : "2026-12-03",
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/whoisandy/yoda",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Nifty macOS application which enables you to browse and download videos from YouTube. ",
+      "title" : "Yoda"
     },
     {
       "archive_reason" : "Repository is archived on GitHub.",
