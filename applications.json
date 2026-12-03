@@ -3758,6 +3758,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Himanshu8881212/codepad/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Himanshu8881212/codepad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Himanshu8881212/codepad/main/docs/menubar.png",
+        "https://raw.githubusercontent.com/Himanshu8881212/codepad/main/docs/customize.png"
+      ],
+      "short_description" : "Drive Claude Code, Codex, OpenCode and Pi from an Xbox or PlayStation controller, with on-device speech-to-text.",
+      "title" : "CodePad"
+    },
+    {
+      "categories" : [
         "development",
         "menubar",
         "productivity"
