@@ -8282,6 +8282,26 @@
     },
     {
       "categories" : [
+        "development/other-development",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/neelrocketbots/helmr/main/.github/images/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://neelrocketbots.github.io/helmr/",
+      "repo_url" : "https://github.com/neelrocketbots/helmr",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/neelrocketbots/helmr/main/.github/images/panel-dark.png",
+        "https://raw.githubusercontent.com/neelrocketbots/helmr/main/.github/images/runner-running-dark.png",
+        "https://raw.githubusercontent.com/neelrocketbots/helmr/main/.github/images/setup-done-dark.png"
+      ],
+      "short_description" : "Menu bar app that sets up GitHub Actions self-hosted runners for your private repositories and keeps them working.",
+      "title" : "Helmr"
+    },
+    {
+      "categories" : [
         "editors/markdown",
         "editors"
       ],
