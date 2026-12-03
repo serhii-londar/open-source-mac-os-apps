@@ -17296,14 +17296,15 @@
         "medical",
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/soma-intelligence/prism/main/App/Prism/Assets.xcassets/AppIcon.appiconset/AppIcon-mac-512x512.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://www.somalabs.me/karla-health",
       "repo_url" : "https://github.com/soma-intelligence/prism",
       "screenshots" : [
-        "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
+        "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/ipad.png"
       ],
       "short_description" : "Health app that reads Apple Health and computes daily sleep, recovery, strain, stress, and energy scores on device.",
       "title" : "Prism"
@@ -21637,6 +21638,22 @@
       "title" : "teebe"
     },
     {
+      "categories" : [
+        "chat"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/telegramdesktop/tdesktop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/preview.png"
+      ],
+      "short_description" : "Telegram Desktop messaging app. ",
+      "title" : "Telegram Desktop"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/us/app/telegram-lite/id946399090?mt=12",
       "categories" : [
         "chat"
@@ -21654,22 +21671,6 @@
         "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/slide.03.jpg"
       ],
       "short_description" : "Telegram Desktop messaging app.",
-      "title" : "Telegram"
-    },
-    {
-      "categories" : [
-        "chat"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "cpp"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/telegramdesktop/tdesktop",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/docs/assets/preview.png"
-      ],
-      "short_description" : "Telegram Desktop messaging app. ",
       "title" : "Telegram Desktop"
     },
     {
