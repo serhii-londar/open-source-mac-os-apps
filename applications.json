@@ -1755,6 +1755,23 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/manuelkuhlin/bettertabmac/a3284c8f27b7b9f505e5d2fe2ba89159af57a12c/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/manuelkuhlin/bettertabmac",
+      "repo_url" : "https://github.com/manuelkuhlin/bettertabmac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/manuelkuhlin/bettertabmac/a3284c8f27b7b9f505e5d2fe2ba89159af57a12c/docs/screenshot.png"
+      ],
+      "short_description" : "Windows-style Alt+Tab that lists every window and your recently used browser tabs.",
+      "title" : "BetterTabMac"
+    },
+    {
+      "categories" : [
         "notes",
         "editors/tex",
         "productivity"
