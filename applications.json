@@ -9282,6 +9282,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity",
+        "mail"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/krewbot-organization/LocalMuse/main/apps/Shared/Assets.xcassets/AppIcon.appiconset/mac-512.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://www.krewbot.com",
+      "repo_url" : "https://github.com/krewbot-organization/LocalMuse",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/krewbot-organization/LocalMuse/main/docs/brand/banner-light.png"
+      ],
+      "short_description" : "Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files.",
+      "title" : "Krewbot"
+    },
+    {
+      "categories" : [
         "terminal",
         "development"
       ],
