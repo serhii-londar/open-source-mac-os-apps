@@ -9784,7 +9784,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Menu bar app that keeps your MacBook awake with the lid closed, with no external display, and puts it to sleep before it overheats.",
+      "short_description" : "Menu bar app that keeps your MacBook awake with the lid closed, so AI agents like Claude Code are not paused by sleep, and puts it to sleep before it overheats.",
       "title" : "LidKeeper"
     },
     {
