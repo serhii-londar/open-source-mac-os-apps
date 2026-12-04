@@ -1683,6 +1683,23 @@
     {
       "categories" : [
         "development",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Makson179/Bello",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Makson179/Bello/main/bello_pixel_intro.gif"
+      ],
+      "short_description" : "CLI harness that runs a coding agent with optional supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local trimming of tool output.",
+      "title" : "Bello"
+    },
+    {
+      "categories" : [
+        "development",
         "ai"
       ],
       "icon_url" : "https://raw.githubusercontent.com/lhz56/bento/main/build/icon.png",
