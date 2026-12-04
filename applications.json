@@ -6305,6 +6305,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "other"
+      ],
+      "icon_url" : "https://yorben.me/assets/icons/frostline.webp",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://yorben.me/frostline/",
+      "repo_url" : "https://github.com/Yvsleyen00941/Frostline",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/plows.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/cozy.webp"
+      ],
+      "short_description" : "Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off.",
+      "title" : "Frostline"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/gitlares/fs-pdf-compressor/main/assets/PDFCompresor.png",
