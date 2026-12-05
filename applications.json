@@ -23108,6 +23108,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ProxedService/zapret2-mac/main/macos/icon/icon-1024.png",
+      "languages" : [
+        "swift",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ProxedService/zapret2-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN.",
+      "title" : "Zapret2Mac"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
