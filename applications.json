@@ -13302,6 +13302,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/EstebanRicom/notchi/main/notchi/notchi/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/EstebanRicom/notchi",
+      "repo_url" : "https://github.com/EstebanRicom/notchi",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/EstebanRicom/notchi/main/assets/farm/notchi-demo.gif",
+        "https://raw.githubusercontent.com/EstebanRicom/notchi/main/assets/farm/peach.gif"
+      ],
+      "short_description" : "Gives each Claude Code session its own pixel pet in the MacBook notch, on a farm that can pop out into a floating window.",
+      "title" : "Notchi Pet Farm"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
