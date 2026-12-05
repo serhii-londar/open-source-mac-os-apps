@@ -5607,23 +5607,6 @@
     },
     {
       "categories" : [
-        "finder"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/images/filecat-icon-72.png",
-      "languages" : [
-        "c_sharp"
-      ],
-      "macos_version" : "26.0",
-      "official_site" : "https://github.com/benny-cz/FileCat",
-      "repo_url" : "https://github.com/benny-cz/FileCat",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/screenshots/macos/ClassicDark.png"
-      ],
-      "short_description" : "Multi-panel file manager with tabs and built-in text, hex, image, PDF, HTML and Markdown viewers.",
-      "title" : "FileCat"
-    },
-    {
-      "categories" : [
         "backup"
       ],
       "icon_url" : "https://raw.githubusercontent.com/moontechs/files-nest/main/apple/macos/FilesNest/FilesNest/Assets.xcassets/AppIcon.appiconset/AppIcon-512.png",
