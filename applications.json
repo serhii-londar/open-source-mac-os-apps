@@ -9869,6 +9869,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hufuman/LidKeeper/main/icon/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://dotapps.dev/en/lidkeeper/",
+      "repo_url" : "https://github.com/hufuman/LidKeeper",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that keeps your MacBook awake with the lid closed, so AI agents like Claude Code are not paused by sleep, and puts it to sleep before it overheats.",
+      "title" : "LidKeeper"
+    },
+    {
+      "categories" : [
         "screensaver"
       ],
       "icon_url" : "",
