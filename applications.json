@@ -3797,6 +3797,23 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/joseruimemory/Copista",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Digitise books with an overhead UVC document camera: auto-capture, spine split and dewarping.",
+      "title" : "Copista"
+    },
+    {
+      "categories" : [
         "security",
         "menubar"
       ],
