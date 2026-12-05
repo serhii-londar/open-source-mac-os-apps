@@ -4787,6 +4787,25 @@
     },
     {
       "categories" : [
+        "editors/markdown",
+        "editors"
+      ],
+      "icon_url" : "https://dotpen.app/icon-512.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://dotpen.app",
+      "repo_url" : "https://github.com/dotbrainhq/dotpen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dotbrainhq/dotpen/main/.github/assets/cover-light.png",
+        "https://raw.githubusercontent.com/dotbrainhq/dotpen/main/.github/assets/cover-dark.png"
+      ],
+      "short_description" : "Markdown reader that marks what changed since you last read a file, made for the plans and specs coding agents write.",
+      "title" : "dotPen"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
