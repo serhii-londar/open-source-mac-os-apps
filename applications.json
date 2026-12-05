@@ -2096,6 +2096,26 @@
       "title" : "Boxer"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6814343506?platform=mac",
+      "categories" : [
+        "extensions",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/2229c7d6/apps/bracemark-web/public/logo512.png",
+      "languages" : [
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://bracemark.com",
+      "repo_url" : "https://github.com/stxapps/bracemark-monorepo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/76e3a9d7/apps/bracemark-site/public/figures/extension-save-720.webp",
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c/apps/bracemark-web/public/ss-wide-1.png"
+      ],
+      "short_description" : "Safari extension for an end-to-end encrypted bookmark manager: save links into lists and tags, encrypted on your Mac before they sync to the web, iOS, and Android apps.",
+      "title" : "Bracemark"
+    },
+    {
       "categories" : [
         "ide",
         "development"
