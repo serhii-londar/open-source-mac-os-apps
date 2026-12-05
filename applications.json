@@ -4917,6 +4917,24 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/donutbrowser/donutbrowser/main/assets/logo.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://donutbrowser.com",
+      "repo_url" : "https://github.com/donutbrowser/donutbrowser",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/donutbrowser/donutbrowser/main/public/clips/welcome-light-still.webp",
+        "https://raw.githubusercontent.com/donutbrowser/donutbrowser/main/public/clips/vpn-light-still.webp"
+      ],
+      "short_description" : "Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry.",
+      "title" : "Donut Browser"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
