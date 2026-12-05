@@ -22864,6 +22864,23 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/depthsky2016/zapthen/main/assets/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://zapthen.com",
+      "repo_url" : "https://github.com/depthsky2016/zapthen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/depthsky2016/zapthen/main/assets/panel-home-en-light.webp"
+      ],
+      "short_description" : "Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding.",
+      "title" : "Zapthen"
+    },
+    {
+      "categories" : [
         "ide",
         "editors"
       ],
