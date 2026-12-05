@@ -11568,7 +11568,7 @@
       "official_site" : "https://memstats.chungxon.dev/",
       "repo_url" : "https://github.com/sown-oss/MemStats",
       "screenshots" : [
-        "https://memstats.chungxon.dev/assets/demo.gif"
+
       ],
       "short_description" : "Menu bar memory monitor that splits RAM usage by user account, groups helper processes into apps, and shows memory pressure and swap.",
       "title" : "MemStats"
