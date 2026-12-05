@@ -10095,26 +10095,6 @@
     },
     {
       "categories" : [
-        "ide",
-        "development"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/localixai/localix-studio/main/apps/desktop-tauri/src-tauri/icons/128x128@2x.png",
-      "languages" : [
-        "typescript",
-        "rust"
-      ],
-      "official_site" : "https://studio.localix.ai",
-      "repo_url" : "https://github.com/localixai/localix-studio",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/workspace-dark.png",
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/editor-dark.png",
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/subagents-dark.png"
-      ],
-      "short_description" : "Agentic development environment: an AI agent and its subagents work with you in an editor, terminals and a browser, on any model, including one run locally.",
-      "title" : "Localix Studio"
-    },
-    {
-      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "",
@@ -21179,22 +21159,6 @@
       ],
       "short_description" : "Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace, for demo recordings and live presentations.",
       "title" : "TypeCue"
-    },
-    {
-      "categories" : [
-        "productivity"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "typescript"
-      ],
-      "official_site" : "https://ueli.app/",
-      "repo_url" : "https://github.com/oliverschwendener/ueli",
-      "screenshots" : [
-
-      ],
-      "short_description" : "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred.",
-      "title" : "Ueli"
     },
     {
       "categories" : [

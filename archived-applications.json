@@ -1992,6 +1992,28 @@
       "title" : "Loading"
     },
     {
+      "archive_reason" : "Repository is archived upstream.",
+      "archived_at" : "2026-12-04",
+      "categories" : [
+        "ide",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/localixai/localix-studio/main/apps/desktop-tauri/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://studio.localix.ai",
+      "repo_url" : "https://github.com/localixai/localix-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/workspace-dark.png",
+        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/editor-dark.png",
+        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/subagents-dark.png"
+      ],
+      "short_description" : "Agentic development environment: an AI agent and its subagents work with you in an editor, terminals and a browser, on any model, including one run locally.",
+      "title" : "Localix Studio"
+    },
+    {
       "archive_reason" : "No longer maintained. Last push 8 years ago.",
       "archived_at" : "2026-12-03",
       "categories" : [
@@ -3597,6 +3619,24 @@
       ],
       "short_description" : "desktop application for downloading Udemy Courses. ",
       "title" : "udemy-downloader-gui"
+    },
+    {
+      "archive_reason" : "Repository is archived upstream.",
+      "archived_at" : "2026-12-04",
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://ueli.app/",
+      "repo_url" : "https://github.com/oliverschwendener/ueli",
+      "screenshots" : [
+
+      ],
+      "short_description" : "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred.",
+      "title" : "Ueli"
     },
     {
       "archive_reason" : "No longer maintained. Last push 6 years ago.",
