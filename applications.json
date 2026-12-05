@@ -3916,6 +3916,24 @@
     },
     {
       "categories" : [
+        "ide",
+        "editors",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/cresohq/cresoedit/main/crates/creso-remote/web/icon-192.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/cresohq/cresoedit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cresohq/cresoedit/main/docs/media/workspace.webp"
+      ],
+      "short_description" : "GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents.",
+      "title" : "CresoEdit"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
