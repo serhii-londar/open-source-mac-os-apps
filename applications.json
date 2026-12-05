@@ -685,6 +685,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/1orgar/amr/main/SharedAssets/Icons/macOS/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://amraudio.app",
+      "repo_url" : "https://github.com/1orgar/amr",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/1orgar/amr/main/docs/images/screen-desktop-player.png",
+        "https://raw.githubusercontent.com/1orgar/amr/main/docs/images/screen-signal-path.png"
+      ],
+      "short_description" : "Bit-perfect Apple Music server with automatic DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control.",
+      "title" : "AMR"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
