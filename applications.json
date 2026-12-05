@@ -11745,6 +11745,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/juanfraguirao/metanoia-clean/main/assets/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://juanfragh.com/studiometanoia",
+      "repo_url" : "https://github.com/juanfraguirao/metanoia-clean",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/juanfraguirao/metanoia-clean/main/docs/screenshots/smart-scan.jpg",
+        "https://raw.githubusercontent.com/juanfraguirao/metanoia-clean/main/docs/screenshots/uninstaller.jpg"
+      ],
+      "short_description" : "Free Mac cleaner: system junk, large files, duplicates, app uninstaller with leftovers and a disk map. Everything goes to the Trash first.",
+      "title" : "Metanoia Clean"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar"
       ],
