@@ -2896,6 +2896,22 @@
     },
     {
       "categories" : [
+        "graphics"
+      ],
+      "icon_url" : "https://chort.design/icon-512.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://chort.design",
+      "repo_url" : "https://github.com/deeflect/chort",
+      "screenshots" : [
+        "https://chort.design/guides/media/chort-comment-edit-undo.webp"
+      ],
+      "short_description" : "Local HTML and CSS design canvas that coding agents can edit through MCP.",
+      "title" : "chort"
+    },
+    {
+      "categories" : [
         "browser"
       ],
       "icon_url" : "",
