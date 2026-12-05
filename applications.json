@@ -6609,6 +6609,23 @@
     },
     {
       "categories" : [
+        "games",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ProxedService/gameping-mac/main/icon/icon_1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ProxedService/gameping-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that removes ping spikes in online games by turning off AWDL (AirDrop) while a chosen game is running.",
+      "title" : "GamePing"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
