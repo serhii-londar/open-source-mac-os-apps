@@ -5363,6 +5363,24 @@
     },
     {
       "categories" : [
+        "finder"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/vp-k/explorer-for-mac/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/vp-k/explorer-for-mac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/vp-k/explorer-for-mac/main/docs/images/details-light.png",
+        "https://raw.githubusercontent.com/vp-k/explorer-for-mac/main/docs/images/this-mac.png",
+        "https://raw.githubusercontent.com/vp-k/explorer-for-mac/main/docs/images/icons-dark.png"
+      ],
+      "short_description" : "Native file manager that works like Windows 11 File Explorer: Enter opens, F2 renames, real cut and paste, and an address bar you can type a path into.",
+      "title" : "Explorer for Mac"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/derek-rein/exr-converter/main/resources/icons/icon.png",
