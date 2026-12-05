@@ -14964,6 +14964,23 @@
     },
     {
       "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/porcelaintech/pararepo/ca0ef8f5797046a1035bf30816a76cfe53c681ac/ui/src/assets/pararepo-mark.svg",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/porcelaintech/pararepo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/porcelaintech/pararepo-releases/dc458ddf10b642b5cec042c54980878423be468d/media/v0.2.0/Pararepo-lineage-en.png"
+      ],
+      "short_description" : "Tracks coding tasks in separate Git worktrees and shows which verified changes have reached the shared branch.",
+      "title" : "Pararepo"
+    },
+    {
+      "categories" : [
         "menubar",
         "security"
       ],
