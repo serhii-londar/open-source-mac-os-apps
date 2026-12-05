@@ -11509,6 +11509,24 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://getmead.app/assets/apple-touch-icon.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://getmead.app/",
+      "repo_url" : "https://github.com/DaKiLloTh/mead",
+      "screenshots" : [
+        "https://getmead.app/assets/screenshots/installed-light.webp",
+        "https://getmead.app/assets/screenshots/updates-light.webp"
+      ],
+      "short_description" : "Native Homebrew GUI for formulae, casks, services and taps, with vulnerability scans, a menu bar update count and App Store updates.",
+      "title" : "mead"
+    },
+    {
+      "categories" : [
         "productivity",
         "editors/text"
       ],
