@@ -9693,6 +9693,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Abbos29/laylakqor/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Abbos29/laylakqor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Abbos29/laylakqor/main/docs/images/hero.jpg",
+        "https://raw.githubusercontent.com/Abbos29/laylakqor/main/docs/images/snowman.jpg",
+        "https://raw.githubusercontent.com/Abbos29/laylakqor/main/docs/images/plow.jpg"
+      ],
+      "short_description" : "Snow on the desktop that settles on your windows, can follow the real weather and grows a drift as a focus timer, with a New Year garland and a snowman.",
+      "title" : "Laylakqor"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar"
       ],
