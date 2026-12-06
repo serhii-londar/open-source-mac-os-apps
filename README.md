@@ -119,6 +119,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Olympus Coder](https://github.com/martianacademy/olympus-coder) - Desktop workbench for running Claude Code, Codex and other ACP coding agents with shared project memory, git worktrees and per-turn checkpoints. ([Website](https://olympus.marsnext.in)) — `TypeScript`
 - [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - Local-first macOS workspace where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory on existing CLI subscriptions. ([Website](https://tzheng.dev/projects/onebrain/)) — `Rust` `TypeScript`
 - [Voxt](https://github.com/hehehai/voxt) - Voice input for macOS on local models: transcribe, translate and rewrite by voice in any app. ([Website](https://voxt.actnow.dev/)) — `Go` `Swift`
+- [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Open-source MCP server for checking live outages across OpenAI, Anthropic, and cloud providers from macOS coding agents. ([Website](https://www.mcpstamp.com/free-servers/ai-cloud-status-monitor-mcp/)) `TypeScript`
 
 <a name="audio"/>
 
