@@ -1934,6 +1934,23 @@
     },
     {
       "categories" : [
+        "finder",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Guf-Hub/blankly/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Guf-Hub/blankly",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Guf-Hub/blankly/main/docs/demo.gif"
+      ],
+      "short_description" : "Creates a new file or folder in the open Finder folder from a hotkey or the right-click menu, including your own templates.",
+      "title" : "Blankly"
+    },
+    {
+      "categories" : [
         "cryptocurrency",
         "development"
       ],
