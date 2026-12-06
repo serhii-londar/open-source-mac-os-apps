@@ -5479,6 +5479,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Gentatsu/exeunt/main/art/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://apps.onibaku.co.uk/exeunt/",
+      "repo_url" : "https://github.com/Gentatsu/exeunt",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Gentatsu/exeunt/main/art/screenshot-setup.png",
+        "https://raw.githubusercontent.com/Gentatsu/exeunt/main/art/screenshot-settings.png"
+      ],
+      "short_description" : "Menu bar app that quits a Mac app when you close its last window, with an exceptions list.",
+      "title" : "Exeunt"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "https://raw.githubusercontent.com/minimallyexceptional/exif-hound/main/apps/exif-hound-desktop/src-tauri/icons/512x512.png",
