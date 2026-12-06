@@ -18506,6 +18506,22 @@
     },
     {
       "categories" : [
+        "database"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/antvis/Sive/main/assets/sive.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://sive.antv.vision/",
+      "repo_url" : "https://github.com/antvis/Sive",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/antvis/Sive/main/assets/sive-app.jpg"
+      ],
+      "short_description" : "Open-source AI desktop data analysis workbench by AntV, supporting multiple data sources, natural-language queries, and chart visualization (Apple Silicon).",
+      "title" : "Sive Desktop"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
