@@ -12639,6 +12639,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://murmurdictation.com/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://murmurdictation.com",
+      "repo_url" : "https://github.com/theaakashb/Murmur",
+      "screenshots" : [
+        "https://murmurdictation.com/murmur-general.webp"
+      ],
+      "short_description" : "Free, offline dictation for Apple silicon: hold a key, speak, and text cleaned up by a local model lands at your cursor.",
+      "title" : "Murmur Dictation"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/GianlucaBave/murmury/main/copilot/assets/icon.png",
