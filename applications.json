@@ -20906,6 +20906,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "window-management"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/enozzz/top-dock/main/docs/images/icone.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://enozzz.github.io/top-dock/",
+      "repo_url" : "https://github.com/enozzz/top-dock",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/enozzz/top-dock/main/docs/images/barre-au-repos.png",
+        "https://raw.githubusercontent.com/enozzz/top-dock/main/docs/images/apercus-des-fenetres.png",
+        "https://raw.githubusercontent.com/enozzz/top-dock/main/docs/images/bureaux-en-miniature.png"
+      ],
+      "short_description" : "Menu bar app that shows every Space and its windows, switches Spaces on hover and previews windows.",
+      "title" : "Top Dock"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ihazgithub/TopOff/main/docs/assets/topoff-icon-transparent.png",
