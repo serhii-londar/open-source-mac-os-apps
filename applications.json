@@ -9469,6 +9469,24 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/krites-mac/Krites/main/docs/screenshots/icon.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://krites-mac.github.io",
+      "repo_url" : "https://github.com/krites-mac/Krites",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/krites-mac/Krites/main/docs/screenshots/composer.png",
+        "https://raw.githubusercontent.com/krites-mac/Krites/main/docs/screenshots/debate.png"
+      ],
+      "short_description" : "LLM council: several AI models debate your question in rounds, critique each other anonymously, and a judge writes the verdict.",
+      "title" : "Krites"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/dizitart/kruftle/main/assets/icon/kruftle-512.png",
