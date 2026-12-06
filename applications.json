@@ -7651,6 +7651,24 @@
     },
     {
       "categories" : [
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/trenchrun/heres",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/trenchrun/heres/main/branding/screenshots/light.png",
+        "https://raw.githubusercontent.com/trenchrun/heres/main/branding/screenshots/notes-light.png"
+      ],
+      "short_description" : "Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews.",
+      "title" : "Heres"
+    },
+    {
+      "categories" : [
         "security",
         "utilities"
       ],
