@@ -16968,6 +16968,32 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://github.com/user-attachments/assets/414b8838-6731-45d4-a815-6e3c0aa1fe52",
+      "languages" : [
+        "typescript",
+        "javascript"
+      ],
+      "official_site" : "https://recordly.dev",
+      "repo_url" : "https://github.com/webadderallorg/Recordly",
+      "screenshots" : [
+        "https://i.postimg.cc/8CrQtGJf/Screenshot-2026-04-30-at-5-11-52-pm.png",
+        "https://i.postimg.cc/pLSMfrTM/Screenshot-2026-04-30-at-5-11-45-pm.png",
+        "https://i.postimg.cc/Zn9VY6bg/Screenshot-2026-03-18-at-6-32-59-pm.png",
+        "https://github.com/user-attachments/assets/e6d68606-5fc0-4f70-99cd-7521982dc13b",
+        "https://github.com/user-attachments/assets/3692bd8f-7b8d-4a93-b696-d17c828487ea",
+        "https://raw.githubusercontent.com/webadderallorg/Recordly/main/docs/media/feature1.gif",
+        "https://raw.githubusercontent.com/webadderallorg/Recordly/main/docs/media/feature2.gif",
+        "https://raw.githubusercontent.com/webadderallorg/Recordly/main/docs/media/CursorSwayDemo.gif"
+      ],
+      "short_description" : "Create polished demo videos without editing skills. Mac/Windows/Linux.",
+      "title" : "Recordly"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "",
