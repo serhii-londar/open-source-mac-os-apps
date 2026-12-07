@@ -37,7 +37,7 @@
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
-    "productivity" : 142,
+    "productivity" : 143,
     "screensaver" : 7,
     "security" : 20,
     "sharing-files" : 14,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T23:05:38Z",
-  "total_apps" : 1365,
+  "generated_at" : "2026-12-07T23:09:26Z",
+  "total_apps" : 1366,
   "total_categories" : 53
 }
