@@ -20,7 +20,7 @@
     "editors/markdown" : 27,
     "editors/tex" : 1,
     "editors/text" : 7,
-    "extensions" : 9,
+    "extensions" : 8,
     "finance" : 1,
     "finder" : 33,
     "games" : 17,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T19:55:02Z",
-  "total_apps" : 1359,
+  "generated_at" : "2026-12-07T20:27:25Z",
+  "total_apps" : 1358,
   "total_categories" : 53
 }
