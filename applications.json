@@ -23142,6 +23142,25 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "menubar",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/FMDigitech/WireTunnels/main/WireTunnels/Assets.xcassets/AppIcon.appiconset/WireTunnels_icon-iOS-Dark-512x512@1x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://fmdigitech.com/en/wiretunnels",
+      "repo_url" : "https://github.com/FMDigitech/WireTunnels",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/FMDigitech/WireTunnels/main/assets/1.2/dashboard.png",
+        "https://raw.githubusercontent.com/FMDigitech/WireTunnels/main/assets/1.2/menubar.png"
+      ],
+      "short_description" : "WireGuard client for macOS with a kill switch, multi-hop, network profiles, a network doctor and an optional self-hosted server.",
+      "title" : "WireTunnels"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
