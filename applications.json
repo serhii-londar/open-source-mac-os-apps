@@ -16889,7 +16889,7 @@
       ],
       "short_description" : "Offline saltwater coral reef simulator for macOS, iPhone, Apple TV, and desktop browsers with 552 fish species, 108 invertebrates, and a living Mac desktop wallpaper mode.",
       "title" : "Reefglass",
-      "icon_url":""
+      "icon_url" : "https://raw.githubusercontent.com/opethlike/reefglass-aquarium/main/Apple/Artwork/iPhone.xcassets/AppIcon.appiconset/Coral.png"
     },
     {
       "categories" : [
