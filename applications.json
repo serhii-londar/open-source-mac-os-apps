@@ -3916,6 +3916,23 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/VictorKildahl/cra/main/brand/cra-segments-icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://crabrowser.app",
+      "repo_url" : "https://github.com/VictorKildahl/cra",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/VictorKildahl/cra/main/docs/screenshots/cra.jpg"
+      ],
+      "short_description" : "Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import.",
+      "title" : "Cra"
+    },
+    {
+      "categories" : [
         "ide",
         "editors",
         "ai"
