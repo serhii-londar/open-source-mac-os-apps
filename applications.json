@@ -3339,6 +3339,26 @@
       "short_description" : "Local-first clipboard manager with encrypted LAN sync across macOS, Windows, and Android, file transfer, Android notification mirroring, screenshots, and on-device OCR.",
       "title" : "Clipy (Cross-Platform)"
     },
+        {
+      "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/lplaja/ClipEditor/main/screenshots/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/lplaja/ClipEditor",
+      "repo_url" : "https://github.com/lplaja/ClipEditor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/lplaja/ClipEditor/main/screenshots/clipboard-library.png",
+        "https://raw.githubusercontent.com/lplaja/ClipEditor/main/screenshots/latex-eq-editor.png",
+        "https://raw.githubusercontent.com/lplaja/ClipEditor/main/screenshots/notepad.png"
+      ],
+      "short_description" : "Editable clipboard history for the menu bar with LaTeX formulas, image OCR and notes.",
+      "title" : "ClipEditor"
+    },
     {
       "categories" : [
         "utilities",
