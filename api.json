@@ -23,7 +23,7 @@
     "extensions" : 9,
     "finance" : 1,
     "finder" : 33,
-    "games" : 16,
+    "games" : 17,
     "graphics" : 22,
     "ide" : 16,
     "images" : 32,
@@ -37,7 +37,7 @@
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
-    "productivity" : 140,
+    "productivity" : 141,
     "screensaver" : 7,
     "security" : 19,
     "sharing-files" : 14,
@@ -47,11 +47,11 @@
     "system" : 57,
     "terminal" : 38,
     "touch-bar" : 2,
-    "utilities" : 148,
+    "utilities" : 150,
     "video" : 31,
     "vpn--proxy" : 11,
     "wallpaper" : 13,
-    "window-management" : 40
+    "window-management" : 41
   },
   "categories" : [
     {
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T14:20:29Z",
-  "total_apps" : 1353,
+  "generated_at" : "2026-12-07T14:33:25Z",
+  "total_apps" : 1358,
   "total_categories" : 53
 }
