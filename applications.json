@@ -12401,6 +12401,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Zonghang-FU/Meeting-Me/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Zonghang-FU/Meeting-Me",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Zonghang-FU/Meeting-Me/main/docs/images/panel.png",
+        "https://raw.githubusercontent.com/Zonghang-FU/Meeting-Me/main/docs/images/subtitles.png"
+      ],
+      "short_description" : "Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q&A, Keychain-secured credentials, and window sharing protection.",
+      "title" : "Meeting Me"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "productivity"
