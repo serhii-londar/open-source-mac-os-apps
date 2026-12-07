@@ -8471,6 +8471,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://iris.imabhishek.fyi/apple-touch-icon.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://iris.imabhishek.fyi/",
+      "repo_url" : "https://github.com/imaxisXD/iris",
+      "screenshots" : [
+        "https://iris.imabhishek.fyi/og.jpg"
+      ],
+      "short_description" : "Offline local-AI grammar checker and tone rewriter running on Apple Silicon via MLX. Select text in any Mac app and press a hotkey with zero cloud calls.",
+      "title" : "Iris"
+    },
+    {
+      "categories" : [
         "extensions"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ffittschen/IsItPrivate/master/Assets/AppIcon.png",
