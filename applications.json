@@ -5230,25 +5230,6 @@
     },
     {
       "categories" : [
-        "downloader",
-        "video"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/firethief6/douyintai/main/src-tauri/icons/128x128.png",
-      "languages" : [
-        "rust",
-        "typescript"
-      ],
-      "official_site" : "https://github.com/firethief6/douyintai",
-      "repo_url" : "https://github.com/firethief6/douyintai",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/firethief6/douyintai/main/docs/screenshots/feed.webp",
-        "https://raw.githubusercontent.com/firethief6/douyintai/main/docs/screenshots/library.webp"
-      ],
-      "short_description" : "Desktop workbench for Douyin that queues batch downloads, keeps a local library and records live streams, with anonymous identities generated on the device.",
-      "title" : "DouyinTai"
-    },
-    {
-      "categories" : [
         "editors/markdown",
         "editors",
         "editors/text"
@@ -18895,18 +18876,18 @@
       "categories" : [
         "window-management"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.github.com/fikovnik/ShiftIt/develop/artwork/ShiftIt.png",
       "languages" : [
         "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/fikovnik/ShiftIt",
       "screenshots" : [
-        "https://raw.githubusercontent.com/fikovnik/ShiftIt/develop/artwork/ShiftIt.png",
         "https://raw.githubusercontent.com/fikovnik/ShiftIt/develop/docs/schreenshot-menu.png",
-        "https://raw.githubusercontent.com/fikovnik/ShiftIt/develop/ShiftIt/AccessibilitySettingsMaverick.png"
+        "https://raw.githubusercontent.com/fikovnik/ShiftIt/develop/ShiftIt/AccessibilitySettingsMaverick.png",
+        "https://raw.githubusercontent.com/fikovnik/ShiftIt/master/docs/schreenshot-menu.png"
       ],
-      "short_description" : "Managing windows size and position. ",
+      "short_description" : "Managing windows size and position in OSX.",
       "title" : "ShiftIt"
     },
     {
@@ -20057,9 +20038,13 @@
       "official_site" : "https://jazzyalex.github.io/stargazer-bar/",
       "repo_url" : "https://github.com/jazzyalex/stargazer-bar",
       "screenshots" : [
-        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/hero-stage.png"
+        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/hero-stage.png",
+        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/track-any-public-repo.png",
+        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/og-banner.png",
+        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/settings-window.png",
+        "https://raw.githubusercontent.com/jazzyalex/stargazer-bar/main/docs/assets/stargazer-bar-menu-dark.png"
       ],
-      "short_description" : "Track one public GitHub repo's stars and release downloads from the menu bar.",
+      "short_description" : "Open-source macOS menu bar app for tracking stars, release downloads, and per-repo sound alerts across public GitHub repos.",
       "title" : "Stargazer Bar"
     },
     {
@@ -20172,18 +20157,18 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/docs/stirling.png",
       "languages" : [
-        "java",
-        "html",
-        "javascript"
+        "typescript",
+        "java"
       ],
       "official_site" : "stirlingpdf.com",
       "repo_url" : "https://github.com/Stirling-Tools/Stirling-PDF",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/docs/images/home-light.png",
+        "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/docs/images/home.png"
       ],
-      "short_description" : "Locally hosted web application that allows you to perform various operations on PDF files",
+      "short_description" : "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere.",
       "title" : "Stirling-PDF"
     },
     {
@@ -20381,12 +20366,12 @@
       ],
       "icon_url" : "https://subler.org/images/Subler.png",
       "languages" : [
-        "objective_c"
+        "swift"
       ],
       "official_site" : "https://subler.org",
       "repo_url" : "https://bitbucket.org/galad87/subler/src",
       "screenshots" : [
-
+        "https://subler.org/images/main.png"
       ],
       "short_description" : "Subler is an macOS app created to mux and tag mp4 files. ",
       "title" : "Subler"
@@ -20517,16 +20502,18 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://swiftcord.app/brand/logo-sticker.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://swiftcord.app",
       "repo_url" : "https://github.com/SwiftcordApp/Swiftcord",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/SwiftcordApp/Swiftcord/v2/docs-res/hero.png",
+        "https://swiftcord.app/optimized-images/mac-popout-framed/mac-popout-framed-960.png",
+        "https://swiftcord.app/og-image.png?v=3"
       ],
-      "short_description" : "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU.",
+      "short_description" : "A fully native Discord client for macOS built 100% in Swift.",
       "title" : "Swiftcord"
     },
     {
@@ -20994,17 +20981,19 @@
         "menubar",
         "productivity"
       ],
-      "icon_url" : "https://tendedero.app/assets/press/tendedero-icon-1024.png",
+      "icon_url" : "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/icon.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://tendedero.app",
       "repo_url" : "https://github.com/alejandrobujan/tendedero",
       "screenshots" : [
-        "https://tendedero.app/assets/press/tendedero-hero-light.png",
-        "https://tendedero.app/assets/press/tendedero-gestures-light.png"
+        "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/hero-light.png",
+        "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/bento-light.png",
+        "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/demo-light.gif",
+        "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/bento-dark.png"
       ],
-      "short_description" : "Every screenshot you take hangs on a line just above your screen, ready to drag into any app or folder.",
+      "short_description" : "Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.",
       "title" : "Tendedero"
     },
     {
@@ -21149,16 +21138,17 @@
       "categories" : [
         "chat"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Codeux-Software/Textual/main/App/Resources/Assets.xcassets/Application/applicationIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "objective_c",
+        "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://www.textualapp.com",
       "repo_url" : "https://github.com/Codeux-Software/Textual",
       "screenshots" : [
 
       ],
-      "short_description" : "Textual is an IRC client for macOS. ",
+      "short_description" : "Textual is a native IRC client for macOS.",
       "title" : "Textual"
     },
     {
@@ -21739,11 +21729,11 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ptsochantaris/trailer/main/PocketTrailer%20WatchKit%20App/Images.xcassets/AppIcon.appiconset/trailer1024.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/ptsochantaris/trailer",
       "repo_url" : "https://github.com/ptsochantaris/trailer",
       "screenshots" : [
         "https://ptsochantaris.github.io/trailer/images/ipadscreenshot-820-1.png"
@@ -21793,15 +21783,21 @@
       "categories" : [
         "sharing-files"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/transmission/transmission/main/macosx/Images/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c",
-        "c"
+        "cpp",
+        "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://transmissionbt.com",
       "repo_url" : "https://github.com/transmission/transmission",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/WI-main-screen.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Lnx-1.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Lnx-2.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Lnx-3.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Win-1.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Win-2.png",
+        "https://raw.githubusercontent.com/transmission/transmission/main/docs/resources/QT-Enable-Web-Win-3.png"
       ],
       "short_description" : "Official Transmission BitTorrent client repository.",
       "title" : "Transmission"
@@ -22013,18 +22009,26 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/billthefarmer/ctuner/master/swift/Tuner.png",
+      "icon_url" : "https://raw.githubusercontent.com/billthefarmer/ctuner/master/docs/images/Tuner.png",
       "languages" : [
+        "cpp",
+        "c",
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "http://billthefarmer.github.io/ctuner",
       "repo_url" : "https://github.com/billthefarmer/ctuner",
       "screenshots" : [
         "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Tuner-swift.png",
         "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Tuner-preferences.png",
-        "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Note-filter.png"
+        "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Note-filter.png",
+        "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Tuner.png",
+        "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Options.png",
+        "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Filters.png",
+        "https://raw.githubusercontent.com/billthefarmer/ctuner/master/docs/images/Note-filter.png",
+        "https://raw.githubusercontent.com/billthefarmer/ctuner/master/docs/images/Tuner-preferences.png",
+        "https://raw.githubusercontent.com/billthefarmer/ctuner/master/docs/images/Tuner-swift.png"
       ],
-      "short_description" : "Musical Instrument Tuner",
+      "short_description" : "Musical instrument strobe tuner.",
       "title" : "Tuner"
     },
     {
@@ -22297,7 +22301,9 @@
       "repo_url" : "https://github.com/zhitongblog/unterm",
       "screenshots" : [
         "https://unterm.app/assets/shots/hero-macos-1000.webp",
-        "https://unterm.app/assets/shots/inbox-macos-1000.webp"
+        "https://unterm.app/assets/shots/inbox-macos-1000.webp",
+        "https://raw.githubusercontent.com/zhitongblog/unterm/master/assets/demo/agent-cockpit.gif",
+        "https://raw.githubusercontent.com/zhitongblog/unterm/master/web/public/assets/og.png"
       ],
       "short_description" : "GPU-accelerated terminal that runs a local MCP server so AI coding agents can open panes, run commands and read the screen, and shows the state of agents running in its panes.",
       "title" : "Unterm"
@@ -22467,15 +22473,23 @@
       "categories" : [
         "security"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/BCH_Logo_30x30.png",
       "languages" : [
         "c",
-        "cpp"
+        "cpp",
+        "assembly"
       ],
       "official_site" : "https://veracrypt.io//",
       "repo_url" : "https://github.com/veracrypt/VeraCrypt",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_001.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_002.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_003.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_004.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_005.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_007.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_008.jpg",
+        "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/Beginner's%20Tutorial_Image_009.jpg"
       ],
       "short_description" : "Disk encryption with strong security based on TrueCrypt. ",
       "title" : "VeraCrypt"
@@ -22735,7 +22749,8 @@
       "official_site" : "https://tryvoiceink.com/",
       "repo_url" : "https://github.com/Beingpax/VoiceInk",
       "screenshots" : [
-        "https://tryvoiceink.com/images/features/locals.png"
+        "https://tryvoiceink.com/images/features/locals.png",
+        "https://github.com/user-attachments/assets/12367379-83e7-48a6-b52c-4488a6a04bba"
       ],
       "short_description" : "Open-source macOS dictation with on-device speech recognition and app-specific modes.",
       "title" : "VoiceInk"
@@ -23207,16 +23222,16 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/getoffmyhack/waveSDR/master/waveSDR/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "http://www.getoffmyhack.com/waveSDR",
       "repo_url" : "https://github.com/getoffmyhack/waveSDR",
       "screenshots" : [
         "https://raw.githubusercontent.com/getoffmyhack/waveSDR/master/screenshot.png"
       ],
-      "short_description" : "macOS native desktop Software Defined Radio application using the RTL-SDR USB device. ",
+      "short_description" : "macOS native desktop Software Defined Radio app.",
       "title" : "waveSDR"
     },
     {
@@ -23259,16 +23274,16 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/1000ch/whale/main/static/Icon.png",
       "languages" : [
-        "javascript"
+        "typescript"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/1000ch/whale/releases",
       "repo_url" : "https://github.com/1000ch/whale",
       "screenshots" : [
         "https://raw.githubusercontent.com/1000ch/whale/master/demo.png"
       ],
-      "short_description" : "Unofficial Trello app. ",
+      "short_description" : "Unofficial Trello app :whale.",
       "title" : "Whale"
     },
     {
@@ -23283,7 +23298,14 @@
       "official_site" : "https://www.whatcable.uk/",
       "repo_url" : "https://github.com/darrylmorley/whatcable",
       "screenshots" : [
-        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/docs/screenshot.webp"
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/docs/screenshot.webp",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/docs/screenshot-dashboard-overview.webp",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-14%20at%2015.08.55.png",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-14%20at%2015.09.28.png",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-14%20at%2015.09.33.png",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-14%20at%2015.09.38.png",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-14%20at%2015.09.45.png",
+        "https://raw.githubusercontent.com/darrylmorley/whatcable/main/screenshots/Screenshot%202026-05-19%20at%2022.02.19.webp"
       ],
       "short_description" : "Tells you, in plain English, what each USB-C cable plugged into your Mac can do — speed, power, and e-marker info — from the menu bar.",
       "title" : "WhatCable"
@@ -23660,14 +23682,14 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ssamadgh/WWDCsrt/master/WWDCSubGetter/Assets.xcassets/AppIcon.appiconset/Icon_256x256.png",
       "languages" : [
+        "html",
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/ssamadgh/WWDCsrt",
       "screenshots" : [
-        "https://raw.githubusercontent.com/ssamadgh/WWDCsrt/master/WWDCSubGetter/Assets.xcassets/AppIcon.appiconset/Icon_256x256.png",
         "https://raw.githubusercontent.com/ssamadgh/WWDCsrt/master/ScreenShots/Session02.png",
         "https://raw.githubusercontent.com/ssamadgh/WWDCsrt/master/ScreenShots/VideoLink.png",
         "https://raw.githubusercontent.com/ssamadgh/WWDCsrt/master/ScreenShots/TextFile.png",
@@ -24004,16 +24026,17 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/DenBeke/YouTube-Downloader-for-macOS/master/Youtube%20Downloader/Assets.xcassets/AppIcon.appiconset/mac_appicon-512@1x.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/DenBeke/YouTube-Downloader-for-macOS",
       "screenshots" : [
-        "https://denbeke.be/blog/wp-content/uploads/2017/11/Youtube-downloader-macOS-Swift.gif"
+        "https://denbeke.be/blog/wp-content/uploads/2017/11/Youtube-downloader-macOS-Swift.gif",
+        "https://denbeke.be/blog/wp-content/uploads/2019/02/youtube-download.gif"
       ],
-      "short_description" : "Simple menu bar app to download YouTube movies on your Mac. I wrote this as a test project to learn more about app development on macOS. ",
+      "short_description" : "Simple menu bar app to download YouTube movies on your Mac.",
       "title" : "YouTube Downloader for macOS"
     },
     {
@@ -24074,14 +24097,14 @@
         "ide",
         "editors"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://zed.dev/cdn-cgi/image/width=48,quality=100,format=auto/_next/static/media/logo_wordmark_white_bigger.3loqk4pxc_cwi.png",
       "languages" : [
         "rust"
       ],
       "official_site" : "https://zed.dev",
       "repo_url" : "https://github.com/zed-industries/zed",
       "screenshots" : [
-        ""
+
       ],
       "short_description" : "Zed is an open source, high-performance, and multiplayer code editor",
       "title" : "Zed"
