@@ -2162,22 +2162,6 @@
     },
     {
       "categories" : [
-        "backup"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "python"
-      ],
-      "official_site" : "https://www.borgbase.com/",
-      "repo_url" : "https://github.com/borgbase",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Simple and Secure Offsite Backups",
-      "title" : "BorgBase/Vorta"
-    },
-    {
-      "categories" : [
         "menubar",
         "productivity"
       ],
@@ -3543,6 +3527,34 @@
     },
     {
       "categories" : [
+        "development",
+        "terminal",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/manaflow-ai/cmux/main/Assets.xcassets/AppIcon-Debug.appiconset/512.png",
+      "languages" : [
+        "swift",
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://cmux.com",
+      "repo_url" : "https://github.com/manaflow-ai/cmux",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/public/next/screens-dark-720.webp",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/public/next/screens-dark.webp",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/public/next/screens-light-720.webp",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/public/next/screens-light.webp",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/docs/assets/notification-rings.png",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/docs/assets/sidebar-notification-badge.png",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/docs/assets/built-in-browser.png",
+        "https://raw.githubusercontent.com/manaflow-ai/cmux/main/docs/assets/vertical-horizontal-tabs-and-splits.png"
+      ],
+      "short_description" : "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "title" : "cmux"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
@@ -3845,6 +3857,31 @@
       ],
       "short_description" : "Menu bar file converter: hold Shift while dragging files and drop them on a wheel to convert images, audio, video and PDFs, fully offline.",
       "title" : "Convrt"
+    },
+    {
+      "categories" : [
+        "terminal",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "qml",
+        "cpp",
+        "glsl"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Swordfish90/cool-retro-term",
+      "screenshots" : [
+        "https://i.imgur.com/TNumkDn.png",
+        "https://i.imgur.com/hfjWOM4.png",
+        "https://i.imgur.com/GYRDPzJ.jpg",
+        "https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif",
+        "https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif",
+        "https://user-images.githubusercontent.com/121322/32070715-163a1c94-ba42-11e7-80bb-41fbf10fc634.gif"
+      ],
+      "short_description" : "A good looking terminal emulator which mimics the old cathode display...",
+      "title" : "cool-retro-term"
     },
     {
       "categories" : [
@@ -9772,6 +9809,33 @@
       ],
       "short_description" : "Menu bar app that converts files and prepares images for the web by dragging them onto a radial wheel.",
       "title" : "Konverter"
+    },
+    {
+      "categories" : [
+        "editors",
+        "productivity",
+        "utilities",
+        "editors/markdown"
+      ],
+      "icon_url" : "https://dl.koodoreader.com/screenshots/logo.png",
+      "languages" : [
+        "javascript",
+        "typescript"
+      ],
+      "official_site" : "https://koodoreader.com",
+      "repo_url" : "https://github.com/koodo-reader/koodo-reader",
+      "screenshots" : [
+        "https://dl.koodoreader.com/screenshots/7.png",
+        "https://dl.koodoreader.com/screenshots/8.png",
+        "https://dl.koodoreader.com/screenshots/1.png",
+        "https://dl.koodoreader.com/screenshots/5.png",
+        "https://dl.koodoreader.com/screenshots/2.png",
+        "https://dl.koodoreader.com/screenshots/3.png",
+        "https://dl.koodoreader.com/screenshots/6.png",
+        "https://dl.koodoreader.com/screenshots/4.png"
+      ],
+      "short_description" : "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web.",
+      "title" : "Koodo Reader"
     },
     {
       "categories" : [
@@ -22715,6 +22779,23 @@
       ],
       "short_description" : "Free and open-source macOS menu bar toolkit.",
       "title" : "vorssaint-utils"
+    },
+    {
+      "categories" : [
+        "backup"
+      ],
+      "icon_url" : "https://files.pf7.net/vorta/termius-logo-362-black.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://www.borgbase.com/",
+      "repo_url" : "https://github.com/borgbase/Vorta",
+      "screenshots" : [
+        "https://www.borgbase.com/static/screenshots/repotable-1.png",
+        "https://www.borgbase.com/static/og-image-v2.jpg"
+      ],
+      "short_description" : "Desktop Backup Client for Borg Backup.",
+      "title" : "Vorta"
     },
     {
       "categories" : [
