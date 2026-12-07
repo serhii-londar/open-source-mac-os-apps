@@ -12,7 +12,7 @@
     "development/ios--macos" : 25,
     "development/json-parsing" : 3,
     "development/other-development" : 13,
-    "development/web-development" : 9,
+    "development/web-development" : 8,
     "downloader" : 15,
     "editors" : 10,
     "editors/csv" : 1,
@@ -44,7 +44,7 @@
     "social-networking" : 6,
     "streaming" : 2,
     "subtitles" : 1,
-    "system" : 57,
+    "system" : 55,
     "terminal" : 40,
     "touch-bar" : 2,
     "utilities" : 153,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T21:48:54Z",
-  "total_apps" : 1371,
+  "generated_at" : "2026-12-07T22:06:10Z",
+  "total_apps" : 1368,
   "total_categories" : 53
 }
