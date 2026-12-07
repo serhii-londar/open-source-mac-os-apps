@@ -8044,21 +8044,21 @@
       "title" : "HomeRec"
     },
     {
-        "categories": [
-            "video",
-            "player"
-        ],
-        "icon_url": "https://raw.githubusercontent.com/jackotom/hongguo-drama/main/build/icon.png",
-        "languages": [
-            "javascript"
-        ],
-        "official_site": "https://github.com/jackotom/hongguo-drama",
-        "repo_url": "https://github.com/jackotom/hongguo-drama",
-        "screenshots": [
-            "https://raw.githubusercontent.com/jackotom/hongguo-drama/main/docs/screenshots/macos-v1.6-hot.jpg"
-        ],
-        "short_description": "Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback.",
-        "title": "Hongguo Drama"
+      "categories" : [
+        "video",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jackotom/hongguo-drama/main/build/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://github.com/jackotom/hongguo-drama",
+      "repo_url" : "https://github.com/jackotom/hongguo-drama",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jackotom/hongguo-drama/main/docs/screenshots/macos-v1.6-hot.jpg"
+      ],
+      "short_description" : "Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback.",
+      "title" : "Hongguo Drama"
     },
     {
       "categories" : [
