@@ -65,15 +65,15 @@
         "productivity",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://activitywatch.net/img/banner.png",
       "languages" : [
-        "python",
-        "typescript"
+        "python"
       ],
       "official_site" : "https://activitywatch.net",
       "repo_url" : "https://github.com/ActivityWatch/activitywatch",
       "screenshots" : [
-
+        "https://activitywatch.net/img/screenshots/v0.14.0/activity-day-full.png",
+        "https://activitywatch.net/img/screenshots/v0.14.0/timeline.png"
       ],
       "short_description" : "Open-source automated time tracker that tracks how you spend time on your devices.",
       "title" : "ActivityWatch"
@@ -151,7 +151,7 @@
       "categories" : [
         "screensaver"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/JohnCoates/Aerial/master/Aerial/App/Resources/Assets.xcassets/AppIcon.appiconset/icon-color-1-1024x1024-transparent.png",
       "languages" : [
         "swift"
       ],
@@ -478,7 +478,15 @@
       "official_site" : "https://www.sergeybaus.com/ai-usage",
       "repo_url" : "https://github.com/neoromantic/ai-usage",
       "screenshots" : [
-        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/menubar.png"
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/menubar.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/team-attention.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/team.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/solo-utilization.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/solo-forecast.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/tour.gif",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/devices-status.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/team-detail.png",
+        "https://raw.githubusercontent.com/neoromantic/ai-usage/main/docs/demo/social/team-cost.png"
       ],
       "short_description" : "Menu bar app and CLI that show how much Claude Code, Codex and Grok quota is left on each machine and whether it lasts until the reset.",
       "title" : "AI Usage"
@@ -504,14 +512,14 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://user-images.githubusercontent.com/407470/36247877-281b38a2-1268-11e8-8a11-016df1abd6e9.png",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "http://airpass.tiagoalves.me/",
       "repo_url" : "https://github.com/alvesjtiago/airpass",
       "screenshots" : [
-
+        "https://user-images.githubusercontent.com/407470/36416324-5538a986-165b-11e8-97c2-08ea5a182028.gif"
       ],
       "short_description" : "Status bar Mac application to overcome time constrained WiFi networks. ",
       "title" : "Airpass"
@@ -682,11 +690,11 @@
       "categories" : [
         "window-management"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ianyh/Amethyst/development/Amethyst/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://ianyh.com/amethyst/",
       "repo_url" : "https://github.com/ianyh/Amethyst",
       "screenshots" : [
         "https://ianyh.com/amethyst/images/missioncontrol-shortcuts.png",
@@ -735,7 +743,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mortenjust/androidtool-mac/master/AndroidTool/Images.xcassets/AppIcon.appiconset/androidToolIcon1024.png",
       "languages" : [
         "swift"
       ],
@@ -758,13 +766,18 @@
       ],
       "icon_url" : "",
       "languages" : [
+        "javascript",
         "rust",
-        "javascript"
+        "python"
       ],
       "official_site" : "https://github.com/btangonan/anima",
       "repo_url" : "https://github.com/btangonan/anima",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/btangonan/anima/main/graphics/02_gifs/00_git-ready/anima_a.gif",
+        "https://raw.githubusercontent.com/btangonan/anima/main/graphics/02_gifs/00_git-ready/anima_c-1.gif",
+        "https://raw.githubusercontent.com/btangonan/anima/main/graphics/02_gifs/00_git-ready/anima_d.gif",
+        "https://raw.githubusercontent.com/btangonan/anima/main/graphics/02_gifs/00_git-ready/anima_wordmark_sprites4.gif",
+        "https://raw.githubusercontent.com/btangonan/anima/main/graphics/02_gifs/00_git-ready/anima-demo2.gif"
       ],
       "short_description" : "Native macOS companion for Claude Code with per-project ASCII familiars, nim token economy, and cross-session watcher. Built with Tauri v2.",
       "title" : "Anima"
@@ -841,14 +854,14 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/tonsky/AnyBar/master/AnyBar/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/tonsky/AnyBar",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/tonsky/AnyBar/master/screenshot.png"
       ],
       "short_description" : "macOS menubar status indicator. ",
       "title" : "AnyBar"
@@ -875,15 +888,21 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/logo.png",
       "languages" : [
         "javascript",
         "css"
       ],
-      "official_site" : "",
+      "official_site" : "https://klaudiosinani.com/ao",
       "repo_url" : "https://github.com/klaudiosinani/ao",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/list-navigation.gif",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/dark-theme.png",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/black-theme.png",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/compact-mode.png",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/custom-shortcut-keys.gif",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/scalable-interface.gif",
+        "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/sepia-theme.png"
       ],
       "short_description" : "Elegant Microsoft To-Do desktop app.",
       "title" : "Ao"
@@ -900,8 +919,7 @@
       "official_site" : "https://netbeans.apache.org/front/main/index.html",
       "repo_url" : "https://github.com/apache/netbeans",
       "screenshots" : [
-        "https://www.dropbox.com/s/r9ewe87xer4nypj/netbeans_dark.png?dl=0",
-        "https://www.dropbox.com/s/qs2gh43lrsbdkid/netbeans_light.png?dl=0"
+
       ],
       "short_description" : "Apache NetBeans is an IDE, Tooling Platform and Application Framework suitable for development in Java, JavaScript, PHP, HTML5, CSS, and more.",
       "title" : "Apache Netbeans"
@@ -910,16 +928,16 @@
       "categories" : [
         "downloader"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/yep/app-downloader/master/App%20Downloader/Assets.xcassets/AppIcon.appiconset/app-downloader-1024.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://yep.github.io/app-downloader",
       "repo_url" : "https://github.com/yep/app-downloader",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/yep/app-downloader/master/app-downloader-screencast.gif"
       ],
-      "short_description" : "Easily search and download macOS apps from the huge `homebrew cask` app catalog. ",
+      "short_description" : "Easily search for macOS apps from the homebrew cask app catalog.",
       "title" : "App Downloader"
     },
     {
@@ -943,14 +961,21 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/AppBox/Assets.xcassets/AppIcon.appiconset/AppBox-1.png",
       "languages" : [
-        "objective_c"
+        "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://getappbox.com",
       "repo_url" : "https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIHelp.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIInstallPassword.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIInstallSuccess.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIInstalled.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIList.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLINotInstalled.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIUninstallConfirm.webp",
+        "https://raw.githubusercontent.com/getappbox/AppBox-iOSAppsWirelessInstallation/master/docs/CommandLineInterface/Screenshots/ABCLIUninstallPassword.webp"
       ],
       "short_description" : "Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dropbox account. ",
       "title" : "AppBox"
@@ -962,7 +987,8 @@
       ],
       "icon_url" : "https://tamia6.github.io/AppDuo/assets/appduo.png",
       "languages" : [
-        "swift"
+        "swift",
+        "html"
       ],
       "official_site" : "https://tamia6.github.io/AppDuo/",
       "repo_url" : "https://github.com/tamia6/AppDuo",
@@ -976,7 +1002,7 @@
       "categories" : [
         "window-management"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mjolnirapp/AppGrid/master/AppGrid/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
@@ -993,7 +1019,7 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/kuyawa/AppIcons/master/AppIcons/Assets.xcassets/AppIcon.appiconset/mac512pts1x.png",
       "languages" : [
         "swift"
       ],
@@ -1009,7 +1035,7 @@
       "categories" : [
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/raphaelhanneken/apple-juice/master/AppleJuice/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "languages" : [
         "swift"
       ],
@@ -1046,13 +1072,13 @@
       ],
       "icon_url" : "https://milanvarady.dev/",
       "languages" : [
-        "swift"
+        "swift",
+        "python"
       ],
       "official_site" : "https://applite.app/",
       "repo_url" : "https://github.com/milanvarady/Applite",
       "screenshots" : [
-        "https://milanvarady.dev/",
-        "https://milanvarady.dev/"
+        "https://raw.githubusercontent.com/milanvarady/Applite/main/docs/screenshots/discover-light.png"
       ],
       "short_description" : "User-friendly GUI app for Homebrew Casks. Install, update, and uninstall apps with a single click.",
       "title" : "Applite"
@@ -1079,9 +1105,10 @@
       "categories" : [
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/AppPolice/AppPolice/master/AppPolice/Media.xcassets/AppPolice.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "objective_c",
+        "c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/AppPolice/AppPolice",
@@ -1190,10 +1217,9 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "cpp",
-        "c"
+        "cpp"
       ],
-      "official_site" : "",
+      "official_site" : "https://www.aseprite.org",
       "repo_url" : "https://github.com/aseprite/aseprite",
       "screenshots" : [
 
@@ -1207,8 +1233,9 @@
       ],
       "icon_url" : "",
       "languages" : [
+        "swift",
         "objective_c",
-        "swift"
+        "c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/insidegui/AssetCatalogTinkerer",
@@ -1241,10 +1268,9 @@
         "mail",
         "security"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Aster-Privacy/Aster-Mail/main/public/logo.png",
       "languages" : [
-        "typescript",
-        "rust"
+        "typescript"
       ],
       "official_site" : "https://astermail.org",
       "repo_url" : "https://github.com/Aster-Privacy/Aster-Mail",
@@ -1276,7 +1302,7 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/attaswift/Attabench/master/Attabench/Assets.xcassets/AppIcon.appiconset/AppIcon512.png",
       "languages" : [
         "swift"
       ],
@@ -1284,8 +1310,9 @@
       "repo_url" : "https://github.com/attaswift/Attabench",
       "screenshots" : [
         "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/Attabench-screenshot.png",
-        "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/Header.png",
-        "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/SampleBenchmark.png"
+        "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/SampleBenchmark.png",
+        "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/ViewMenu.png",
+        "https://raw.githubusercontent.com/attaswift/Attabench/master/Images/SampleBenchmark2.png"
       ],
       "short_description" : "Attabench is a microbenchmarking app for macOS, designed to measure and visualize the performance of Swift code. ",
       "title" : "Attabench"
@@ -1530,9 +1557,10 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/kyleneideck/BackgroundMusic/master/BGMApp/BGMApp/Images.xcassets/AppIcon.appiconset/appicon_1024.png",
       "languages" : [
-        "cpp"
+        "cpp",
+        "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/kyleneideck/BackgroundMusic",
@@ -1632,14 +1660,15 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ThijmenDam/BarTranslate/master/BarTranslate/Assets.xcassets/AppIcon.appiconset/BarTranslate-iOS-Default-1024x1024@1x.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://thijmendam.github.io/BarTranslate/",
       "repo_url" : "https://github.com/ThijmenDam/BarTranslate",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/ThijmenDam/BarTranslate/master/promo/bartranslate-appstore-promo-1.png",
+        "https://raw.githubusercontent.com/ThijmenDam/BarTranslate/master/promo/bartranslate-appstore-promo-2.png"
       ],
       "short_description" : "A handy (native) menu bar translator app that supports Google Translate.",
       "title" : "BarTranslate"
@@ -1685,14 +1714,19 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/wesnoth/wesnoth/master/projectfiles/Xcode/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "languages" : [
-        "cpp"
+        "cpp",
+        "lua",
+        "python"
       ],
-      "official_site" : "",
+      "official_site" : "https://www.wesnoth.org/",
       "repo_url" : "https://github.com/wesnoth/wesnoth",
       "screenshots" : [
-
+        "https://www.wesnoth.org/images/sshots/wesnoth-1.16.0-1.jpg",
+        "https://www.wesnoth.org/images/sshots/wesnoth-1.16.0-5.jpg",
+        "https://www.wesnoth.org/images/sshots/wesnoth-1.16.0-8.jpg",
+        "https://www.wesnoth.org/images/sshots/wesnoth-1.16.0-2.jpg"
       ],
       "short_description" : "Turn-based tactical strategy game, featuring both single-player and online multiplayer combat. ",
       "title" : "Battle for Wesnoth"
@@ -1777,7 +1811,14 @@
       "official_site" : "",
       "repo_url" : "https://github.com/Makson179/Bello",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Makson179/Bello/main/bello_pixel_intro.gif"
+        "https://raw.githubusercontent.com/Makson179/Bello/main/bello_pixel_intro.gif",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/programbench-efficient-budget-quality-cost.png",
+        "https://github.com/user-attachments/assets/1a61ba61-444f-4347-b12b-e411d12c55c6",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/nnc-astra-xhigh-solar.png",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/nethack-codex-goal.png",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/readme-model-comparison.png",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/readme-smart-execution.png",
+        "https://raw.githubusercontent.com/Makson179/Bello/main/docs/assets/programbench-ca-performance.png"
       ],
       "short_description" : "CLI harness that runs a coding agent with optional supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local trimming of tool output.",
       "title" : "Bello"
@@ -1920,9 +1961,9 @@
       "official_site" : "",
       "repo_url" : "https://github.com/ishuah/bifrost",
       "screenshots" : [
-
+        "https://app.fossa.io/api/projects/git%2Bgithub.com%2Fishuah%2Fbifrost.svg?type=large"
       ],
-      "short_description" : "A tiny terminal emulator for serial port communication (macOS/Linux). ",
+      "short_description" : "🌈 burning rainbow bridge between your terminal and serial ports.",
       "title" : "Bifrost"
     },
     {
@@ -2191,10 +2232,12 @@
         "swift",
         "python"
       ],
-      "official_site" : "",
+      "official_site" : "https://bforsyth1234.github.io/bot-inator/",
       "repo_url" : "https://github.com/Bforsyth1234/bot-inator",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Bforsyth1234/bot-inator/main/docs/demo.gif"
+        "https://raw.githubusercontent.com/Bforsyth1234/bot-inator/main/docs/demo.gif",
+        "https://raw.githubusercontent.com/Bforsyth1234/bot-inator/main/docs/media/launch.jpg",
+        "https://raw.githubusercontent.com/Bforsyth1234/bot-inator/main/docs/media/launch.mp4"
       ],
       "short_description" : "Local-first menu bar agent that notices what you do, offers help on approval cards, and writes its own sandboxed tools.",
       "title" : "bot-inator"
@@ -2274,14 +2317,18 @@
       "categories" : [
         "browser"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://brave.com/static-assets/images/brave-logo-sans-text.svg",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://brave.com",
       "repo_url" : "https://github.com/brave/brave-browser",
       "screenshots" : [
-
+        "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
+        "https://brave.com/home-assets/images/desktop-chrome-allrecipes.png",
+        "https://brave.com/home-assets/images/desktop-edge-allrecipes.png",
+        "https://brave.com/home-assets/images/desktop-firefox-allrecipes.png",
+        "https://brave.com/home-assets/images/desktop-safari-allrecipes.png"
       ],
       "short_description" : "Brave browser for Desktop and Laptop computers running Windows, macOS, and Linux. ",
       "title" : "Brave Browser"
@@ -2327,14 +2374,13 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/br1sk/brisk/master/Brisk/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/br1sk/brisk",
       "screenshots" : [
-        "https://raw.githubusercontent.com/br1sk/brisk/master/.github/AppIcon.png",
         "https://raw.githubusercontent.com/br1sk/brisk/master/.github/screenshot.png"
       ],
       "short_description" : "macOS app for submitting radars. ",
@@ -2361,7 +2407,7 @@
       "categories" : [
         "screensaver"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/pedrommcarrasco/Brooklyn/master/Design/logo.jpg",
       "languages" : [
         "swift"
       ],
@@ -2415,11 +2461,12 @@
         "browser",
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/schowave/browserdoor/main/Resources/Icon/AppIcon.svg",
       "languages" : [
-        "swift"
+        "swift",
+        "rust"
       ],
-      "official_site" : "",
+      "official_site" : "https://schowave.github.io/browserdoor/",
       "repo_url" : "https://github.com/schowave/browserdoor",
       "screenshots" : [
         "https://raw.githubusercontent.com/schowave/browserdoor/main/docs/demo.gif"
@@ -2449,11 +2496,11 @@
         "finder",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/SergeiNikolenko/Burette/main/ios/BuretteMobile/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "languages" : [
+        "javascript",
         "typescript",
-        "rust",
-        "swift"
+        "rust"
       ],
       "official_site" : "https://burette-landing.vercel.app",
       "repo_url" : "https://github.com/SergeiNikolenko/Burette",
@@ -2488,14 +2535,15 @@
         "utilities",
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/designsbymuzeer/Bye-Mac-App/main/Bye/Assets.xcassets/AppIcon.appiconset/Icon%201024px.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://github.com/designsbymuzeer/Bye-Mac-App",
       "repo_url" : "https://github.com/designsbymuzeer/Bye-Mac-App",
       "screenshots" : [
-        "https://github.com/user-attachments/assets/63dade24-d967-4946-89e5-f8ae44097b31"
+        "https://github.com/user-attachments/assets/63dade24-d967-4946-89e5-f8ae44097b31",
+        "https://github.com/user-attachments/assets/d0b22802-fb50-4d5d-b76a-1b16faf8d550"
       ],
       "short_description" : "A minimal native macOS app to quickly view and Bulk kill running processes.",
       "title" : "Bye-AppQuit"
@@ -2507,7 +2555,9 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "go"
+        "go",
+        "html",
+        "python"
       ],
       "official_site" : "https://github.com/zlopixatel/bzz",
       "repo_url" : "https://github.com/zlopixatel/bzz",
@@ -2547,7 +2597,7 @@
       "official_site" : "https://dragonkingio.github.io/cadenza-site/",
       "repo_url" : "https://github.com/DragonKingIO/Cadenza-voice",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/DragonKingIO/Cadenza-voice/main/cadenza/docs/branding/social-preview/cadenza-en.png"
       ],
       "short_description" : "Local-first voice input for macOS. Hold a shortcut, speak, and text is typed at your cursor. No account, no telemetry.",
       "title" : "Cadenza"
@@ -2556,11 +2606,11 @@
       "categories" : [
         "other"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/brunophilipe/Cakebrew/main/Cakebrew/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://www.cakebrew.com",
       "repo_url" : "https://github.com/brunophilipe/Cakebrew",
       "screenshots" : [
         "https://www.cakebrew.com/assets/img/app-bg.png"
@@ -2639,15 +2689,21 @@
       "categories" : [
         "social-networking"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/AppIcon-readme.png",
       "languages" : [
-        "javascript",
-        "css"
+        "typescript"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/sindresorhus/caprine#features",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-hide-notification-message-location.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-hide-notification-message-before.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-hide-notification-message-after.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-codeblocks-dark.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-dark.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-codeblocks-light.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-menu-bar-menu.png",
+        "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/screenshot-block-typing-indicator.png"
       ],
       "short_description" : "Elegant Facebook Messenger desktop app.",
       "title" : "Caprine"
@@ -2676,14 +2732,14 @@
       "categories" : [
         "subtitles"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://getcaption.co/images/favicon-32x32.png",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://getcaption.co/",
       "repo_url" : "https://github.com/gielcobben/caption",
       "screenshots" : [
-
+        "https://getcaption.co/images/cover.png"
       ],
       "short_description" : "Caption takes the effort out of finding and setting up the right subtitles. ",
       "title" : "Caption"
@@ -2744,14 +2800,15 @@
       "categories" : [
         "music"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/AnaghSharma/Carol/master/Carol/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "c_sharp"
+        "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/AnaghSharma/Carol",
       "screenshots" : [
-
+        "https://www.dropbox.com/s/nbzaufb57q3e99h/GitHub%20Screenshot.png?raw=1",
+        "https://www.dropbox.com/s/gnwndiovrh0cc54/GitHub%20Hero.jpg?raw=1"
       ],
       "short_description" : "A minimal and beautiful lyrics app that stays in the menu bar of macOS. ",
       "title" : "Carol"
@@ -2760,14 +2817,14 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mipstian/catch/main/Resources/App/Assets.xcassets/AppIcon.appiconset/icon-mac1024.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://kaylees.site/catch.html",
       "repo_url" : "https://github.com/mipstian/catch/",
       "screenshots" : [
-
+        "https://kaylees.site/img/catch_banner.png"
       ],
       "short_description" : "Catch: Broadcatching made easy. ",
       "title" : "Catch"
@@ -2776,14 +2833,14 @@
       "categories" : [
         "ide"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/0-AI-UG/cate/main/assets/cate-logo-light.svg",
       "languages" : [
         "typescript"
       ],
       "official_site" : "https://cate.cero-ai.com",
       "repo_url" : "https://github.com/0-AI-UG/cate",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/0-AI-UG/cate/main/assets/demo-canvas.gif"
       ],
       "short_description" : "IDE built on an infinite zoomable canvas. Editor, terminal, browser, and AI agent panels float in a spatial workspace instead of tabs.",
       "title" : "Cate"
@@ -2883,14 +2940,15 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/cerebroapp/cerebro/master/build/icons/128x128.png",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://www.cerebroapp.com/",
       "repo_url" : "https://github.com/cerebroapp/cerebro",
       "screenshots" : [
-
+        "https://cloud.githubusercontent.com/assets/594298/20180624/858a483a-a75b-11e6-94a1-ef1edc4d95c3.gif",
+        "https://user-images.githubusercontent.com/24854406/56137765-5880ca00-5fb7-11e9-86d0-e740de1127c2.gif"
       ],
       "short_description" : "Cross-platform launcher app. ",
       "title" : "Cerebro"
@@ -2915,7 +2973,7 @@
       "categories" : [
         "editors"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ChimeHQ/Chime/main/Edit/Resources/Assets.xcassets/AppIcon.appiconset/512x512.png",
       "languages" : [
         "swift"
       ],
@@ -2950,13 +3008,19 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "typescript",
         "rust"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/esrlabs/chipmunk",
       "screenshots" : [
-        ""
+        "https://github.com/user-attachments/assets/b830cb50-68c2-4289-933d-2d2d5710babf",
+        "https://github.com/user-attachments/assets/b2ef0735-76e9-4085-8182-fdce8a4f9250",
+        "https://github.com/user-attachments/assets/5bd26a36-9740-4af8-8dbd-7523fa5014f1",
+        "https://raw.githubusercontent.com/esrlabs/chipmunk/master/docs/assets/charts/charts_dynamic.mp4",
+        "https://raw.githubusercontent.com/esrlabs/chipmunk/master/docs/assets/charts/charts_filters.mp4",
+        "https://raw.githubusercontent.com/esrlabs/chipmunk/master/docs/assets/filters/filter_create.mp4",
+        "https://raw.githubusercontent.com/esrlabs/chipmunk/master/docs/assets/filters/filter_library.mp4",
+        "https://raw.githubusercontent.com/esrlabs/chipmunk/master/docs/assets/filters/filter_preset.mp4"
       ],
       "short_description" : "Log analysis tool. ",
       "title" : "ChipMunk"
@@ -3044,7 +3108,13 @@
       "repo_url" : "https://github.com/jomonkj/claude-accounts",
       "screenshots" : [
         "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/panel-light.png",
-        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/settings-accounts-light.png"
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/settings-accounts-light.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/panel-dark.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/settings-accounts-dark.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/sync-preview-dark.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/sync-preview-light.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/welcome-dark.png",
+        "https://raw.githubusercontent.com/jomonkj/claude-accounts/main/docs/screenshots/welcome-light.png"
       ],
       "short_description" : "Menu bar app that switches the Claude desktop app between your accounts with one click, without losing sessions.",
       "title" : "Claude Accounts"
@@ -3055,14 +3125,21 @@
         "utilities",
         "development"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/ClaudeStatistics/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://claudestatistics.vercel.app/",
       "repo_url" : "https://github.com/sj719045032/claude-statistics",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/hero-overview.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/statistics-overview.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/2d85b125-2948-4297-8ad1-1f2cc613347c.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/606097d1-c6ec-4d3a-a11b-2bd507814654.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/c79ae19a-b04a-4314-9b07-5ab4ad676a12.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/e10f2061-3d9c-439b-869c-78cd8ea95c74.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/session-detail.png",
+        "https://raw.githubusercontent.com/sj719045032/claude-statistics/main/docs/screenshots/statistics-detail.png"
       ],
       "short_description" : "Native macOS menu bar app for monitoring Claude Code session usage, token costs, and Anthropic subscription limits in real time.",
       "title" : "Claude Statistics"
@@ -3227,7 +3304,7 @@
         "system",
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/bysiber/cleardisk/main/Resources/AppIcon.png",
       "languages" : [
         "swift"
       ],
@@ -3409,14 +3486,15 @@
       "categories" : [
         "finder"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Clipy/Clipy/develop/Clipy/Resources/Assets.xcassets/AppIcon.appiconset/512.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://clipy-app.com",
       "repo_url" : "https://github.com/Clipy/Clipy",
       "screenshots" : [
-        "https://raw.githubusercontent.com/Clipy/Clipy/master/Resources/clipy_logo.png"
+        "https://clipy-app.com/static/clipboard-history.png",
+        "https://raw.githubusercontent.com/Clipy/Clipy/develop/Resources/new_localization.png"
       ],
       "short_description" : "Clipy is a Clipboard extension app for macOS. ",
       "title" : "Clipy"
@@ -3829,11 +3907,11 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/dustinrue/ControlPlane/main/Resources/cp-icon-source.png",
       "languages" : [
-        "objective_c"
+        "swift"
       ],
-      "official_site" : "",
+      "official_site" : "http://www.controlplaneapp.com",
       "repo_url" : "https://github.com/dustinrue/ControlPlane",
       "screenshots" : [
 
@@ -3984,7 +4062,13 @@
       "official_site" : "",
       "repo_url" : "https://github.com/hluk/CopyQ",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/copyq-menu.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/copyq-show.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/encryption-generate-keys.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/encryption-install.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/encryption-password.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/encryption-reload.png",
+        "https://raw.githubusercontent.com/hluk/CopyQ/master/docs/images/encryption-tab.png"
       ],
       "short_description" : "Clipboard manager with advanced features",
       "title" : "CopyQ"
@@ -4014,14 +4098,21 @@
         "menubar",
         "touch-bar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/Core-Monitor/Assets.xcassets/AppIcon.appiconset/icon-512.png",
       "languages" : [
-        "swift"
+        "swift",
+        "python"
       ],
       "official_site" : "https://github.com/offyotto/Core-Monitor",
       "repo_url" : "https://github.com/offyotto/Core-Monitor",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/overview-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/memory-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/storage-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/cooling-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/menu-network-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/menu-thermal-v16.png",
+        "https://raw.githubusercontent.com/offyotto/Core-Monitor/main/docs/images/ui/overview-v16.webp"
       ],
       "short_description" : "Open-source macOS system monitor with menu bar stats, a full dashboard, optional fan control, and Touch Bar widgets.",
       "title" : "Core-Monitor"
@@ -4063,7 +4154,7 @@
       "categories" : [
         "editors/text"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://coteditor.com/img/appicon/512@2x.png",
       "languages" : [
         "swift",
         "html"
@@ -4071,7 +4162,14 @@
       "official_site" : "https://coteditor.com",
       "repo_url" : "https://github.com/coteditor/CotEditor",
       "screenshots" : [
-        "https://raw.githubusercontent.com/coteditor/CotEditor/master/screenshot@2x.png"
+        "https://raw.githubusercontent.com/coteditor/CotEditor/master/screenshot@2x.png",
+        "https://coteditor.com/img/screenshots/screenshot@2x.png",
+        "https://coteditor.com/img/screenshots/darkmode@2x.png",
+        "https://coteditor.com/img/screenshots/filebrowser@2x.png",
+        "https://coteditor.com/img/screenshots/tools@2x.png",
+        "https://coteditor.com/img/screenshots/verticalOrientation@2x.png",
+        "https://coteditor.com/img/screenshots/settings@2x.png",
+        "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png"
       ],
       "short_description" : "Lightweight Plain Text Editor for macOS.",
       "title" : "CotEditor"
@@ -4254,7 +4352,7 @@
       "categories" : [
         "security"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/cryptomator/cryptomator/develop/cryptomator.png",
+      "icon_url" : "https://uploads-ssl.webflow.com/5ac3c046c82724970fc60918/5c019d917bba312af7553b49_MacStadium-developerlogo.png",
       "languages" : [
         "java"
       ],
@@ -4307,7 +4405,7 @@
       "categories" : [
         "podcast"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://cdn.rawgit.com/z-------------/cumulonimbus/35c95868/build/icon.svg",
       "languages" : [
         "javascript"
       ],
