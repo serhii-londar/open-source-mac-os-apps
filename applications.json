@@ -2225,13 +2225,10 @@
         "objective_c",
         "c"
       ],
-      "official_site" : "http://boxerapp.com/",
+      "official_site" : "",
       "repo_url" : "https://github.com/MaddTheSane/Boxer",
       "screenshots" : [
-        "https://boxerapp.com/static/images/gloves_96.png",
-        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight.png",
-        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight@2x.png",
-        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Shared.xcassets/DOSWindowGrille.imageset/DOSWindowGrille.png"
+
       ],
       "short_description" : "The DOS game emulator that's fit for your Mac.",
       "title" : "Boxer"
@@ -3487,7 +3484,7 @@
         "swift",
         "objective_c"
       ],
-      "official_site" : "https://abhishekbanthia.com/clocker",
+      "official_site" : "",
       "repo_url" : "https://github.com/n0shake/Clocker",
       "screenshots" : [
 
@@ -3601,7 +3598,7 @@
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "http://mmattozzi.github.io/cocoa-rest-client/",
+      "official_site" : "",
       "repo_url" : "https://github.com/mmattozzi/cocoa-rest-client",
       "screenshots" : [
         "https://mmattozzi.github.io/cocoa-rest-client/screenshots/screenshot-1.png",
@@ -3933,7 +3930,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "http://bitpay.com/wallet",
+      "official_site" : "",
       "repo_url" : "https://github.com/bitpay/wallet",
       "screenshots" : [
         "https://d322cqt584bo4o.cloudfront.net/copay/localized.png"
@@ -11860,11 +11857,11 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "https://cdn.rawgit.com/dsward2/macSVG/7cf2b09884673e1bb65a0a9ab5df184741bb7c65/README_images/macsvg-logo-animation.svg?sanitize=true",
+      "icon_url" : "",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "http://macsvg.org/",
+      "official_site" : "",
       "repo_url" : "https://github.com/dsward2/macSVG",
       "screenshots" : [
         "https://raw.githubusercontent.com/dsward2/macSVG/master/README_images/macsvg-screenshot.jpg"
@@ -12417,7 +12414,7 @@
         "javascript",
         "html"
       ],
-      "official_site" : "https://menutube.rednuclearmonkey.com/",
+      "official_site" : "",
       "repo_url" : "https://github.com/edanchenkov/MenuTube",
       "screenshots" : [
         "https://raw.githubusercontent.com/edanchenkov/MenuTube/master/arts/media.jpg"
@@ -12771,7 +12768,7 @@
       "languages" : [
         "python"
       ],
-      "official_site" : "http://mkchromecast.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/muammar/mkchromecast",
       "screenshots" : [
         "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/screencast.png",
@@ -20466,24 +20463,6 @@
     {
       "categories" : [
         "productivity",
-        "utilities"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/johannesjo/super-productivity/master/build/icons/512x512.png",
-      "languages" : [
-        "typescript",
-        "javascript"
-      ],
-      "official_site" : "https://super-productivity.com",
-      "repo_url" : "https://github.com/johannesjo/super-productivity",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Free to do list & time tracker for programmers & designers with Jira integration.",
-      "title" : "Super Productivity"
-    },
-    {
-      "categories" : [
-        "productivity",
         "utilities",
         "menubar"
       ],
@@ -20491,7 +20470,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "http://super-productivity.com?ref=github",
+      "official_site" : "",
       "repo_url" : "https://github.com/super-productivity/super-productivity",
       "screenshots" : [
         "https://raw.githubusercontent.com/super-productivity/super-productivity/master/docs/screens/reel.gif"
@@ -22086,7 +22065,7 @@
         "c",
         "swift"
       ],
-      "official_site" : "http://billthefarmer.github.io/ctuner",
+      "official_site" : "",
       "repo_url" : "https://github.com/billthefarmer/ctuner",
       "screenshots" : [
         "https://raw.githubusercontent.com/billthefarmer/billthefarmer.github.io/master/images/ctuner/Tuner-swift.png",
@@ -23297,7 +23276,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "http://www.getoffmyhack.com/waveSDR",
+      "official_site" : "",
       "repo_url" : "https://github.com/getoffmyhack/waveSDR",
       "screenshots" : [
         "https://raw.githubusercontent.com/getoffmyhack/waveSDR/master/screenshot.png"
@@ -23836,23 +23815,6 @@
       ],
       "short_description" : "Take handwritten notes with ease",
       "title" : "Xournal++"
-    },
-    {
-      "categories" : [
-        "window-management"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/koekeishiya/yabai/master/assets/banner/banner.svg?sanitize=true",
-      "languages" : [
-        "c",
-        "objective_c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/koekeishiya/yabai",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/koekeishiya/yabai/master/assets/screenshot.png"
-      ],
-      "short_description" : "A tiling window manager for macOS based on binary space partitioning.",
-      "title" : "Yabai"
     },
     {
       "categories" : [
