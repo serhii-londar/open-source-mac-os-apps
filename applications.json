@@ -23295,6 +23295,23 @@
       ],
       "short_description" : "Keep an eye on what's happening on your machine and in the world. ",
       "title" : "Übersicht"
+    },
+    {
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/webadderallorg/Recordly",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Create polished demo videos without editing skills. Mac/Windows/Linux.",
+      "title" : "Recordly"
     }
   ]
 }
