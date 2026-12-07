@@ -14715,6 +14715,22 @@
     },
     {
       "categories" : [
+        "database"
+      ],
+      "icon_url" : "https://orca-q.com/images/logo.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://orca-q.com",
+      "repo_url" : "https://github.com/cin12211/orca-q",
+      "screenshots" : [
+        "https://orca-q.com/images/editor-preview.png"
+      ],
+      "short_description" : "Database editor for PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB and more, with ER diagrams, schema diff and a built-in MCP server.",
+      "title" : "OrcaQ"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
