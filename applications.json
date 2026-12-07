@@ -4706,6 +4706,27 @@
     },
     {
       "categories" : [
+        "notes",
+        "editors/markdown",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/devot-notes/devot/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "typescript",
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://devot.online",
+      "repo_url" : "https://github.com/devot-notes/devot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/devot-notes/devot/main/docs/images/hero.webp",
+        "https://raw.githubusercontent.com/devot-notes/devot/main/docs/images/organise.webp"
+      ],
+      "short_description" : "Local-first Markdown notes for Mac and iPhone with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools.",
+      "title" : "Devot"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "",
