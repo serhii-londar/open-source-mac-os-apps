@@ -9717,12 +9717,12 @@
         "rust",
         "typescript"
       ],
-      "official_site" : "https://github.com/madebyzan/knovum",
+      "official_site" : "https://madebyzan.github.io/knovum/",
       "repo_url" : "https://github.com/madebyzan/knovum",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png"
       ],
-      "short_description" : "A local-first AI knowledge workspace — connect what you know, create what's next.",
+      "short_description" : "Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer.",
       "title" : "Knovum"
     },
     {
