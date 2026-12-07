@@ -17621,6 +17621,24 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fwdai/rowel/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://rowel.app",
+      "repo_url" : "https://github.com/fwdai/rowel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fwdai/rowel/main/docs/screenshots/lock-screen.png",
+        "https://raw.githubusercontent.com/fwdai/rowel/main/docs/screenshots/card-view.png"
+      ],
+      "short_description" : "Local-first password and secrets manager with an encrypted on-device vault, passkeys and optional sync through your own cloud.",
+      "title" : "Rowel"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
@@ -20011,22 +20029,6 @@
       ],
       "short_description" : "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU.",
       "title" : "Swiftcord"
-    },
-    {
-      "categories" : [
-        "security"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "javascript"
-      ],
-      "official_site" : "https://getswifty.pro",
-      "repo_url" : "https://github.com/swiftyapp/swifty",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Free and offline password manager. ",
-      "title" : "Swifty"
     },
     {
       "categories" : [
