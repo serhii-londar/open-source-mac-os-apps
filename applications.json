@@ -20527,6 +20527,23 @@
     },
     {
       "categories" : [
+        "notes"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jankutschera/theonotes/main/docs/brand/app-icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://theonotes.app",
+      "repo_url" : "https://github.com/jankutschera/theonotes",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jankutschera/theonotes/main/docs/readme/mac-library-light.png",
+        "https://raw.githubusercontent.com/jankutschera/theonotes/main/docs/readme/mac-note-dark.png"
+      ],
+      "short_description" : "Markdown notes for Mac, iPhone, iPad and Apple Watch with iCloud sync and a built-in MCP server for AI agents.",
+      "title" : "Theo Notes"
+    },
+    {
+      "categories" : [
         "development",
         "menubar"
       ],
