@@ -15345,6 +15345,25 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "development"
+      ],
+      "icon_url" : "https://paxproxy.org/assets/pax-icon.png",
+      "languages" : [
+        "swift",
+        "go"
+      ],
+      "official_site" : "https://paxproxy.org/",
+      "repo_url" : "https://github.com/Moore-developers/pax-connect-app",
+      "screenshots" : [
+        "https://paxproxy.org/assets/demo/en/overview.webp",
+        "https://paxproxy.org/assets/demo/en/session-detail.webp"
+      ],
+      "short_description" : "Native macOS 26 sing-box proxy client with per-app TUN routing, local AI CLI usage analysis, and 59 local MCP tools.",
+      "title" : "Pax Connect"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
