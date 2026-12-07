@@ -3901,6 +3901,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/halinskiy/Corder/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getcorder.com",
+      "repo_url" : "https://github.com/halinskiy/Corder",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/halinskiy/Corder/main/docs/images/summary.webp",
+        "https://raw.githubusercontent.com/halinskiy/Corder/main/docs/images/transcribing.webp"
+      ],
+      "short_description" : "Meeting recorder that saves your mic and the system audio as two tracks and transcribes them on the Mac with Whisper, without a bot joining the call.",
+      "title" : "Corder"
+    },
+    {
+      "categories" : [
         "system",
         "menubar",
         "touch-bar"
