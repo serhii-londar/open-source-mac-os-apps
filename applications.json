@@ -4,12 +4,13 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://gitea.wildfiregames.com/repo-avatars/e96cfd5a2ab42a5c657aa20c5163225b3f67e12f4a46b439a6f14bf0f3804daa",
       "languages" : [
-        "cpp"
+        "cpp",
+        "javascript"
       ],
       "official_site" : "https://play0ad.com",
-      "repo_url" : "https://svn.wildfiregames.com/public/ps/trunk/",
+      "repo_url" : "https://gitea.wildfiregames.com/0ad/0ad",
       "screenshots" : [
         "https://play0ad.com/wp-content/gallery/screenshots/EgyptianPyramids.jpg",
         "https://play0ad.com/wp-content/gallery/screenshots/screenshot0088.png"
@@ -41,12 +42,20 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "cpp"
+        "cpp",
+        "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://lostsidedead.biz/acidcamosx/index.html",
       "repo_url" : "https://github.com/lostjared/Acid.Cam.v2.OSX",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/image/acimg.jpeg",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/AcidCam2_ScreenShot.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/mediainfo4k.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/session.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/log.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/pref.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/image.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png"
       ],
       "short_description" : "Acid Cam v2 for macOS distorts video to create art. ",
       "title" : "Acid.Cam.v2.OSX"
@@ -2206,17 +2215,20 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/boxer.appiconset/boxer512x512.png",
       "languages" : [
-        "cpp",
-        "objective_c"
+        "objective_c",
+        "c"
       ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/alunbestor/Boxer",
+      "official_site" : "http://boxerapp.com/",
+      "repo_url" : "https://github.com/MaddTheSane/Boxer",
       "screenshots" : [
-
+        "https://boxerapp.com/static/images/gloves_96.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight@2x.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Shared.xcassets/DOSWindowGrille.imageset/DOSWindowGrille.png"
       ],
-      "short_description" : "The DOS game emulator that’s fit for your Mac.",
+      "short_description" : "The DOS game emulator that's fit for your Mac.",
       "title" : "Boxer"
     },
     {
@@ -3642,16 +3654,19 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/losnoco/Cog/main/CogAssets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "c",
+        "cpp"
       ],
       "official_site" : "https://cogx.org/",
-      "repo_url" : "https://bitbucket.org/losnoco/cog/src",
+      "repo_url" : "https://github.com/losnoco/Cog",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/losnoco/Cog/main/.github/images/MainWindow.png",
+        "https://raw.githubusercontent.com/losnoco/Cog/main/.github/images/MiniWindow.png",
+        "https://raw.githubusercontent.com/losnoco/Cog/main/.github/images/HeSuVi-channel-map.png"
       ],
-      "short_description" : "Cog is an open source audio player for macOS. The basic layout is a single-paned playlist interface with two retractable drawers, one for navigating the user's music folders and another for viewing audio file properties, like bitrate.",
+      "short_description" : "A free and open-source audio player for macOS and iOS.",
       "title" : "Cog"
     },
     {
@@ -13393,23 +13408,6 @@
       ],
       "short_description" : "Shows what's playing in the empty corner beside the Dock: the cover, with the title in its own colour.",
       "title" : "Needle"
-    },
-    {
-      "categories" : [
-        "extensions"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/bow-swift/bow-art/master/assets/nef-brand-xcode-shadow.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://nef.bow-swift.io/",
-      "repo_url" : "https://github.com/bow-swift/nef-plugin",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/bow-swift/nef-plugin/master/assets/nef-plugin-action-export.png",
-        "https://raw.githubusercontent.com/bow-swift/nef-plugin/master/assets/nef-xcode-preferences.png"
-      ],
-      "short_description" : "This Xcode extension enables you to make a code selection and export it to a snippets. Available on Mac AppStore.",
-      "title" : "nef"
     },
     {
       "categories" : [
