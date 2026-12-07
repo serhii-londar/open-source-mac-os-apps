@@ -3088,6 +3088,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/theDeviser/clawdbar/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://thedeviser.github.io/clawdbar/",
+      "repo_url" : "https://github.com/theDeviser/clawdbar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/theDeviser/clawdbar/main/docs/assets/touchbar-status.png",
+        "https://raw.githubusercontent.com/theDeviser/clawdbar/main/docs/assets/touchbar-permission.png",
+        "https://raw.githubusercontent.com/theDeviser/clawdbar/main/docs/assets/touchbar-town.png"
+      ],
+      "short_description" : "Shows Claude Code's live status, plan usage limits and permission buttons on the MacBook Pro Touch Bar.",
+      "title" : "Clawdbar"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
