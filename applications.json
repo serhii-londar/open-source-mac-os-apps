@@ -15524,6 +15524,23 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParetoSecurity/passlet/main/assets/passlet.png",
+      "languages" : [
+        "go",
+        "swift"
+      ],
+      "official_site" : "https://passlet.dev",
+      "repo_url" : "https://github.com/ParetoSecurity/passlet",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParetoSecurity/passlet/main/assets/social-preview.png"
+      ],
+      "short_description" : "Gives coding agents short-lived GitHub tokens scoped to the repositories and permissions you approve with Touch ID.",
+      "title" : "Passlet"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sindresorhus/Pasteboard-Viewer/3ab9545e24050a0ca60ab102e9c303345af8da10/Stuff/AppIcon.png",
