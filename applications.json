@@ -18099,6 +18099,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/crismakes/Seven/v0.18.0/Resources/AppIcon.icon/Assets/Seven.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/crismakes/Seven",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/crismakes/Seven/v0.18.0/Docs/assets/ui-overview.png",
+        "https://raw.githubusercontent.com/crismakes/Seven/v0.18.0/Docs/assets/ui-overview-dark.png"
+      ],
+      "short_description" : "Menu bar app that translates text directly on screenshots, with annotation and on-device text recognition.",
+      "title" : "Seven"
+    },
+    {
+      "categories" : [
         "vpn--proxy"
       ],
       "icon_url" : "",
