@@ -1827,6 +1827,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "streaming"
+      ],
+      "icon_url" : "https://github.com/user-attachments/assets/3a3e7683-1bfc-4ba1-9a91-4a458488899f",
+      "languages" : [
+
+      ],
+      "official_site" : "https://betterdisplay.pro",
+      "repo_url" : "https://github.com/waydabber/BetterDisplay",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/0c2911d0-9157-4993-a850-d751fda3708e"
+      ],
+      "short_description" : "Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info - betterdisplay.pro/guide.",
+      "title" : "BetterDisplay"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar"
       ],
@@ -7233,6 +7251,31 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/Glances%20Logo%20dark.svg",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "http://nicolargo.github.io/glances/",
+      "repo_url" : "https://github.com/nicolargo/glances",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screencast.gif",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-fetch.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-mcp-opencode.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-web.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-web2.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-webui-browser.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot-wide.png",
+        "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot.png"
+      ],
+      "short_description" : "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
+      "title" : "glances"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Ntarasiuk/glass/main/site/public/icon-512.png",
@@ -11997,6 +12040,33 @@
       ],
       "short_description" : "💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.",
       "title" : "Medis"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/logo1.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "cpp"
+      ],
+      "official_site" : "https://meetily.ai",
+      "repo_url" : "https://github.com/Zackriya-Solutions/meetily",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/Meetily-6.png",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/meetily_demo.gif",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/meetily-export.gif",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/home.png",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/summary.png",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/editor1.png",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/settings.png",
+        "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/custom.png"
+      ],
+      "short_description" : "Privacy-first AI meeting note taker for Windows, macOS and Linux.",
+      "title" : "meetily"
     },
     {
       "categories" : [
@@ -22519,6 +22589,29 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/Resources/Brand/AppIcon-Default.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://vorssaint.com",
+      "repo_url" : "https://github.com/vorssaint/vorssaint-utils",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/panel-mixer.png",
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/panel-system.png",
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/panel-controls.png",
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/window-switcher.gif",
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/panel-utilities.png",
+        "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/docs/assets/readme/features-hub.png"
+      ],
+      "short_description" : "Free and open-source macOS menu bar toolkit.",
+      "title" : "vorssaint-utils"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
@@ -23440,6 +23533,27 @@
       ],
       "short_description" : "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
       "title" : "Yazi"
+    },
+    {
+      "categories" : [
+        "audio",
+        "music",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qier222/YesPlayMusic/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png",
+      "languages" : [
+        "dart",
+        "c"
+      ],
+      "official_site" : "https://yesplaymusic.0xtangerine.com",
+      "repo_url" : "https://github.com/qier222/YesPlayMusic",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/qier222/YesPlayMusic/main/docs/screenshots/en/library_bcb62.webp",
+        "https://raw.githubusercontent.com/qier222/YesPlayMusic/main/docs/screenshots/en/coverflow_1d44c.webp",
+        "https://raw.githubusercontent.com/qier222/YesPlayMusic/main/docs/screenshots/home_73ccc.webp"
+      ],
+      "short_description" : "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "title" : "YesPlayMusic"
     },
     {
       "categories" : [
