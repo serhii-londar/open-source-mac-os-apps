@@ -1075,7 +1075,7 @@
         "typescript",
         "swift"
       ],
-      "official_site" : "https://appubot.com",
+      "official_site" : "https://appu.bot/",
       "repo_url" : "https://github.com/sarthakguptadev/AppuBot",
       "screenshots" : [
         "https://raw.githubusercontent.com/sarthakguptadev/AppuBot/e513c7344c597bec9cd264d21b808ad122aa3122/assets/readme/app.svg",
@@ -1539,7 +1539,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://etcher.balena.io",
+      "official_site" : "https://etcher.io/",
       "repo_url" : "https://github.com/balena-io/etcher",
       "screenshots" : [
 
@@ -14397,7 +14397,7 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "https://olympus.marsnext.in",
+      "official_site" : "https://olympuscoder.com/",
       "repo_url" : "https://github.com/martianacademy/olympus-coder",
       "screenshots" : [
         "https://raw.githubusercontent.com/martianacademy/olympus-coder/main/docs/screenshots/hero-code-mode.png",
