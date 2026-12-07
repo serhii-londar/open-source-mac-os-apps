@@ -12929,6 +12929,23 @@
     },
     {
       "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/adramelech/MyXterm/main/packaging/icon/png/tile-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://myxterm.org",
+      "repo_url" : "https://github.com/adramelech/MyXterm",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/adramelech/MyXterm/main/docs/screenshots/hosts-dark.png",
+        "https://raw.githubusercontent.com/adramelech/MyXterm/main/docs/screenshots/terminal-split-dark.png"
+      ],
+      "short_description" : "SSH client and connection manager with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels, X11 forwarding and built-in RDP and VNC tabs.",
+      "title" : "MyXterm"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity"
       ],
