@@ -4176,11 +4176,16 @@
         "typescript",
         "javascript"
       ],
-      "official_site" : "https://www.corgnitor.com/products/crossgen",
+      "official_site" : "",
       "repo_url" : "https://github.com/Bliveren/CrossGen",
       "screenshots" : [
         "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/screenshot-workspace.png",
-        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/screenshot-edit.png"
+        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/screenshot-edit.png",
+        "https://github.com/user-attachments/assets/53a63a11-7430-4b80-a749-2b67d29e5962",
+        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/v030/api-model-switching.gif",
+        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/v030/gallery-history-to-reference.gif",
+        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/v030/image-editing-loop.gif",
+        "https://raw.githubusercontent.com/Bliveren/CrossGen/main/docs/assets/v030/dark-mode.gif"
       ],
       "short_description" : "Local-first AI image workspace for generating, editing, organizing, and reusing images through a desktop app, JSON CLI, and MCP-compatible agents.",
       "title" : "CrossGen"
@@ -7356,7 +7361,7 @@
       "languages" : [
         "python"
       ],
-      "official_site" : "http://nicolargo.github.io/glances/",
+      "official_site" : "",
       "repo_url" : "https://github.com/nicolargo/glances",
       "screenshots" : [
         "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screencast.gif",
@@ -7369,7 +7374,7 @@
         "https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/screenshot.png"
       ],
       "short_description" : "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
-      "title" : "glances"
+      "title" : "Glances"
     },
     {
       "categories" : [
@@ -14751,11 +14756,12 @@
         "rust",
         "javascript"
       ],
-      "official_site" : "https://marlonferreira1800-hue.github.io/open-source-store/",
+      "official_site" : "",
       "repo_url" : "https://github.com/marlonferreira1800-hue/open-source-store",
       "screenshots" : [
         "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png",
-        "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/02-detalhes-app.png"
+        "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/02-detalhes-app.png",
+        "https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/03-menu-categorias.png"
       ],
       "short_description" : "Cross-platform open-source app store built on top of GitHub Releases with 204+ curated FOSS apps, SHA-256 verification, and one-click updates.",
       "title" : "Open Source Store"
@@ -17051,24 +17057,6 @@
     },
     {
       "categories" : [
-        "system",
-        "utilities"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/chenmozhe008/qingo/master/docs/images/icon.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/chenmozhe008/qingo",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/chenmozhe008/qingo/master/docs/images/overview-light.png",
-        "https://raw.githubusercontent.com/chenmozhe008/qingo/master/docs/images/tools.png"
-      ],
-      "short_description" : "Cache cleaner that recognizes 60+ video, design and AI tools, clears only caches that rebuild automatically and moves them to the Trash with undo, leaving projects and conversations untouched. Chinese UI.",
-      "title" : "Qingo"
-    },
-    {
-      "categories" : [
         "editors/markdown",
         "notes",
         "productivity"
@@ -17080,7 +17068,14 @@
       "official_site" : "https://www.qownnotes.org/",
       "repo_url" : "https://github.com/pbek/QOwnNotes",
       "screenshots" : [
-        "https://www.qownnotes.org/screenshots/screenshot.png"
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot-darkmode.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot-document-overview.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/panels/document-overview.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/panels/note-preview.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot-1col.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot-backlinks.webp",
+        "https://raw.githubusercontent.com/pbek/QOwnNotes/main/screenshots/screenshot-cloudnotes-ios.webp"
       ],
       "short_description" : "Plain-text file notepad and todo-list manager with markdown support and ownCloud / Nextcloud integration.",
       "title" : "QOwnNotes"
@@ -17237,8 +17232,7 @@
       "official_site" : "https://quill.hridya.tech",
       "repo_url" : "https://github.com/hridaya423/quill",
       "screenshots" : [
-        "https://raw.githubusercontent.com/hridaya423/quill/main/.github/assets/review.png",
-        "https://raw.githubusercontent.com/hridaya423/quill/main/.github/assets/onboarding.jpg"
+        "https://raw.githubusercontent.com/hridaya423/quill/main/.github/assets/demo.gif"
       ],
       "short_description" : "Markdown editor where Claude Code, Codex or Cursor edits your draft in place, and you keep or revert each change.",
       "title" : "Quill"
@@ -17365,11 +17359,16 @@
         "python",
         "javascript"
       ],
-      "official_site" : "https://erict16.github.io/ragdoll-mail/",
+      "official_site" : "",
       "repo_url" : "https://github.com/erict16/ragdoll-mail",
       "screenshots" : [
         "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/hero-light.png",
-        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/search-light.png"
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/search-light.png",
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/demo.gif",
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/compose-light.png",
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/hero-dark.png",
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/hero-dark-zh.png",
+        "https://raw.githubusercontent.com/erict16/ragdoll-mail/main/docs/compose-zh.png"
       ],
       "short_description" : "IMAP mail client with instant local full-text search (also Chinese, Japanese and Korean), and a command line that scripts and AI agents can use to search mail and write drafts.",
       "title" : "Ragdoll Mail"
@@ -18034,23 +18033,6 @@
       ],
       "short_description" : "Free open source chat system for teams. An alternative to Slack that can also be self hosted.",
       "title" : "RocketChat"
-    },
-    {
-      "categories" : [
-        "development/web-development",
-        "vpn--proxy"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/RockxyApp/Rockxy/main/docs/logo/logo.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://rockxy.io",
-      "repo_url" : "https://github.com/RockxyApp/Rockxy",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/RockxyApp/Rockxy/main/docs/images/Rockxy-Light.png"
-      ],
-      "short_description" : "Open-source native macOS debugging proxy for inspecting HTTP, HTTPS, WebSocket, and GraphQL traffic.",
-      "title" : "Rockxy"
     },
     {
       "categories" : [
@@ -19658,7 +19640,13 @@
       "official_site" : "https://spec-weave.com/code/",
       "repo_url" : "https://github.com/anton-abyzov/specwithcode",
       "screenshots" : [
-        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/app-window.webp"
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/hero.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/coordinator.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/review.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/tracks.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/artifacts-shelf.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/whiteboard.webp",
+        "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/readme/sheet.webp"
       ],
       "short_description" : "Desktop app that runs Claude Code, Codex and GitHub Copilot threads side by side, with a project coordinator and one git worktree per task.",
       "title" : "SpecWithCode"
@@ -20675,13 +20663,13 @@
       "repo_url" : "https://github.com/rgdevment/LinkUnbound",
       "screenshots" : [
         "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/picker.gif",
-        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/settings-en.png",
-        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/settings-es.png",
         "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/02-tiles.png",
         "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/01-picker.png",
         "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/07-closing.png",
         "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/03-rules.png",
-        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/04-browsers.png"
+        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/04-browsers.png",
+        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/05-settings.png",
+        "https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/06-private.png"
       ],
       "short_description" : "Browser picker for Windows and macOS: choose which browser and profile opens each link, by site or app. Open source.",
       "title" : "Tabear"
@@ -21746,24 +21734,6 @@
       ],
       "short_description" : "Shows Codex and Claude limits, observed token usage, trends, and public friend rankings from the macOS menu bar.",
       "title" : "TouchGrassBar"
-    },
-    {
-      "categories" : [
-        "system",
-        "utilities"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/RockxyApp/Tracexy/main/Tracexy/Assets.xcassets/AppIcon.appiconset/128.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://rockxy.io/tracexy",
-      "repo_url" : "https://github.com/RockxyApp/Tracexy",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/RockxyApp/Tracexy/main/docs/media/Tracexy-Light-050.png",
-        "https://raw.githubusercontent.com/RockxyApp/Tracexy/main/docs/media/Tracexy-Capturing-Option-050.png"
-      ],
-      "short_description" : "Native, local-first network intelligence for macOS that turns live traffic and saved PCAP or PCAPNG captures into app-aware sessions.",
-      "title" : "Tracexy"
     },
     {
       "categories" : [
