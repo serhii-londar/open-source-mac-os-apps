@@ -7,14 +7,14 @@
     "chat" : 23,
     "cryptocurrency" : 3,
     "database" : 22,
-    "development" : 90,
+    "development" : 91,
     "development/git" : 18,
     "development/ios--macos" : 25,
     "development/json-parsing" : 3,
     "development/other-development" : 13,
     "development/web-development" : 9,
     "downloader" : 15,
-    "editors" : 9,
+    "editors" : 10,
     "editors/csv" : 1,
     "editors/json" : 1,
     "editors/markdown" : 27,
@@ -45,7 +45,7 @@
     "streaming" : 2,
     "subtitles" : 1,
     "system" : 57,
-    "terminal" : 38,
+    "terminal" : 39,
     "touch-bar" : 2,
     "utilities" : 150,
     "video" : 31,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T20:27:25Z",
-  "total_apps" : 1358,
+  "generated_at" : "2026-12-07T20:33:26Z",
+  "total_apps" : 1361,
   "total_categories" : 53
 }
