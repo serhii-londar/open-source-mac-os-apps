@@ -6316,7 +6316,9 @@
       "repo_url" : "https://github.com/Yvsleyen00941/Frostline",
       "screenshots" : [
         "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/plows.webp",
-        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/cozy.webp"
+        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/cozy.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/blizzard.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/docs/panel.webp"
       ],
       "short_description" : "Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off.",
       "title" : "Frostline"
