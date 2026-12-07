@@ -9047,6 +9047,23 @@
     },
     {
       "categories" : [
+        "ide",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kagan-sh/kagan/main/assets/brand/png/kagan-app-icon-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://kagan.sh",
+      "repo_url" : "https://github.com/kagan-sh/kagan",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kagan-sh/kagan/main/assets/readme/window.svg"
+      ],
+      "short_description" : "Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window.",
+      "title" : "Kagan"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
