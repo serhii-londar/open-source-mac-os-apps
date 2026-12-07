@@ -22471,6 +22471,26 @@
     },
     {
       "categories" : [
+        "productivity",
+        "window-management"
+      ],
+      "icon_url" : "https://yorben.me/assets/icons/veil.webp",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://yorben.me/veil/",
+      "repo_url" : "https://github.com/Yvsleyen00941/Veil",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Yvsleyen00941/Veil/main/docs/pair.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Veil/main/docs/freezing.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Veil/main/docs/dark.webp",
+        "https://raw.githubusercontent.com/Yvsleyen00941/Veil/main/docs/menu-pick.webp"
+      ],
+      "short_description" : "Focus app: press Option-Space and the whole screen freezes over into frosted ice, except the one or two apps you're working in.",
+      "title" : "Veil"
+    },
+    {
+      "categories" : [
         "security"
       ],
       "icon_url" : "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/BCH_Logo_30x30.png",
