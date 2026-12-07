@@ -5975,6 +5975,30 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "c_sharp"
+      ],
+      "official_site" : "https://filee.sh",
+      "repo_url" : "https://github.com/KnifeLemon/Filee",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/page-toolbar-en.png",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/page-home-en.png",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/banner-en.jpg",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/demo-en.webp",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/demo-ko.webp",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/demo-zh-CN.webp",
+        "https://raw.githubusercontent.com/KnifeLemon/Filee/main/docs/media/page-toolbar-dark.png"
+      ],
+      "short_description" : "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "title" : "Filee"
+    },
+    {
+      "categories" : [
         "backup"
       ],
       "icon_url" : "https://raw.githubusercontent.com/moontechs/files-nest/main/apple/macos/FilesNest/FilesNest/Assets.xcassets/AppIcon.appiconset/AppIcon-512.png",
@@ -7414,6 +7438,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "downloader"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/GopeedLab/gopeed/main/ui/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "languages" : [
+        "go",
+        "dart"
+      ],
+      "official_site" : "https://gopeed.com",
+      "repo_url" : "https://github.com/GopeedLab/gopeed",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/GopeedLab/gopeed/main/_docs/img/ui-concept-en.webp"
+      ],
+      "short_description" : "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "title" : "gopeed"
+    },
+    {
+      "categories" : [
         "development/git"
       ],
       "icon_url" : "",
@@ -8709,6 +8752,29 @@
       ],
       "short_description" : "3D medical imaging reconstruction software",
       "title" : "InVesalius"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities",
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-macos.webp",
+      "languages" : [
+        "typescript",
+        "python"
+      ],
+      "official_site" : "https://invoke.ai",
+      "repo_url" : "https://github.com/invoke-ai/InvokeAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/hero.webp",
+        "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/whats-new.webp",
+        "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/canvas.webp",
+        "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/workflows.webp",
+        "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/find.webp"
+      ],
+      "short_description" : "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven.",
+      "title" : "InvokeAI"
     },
     {
       "categories" : [
@@ -18521,6 +18587,27 @@
     },
     {
       "categories" : [
+        "games",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/.github/shadps4.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://shadps4.net/",
+      "repo_url" : "https://github.com/shadps4-emu/shadPS4",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/documents/Screenshots/1.png",
+        "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/documents/Screenshots/2.png",
+        "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/documents/Screenshots/3.png",
+        "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/documents/Screenshots/4.png"
+      ],
+      "short_description" : "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++.",
+      "title" : "shadPS4"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "",
@@ -23406,6 +23493,23 @@
       ],
       "short_description" : "A tiling window manager for macOS based on binary space partitioning.",
       "title" : "Yabai"
+    },
+    {
+      "categories" : [
+        "window-management"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/asmvik/yabai/master/assets/icon/icon.png",
+      "languages" : [
+        "c",
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/asmvik/yabai",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/asmvik/yabai/master/assets/screenshot.png"
+      ],
+      "short_description" : "A tiling window manager for macOS based on binary space partitioning.",
+      "title" : "yabai"
     },
     {
       "categories" : [
