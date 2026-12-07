@@ -4,12 +4,13 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://gitea.wildfiregames.com/repo-avatars/e96cfd5a2ab42a5c657aa20c5163225b3f67e12f4a46b439a6f14bf0f3804daa",
       "languages" : [
-        "cpp"
+        "cpp",
+        "javascript"
       ],
       "official_site" : "https://play0ad.com",
-      "repo_url" : "https://svn.wildfiregames.com/public/ps/trunk/",
+      "repo_url" : "https://gitea.wildfiregames.com/0ad/0ad",
       "screenshots" : [
         "https://play0ad.com/wp-content/gallery/screenshots/EgyptianPyramids.jpg",
         "https://play0ad.com/wp-content/gallery/screenshots/screenshot0088.png"
@@ -41,12 +42,20 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "cpp"
+        "cpp",
+        "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://lostsidedead.biz/acidcamosx/index.html",
       "repo_url" : "https://github.com/lostjared/Acid.Cam.v2.OSX",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/image/acimg.jpeg",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/AcidCam2_ScreenShot.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/mediainfo4k.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/session.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/log.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/pref.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/image.png",
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png"
       ],
       "short_description" : "Acid Cam v2 for macOS distorts video to create art. ",
       "title" : "Acid.Cam.v2.OSX"
@@ -2214,7 +2223,10 @@
       "official_site" : "http://boxerapp.com/",
       "repo_url" : "https://github.com/MaddTheSane/Boxer",
       "screenshots" : [
-
+        "https://boxerapp.com/static/images/gloves_96.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Boxer%20only.xcassets/WelcomeSpotlight.imageset/WelcomeSpotlight@2x.png",
+        "https://raw.githubusercontent.com/MaddTheSane/Boxer/maddsV2/Resources/Shared.xcassets/DOSWindowGrille.imageset/DOSWindowGrille.png"
       ],
       "short_description" : "The DOS game emulator that's fit for your Mac.",
       "title" : "Boxer"
