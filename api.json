@@ -50,7 +50,7 @@
     "utilities" : 153,
     "video" : 31,
     "vpn--proxy" : 11,
-    "wallpaper" : 13,
+    "wallpaper" : 14,
     "window-management" : 42
   },
   "categories" : [
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T21:34:50Z",
-  "total_apps" : 1369,
+  "generated_at" : "2026-12-07T21:43:45Z",
+  "total_apps" : 1370,
   "total_categories" : 53
 }
