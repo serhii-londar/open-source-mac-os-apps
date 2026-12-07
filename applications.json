@@ -19423,6 +19423,27 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/gst537/SonyHub/main/docs/app-icon.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "official_site" : "https://gst537.github.io/SonyHub/",
+      "repo_url" : "https://github.com/gst537/SonyHub",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/gst537/SonyHub/main/docs/hero-studio-graphite.png",
+        "https://raw.githubusercontent.com/gst537/SonyHub/main/docs/feature-10band-eq.png",
+        "https://raw.githubusercontent.com/gst537/SonyHub/main/docs/feature-quick-controls.png"
+      ],
+      "short_description" : "Menu bar and desktop controller for Sony wireless headphones and earbuds with ANC, hardware EQ, listening modes, and multipoint switching.",
+      "title" : "Sony Hub"
+    },
+    {
+      "categories" : [
         "system",
         "utilities"
       ],
