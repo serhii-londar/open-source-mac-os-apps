@@ -3,10 +3,10 @@
     "ai" : 8,
     "audio" : 107,
     "backup" : 10,
-    "browser" : 22,
+    "browser" : 23,
     "chat" : 22,
     "cryptocurrency" : 3,
-    "database" : 20,
+    "database" : 21,
     "development" : 89,
     "development/git" : 18,
     "development/ios--macos" : 25,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T06:30:13Z",
-  "total_apps" : 1323,
+  "generated_at" : "2026-12-07T12:33:59Z",
+  "total_apps" : 1325,
   "total_categories" : 53
 }
