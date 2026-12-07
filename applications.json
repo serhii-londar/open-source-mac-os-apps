@@ -188,6 +188,27 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://nikitabobko.github.io/AeroSpace/guide",
+      "repo_url" : "https://github.com/nikitabobko/AeroSpace",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/h_accordion.png",
+        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/h_tiles.png",
+        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/tree.png",
+        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/v_accordion.png"
+      ],
+      "short_description" : "AeroSpace is an i3-like tiling window manager for macOS.",
+      "title" : "AeroSpace"
+    },
+    {
+      "categories" : [
         "notes",
         "productivity"
       ],
@@ -9796,6 +9817,26 @@
     {
       "categories" : [
         "utilities",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/xbmc/xbmc/master/media/icon120x120.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://kodi.tv/",
+      "repo_url" : "https://github.com/xbmc/xbmc",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/xbmc/xbmc/master/docs/resources/kodi.gif",
+        "https://raw.githubusercontent.com/xbmc/xbmc/master/media/splash.jpg",
+        "https://raw.githubusercontent.com/xbmc/xbmc/master/docs/resources/gitfu/fix_commits_03.png"
+      ],
+      "short_description" : "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media.",
+      "title" : "Kodi"
+    },
+    {
+      "categories" : [
+        "utilities",
         "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/davidpraznik/Konverter/main/docs/icon.png",
@@ -14485,6 +14526,31 @@
       ],
       "short_description" : "Turns the Claude Code you already use, with its browser, models and logins, into a team of AI employees with scoped objectives, who learn by talking and keep each lesson as a skill.",
       "title" : "OmegaStar"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://omlx.ai",
+      "repo_url" : "https://github.com/jundot/omlx",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/ScreenShot_2026-03-14_104350_610.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot%202026-02-10%20at%2000.34.30.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot%202026-02-10%20at%2000.36.32.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot%202026-02-10%20at%2000.45.34.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot%202026-02-10%20at%2000.51.54.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot%202026-06-02%20at%2001.55.37.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/omlx_dashboard.png",
+        "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/omlx_hot_cold_cache.png"
+      ],
+      "short_description" : "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar.",
+      "title" : "omlx"
     },
     {
       "categories" : [
@@ -20332,6 +20398,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/super-productivity/super-productivity/master/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "http://super-productivity.com?ref=github",
+      "repo_url" : "https://github.com/super-productivity/super-productivity",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/super-productivity/super-productivity/master/docs/screens/reel.gif"
+      ],
+      "short_description" : "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+      "title" : "super-productivity"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/pungme/superagent-desktop/main/app/build/icon.png",
@@ -23072,6 +23156,26 @@
     },
     {
       "categories" : [
+        "terminal",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wavetermdev/waveterm/main/assets/appicon-windows.svg",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://www.waveterm.dev",
+      "repo_url" : "https://github.com/wavetermdev/waveterm",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wavetermdev/waveterm/main/assets/wave-screenshot.webp",
+        "https://raw.githubusercontent.com/wavetermdev/waveterm/main/docs/docs/img/all-widgets-default.png"
+      ],
+      "short_description" : "An open-source, AI-integrated, cross-platform terminal for seamless workflows.",
+      "title" : "Wave Terminal"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/stoyan-stoyanov/wavefunction/main/assets/branding/wavefunction-icon.png",
@@ -23388,6 +23492,23 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/felixrieseberg/windows95",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/43ab7126-765e-444b-ad14-27b1beadbc7c",
+        "https://github.com/user-attachments/assets/7ac5dc36-cbd4-4455-a616-0e5cca314b34"
+      ],
+      "short_description" : "Windows 95 in an app. Runs on macOS, Linux, and Windows.",
+      "title" : "windows95"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar"
       ],
@@ -23471,6 +23592,24 @@
       ],
       "short_description" : "WireGuard client for macOS with a kill switch, multi-hop, network profiles, a network doctor and an optional self-hosted server.",
       "title" : "WireTunnels"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "development",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://pranshuparmar.github.io/witr/",
+      "repo_url" : "https://github.com/pranshuparmar/witr",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/4cfd8662-eeff-4263-b965-61df5e9b0f36"
+      ],
+      "short_description" : "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.",
+      "title" : "witr"
     },
     {
       "categories" : [
