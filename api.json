@@ -23,7 +23,7 @@
     "extensions" : 8,
     "finance" : 1,
     "finder" : 33,
-    "games" : 17,
+    "games" : 18,
     "graphics" : 22,
     "ide" : 16,
     "images" : 32,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T21:43:45Z",
-  "total_apps" : 1370,
+  "generated_at" : "2026-12-07T21:48:54Z",
+  "total_apps" : 1371,
   "total_categories" : 53
 }
