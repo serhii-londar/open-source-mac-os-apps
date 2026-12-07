@@ -22483,6 +22483,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "audio"
+      ],
+      "icon_url" : "https://voxcarrel.com/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://voxcarrel.com",
+      "repo_url" : "https://github.com/gemglobalventures/voxcarrel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/gemglobalventures/voxcarrel/main/Screenshots/library-grid.png",
+        "https://raw.githubusercontent.com/gemglobalventures/voxcarrel/main/Screenshots/library-list.png"
+      ],
+      "short_description" : "Native library manager for audiobooks, ebooks and comics, with files kept in ordinary folders.",
+      "title" : "VoxCarrel"
+    },
+    {
+      "categories" : [
         "ai",
         "utilities",
         "menubar"
