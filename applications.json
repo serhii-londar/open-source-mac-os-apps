@@ -1986,16 +1986,16 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ExistentialAudio/BlackHole/master/Images/blackhole-banner-830px.png",
       "languages" : [
         "c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/ExistentialAudio/BlackHole",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/ExistentialAudio/BlackHole/master/Images/audio-midi-setup.png"
       ],
-      "short_description" : "BlackHole is a modern macOS virtual audio driver that allows applications to pass audio to other applications with zero additional latency.",
+      "short_description" : "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.",
       "title" : "BlackHole"
     },
     {
@@ -3433,7 +3433,8 @@
       "icon_url" : "https://raw.githubusercontent.com/JunWeiUp/Clipy/main/Logo.png",
       "languages" : [
         "swift",
-        "dart"
+        "dart",
+        "typescript"
       ],
       "official_site" : "https://github.com/JunWeiUp/Clipy",
       "repo_url" : "https://github.com/JunWeiUp/Clipy",
@@ -3481,16 +3482,17 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/n0shake/Clocker/master/Clocker/Media.xcassets/AppIcon.appiconset/Clocker2_1024x1.png",
       "languages" : [
+        "swift",
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://abhishekbanthia.com/clocker",
       "repo_url" : "https://github.com/n0shake/Clocker",
       "screenshots" : [
 
       ],
-      "short_description" : "macOS app to plan and organize through timezones. ",
+      "short_description" : "⏲ macOS app to plan and organize through timezones.",
       "title" : "Clocker"
     },
     {
@@ -3595,11 +3597,11 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mmattozzi/cocoa-rest-client/master/CocoaRestClient/Images.xcassets/AppIcon.appiconset/icon_512x512-1.png",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://mmattozzi.github.io/cocoa-rest-client/",
       "repo_url" : "https://github.com/mmattozzi/cocoa-rest-client",
       "screenshots" : [
         "https://mmattozzi.github.io/cocoa-rest-client/screenshots/screenshot-1.png",
@@ -3608,7 +3610,7 @@
         "https://mmattozzi.github.io/cocoa-rest-client/screenshots/screenshot-5.png",
         "https://mmattozzi.github.io/cocoa-rest-client/screenshots/screenshot-6.png"
       ],
-      "short_description" : "Native Apple macOS app for testing HTTP/REST endpoints. ",
+      "short_description" : "A free, native Apple macOS app for testing HTTP/REST endpoints.",
       "title" : "CocoaRestClient"
     },
     {
@@ -3927,16 +3929,16 @@
       "categories" : [
         "cryptocurrency"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/bitpay/wallet/master/resources/bitpay/windows/icon/Wide310x150Logo.scale-100.png",
       "languages" : [
         "typescript"
       ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/bitpay/copay",
+      "official_site" : "http://bitpay.com/wallet",
+      "repo_url" : "https://github.com/bitpay/wallet",
       "screenshots" : [
-
+        "https://d322cqt584bo4o.cloudfront.net/copay/localized.png"
       ],
-      "short_description" : "A secure bitcoin wallet platform for both desktop and mobile devices. ",
+      "short_description" : "Bitpay Wallet (formerly Copay) is a secure Bitcoin and other crypto currencies wallet platform for both desktop and mobile devices.",
       "title" : "Copay"
     },
     {
@@ -4066,14 +4068,15 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "swift"
+        "swift",
+        "html"
       ],
-      "official_site" : "",
+      "official_site" : "https://coteditor.com",
       "repo_url" : "https://github.com/coteditor/CotEditor",
       "screenshots" : [
         "https://raw.githubusercontent.com/coteditor/CotEditor/master/screenshot@2x.png"
       ],
-      "short_description" : "Lightweight Plain-Text Editor for macOS. ",
+      "short_description" : "Lightweight Plain Text Editor for macOS.",
       "title" : "CotEditor"
     },
     {
@@ -4235,14 +4238,17 @@
       "categories" : [
         "images"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/chrissimpkins/Crunch/master/img/CrunchIcon.iconset/icon_128x128.png",
       "languages" : [
         "python"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/chrissimpkins/Crunch",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/chrissimpkins/Crunch/master/img/cat-1285634_640.png",
+        "https://raw.githubusercontent.com/chrissimpkins/Crunch/master/img/cat-1285634_640-crunch.png",
+        "https://raw.githubusercontent.com/chrissimpkins/Crunch/master/img/suns-rays-478249_640.png",
+        "https://raw.githubusercontent.com/chrissimpkins/Crunch/master/img/prairie-679014_640.png"
       ],
       "short_description" : "Insane(ly slow but wicked good) PNG image optimization. ",
       "title" : "Crunch"
@@ -4554,16 +4560,16 @@
       "categories" : [
         "database"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/images/logo.png",
       "languages" : [
         "cpp"
       ],
-      "official_site" : "",
+      "official_site" : "https://sqlitebrowser.org",
       "repo_url" : "https://github.com/sqlitebrowser/sqlitebrowser",
       "screenshots" : [
         "https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/images/sqlitebrowser.png"
       ],
-      "short_description" : "SQLite database management GUI. ",
+      "short_description" : "Official home of the DB Browser for SQLite (DB4S) project. Previously known as \"SQLite Database Browser\" and \"Database Browser for SQLite\". Website at.",
       "title" : "DB Browser for SQLite"
     },
     {
@@ -4652,7 +4658,7 @@
       "languages" : [
         "coffee_script"
       ],
-      "official_site" : "",
+      "official_site" : "https://deezplayer.imanel.org",
       "repo_url" : "https://github.com/imanel/deezplayer",
       "screenshots" : [
 
@@ -4666,14 +4672,15 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "python"
+        "python",
+        "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://www.deluge-torrent.org",
       "repo_url" : "https://github.com/deluge-torrent/deluge",
       "screenshots" : [
 
       ],
-      "short_description" : "Lightweight cross-platform BitTorrent client. ",
+      "short_description" : "Deluge BitTorrent Client.",
       "title" : "Deluge"
     },
     {
@@ -5149,12 +5156,12 @@
       "languages" : [
         "cpp"
       ],
-      "official_site" : "",
+      "official_site" : "https://dolphin-emu.org",
       "repo_url" : "https://github.com/dolphin-emu/dolphin",
       "screenshots" : [
 
       ],
-      "short_description" : "Powerful emulator for Nintendo GameCube and Wii games. ",
+      "short_description" : "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.",
       "title" : "Dolphin"
     },
     {
@@ -5945,7 +5952,7 @@
         "productivity",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/m13v/fazm/main/web/public/icon-192.png",
       "languages" : [
         "swift",
         "typescript"
@@ -6181,16 +6188,19 @@
         "finder",
         "terminal"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/onmyway133/FinderGo/master/FinderGo/Assets.xcassets/AppIcon.appiconset/icon_512@1x.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://onmyway133.com",
       "repo_url" : "https://github.com/onmyway133/FinderGo",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/onmyway133/FinderGo/master/Images/screenshot2.png",
+        "https://raw.githubusercontent.com/onmyway133/FinderGo/master/Images/go1.gif",
+        "https://raw.githubusercontent.com/onmyway133/FinderGo/master/Images/extension.png",
+        "https://raw.githubusercontent.com/onmyway133/FinderGo/master/Images/toolbar.png"
       ],
-      "short_description" : "macOS app and Finder Sync Extension to open Terminal, iTerm, Hyper from Finder. ",
+      "short_description" : "🐢 Open terminal quickly from Finder.",
       "title" : "Finder Go"
     },
     {
@@ -6900,14 +6910,20 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/gaphor/gaphor/main/data/logos/gaphor-logo-full.svg",
       "languages" : [
         "python"
       ],
       "official_site" : "https://gaphor.org",
       "repo_url" : "https://github.com/gaphor/gaphor",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/gaphor-demo.gif",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/merge-conflict-window.png",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/coffee-machine-pillars.png",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/coffee-machine-top-level-packages.png",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/css-button.png",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/export-menu.png",
+        "https://raw.githubusercontent.com/gaphor/gaphor/main/docs/images/first-model-class.png"
       ],
       "short_description" : "Gaphor is the simple modeling tool for UML and SysML.",
       "title" : "Gaphor"
@@ -6933,14 +6949,16 @@
       "categories" : [
         "other"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/2ndalpha/gasmask/master/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "objective_c",
+        "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/2ndalpha/gasmask",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/2ndalpha/gasmask/master/docs/preferences-window.png",
+        "https://raw.githubusercontent.com/2ndalpha/gasmask/master/docs/about-box.png"
       ],
       "short_description" : "Hosts file manager for macOS. ",
       "title" : "Gas Mask"
@@ -7120,10 +7138,10 @@
       "languages" : [
         "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://gitlab.gnome.org/GNOME/gimp",
       "repo_url" : "https://github.com/GNOME/gimp",
       "screenshots" : [
-
+        "https://gitlab.gnome.org/uploads/-/system/project/avatar/1848/gimp-logo.png?v=1796679565"
       ],
       "short_description" : "Gimp is GNU Image Manipulation Program. ",
       "title" : "Gimp"
@@ -7134,12 +7152,14 @@
       ],
       "icon_url" : "",
       "languages" : [
-        "elm"
+        "elm",
+        "javascript",
+        "typescript"
       ],
-      "official_site" : "",
+      "official_site" : "https://gingkowriter.com",
       "repo_url" : "https://github.com/gingko/client",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/gingko/client/master/client/docs/images/screenshot-alien-screenplay.png"
       ],
       "short_description" : "Tree-structured markdown editor for macOS, Windows, and Linux. ",
       "title" : "Gingko"
@@ -7303,14 +7323,15 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/gitx/gitx/master/assets/AppIcon-macOS-ClearDark-256x256@2x.png",
       "languages" : [
         "objective_c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/gitx/gitx",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/gitx/gitx/master/assets/screenshot-stage.png",
+        "https://raw.githubusercontent.com/gitx/gitx/master/assets/screenshot-history.png"
       ],
       "short_description" : "Graphical client for the git version control system. ",
       "title" : "GitX"
@@ -7483,14 +7504,17 @@
       "categories" : [
         "social-networking"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/danielbuechele/goofy/main/goofy/Assets.xcassets/AppIcon.appiconset/goofy-macOS-Default-1024x1024@1x.png",
       "languages" : [
+        "swift",
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://m.me/cm/AbZXmgTyWIa52xu9/",
       "repo_url" : "https://github.com/danielbuechele/goofy",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/danielbuechele/goofy/main/img/access_permission.png",
+        "https://raw.githubusercontent.com/danielbuechele/goofy/main/img/healthcheck.png",
+        "https://raw.githubusercontent.com/danielbuechele/goofy/main/img/notifications.png"
       ],
       "short_description" : "Unofficial Facebook Messenger client. ",
       "title" : "Goofy"
@@ -7660,14 +7684,14 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/zenangst/Gray/master/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/zenangst",
       "repo_url" : "https://github.com/zenangst/Gray",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/zenangst/Gray/master/Images/Screenshot.png"
       ],
       "short_description" : "Pick between the light appearance and the dark appearance on a per-app basis with the click of a button ",
       "title" : "Gray"
@@ -7804,14 +7828,18 @@
       "categories" : [
         "video"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://handbrake.fr/img/logo.png",
       "languages" : [
-        "c"
+        "c",
+        "c_sharp",
+        "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://handbrake.fr",
       "repo_url" : "https://github.com/HandBrake/HandBrake",
       "screenshots" : [
-
+        "https://handbrake.fr/img/slides/slide1_mac.png",
+        "https://handbrake.fr/img/slides/slide2_mac.png",
+        "https://handbrake.fr/img/slides/slide3_mac.png"
       ],
       "short_description" : "HandBrake is a video transcoder available for Linux, Mac, and Windows. ",
       "title" : "HandBrake"
@@ -8443,17 +8471,22 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/Icon.png",
       "languages" : [
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://onmyway133.com/",
       "repo_url" : "https://github.com/onmyway133/IconGenerator",
       "screenshots" : [
         "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/gif.gif",
-        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/banner.png"
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/banner.png",
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/s1.png",
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/s2.png",
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/s3.png",
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/s4.png",
+        "https://raw.githubusercontent.com/onmyway133/IconGenerator/master/Screenshots/s5.png"
       ],
-      "short_description" : "macOS app to generate app icons. ",
+      "short_description" : "🍱 A macOS app to generate app icons.",
       "title" : "IconGenerator"
     },
     {
@@ -8478,14 +8511,14 @@
         "images",
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/liamrosenfeld/Iconology/main/Iconology/Assets.xcassets/AppIcon.appiconset/mac512pt1x.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/liamrosenfeld/Iconology",
       "screenshots" : [
-        "https://raw.githubusercontent.com/liamrosenfeld/Iconology/main/Iconology/Assets.xcassets/Logo.imageset/logo-long-black.svg"
+        "https://user-images.githubusercontent.com/25254638/215616714-19d30a10-bc91-4162-9c17-2dc542349be0.mov"
       ],
       "short_description" : "Edit icons and then export to Xcode, icns, ico, favicon, macOS iconset, or a custom collection. ",
       "title" : "Iconology"
@@ -8594,14 +8627,17 @@
       "categories" : [
         "images"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/meowtec/Imagine/main/website/src/assets/logo.png",
       "languages" : [
-        "typescript"
+        "typescript",
+        "rust"
       ],
-      "official_site" : "",
+      "official_site" : "https://imgo.app/",
       "repo_url" : "https://github.com/meowtec/Imagine",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/meowtec/Imagine/main/docs/images/imgo.webp",
+        "https://raw.githubusercontent.com/meowtec/Imagine/main/docs/images/imgo-2.webp",
+        "https://raw.githubusercontent.com/meowtec/Imagine/main/website/public/images/imgo-workbench.webp"
       ],
       "short_description" : "Imagine is a desktop app for compression of PNG and JPEG, with a modern and friendly UI. ",
       "title" : "Imagine"
@@ -8781,9 +8817,11 @@
       "categories" : [
         "ide"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/JetBrains/intellij-community/master/docs/out/icon-loading-stat.svg",
       "languages" : [
-        "java"
+        "java",
+        "kotlin",
+        "python"
       ],
       "official_site" : "https://www.jetbrains.com/idea/",
       "repo_url" : "https://github.com/JetBrains/intellij-community",
@@ -8985,7 +9023,8 @@
       "official_site" : "",
       "repo_url" : "https://github.com/zadr/j2s",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/zadr/j2s/main/Screenshot.png",
+        "https://raw.githubusercontent.com/zadr/j2s/main/Screenshot.png?raw=true"
       ],
       "short_description" : "macOS app to convert JSON objects into Swift structs (currently targets Swift 4 and Codable). ",
       "title" : "j2s"
@@ -9066,9 +9105,10 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/jcm93/jmc/master/jmc/Assets.xcassets/AppIcon.appiconset/newicon512-2.png",
       "languages" : [
-        "swift"
+        "swift",
+        "c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/jcm93/jmc",
@@ -9104,16 +9144,20 @@
       "categories" : [
         "notes"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/laurent22/joplin/dev/packages/app-mobile/ios/Joplin/Images.xcassets/AppIcon.appiconset/ios1024x1024.png",
       "languages" : [
+        "typescript",
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://joplinapp.org",
       "repo_url" : "https://github.com/laurent22/joplin",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/Screenshots/Screenshot_1501238944.png",
+        "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/Screenshots/Screenshot_1501239078.png",
+        "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/Screenshots/Screenshot_1511192771.png",
+        "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/Screenshots/Screenshot_1511192805.png"
       ],
-      "short_description" : "Note taking and to-do application with synchronization capabilities for Windows, macOS, Linux, Android and iOS. ",
+      "short_description" : "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
       "title" : "joplin"
     },
     {
@@ -9136,7 +9180,7 @@
       "categories" : [
         "development/json-parsing"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Ahmed-Ali/JSONExport/master/JSONExport/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
@@ -9145,7 +9189,7 @@
       "screenshots" : [
         "https://cloud.githubusercontent.com/assets/5157350/5228493/72693010-7713-11e4-9e42-625a8590424a.png"
       ],
-      "short_description" : "Desktop application for macOS which enables you to export JSON objects as model classes with their associated constructors, utility methods, setters and getters in your favorite language. ",
+      "short_description" : "JSONExport is a desktop application for Mac OS X which enables you to export JSON objects as model classes with their associated constructors, utility methods, setters and getters in your favorite.",
       "title" : "JSONExport"
     },
     {
@@ -9172,7 +9216,7 @@
       "categories" : [
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/brianmichel/Juice/master/Juice/Assets.xcassets/AppIcon.appiconset/Juice%20Icon%20512-1.png",
       "languages" : [
         "swift"
       ],
@@ -9180,7 +9224,7 @@
       "repo_url" : "https://github.com/brianmichel/Juice",
       "screenshots" : [
         "https://raw.githubusercontent.com/brianmichel/Juice/master/images/cyle-post.png",
-        "https://raw.githubusercontent.com/brianmichel/Juice/master/images/icon-readme.png"
+        "https://d3vv6lp55qjaqc.cloudfront.net/items/2N0v171X0y0z3m0A2M1E/Image%202016-12-17%20at%209.29.43%20PM.png?X-CloudApp-Visitor-Id=137600"
       ],
       "short_description" : "Make your battery information a bit more interesting. ",
       "title" : "Juice"
@@ -9427,14 +9471,20 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/browser_extension_icons.png",
       "languages" : [
         "cpp"
       ],
-      "official_site" : "",
+      "official_site" : "https://keepassxc.org/",
       "repo_url" : "https://github.com/keepassxreboot/keepassxc",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/database_maintenance.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/main_interface.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/quick_unlock_windows_hello.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/autoopen.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/autoopen_ifdevice.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/autotype_entry_sequences.png",
+        "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/autotype_entrylevel.png"
       ],
       "short_description" : "Cross-platform community-driven port of the Windows application \"Keepass Password Safe\" ",
       "title" : "KeePassXC"
@@ -9461,28 +9511,32 @@
       ],
       "icon_url" : "",
       "languages" : [
+        "html",
         "javascript"
       ],
-      "official_site" : "",
+      "official_site" : "https://keeweb.info",
       "repo_url" : "https://github.com/keeweb/keeweb",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/keeweb/keeweb/master/img/screenshot.png",
+        "https://raw.githubusercontent.com/keeweb/keeweb/master/docs/img/authentik/01.png",
+        "https://raw.githubusercontent.com/keeweb/keeweb/master/docs/img/authentik/04.gif",
+        "https://raw.githubusercontent.com/keeweb/keeweb/master/docs/img/authentik/02.png"
       ],
-      "short_description" : "Cross-platform password manager compatible with KeePass. ",
+      "short_description" : "Free cross-platform password manager compatible with KeePass.",
       "title" : "KeeWeb"
     },
     {
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://www.keka.io/img/Keka-Square-512x512.png",
       "languages" : [
-        "swift"
+        "php"
       ],
       "official_site" : "https://www.keka.io/en/",
       "repo_url" : "https://github.com/aonez/Keka",
       "screenshots" : [
-        "https://www.keka.io/img/Keka-Square-512x512.png"
+        "https://raw.githubusercontent.com/aonez/Keka/master/Img/Intro.png"
       ],
       "short_description" : "Keka is a full featured file archiver, as easy as it can be.",
       "title" : "Keka"
@@ -10523,6 +10577,7 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/doches/lilypond-ui/develop/artwork/icons.iconset/icon_512x512.png",
       "languages" : [
+        "typescript",
         "javascript"
       ],
       "official_site" : "",
@@ -10823,7 +10878,7 @@
       "categories" : [
         "development/web-development"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/plan44/localSites/master/LocalSites/Assets.xcassets/AppIcon.appiconset/AppIcon_512.png",
       "languages" : [
         "swift"
       ],
@@ -11437,7 +11492,14 @@
       "official_site" : "https://github.com/Mcourtyard/m-courtyard",
       "repo_url" : "https://github.com/Mcourtyard/m-courtyard",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/dashboard.png",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/data-prep-1.png",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/data-prep-2.gif",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/data-preparation.png",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/export-1.png",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/export-2.gif",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/export-ollama.png",
+        "https://raw.githubusercontent.com/Mcourtyard/m-courtyard/main/screenshots/training-1.gif"
       ],
       "short_description" : "Desktop app for fine-tuning LLMs on Apple Silicon Macs with zero code. Import documents, generate training datasets with AI, LoRA fine-tune, test, and export to Ollama — entirely offline.",
       "title" : "M-Courtyard"
@@ -11625,16 +11687,17 @@
       "categories" : [
         "editors/markdown"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/MacDownApp/macdown/master/MacDown/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "objective_c",
+        "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://macdown.uranusjr.com/",
       "repo_url" : "https://github.com/MacDownApp/macdown",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/MacDownApp/macdown/master/assets/screenshot.png"
       ],
-      "short_description" : "Markdown editor for macOS. ",
+      "short_description" : "Open source Markdown editor for macOS.",
       "title" : "MacDown"
     },
     {
@@ -11743,11 +11806,11 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/MacPass/MacPass/master/MacPass/Assets.xcassets/MacPassAppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://macpass.app/",
       "repo_url" : "https://github.com/MacPass/MacPass",
       "screenshots" : [
         "https://raw.githubusercontent.com/mstarke/MacPass/master/Assets/Screenshots/MacPass.png"
@@ -11797,11 +11860,11 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://cdn.rawgit.com/dsward2/macSVG/7cf2b09884673e1bb65a0a9ab5df184741bb7c65/README_images/macsvg-logo-animation.svg?sanitize=true",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://macsvg.org/",
       "repo_url" : "https://github.com/dsward2/macSVG",
       "screenshots" : [
         "https://raw.githubusercontent.com/dsward2/macSVG/master/README_images/macsvg-screenshot.jpg"
@@ -12098,8 +12161,9 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/BafS/Material-Colors-native/master/macos/materialcolors-macOS/Assets.xcassets/AppIcon.appiconset/_logo.png",
       "languages" : [
+        "javascript",
         "objective_c"
       ],
       "official_site" : "",
@@ -12348,14 +12412,15 @@
       "categories" : [
         "video"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/edanchenkov/MenuTube/master/icons/logo-icon.png",
       "languages" : [
-        "javascript"
+        "javascript",
+        "html"
       ],
-      "official_site" : "",
+      "official_site" : "https://menutube.rednuclearmonkey.com/",
       "repo_url" : "https://github.com/edanchenkov/MenuTube",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/edanchenkov/MenuTube/master/arts/media.jpg"
       ],
       "short_description" : "Catch YouTube into your macOS menu bar! ",
       "title" : "MenuTube"
@@ -12706,10 +12771,16 @@
       "languages" : [
         "python"
       ],
-      "official_site" : "",
+      "official_site" : "http://mkchromecast.com",
       "repo_url" : "https://github.com/muammar/mkchromecast",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/screencast.png",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/mkchromecast_linux.gif",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/Awesome_BI.png",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/Gnome1.png",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/Gnome2.png",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/Kde5_1.png",
+        "https://raw.githubusercontent.com/muammar/mkchromecast/master/images/Kde5_2.png"
       ],
       "short_description" : "Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices. ",
       "title" : "mkchromecast"
