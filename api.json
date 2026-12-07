@@ -37,21 +37,21 @@
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
-    "productivity" : 141,
+    "productivity" : 143,
     "screensaver" : 7,
-    "security" : 19,
+    "security" : 20,
     "sharing-files" : 14,
     "social-networking" : 6,
     "streaming" : 2,
     "subtitles" : 1,
     "system" : 57,
-    "terminal" : 39,
+    "terminal" : 40,
     "touch-bar" : 2,
-    "utilities" : 150,
+    "utilities" : 153,
     "video" : 31,
     "vpn--proxy" : 11,
     "wallpaper" : 13,
-    "window-management" : 41
+    "window-management" : 42
   },
   "categories" : [
     {
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-07T20:33:26Z",
-  "total_apps" : 1361,
+  "generated_at" : "2026-12-07T21:34:50Z",
+  "total_apps" : 1369,
   "total_categories" : 53
 }
