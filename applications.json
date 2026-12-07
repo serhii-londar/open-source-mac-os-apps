@@ -1719,6 +1719,24 @@
     },
     {
       "categories" : [
+        "chat",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ahmetmemiguven/Bellcote/master/docs/images/app-icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kutiworks.com/apps/bellcote",
+      "repo_url" : "https://github.com/ahmetmemiguven/Bellcote",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ahmetmemiguven/Bellcote/master/docs/images/popover.webp",
+        "https://raw.githubusercontent.com/ahmetmemiguven/Bellcote/master/docs/images/menubar-avatar-stack.webp"
+      ],
+      "short_description" : "Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover.",
+      "title" : "Bellcote"
+    },
+    {
+      "categories" : [
         "development",
         "terminal"
       ],
