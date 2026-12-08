@@ -22182,6 +22182,25 @@
     },
     {
       "categories" : [
+        "sharing-files",
+        "downloader"
+      ],
+      "icon_url" : "https://torravia.com/assets/apple-touch-icon.png",
+      "languages" : [
+        "cpp",
+        "swift"
+      ],
+      "official_site" : "https://torravia.com/",
+      "repo_url" : "https://github.com/Torravia/Torravia",
+      "screenshots" : [
+        "https://torravia.com/assets/torravia-search.png",
+        "https://torravia.com/assets/torravia-academic-search.png"
+      ],
+      "short_description" : "Native macOS torrent client powered by libtorrent with integrated search, download queues, RSS rules, torrent creation, and optional browser control.",
+      "title" : "Torravia"
+    },
+    {
+      "categories" : [
         "development",
         "menubar",
         "social-networking"
