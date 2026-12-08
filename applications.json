@@ -516,7 +516,7 @@
       "languages" : [
         "javascript"
       ],
-      "official_site" : "http://airpass.tiagoalves.me/",
+      "official_site" : "",
       "repo_url" : "https://github.com/alvesjtiago/airpass",
       "screenshots" : [
         "https://user-images.githubusercontent.com/407470/36416324-5538a986-165b-11e8-97c2-08ea5a182028.gif"
@@ -912,7 +912,7 @@
         "ide",
         "development"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://netbeans.apache.org/_/images/apache-netbeans.svg",
       "languages" : [
         "java"
       ],
@@ -932,7 +932,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://yep.github.io/app-downloader",
+      "official_site" : "https://yep.github.io/app-downloader/",
       "repo_url" : "https://github.com/yep/app-downloader",
       "screenshots" : [
         "https://raw.githubusercontent.com/yep/app-downloader/master/app-downloader-screencast.gif"
@@ -2625,7 +2625,7 @@
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "http://www.cakebrew.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/brunophilipe/Cakebrew",
       "screenshots" : [
         "https://www.cakebrew.com/assets/img/app-bg.png"
@@ -3926,7 +3926,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "http://www.controlplaneapp.com",
+      "official_site" : "",
       "repo_url" : "https://github.com/dustinrue/ControlPlane",
       "screenshots" : [
 
@@ -10031,15 +10031,23 @@
         "notes",
         "productivity"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/madebyzan/knovum/main/src-tauri/icons/128x128.png",
+      "icon_url" : "https://raw.githubusercontent.com/madebyzan/knovum/main/public/app-icon.png",
       "languages" : [
         "rust",
-        "typescript"
+        "typescript",
+        "vue"
       ],
       "official_site" : "https://madebyzan.github.io/knovum/",
       "repo_url" : "https://github.com/madebyzan/knovum",
       "screenshots" : [
-        "https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png"
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/static/readme/screenshot.png",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/website/assets/product-screenshot-zh.webp",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/website/assets/product-screenshot.webp",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/static/readme/banner.png",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/static/readme/source-to-work.png",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/static/guides/macos-open-anyway.png",
+        "https://api.star-history.com/svg?repos=madebyzan/knovum&type=Date",
+        "https://raw.githubusercontent.com/madebyzan/knovum/main/website/assets/about-workspace-overview.webp"
       ],
       "short_description" : "Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer.",
       "title" : "Knovum"
@@ -12148,11 +12156,11 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "https://cdn.rawgit.com/dsward2/macSVG/7cf2b09884673e1bb65a0a9ab5df184741bb7c65/README_images/macsvg-logo-animation.svg?sanitize=true",
+      "icon_url" : "https://cdn.rawgit.com/dsward2/macSVG/7cf2b09884673e1bb65a0a9ab5df184741bb7c65/README_images/macsvg-logo-animation.svg",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "http://macsvg.org/",
+      "official_site" : "",
       "repo_url" : "https://github.com/dsward2/macSVG",
       "screenshots" : [
         "https://raw.githubusercontent.com/dsward2/macSVG/master/README_images/macsvg-screenshot.jpg"
@@ -13297,7 +13305,7 @@
         "swift",
         "typescript"
       ],
-      "official_site" : "http://mos.caldis.me",
+      "official_site" : "",
       "repo_url" : "https://github.com/Caldis/Mos",
       "screenshots" : [
         "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/zh-cn/application-settings.png",
@@ -19560,20 +19568,25 @@
       "title" : "Siliconed"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6816359860",
       "categories" : [
         "utilities",
         "window-management"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/Saffsanity/sill/main/iOSClient/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon_url" : "https://raw.githubusercontent.com/Saffsanity/sill/main/design/AppIcon.svg",
       "languages" : [
-        "swift"
+        "swift",
+        "python"
       ],
       "official_site" : "https://getsill.app",
       "repo_url" : "https://github.com/Saffsanity/sill",
       "screenshots" : [
         "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg",
         "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg",
-        "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg"
+        "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg",
+        "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg",
+        "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg",
+        "https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg"
       ],
       "short_description" : "Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers.",
       "title" : "Sill"
