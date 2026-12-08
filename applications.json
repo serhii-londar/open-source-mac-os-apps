@@ -7632,6 +7632,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Kombuchelada/glowbar/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kombuchelada.github.io/glowbar/",
+      "repo_url" : "https://github.com/Kombuchelada/glowbar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Kombuchelada/glowbar/main/docs/images/panel-light.png",
+        "https://raw.githubusercontent.com/Kombuchelada/glowbar/main/docs/images/panel-dark.png"
+      ],
+      "short_description" : "Menu bar app that controls the RGB LED light bar on GIGABYTE AORUS FO-series monitors, with a CLI and Home Assistant support.",
+      "title" : "Glowbar"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/fru-dev3/glyph/main/assets/family/studio-512.png",
