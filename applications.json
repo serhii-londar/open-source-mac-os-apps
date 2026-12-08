@@ -12116,6 +12116,25 @@
     },
     {
       "categories" : [
+        "system",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/k06a/macpow",
+      "repo_url" : "https://github.com/k06a/macpow",
+      "screenshots" : [
+        "https://media.githubusercontent.com/media/k06a/macpow/main/screenshot.png",
+        "https://media.githubusercontent.com/media/k06a/macpow/main/screenshots/tab-memory.png",
+        "https://media.githubusercontent.com/media/k06a/macpow/main/screenshots/tab-network.png"
+      ],
+      "short_description" : "Terminal monitor for real-time power, temperature, and per-process energy use on Apple Silicon, without sudo.",
+      "title" : "macpow"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "menubar"
