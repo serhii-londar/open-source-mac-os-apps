@@ -2004,7 +2004,10 @@
     {
       "categories" : [
         "backup",
-        "video"
+        "video",
+        "utilities",
+        "menubar",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/icon.png",
       "languages" : [
@@ -2013,7 +2016,12 @@
       "official_site" : "https://bitmatchapp.github.io",
       "repo_url" : "https://github.com/BitmatchApp/Bitmatch",
       "screenshots" : [
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/mac.png"
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/mac.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/ipad-transfers.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/mac-add-transfer.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/mac-completion.png",
+        "https://bitmatchapp.github.io/assets/mac.png",
+        "https://bitmatchapp.github.io/assets/og.png"
       ],
       "short_description" : "Offloads camera cards to several drives and verifies every copy with SHA-256 before the card is erased.",
       "title" : "BitMatch"
@@ -6246,7 +6254,10 @@
     },
     {
       "categories" : [
-        "backup"
+        "backup",
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/moontechs/files-nest/main/apple/macos/FilesNest/FilesNest/Assets.xcassets/AppIcon.appiconset/AppIcon-512.png",
       "languages" : [
@@ -6257,7 +6268,8 @@
       "repo_url" : "https://github.com/moontechs/files-nest",
       "screenshots" : [
         "https://raw.githubusercontent.com/moontechs/files-nest/main/imgs/menubar-sync-status.png",
-        "https://raw.githubusercontent.com/moontechs/files-nest/main/imgs/settings-server.png"
+        "https://raw.githubusercontent.com/moontechs/files-nest/main/imgs/settings-server.png",
+        "https://raw.githubusercontent.com/moontechs/files-nest/main/imgs/settings-local-folder.png"
       ],
       "short_description" : "One-way, resumable sync of macOS Photos libraries to self-hosted or local storage.",
       "title" : "FilesNest"
@@ -7164,9 +7176,10 @@
     {
       "categories" : [
         "backup",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://github.githubassets.com/favicons/favicon-dark.png",
       "languages" : [
         "objective_c",
         "shell"
@@ -7177,7 +7190,10 @@
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-tiger.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-history.png",
-        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png"
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png",
+        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview.png",
+        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-history.png",
+        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-tiger.png"
       ],
       "short_description" : "Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.",
       "title" : "GDrive Backup Tiger"
@@ -8132,16 +8148,21 @@
     {
       "categories" : [
         "backup",
-        "terminal"
+        "terminal",
+        "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/YordiLorenzo/hbkit/main/docs/images/icon-1024.png",
+      "icon_url" : "https://hbkit.dev/images/icon.svg",
       "languages" : [
-        "python"
+        "python",
+        "html"
       ],
       "official_site" : "https://hbkit.dev/",
       "repo_url" : "https://github.com/YordiLorenzo/hbkit",
       "screenshots" : [
-        "https://raw.githubusercontent.com/YordiLorenzo/hbkit/main/docs/images/tui.png"
+        "https://raw.githubusercontent.com/YordiLorenzo/hbkit/main/docs/images/tui.png",
+        "https://raw.githubusercontent.com/YordiLorenzo/hbkit/main/docs/images/demo.gif",
+        "https://hbkit.dev/social-preview.png",
+        "https://hbkit.dev/images/tui-2000.webp"
       ],
       "short_description" : "Read and restore Synology Hyper Backup (.hbk) archives without a NAS, from the command line or a TUI.",
       "title" : "hbkit"
@@ -10216,7 +10237,7 @@
         "security",
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/kopia/kopia/master/icons/kopia.svg",
+      "icon_url" : "https://kopia.io/favicons/apple-touch-icon.png",
       "languages" : [
         "go"
       ],
@@ -15985,17 +16006,21 @@
     {
       "categories" : [
         "backup",
-        "images"
+        "images",
+        "productivity",
+        "utilities",
+        "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/apps/desktop/src-tauri/icons/app-icon.png",
+      "icon_url" : "https://p-pass.hawkeye-xb.com/icons/icon-carbon.svg",
       "languages" : [
         "rust",
-        "typescript"
+        "kotlin",
+        "swift"
       ],
       "official_site" : "https://p-pass.hawkeye-xb.com",
       "repo_url" : "https://github.com/hawkeye-xb/P-Pass",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/docs/images/overview-triptych.png"
       ],
       "short_description" : "Phones back up photos automatically to this Mac, with no account and no cloud storage.",
       "title" : "P-Pass"
@@ -18504,9 +18529,11 @@
     {
       "categories" : [
         "utilities",
-        "backup"
+        "backup",
+        "menubar",
+        "productivity"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/jishnumahanta/retrova/main/brand/logo-1024.png",
+      "icon_url" : "https://retrova.jishnumahanta.in/assets/img/icon.svg",
       "languages" : [
         "python",
         "javascript"
@@ -19363,7 +19390,8 @@
     },
     {
       "categories" : [
-        "backup"
+        "backup",
+        "menubar"
       ],
       "icon_url" : "",
       "languages" : [
@@ -22018,18 +22046,26 @@
     {
       "categories" : [
         "backup",
-        "menubar"
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/wata/TimeMachineEjector/main/assets/icon.png",
       "languages" : [
-        "swift"
+        "swift",
+        "shell"
       ],
       "official_site" : "https://github.com/wata/TimeMachineEjector",
       "repo_url" : "https://github.com/wata/TimeMachineEjector",
       "screenshots" : [
-        "https://raw.githubusercontent.com/wata/TimeMachineEjector/main/screenshots/screenshot-1.png"
+        "https://raw.githubusercontent.com/wata/TimeMachineEjector/main/screenshots/screenshot-1.png",
+        "https://github.com/wata/TimeMachineEjector/raw/main/screenshots/screenshot-1.png",
+        "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+        "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+        "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+        "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp"
       ],
-      "short_description" : "Menu bar app that ejects your Time Machine backup disk when a backup finishes and mounts it again when a scheduled backup is due.",
+      "short_description" : "A Mac menu bar app that automatically ejects your Time Machine backup disk when a backup finishes.",
       "title" : "TimeMachineEjector"
     },
     {
