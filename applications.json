@@ -21211,6 +21211,24 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/GrowlyX/tailmux/main/desktop/src-tauri/icons/icon.png",
+      "languages" : [
+        "go",
+        "swift"
+      ],
+      "official_site" : "https://github.com/GrowlyX/tailmux",
+      "repo_url" : "https://github.com/GrowlyX/tailmux",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/GrowlyX/tailmux/main/docs/panel-dark.png"
+      ],
+      "short_description" : "Stay on several Tailscale tailnets at once, with a menu bar app; each connection goes to the tailnet that owns it.",
+      "title" : "tailmux"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/marvtub/takes-public/main/assets/icon-1024.png",
