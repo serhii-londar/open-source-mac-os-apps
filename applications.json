@@ -7396,6 +7396,23 @@
     },
     {
       "categories" : [
+        "development",
+        "development/git"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/WillSuo-Github/GitPico",
+      "repo_url" : "https://github.com/WillSuo-Github/GitPico",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/WillSuo-Github/GitPico/main/docs/images/working-copy.png"
+      ],
+      "short_description" : "Native SwiftUI Git client for macOS with hunk and line staging, interactive rebase, worktrees, and local change recovery.",
+      "title" : "GitPico"
+    },
+    {
+      "categories" : [
         "development/git"
       ],
       "icon_url" : "",
