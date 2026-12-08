@@ -9870,6 +9870,28 @@
       "title" : "Keylane"
     },
     {
+      "app_store_url" : "https://apps.apple.com/ua/app/keyty/id6808997332?mt=12",
+      "categories" : [
+        "utilities",
+        "productivity",
+        "development",
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/keytyapp/Keyty/HEAD/Assets/Application/AppIcon/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://keyty.app",
+      "repo_url" : "https://github.com/keytyapp/Keyty",
+      "screenshots" : [
+        "https://keyty.app/screenshots/keyty-overlay-readability-macos.png",
+        "https://keyty.app/screenshots/keyty-mouse-events-settings.png"
+      ],
+      "short_description" : "Displays keystrokes, keyboard shortcuts, and mouse actions in customizable on-screen overlays for demos, tutorials, presentations, and livestreams.",
+      "title" : "Keyty"
+    },
+    {
       "categories" : [
         "productivity",
         "utilities"
