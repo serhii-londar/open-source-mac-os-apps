@@ -4691,25 +4691,6 @@
       "categories" : [
         "audio",
         "productivity",
-        "menubar"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/sarrazola/dictamelo/main/assets/logo-original.png",
-      "languages" : [
-        "rust",
-        "javascript"
-      ],
-      "official_site" : "https://www.dictamelo.com/en",
-      "repo_url" : "https://github.com/sarrazola/dictamelo",
-      "screenshots" : [
-
-      ],
-      "short_description" : "Voice dictation with downloadable local speech models, optional cloud providers and a configurable push-to-talk shortcut.",
-      "title" : "Dictámelo"
-    },
-    {
-      "categories" : [
-        "audio",
-        "productivity",
         "ai"
       ],
       "icon_url" : "https://raw.githubusercontent.com/nasadunadu/TypeZero/main/windows/src-tauri/icons/icon.png",
@@ -4724,6 +4705,25 @@
       ],
       "short_description" : "Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback.",
       "title" : "DictaZero"
+    },
+    {
+      "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sarrazola/dictamelo/main/assets/logo-original.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://www.dictamelo.com/en",
+      "repo_url" : "https://github.com/sarrazola/dictamelo",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Voice dictation with downloadable local speech models, optional cloud providers and a configurable push-to-talk shortcut.",
+      "title" : "Dictámelo"
     },
     {
       "categories" : [
