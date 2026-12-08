@@ -11,7 +11,7 @@
     "development/git" : 19,
     "development/ios--macos" : 25,
     "development/json-parsing" : 3,
-    "development/other-development" : 13,
+    "development/other-development" : 14,
     "development/web-development" : 8,
     "downloader" : 15,
     "editors" : 10,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-08T20:27:27Z",
-  "total_apps" : 1391,
+  "generated_at" : "2026-12-08T22:23:04Z",
+  "total_apps" : 1392,
   "total_categories" : 53
 }
