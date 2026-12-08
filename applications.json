@@ -10393,16 +10393,16 @@
       "categories" : [
         "development/web-development"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/RoyalIcing/Lantern/master/Lantern/Images.xcassets/AppIcon.appiconset/512x512-1.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://icing.space/tools/lantern/",
       "repo_url" : "https://github.com/RoyalIcing/Lantern",
       "screenshots" : [
 
       ],
-      "short_description" : "Dedicated Mac app for website auditing and crawling. ",
+      "short_description" : "Mac app for website auditing and crawling.",
       "title" : "Lantern"
     },
     {
@@ -10473,16 +10473,17 @@
       "categories" : [
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mangerlahn/Latest/main/Latest/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "languages" : [
-        "swift"
+        "swift",
+        "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://max.codes/latest",
       "repo_url" : "https://github.com/mangerlahn/Latest",
       "screenshots" : [
         "https://raw.githubusercontent.com/mangerlahn/Latest/master/latest.png"
       ],
-      "short_description" : "Small utility app for macOS that makes sure you know about all the latest updates to the apps you use. ",
+      "short_description" : "A small utility app for macOS that makes sure you know about all the latest updates to the apps you use.",
       "title" : "Latest"
     },
     {
@@ -10600,7 +10601,7 @@
         "utilities",
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/writronic/LeftHandy/main/LeftHandy/Images.xcassets/AppIcon.appiconset/icon_1024x1024.png",
       "languages" : [
         "swift",
         "objective_c"
@@ -10608,7 +10609,7 @@
       "official_site" : "https://writronic.com/lefthandy/",
       "repo_url" : "https://github.com/writronic/LeftHandy",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/writronic/LeftHandy/main/.github/src/screenshot.png"
       ],
       "short_description" : "Left-handed mouse and cursor support: mirrors system cursors so the tip points naturally and swaps left/right click in real time.",
       "title" : "LeftHandy"
@@ -10635,14 +10636,22 @@
       "categories" : [
         "other"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/new_logo.png",
       "languages" : [
-        "javascript"
+        "javascript",
+        "rust"
       ],
-      "official_site" : "",
+      "official_site" : "https://hackjutsu.com/Lepton",
       "repo_url" : "https://github.com/hackjutsu/Lepton",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/stay_organized.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/lepton-light.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/lepton-dark.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/markdown.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/jupyterNotebook.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/search_bar.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/immersive.png",
+        "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/dashboard.png"
       ],
       "short_description" : "Democratizing Code Snippets Management (macOS/Win/Linux). ",
       "title" : "Lepton"
@@ -10651,7 +10660,7 @@
       "categories" : [
         "social-networking"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Swiftodon/Leviathan/develop/Leviathan/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "languages" : [
         "swift"
       ],
@@ -10755,16 +10764,20 @@
       "categories" : [
         "screensaver"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://bradroot.me/images/Lifesaver%20Icon.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://discuss.bradroot.me/tags/c/projects/13/life-saver/7",
       "repo_url" : "https://github.com/amiantos/lifesaver",
       "screenshots" : [
         "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/screensaver/lifesaver-screenshots-1.1.png",
         "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-1.png",
-        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-2.png"
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-2.png",
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/screensaver/lifesaver-screenshots-1.1.png?raw=true",
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/screensaver/lifesaver-screenshots.png",
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-1.png?raw=true",
+        "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/tvos/tvos-ss-2.png?raw=true"
       ],
       "short_description" : "An abstract screensaver based on Conway's Game of Life implemented with SpriteKit",
       "title" : "Life Saver"
@@ -10883,14 +10896,22 @@
       "categories" : [
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/halo/LinkLiar/master/LinkLiar/Assets.xcassets/AppIcon.appiconset/1.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://halo.github.io/LinkLiar/",
       "repo_url" : "https://github.com/halo/LinkLiar",
       "screenshots" : [
-        "https://cdn.jsdelivr.net/gh/halo/LinkLiar@master/docs/screenshot_3.0.1b.svg"
+        "https://cdn.jsdelivr.net/gh/halo/LinkLiar@master/docs/screenshot_3.0.1b.svg",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/authorize.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/default-random.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/dragdrop.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/github_download.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/interface.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/prefixes.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/settings.png",
+        "https://raw.githubusercontent.com/halo/LinkLiar/master/docs/uninstall.png"
       ],
       "short_description" : "Keep your MAC address random for privacy (intuitive GUI for ifconfig)",
       "title" : "LinkLiar"
@@ -10907,7 +10928,9 @@
       "official_site" : "https://arietan.github.io/lite-edit/",
       "repo_url" : "https://github.com/arietan/lite-edit",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/arietan/lite-edit/main/screenshots/main-editor.png",
+        "https://raw.githubusercontent.com/arietan/lite-edit/main/screenshots/find-replace.png",
+        "https://raw.githubusercontent.com/arietan/lite-edit/main/screenshots/quick-open.png"
       ],
       "short_description" : "Fast, native macOS code editor under 1 MB built with Swift and AppKit, no Electron.",
       "title" : "LiteEdit"
@@ -11079,14 +11102,14 @@
       "categories" : [
         "development/ios--macos"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/igorkulman/iOSLocalizationEditor/master/sources/LocalizationEditor/Assets.xcassets/AppIcon.appiconset/icon_512x512@1x.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/igorkulman/iOSLocalizationEditor",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/igorkulman/iOSLocalizationEditor/master/screenshots/editor.png"
       ],
       "short_description" : "Simple macOS editor app to help you manage iOS app localizations by allowing you to edit all the translations side by side. ",
       "title" : "Localization Editor"
@@ -11095,9 +11118,10 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/dsward2/LocalRadio/master/LocalRadio/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "objective_c"
+        "objective_c",
+        "c"
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/dsward2/LocalRadio",
@@ -11348,14 +11372,14 @@
         "audio",
         "video"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mifi/lossless-cut/master/src/renderer/src/icon.svg",
       "languages" : [
-        "javascript"
+        "typescript"
       ],
       "official_site" : "https://losslesscut.app/",
       "repo_url" : "https://github.com/mifi/lossless-cut",
       "screenshots" : [
-
+        "https://static.mifi.no/media/InHeghy_4DwVeujK/2000.jpg"
       ],
       "short_description" : "The swiss army knife of lossless video/audio editing without re-encoding.",
       "title" : "LosslessCut"
@@ -11450,14 +11474,15 @@
       "categories" : [
         "security"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/objective-see/LuLu/master/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://objective-see.org/products/lulu.html",
       "repo_url" : "https://github.com/objective-see/LuLu",
       "screenshots" : [
-
+        "https://objective-see.com/images/LL/alert.png",
+        "https://objective-see.com/patreon/images/patreon.jpg"
       ],
       "short_description" : "LuLu is macOS firewall application that aims to block unauthorized (outgoing) network traffic. ",
       "title" : "LuLu"
@@ -11608,14 +11633,20 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/alin23/lunar/master/Lunar/Assets.xcassets/AppIcon.appiconset/1024.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://lunar.fyi",
       "repo_url" : "https://github.com/alin23/lunar",
       "screenshots" : [
-
+        "https://files.lunar.fyi/menu-density-demo.png",
+        "https://files.lunar.fyi/display-page.png",
+        "https://files.lunar.fyi/display-settings.png",
+        "https://files.lunar.fyi/builtin-page.png",
+        "https://files.lunar.fyi/input-hotkeys.png",
+        "https://files.lunar.fyi/configuration-page.png",
+        "https://files.lunar.fyi/hotkeys-page.png"
       ],
       "short_description" : "Intelligent adaptive brightness for your external displays. ",
       "title" : "Lunar"
@@ -11695,7 +11726,7 @@
       "categories" : [
         "audio"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/ddddxxx/LyricsX/master/LyricsX/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
@@ -11890,14 +11921,17 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/dragstor/mac-sound-fix/master/Sound%20Re-Enabler/Assets.xcassets/AppIcon.appiconset/512%20x2.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://stojkovic.dev",
       "repo_url" : "https://github.com/dragstor/mac-sound-fix",
       "screenshots" : [
-        "https://i.imgur.com/H38sPsf.png"
+        "https://i.imgur.com/H38sPsf.png",
+        "https://i.imgur.com/tXDrRaY.png",
+        "https://i.imgur.com/hUmFp0V.png",
+        "https://i.imgur.com/UP3STlp.png"
       ],
       "short_description" : "Mac Sound Re-Enabler. ",
       "title" : "mac-sound-fix"
@@ -11906,11 +11940,11 @@
       "categories" : [
         "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/p0deje/Maccy/master/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-1024w.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://maccy.app",
       "repo_url" : "https://github.com/p0deje/Maccy",
       "screenshots" : [
         "https://user-images.githubusercontent.com/665846/36135303-8c4f80ae-10b4-11e8-9940-978e228cb6bd.gif"
@@ -11999,7 +12033,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Keep your application settings in sync (macOS/Linux). ",
+      "short_description" : "Backup and keep your application settings in sync.",
       "title" : "Mackup"
     },
     {
@@ -12033,7 +12067,9 @@
       "official_site" : "https://github.com/CorvidLabs/MacNTop",
       "repo_url" : "https://github.com/CorvidLabs/MacNTop",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/CorvidLabs/MacNTop/main/screenshot.png",
+        "https://raw.githubusercontent.com/CorvidLabs/MacNTop/main/docs/screenshot-bottom.png",
+        "https://raw.githubusercontent.com/CorvidLabs/MacNTop/main/docs/screenshot-top.png"
       ],
       "short_description" : "macOS menu bar system monitor with retro CRT aesthetics.",
       "title" : "MacNTop"
@@ -12042,7 +12078,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/sarensw/MacPacker/main/assets/AppIcon-iOS-Default-1024x1024@1x.png",
       "languages" : [
         "swift"
       ],
@@ -12112,11 +12148,11 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://cdn.rawgit.com/dsward2/macSVG/7cf2b09884673e1bb65a0a9ab5df184741bb7c65/README_images/macsvg-logo-animation.svg?sanitize=true",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://macsvg.org/",
       "repo_url" : "https://github.com/dsward2/macSVG",
       "screenshots" : [
         "https://raw.githubusercontent.com/dsward2/macSVG/master/README_images/macsvg-screenshot.jpg"
@@ -12167,15 +12203,21 @@
         "utilities",
         "system"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/writronic/MaCursor/main/MaCursor/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
-        "swift",
-        "objective_c"
+        "swift"
       ],
       "official_site" : "https://writronic.com/macursor/",
       "repo_url" : "https://github.com/writronic/MaCursor",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/apply-a-theme.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-capture.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-board.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-translator.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-gestures.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/right-click-menu.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-trails.gif",
+        "https://raw.githubusercontent.com/writronic/MaCursor/main/docs/media/readme/cursor-highlight.gif"
       ],
       "short_description" : "Custom cursor themes for macOS. Replace any system cursor with custom artwork, with 75+ ready-to-apply themes and Windows .cur/.ani import.",
       "title" : "MaCursor"
@@ -12186,12 +12228,13 @@
       ],
       "icon_url" : "",
       "languages" : [
+        "vim script",
         "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://macvim.org",
       "repo_url" : "https://github.com/macvim-dev/macvim",
       "screenshots" : [
-
+        "https://macvim.org/images/macvim-screenshot-light.png"
       ],
       "short_description" : "Text editor for macOS. ",
       "title" : "MacVim"
