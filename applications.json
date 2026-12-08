@@ -23403,6 +23403,25 @@
       "title" : "Voltip"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/voltrus-tools/id6827042077",
+      "categories" : [
+        "development",
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/VoltrusID/voltrus-explorers/main/apps/voltrus-tools/packaging/AppIcon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://voltrus.id/voltrus-tools/",
+      "repo_url" : "https://github.com/VoltrusID/voltrus-explorers",
+      "screenshots" : [
+        "https://voltrus.id/images/tools/voltrus-tools/points-1024.webp",
+        "https://voltrus.id/images/tools/voltrus-tools/trend-1024.webp"
+      ],
+      "short_description" : "Client and simulator for industrial protocols including Modbus, MQTT, OPC UA, BACnet, S7, EtherNet/IP, DNP3 and CAN, with live trends.",
+      "title" : "Voltrus Tools"
+    },
+    {
       "categories" : [
         "audio"
       ],
