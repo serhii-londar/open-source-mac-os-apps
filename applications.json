@@ -22662,6 +22662,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/betoxf/universal-computer-use/main/assets/banner.png",
+      "languages" : [
+        "python",
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/betoxf/universal-computer-use",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/betoxf/universal-computer-use/main/assets/Tutorial.gif",
+        "https://raw.githubusercontent.com/betoxf/universal-computer-use/main/assets/banner.png"
+      ],
+      "short_description" : "MCP server that lets agents use Mac apps in the background without taking pointer or window focus.",
+      "title" : "UCU"
+    },
+    {
+      "categories" : [
         "menubar",
         "productivity"
       ],
