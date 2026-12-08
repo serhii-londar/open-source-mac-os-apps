@@ -14964,6 +14964,27 @@
     },
     {
       "categories" : [
+        "downloader",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tonhowtf/omniget/main/mobile/ios/OmniGet/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://getomniget.com/",
+      "repo_url" : "https://github.com/tonhowtf/omniget",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tonhowtf/omniget/main/assets/readme/agent-connect.gif",
+        "https://raw.githubusercontent.com/tonhowtf/omniget/main/assets/readme/paste-link.gif",
+        "https://raw.githubusercontent.com/tonhowtf/omniget/main/assets/readme/canvas.webp"
+      ],
+      "short_description" : "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts.",
+      "title" : "OmniGet"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "window-management",
@@ -22855,13 +22876,14 @@
       "title" : "Usagebar"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/utm-virtual-machines/id1538878817",
       "categories" : [
         "development",
         "utilities",
         "menubar",
         "development/ios--macos"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/utmapp/UTM/main/Platform/Assets.xcassets/AppIcon.appiconset/icon_512pt.png",
+      "icon_url" : "https://getutm.app/assets/img/appicon.png",
       "languages" : [
         "swift",
         "objective_c"
@@ -22869,8 +22891,15 @@
       "official_site" : "https://getutm.app",
       "repo_url" : "https://github.com/utmapp/UTM",
       "screenshots" : [
-        "https://raw.githubusercontent.com/utmapp/UTM/main/screen.png",
-        "https://raw.githubusercontent.com/utmapp/UTM/main/screenmac.png"
+        "https://getutm.app/assets/img/og.jpg",
+        "https://getutm.app/assets/video/utm_loop_1920x1200.mp4",
+        "https://getutm.app/assets/img/utm-se-ipad.webp",
+        "https://getutm.app/assets/img/configuration.webp",
+        "https://getutm.app/assets/img/library.webp",
+        "https://getutm.app/assets/img/macos.webp",
+        "https://getutm.app/assets/img/macos9.webp",
+        "https://getutm.app/assets/img/ubuntu.webp",
+        "https://getutm.app/assets/img/windows11.webp"
       ],
       "short_description" : "Virtual machines for iOS and macOS.",
       "title" : "UTM"
