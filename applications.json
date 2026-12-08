@@ -23685,7 +23685,9 @@
     },
     {
       "categories" : [
-        "backup"
+        "backup",
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://files.pf7.net/vorta/termius-logo-362-black.png",
       "languages" : [
@@ -23695,7 +23697,9 @@
       "repo_url" : "https://github.com/borgbase/Vorta",
       "screenshots" : [
         "https://www.borgbase.com/static/screenshots/repotable-1.png",
-        "https://www.borgbase.com/static/og-image-v2.jpg"
+        "https://www.borgbase.com/static/og-image-v2.jpg",
+        "https://github.com/user-attachments/assets/541c15a1-60bd-4ec7-afb0-0db28b734228",
+        "https://www.borgbase.com/assets/pexels-panumas-nikhomkhai-1148820-2tTBePkD.jpg"
       ],
       "short_description" : "Desktop Backup Client for Borg Backup.",
       "title" : "Vorta"
