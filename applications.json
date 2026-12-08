@@ -1215,14 +1215,29 @@
       "categories" : [
         "graphics"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://aseprite.org/assets/images/header-logo.png",
       "languages" : [
         "cpp"
       ],
       "official_site" : "https://www.aseprite.org",
       "repo_url" : "https://github.com/aseprite/aseprite",
       "screenshots" : [
-
+        "https://aseprite.org/assets/images/atlas.gif",
+        "https://aseprite.org/assets/images/cli.gif",
+        "https://aseprite.org/assets/images/data-recovery.gif",
+        "https://aseprite.org/assets/images/sprite-sheet.gif",
+        "https://aseprite.org/assets/images/create-gif.gif",
+        "https://aseprite.org/assets/images/open-sequence.gif",
+        "https://aseprite.org/assets/images/blend-modes.gif",
+        "https://aseprite.org/assets/images/custom-brush.gif",
+        "https://aseprite.org/assets/images/tiled-mode.gif",
+        "https://aseprite.org/assets/images/rotsprite.gif",
+        "https://aseprite.org/assets/images/pixel-perfect.gif",
+        "https://aseprite.org/assets/images/shading-mode.gif",
+        "https://aseprite.org/assets/images/color-wheel.gif",
+        "https://aseprite.org/assets/images/control-alpha.gif",
+        "https://aseprite.org/assets/images/palette-control.gif",
+        "https://aseprite.org/assets/images/red-blue.gif"
       ],
       "short_description" : "Animated sprite editor & pixel art tool (Windows, macOS, Linux).",
       "title" : "Aseprite"
@@ -5247,14 +5262,21 @@
       "categories" : [
         "games"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://dolphin-emu.org/m/static/img/logo.72ba8e6312af.png",
       "languages" : [
         "cpp"
       ],
       "official_site" : "https://dolphin-emu.org",
       "repo_url" : "https://github.com/dolphin-emu/dolphin",
       "screenshots" : [
-
+        "https://dolphin-emu.org/m/user/cache/e7/46/e746be0f5bbb5764b7077f9290b4201b.jpg",
+        "https://dolphin-emu.org/m/user/cache/9b/1c/9b1c9985f91cf5d816e5135ecfebee2b.jpg",
+        "https://dolphin-emu.org/m/user/cache/6b/b9/6bb995cbae31388a515d8bf07af1eada.jpg",
+        "https://dolphin-emu.org/m/user/cache/c4/da/c4da031a7d4bcb25f17dee58ae56ad3a.jpg",
+        "https://dolphin-emu.org/m/user/cache/79/dc/79dce844714fac26c3fbba7c91ece0b6.jpg",
+        "https://dolphin-emu.org/m/user/cache/68/6d/686d14ba1f0c4788ac5ddd9ff59159c8.jpg",
+        "https://dolphin-emu.org/m/user/cache/a8/86/a8867db67a7d09d2f715b8250d8f6a9b.jpg",
+        "https://dolphin-emu.org/m/user/cache/7a/a9/7aa9b0891d3ed8d6a8bafb89a0c428af.jpg"
       ],
       "short_description" : "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.",
       "title" : "Dolphin"
@@ -8283,14 +8305,21 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/holzcloud/holzBar/main/holzBar/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://holzcloud.ch/holzbar",
       "repo_url" : "https://github.com/holzcloud/holzBar",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/hub-overview.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/hub-display.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/hub-file-drop.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/hub-timers.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/settings-advanced.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/menu-bar.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/settings-appearance.png",
+        "https://raw.githubusercontent.com/holzcloud/holzBar/main/Resources/Screenshots/settings-automation.png"
       ],
       "short_description" : "Menu bar manager for macOS 14 to 27, a fork of Ice: hide and reveal menu bar icons, with profiles, hotkeys, automation, widgets, system readouts and a notch hub; never connects to the network.",
       "title" : "holzBar"
@@ -10298,7 +10327,7 @@
         "video",
         "images"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://lapsewerk.de/favicon.svg",
       "languages" : [
         "rust"
       ],
@@ -10306,7 +10335,14 @@
       "repo_url" : "https://github.com/t-kramarczyk/lapsewerk",
       "screenshots" : [
         "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/step2.png",
-        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/compare.png"
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/compare.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/compare.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/progress.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/start.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step2.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step3.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/step4.png",
+        "https://raw.githubusercontent.com/t-kramarczyk/lapsewerk/main/docs/screenshots/en/progress.png"
       ],
       "short_description" : "Turns RAW photo series into time-lapse videos: finds exposure ramps, removes flicker, keyframes and astro tools, exports ProRes or HEVC.",
       "title" : "Lapsewerk"
@@ -13109,14 +13145,22 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Caldis/Mos/master/Mos/Assets.xcassets/AppIcon.appiconset/Base-1024.png",
       "languages" : [
-        "swift"
+        "swift",
+        "typescript"
       ],
-      "official_site" : "",
+      "official_site" : "http://mos.caldis.me",
       "repo_url" : "https://github.com/Caldis/Mos",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/zh-cn/application-settings.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/zh-cn/scrolling.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/zh-cn/buttons-open.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/zh-cn/buttons-action.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/en-us/about.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/en-us/application-add.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/en-us/application-settings.png",
+        "https://raw.githubusercontent.com/Caldis/Mos/master/assets/readme/en-us/application.png"
       ],
       "short_description" : "Smooth your mouse's scrolling and reverse the mouse scroll direction ",
       "title" : "Mos"
@@ -13712,7 +13756,7 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/pr4th4meshh/net-meter/main/docs/icon.png",
       "languages" : [
         "swift"
       ],
@@ -16361,16 +16405,17 @@
         "music",
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/gkudva96/pitchtap/main/assets/logo.png",
       "languages" : [
-        "swift",
-        "cpp",
-        "c"
+        "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://gkudva96.github.io/pitchtap/",
       "repo_url" : "https://github.com/gkudva96/pitchtap",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/gkudva96/pitchtap/main/assets/menu.png",
+        "https://raw.githubusercontent.com/gkudva96/pitchtap/main/assets/gatekeeper-warning.png",
+        "https://raw.githubusercontent.com/gkudva96/pitchtap/main/assets/menubar-dark.png",
+        "https://raw.githubusercontent.com/gkudva96/pitchtap/main/assets/menubar-light.png"
       ],
       "short_description" : "Menu bar app that changes the key of any app's audio live, such as Spotify or Apple Music, without changing the tempo.",
       "title" : "PitchTap"
