@@ -20106,6 +20106,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bhowerton/splashdown/main/app/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://splashdown.app",
+      "repo_url" : "https://github.com/bhowerton/splashdown",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/bhowerton/splashdown/main/docs/assets/readme/presets.png",
+        "https://raw.githubusercontent.com/bhowerton/splashdown/main/docs/assets/readme/meeting.png",
+        "https://raw.githubusercontent.com/bhowerton/splashdown/main/docs/assets/readme/notes.png"
+      ],
+      "short_description" : "Dictation that types clean text into any app using local speech and AI models, with editing by voice, meeting notes without a bot, and Markdown notes.",
+      "title" : "Splashdown"
+    },
+    {
+      "categories" : [
         "editors/markdown",
         "editors"
       ],
