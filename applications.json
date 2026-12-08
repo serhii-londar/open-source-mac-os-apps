@@ -13108,6 +13108,22 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/az-13/mirrorcord/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://az-13.github.io/mirrorcord/",
+      "repo_url" : "https://github.com/az-13/mirrorcord",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/az-13/mirrorcord/main/docs/hero.png"
+      ],
+      "short_description" : "Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip.",
+      "title" : "Mirrorcord"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "",
