@@ -5174,6 +5174,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "graphics"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SinhyeokKang/doan-design/main/app/resources/icon-rounded.png",
+      "languages" : [
+        "typescript",
+        "go"
+      ],
+      "official_site" : "https://doan.design",
+      "repo_url" : "https://github.com/SinhyeokKang/doan-design",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SinhyeokKang/doan-design/main/docs/assets/readme/hero.png",
+        "https://raw.githubusercontent.com/SinhyeokKang/doan-design/main/docs/assets/readme/talk.png"
+      ],
+      "short_description" : "Design app and CLI where coding agents like Claude Code and Codex draw drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them.",
+      "title" : "Doan"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "https://geezery.github.io/DockFlip/icon.png",
