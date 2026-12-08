@@ -13712,6 +13712,23 @@
         "menubar",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/Kombuchelada/netbar/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kombuchelada.github.io/netbar/",
+      "repo_url" : "https://github.com/Kombuchelada/netbar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Kombuchelada/netbar/main/docs/images/social-preview.png"
+      ],
+      "short_description" : "Menu bar icon that shows whether your Mac is using Ethernet or Wi-Fi right now, even while the Wi-Fi icon stays lit.",
+      "title" : "Netbar"
+    },
+    {
+      "categories" : [
+        "menubar",
+        "utilities"
+      ],
       "icon_url" : "",
       "languages" : [
         "swift"
