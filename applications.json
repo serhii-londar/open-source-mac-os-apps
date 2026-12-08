@@ -1781,6 +1781,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/macos/AppIcon.png",
+      "languages" : [
+        "swift",
+        "python",
+        "shell"
+      ],
+      "official_site" : "https://github.com/eyadsibai/beam-tv",
+      "repo_url" : "https://github.com/eyadsibai/beam-tv",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-panel.png",
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-remote.png",
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-cast.png"
+      ],
+      "short_description" : "Menu-bar remote for LG, Samsung and Android/Google TVs: power, volume, a D-pad and touchpad, YouTube, and casting your own videos with subtitles.",
+      "title" : "Beam"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/beekeeper-studio/beekeeper-studio/master/apps/studio/public/icons/png/512x512.png",
