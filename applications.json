@@ -18424,6 +18424,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://www.onresonant.com/icon-512.png",
+      "languages" : [
+        "swift",
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.onresonant.com",
+      "repo_url" : "https://github.com/tohmsc/resonant-community",
+      "screenshots" : [
+        "https://www.onresonant.com/images/app/studio-film-poster.webp"
+      ],
+      "short_description" : "Free, MIT open-source local voice dictation and bot-free meeting transcription for macOS with an 11-tool MCP server.",
+      "title" : "Resonant"
+    },
+    {
+      "categories" : [
         "utilities",
         "backup"
       ],
