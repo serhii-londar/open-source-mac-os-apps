@@ -21281,6 +21281,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://sysbar.atanur.dev/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sysbar.atanur.dev/",
+      "repo_url" : "https://github.com/Atanur/sysbar",
+      "screenshots" : [
+        "https://sysbar.atanur.dev/assets/shots/panel.png"
+      ],
+      "short_description" : "Everyday tools around the MacBook notch: a window switcher, window arranging, a launcher, on-device dictation, clipboard history, timers and a system monitor, each turned on only if you want it.",
+      "title" : "Sysbar"
+    },
+    {
+      "categories" : [
         "terminal"
       ],
       "icon_url" : "",
