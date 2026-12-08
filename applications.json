@@ -13776,6 +13776,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/elgar328/nfd2nfc",
+      "screenshots" : [
+        "https://github.com/elgar328/nfd2nfc/releases/download/assets/home.png",
+        "https://github.com/elgar328/nfd2nfc/releases/download/assets/config.png"
+      ],
+      "short_description" : "Watches folders and converts NFD filenames to NFC in the background, with a TUI and CLI.",
+      "title" : "nfd2nfc"
+    },
+    {
+      "categories" : [
         "keyboard",
         "utilities"
       ],
