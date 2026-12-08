@@ -14569,6 +14569,25 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/PendelinP/NotFinder/main/assets/logo.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://notfinder.app",
+      "repo_url" : "https://github.com/PendelinP/NotFinder",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/PendelinP/NotFinder/main/assets/screenshot.png",
+        "https://raw.githubusercontent.com/PendelinP/NotFinder/main/assets/screenshot-palette.png"
+      ],
+      "short_description" : "Fast, GPU-rendered Finder alternative for Windows switchers, with cut and paste, an Explorer-style folder tree and keymap, split panes, fuzzy search, and Android (MTP) and SFTP browsing.",
+      "title" : "NotFinder"
+    },
+    {
+      "categories" : [
         "terminal",
         "development"
       ],
