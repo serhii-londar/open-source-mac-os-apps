@@ -7,8 +7,8 @@
     "chat" : 23,
     "cryptocurrency" : 3,
     "database" : 22,
-    "development" : 92,
-    "development/git" : 18,
+    "development" : 93,
+    "development/git" : 19,
     "development/ios--macos" : 25,
     "development/json-parsing" : 3,
     "development/other-development" : 13,
@@ -47,10 +47,10 @@
     "system" : 55,
     "terminal" : 40,
     "touch-bar" : 2,
-    "utilities" : 159,
+    "utilities" : 160,
     "video" : 31,
     "vpn--proxy" : 13,
-    "wallpaper" : 14,
+    "wallpaper" : 15,
     "window-management" : 41
   },
   "categories" : [
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-08T10:37:16Z",
-  "total_apps" : 1380,
+  "generated_at" : "2026-12-08T19:28:02Z",
+  "total_apps" : 1384,
   "total_categories" : 53
 }
