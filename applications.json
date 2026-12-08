@@ -5076,6 +5076,25 @@
       "categories" : [
         "audio",
         "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nasadunadu/TypeZero/main/windows/src-tauri/icons/icon.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "official_site" : "https://dictazero.mykkai.com/en/",
+      "repo_url" : "https://github.com/nasadunadu/TypeZero",
+      "screenshots" : [
+        "https://dictazero.mykkai.com/hero-typezero.webp"
+      ],
+      "short_description" : "Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback.",
+      "title" : "DictaZero"
+    },
+    {
+      "categories" : [
+        "audio",
+        "productivity",
         "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sarrazola/dictamelo/main/assets/logo-original.png",
