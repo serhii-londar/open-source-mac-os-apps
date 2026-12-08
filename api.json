@@ -33,7 +33,7 @@
     "menubar" : 159,
     "music" : 18,
     "news" : 2,
-    "notes" : 34,
+    "notes" : 35,
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
@@ -47,7 +47,7 @@
     "system" : 55,
     "terminal" : 40,
     "touch-bar" : 2,
-    "utilities" : 153,
+    "utilities" : 155,
     "video" : 31,
     "vpn--proxy" : 11,
     "wallpaper" : 14,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-08T06:22:36Z",
-  "total_apps" : 1366,
+  "generated_at" : "2026-12-08T09:44:08Z",
+  "total_apps" : 1369,
   "total_categories" : 53
 }
