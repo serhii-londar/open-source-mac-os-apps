@@ -21697,6 +21697,26 @@
     },
     {
       "categories" : [
+        "notes",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rgdevment/Tisty/main/app/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.tisty.app/",
+      "repo_url" : "https://github.com/rgdevment/Tisty",
+      "screenshots" : [
+        "https://www.tisty.app/tisty-screen-en-05-documents-1280.webp",
+        "https://www.tisty.app/tisty-screen-en-08-task-1280.webp",
+        "https://www.tisty.app/tisty-screen-en-02-diagrams-1280.webp"
+      ],
+      "short_description" : "Local-first workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server.",
+      "title" : "Tisty"
+    },
+    {
+      "categories" : [
         "player",
         "video"
       ],
