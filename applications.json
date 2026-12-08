@@ -22777,6 +22777,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hk-vk/unabridged/main/assets/macos/AppIcon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://unabridged.hari.works",
+      "repo_url" : "https://github.com/hk-vk/unabridged",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hk-vk/unabridged/main/docs/media/library.jpg",
+        "https://raw.githubusercontent.com/hk-vk/unabridged/main/docs/media/read-along.jpg",
+        "https://raw.githubusercontent.com/hk-vk/unabridged/main/docs/media/mini-player.jpg"
+      ],
+      "short_description" : "Open-source Audible audiobook player that streams or downloads your library, syncs your place with your phone and transcribes narration on-device to read along.",
+      "title" : "Unabridged"
+    },
+    {
+      "categories" : [
         "vpn--proxy"
       ],
       "icon_url" : "https://raw.githubusercontent.com/quiet-crafts/unbraid-mac/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_256.png",
