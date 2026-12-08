@@ -202,7 +202,10 @@
         "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/h_accordion.png",
         "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/h_tiles.png",
         "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/tree.png",
-        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/v_accordion.png"
+        "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/docs/assets/v_accordion.png",
+        "https://nikitabobko.github.io/AeroSpace/assets/h_tiles.png",
+        "https://nikitabobko.github.io/AeroSpace/assets/tree.png",
+        "https://nikitabobko.github.io/AeroSpace/assets/h_accordion.png"
       ],
       "short_description" : "AeroSpace is an i3-like tiling window manager for macOS.",
       "title" : "AeroSpace"
@@ -650,7 +653,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/lwouis/alt-tab-macos/ec4f94a8b98a5b9df152af64f74aa4f9f811dd18/resources/icons/app/app.png",
       "languages" : [
@@ -706,7 +711,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ianyh/Amethyst/development/Amethyst/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
@@ -897,7 +904,9 @@
       "repo_url" : "https://github.com/XueshiQiao/AnyDrag",
       "screenshots" : [
         "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/main/screenshots/AnyDrag-drag-en.jpg",
-        "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/main/screenshots/AnyDrag-middle-mouse-en.jpg"
+        "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/main/screenshots/AnyDrag-middle-mouse-en.jpg",
+        "https://github.com/user-attachments/assets/82b18801-0f96-4e9d-b05a-ac7cdd18d490",
+        "https://xueshi.dev/images/projects/AnyDrag/AnyDrag-middle-mouse-en.jpg"
       ],
       "short_description" : "Move any window by holding a modifier key and dragging anywhere on it, as smooth as a native title bar.",
       "title" : "AnyDrag"
@@ -1018,7 +1027,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/mjolnirapp/AppGrid/master/AppGrid/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
@@ -1950,7 +1961,8 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/manuelkuhlin/bettertabmac/a3284c8f27b7b9f505e5d2fe2ba89159af57a12c/Resources/AppIcon.png",
       "languages" : [
@@ -2285,7 +2297,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/icon.png",
       "languages" : [
@@ -2295,9 +2309,19 @@
       "repo_url" : "https://github.com/truthofmatthew/bower",
       "screenshots" : [
         "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/wheel.png",
-        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/layouts-bar.png"
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/layouts-bar.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/settings-layouts.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/settings-wheel.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/first-run.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/recipe.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/settings-ai.png",
+        "https://raw.githubusercontent.com/truthofmatthew/bower/main/docs/screenshots/settings-appearance.png",
+        "https://truthofmatthew.com/projects/bower/screens/1-wheel.jpg",
+        "https://truthofmatthew.com/projects/bower/screens/4-settings-wheel.jpg",
+        "https://truthofmatthew.com/projects/bower/screens/3-recipe.jpg",
+        "https://truthofmatthew.com/projects/bower/screens/8-settings-dock.jpg"
       ],
-      "short_description" : "Window and workspace manager with nine named layouts across every display, switched with ⌥1–9, plus snapping and a radial Snap Wheel.",
+      "short_description" : "A native window and workspace manager for macOS: named layouts across every display, switched with ⌥1–9. Snapping, a radial Snap Wheel, Bento and Tabs modes, Workspaces and AI Recipes.",
       "title" : "Bower"
     },
     {
@@ -3857,19 +3881,23 @@
       "title" : "Coluracetam"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/apple-store/id6757333924",
       "categories" : [
         "window-management",
         "menubar",
-        "productivity"
+        "productivity",
+        "utilities"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/Feng6611/mac-command-reopen/main/CmdReopen/Resources/Assets.xcassets/AppIcon.appiconset/CommandTab-iOS-Default-1024x1024@1x.png",
+      "icon_url" : "https://commandreopen.com/favicon.svg",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://commandreopen.com/",
       "repo_url" : "https://github.com/Feng6611/mac-command-reopen",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Feng6611/mac-command-reopen/main/assets/screenshots-en.png",
+        "https://raw.githubusercontent.com/Feng6611/mac-command-reopen/main/assets/screenshots-zh.png",
+        "https://commandreopen.com/og-image.png"
       ],
       "short_description" : "Makes Cmd+Tab restore minimized and closed windows with zero permissions.",
       "title" : "Command Reopen"
@@ -5238,7 +5266,10 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://geezery.github.io/DockFlip/icon.png",
       "languages" : [
@@ -5257,7 +5288,8 @@
     {
       "categories" : [
         "window-management",
-        "productivity"
+        "productivity",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/XiCheng148/Dockit/main/Resources/dmg-icon.svg",
       "languages" : [
@@ -5266,7 +5298,8 @@
       "official_site" : "[official site](https://dockit-docs.pages.dev/?s=open-sourse-mac-os-apps)",
       "repo_url" : "https://github.com/xicheng148/Dockit",
       "screenshots" : [
-        "https://raw.githubusercontent.com/XiCheng148/Dockit/main/Resources/preview.gif"
+        "https://raw.githubusercontent.com/XiCheng148/Dockit/main/Resources/preview.gif",
+        "https://raw.githubusercontent.com/xicheng148/Dockit/main/Resources/setting.jpg"
       ],
       "short_description" : "An application that can dock any window to the edge of the screen.",
       "title" : "Dockit"
@@ -5274,16 +5307,25 @@
     {
       "categories" : [
         "window-management",
-        "productivity"
+        "productivity",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/icon.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://firstfu.github.io/DockLens-app/",
       "repo_url" : "https://github.com/firstfu/DockLens-app",
       "screenshots" : [
-        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/screenshot.png"
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/screenshot.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/screenshot-spotify.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/closed-window.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/calendar.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/media-bar.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/onboarding.png",
+        "https://raw.githubusercontent.com/firstfu/DockLens-app/main/assets/languages.png",
+        "https://firstfu.github.io/DockLens-app/assets/closed-window.png"
       ],
       "short_description" : "Hover a Dock icon to see live thumbnails of all that app's windows, then switch, close or minimize them.",
       "title" : "DockLens"
@@ -6230,21 +6272,30 @@
     {
       "categories" : [
         "window-management",
-        "system"
+        "system",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/icon.png",
       "languages" : [
-        "swift",
-        "shell"
+        "swift"
       ],
       "official_site" : "https://github.com/PRMotorWorks/Fenestra",
       "repo_url" : "https://github.com/PRMotorWorks/Fenestra",
       "screenshots" : [
         "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/hero.jpg",
         "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/start-menu.jpg",
-        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/snap-layouts.jpg"
+        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/snap-layouts.jpg",
+        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/quick-settings.jpg",
+        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/calendar.jpg",
+        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/snap-assist.jpg",
+        "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/alt-tab.jpg",
+        "https://github.com/PRMotorWorks/Fenestra/raw/main/docs/images/start-menu.jpg",
+        "https://github.com/PRMotorWorks/Fenestra/raw/main/docs/images/quick-settings.jpg",
+        "https://github.com/PRMotorWorks/Fenestra/raw/main/docs/images/snap-layouts.jpg",
+        "https://github.com/PRMotorWorks/Fenestra/raw/main/docs/images/snap-assist.jpg"
       ],
-      "short_description" : "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history.",
+      "short_description" : "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history. Native, free, reversible.",
       "title" : "Fenestra"
     },
     {
@@ -6540,7 +6591,10 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/flickbar/flickbar/main/docs/images/icon.png",
       "languages" : [
@@ -8042,7 +8096,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/kouxing2000/hammerdeck/master/design/AppIcon.png",
       "languages" : [
@@ -8060,14 +8116,16 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "utilities",
+        "productivity"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Hammerspoon/hammerspoon/master/Hammerspoon/Images.xcassets/AppIcon.appiconset/1024.png",
       "languages" : [
         "lua",
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "http://www.hammerspoon.org",
       "repo_url" : "https://github.com/Hammerspoon/hammerspoon",
       "screenshots" : [
 
@@ -8674,7 +8732,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/zacharytgray/HyprMac/main/HyprMac/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
@@ -10615,7 +10675,8 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/tumingke0/LayoutKeeper/main/docs/images/icon.png",
       "languages" : [
@@ -11460,7 +11521,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://github.com/MrKai77/Loop/raw/develop/assets/graphics/Classic.png",
       "languages" : [
@@ -11596,7 +11659,10 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/potatoQi/LumaRing/main/docs/assets/logo.png",
       "languages" : [
@@ -12951,7 +13017,8 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Zingzy/mFix/main/docs/images/icon.png",
       "languages" : [
@@ -13653,10 +13720,12 @@
       "title" : "Mudroom"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/multiscreendock/id6837227538",
       "categories" : [
         "window-management",
         "menubar",
-        "utilities"
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/fgomsan/MultiScreenDock/main/docs/icon.png",
       "languages" : [
@@ -14379,7 +14448,8 @@
     {
       "categories" : [
         "window-management",
-        "utilities"
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/mmathys/noswoosh/main/assets/icon-rounded.png",
       "languages" : [
@@ -14720,9 +14790,10 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "keyboard"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/mikusnuz/nudge/master/Nudge/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
       "languages" : [
         "swift"
       ],
@@ -14807,7 +14878,7 @@
       "categories" : [
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/nvm-sh/logos/HEAD/nvm-logo-color.svg",
       "languages" : [
         "shell"
       ],
@@ -14816,7 +14887,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Node Version Manager. ",
+      "short_description" : "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "title" : "NVM"
     },
     {
@@ -14860,8 +14931,9 @@
       "categories" : [
         "streaming"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/obsproject/obs-studio/master/frontend/cmake/macos/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
+        "c",
         "cpp"
       ],
       "official_site" : "https://obsproject.com/",
@@ -14869,7 +14941,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Free and open source software for live streaming and screen recording. ",
+      "short_description" : "OBS Studio - Free and open source software for live streaming and screen recording.",
       "title" : "OBS Studio"
     },
     {
@@ -15144,7 +15216,8 @@
         "menubar",
         "utilities",
         "window-management",
-        "productivity"
+        "productivity",
+        "system"
       ],
       "icon_url" : "https://raw.githubusercontent.com/BySergiMM/OmniMac/main/docs/site/img/icon.png",
       "languages" : [
@@ -15954,7 +16027,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ordino-app/ordino/main/web/apple-touch-icon.png",
       "languages" : [
@@ -16570,11 +16645,11 @@
       "categories" : [
         "window-management"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/kasper/phoenix/master/Phoenix/Images.xcassets/AppIcon.appiconset/icon_512x512.png",
       "languages" : [
         "objective_c"
       ],
-      "official_site" : "",
+      "official_site" : "https://kasper.github.io/phoenix/",
       "repo_url" : "https://github.com/kasper/phoenix",
       "screenshots" : [
         "https://raw.githubusercontent.com/kasper/phoenix/master/assets/screenshot.gif"
@@ -16971,7 +17046,8 @@
       "categories" : [
         "window-management",
         "menubar",
-        "utilities"
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ostapondo/Plonk/main/docs/logo-400.png",
       "languages" : [
@@ -18196,7 +18272,8 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hunterphillips/realign/main/assets/app-icon.svg",
       "languages" : [
@@ -18273,16 +18350,18 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "keyboard"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/rxhanson/Rectangle/main/Rectangle/Assets.xcassets/AppIcon.appiconset/mac512pts1x.png",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://rectangleapp.com",
       "repo_url" : "https://github.com/rxhanson/Rectangle",
       "screenshots" : [
-
+        "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg",
+        "https://rectangleapp.com/assets/images/snapAreaScreenshot.jpg"
       ],
       "short_description" : "Rectangle is a window manager heavily based on Spectacle, written in Swift.",
       "title" : "Rectangle"
@@ -19655,7 +19734,9 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/stanczykwyatt/show-desktop/main/docs/icon.png",
       "languages" : [
@@ -19793,7 +19874,9 @@
       "app_store_url" : "https://apps.apple.com/app/id6816359860",
       "categories" : [
         "utilities",
-        "window-management"
+        "window-management",
+        "menubar",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Saffsanity/sill/main/design/AppIcon.svg",
       "languages" : [
@@ -19881,13 +19964,14 @@
     {
       "categories" : [
         "window-management",
-        "utilities"
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/k33ssa/SimpleScreenTab/master/docs/icon.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/k33ssa/SimpleScreenTab",
       "repo_url" : "https://github.com/k33ssa/SimpleScreenTab",
       "screenshots" : [
         "https://raw.githubusercontent.com/k33ssa/SimpleScreenTab/master/docs/screenshot.png"
@@ -19962,7 +20046,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://slidescroll.majnioui.me/assets/icon-256.png",
       "languages" : [
@@ -20612,7 +20698,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/eugene-tea/stage-manager/master/docs/assets/app-icon.png",
       "languages" : [
@@ -22794,7 +22882,9 @@
     {
       "categories" : [
         "window-management",
-        "productivity"
+        "productivity",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/moonbai-studio/tungsten-edge/master/assets/icon.png",
       "languages" : [
@@ -23107,14 +23197,16 @@
     },
     {
       "categories" : [
-        "backup"
+        "backup",
+        "utilities",
+        "terminal"
       ],
       "icon_url" : "",
       "languages" : [
         "cpp",
         "c"
       ],
-      "official_site" : "",
+      "official_site" : "http://www.urbackup.org",
       "repo_url" : "https://github.com/uroni/urbackup_backend",
       "screenshots" : [
 
@@ -23281,7 +23373,9 @@
     {
       "categories" : [
         "productivity",
-        "window-management"
+        "window-management",
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://yorben.me/assets/icons/veil.webp",
       "languages" : [
@@ -24381,7 +24475,9 @@
       "categories" : [
         "window-management",
         "keyboard",
-        "utilities"
+        "utilities",
+        "menubar",
+        "productivity"
       ],
       "icon_url" : "",
       "languages" : [
@@ -24397,7 +24493,9 @@
     },
     {
       "categories" : [
-        "window-management"
+        "window-management",
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://windowhop.martonpaulo.com/assets/app-icon.png",
       "languages" : [
@@ -24432,7 +24530,9 @@
     {
       "categories" : [
         "window-management",
-        "menubar"
+        "menubar",
+        "utilities",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/surfine/WindowShade/main/assets/app-icon/windowshade-app-icon.png",
       "languages" : [
