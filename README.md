@@ -642,7 +642,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 <a name="downloader"/>
 
 ### ⬇️ Downloader (16)
-- [App Downloader](https://github.com/yep/app-downloader) - Easily search for macOS apps from the homebrew cask app catalog. ([Website](https://yep.github.io/app-downloader)) — `Swift`
+- [App Downloader](https://github.com/yep/app-downloader) - Easily search for macOS apps from the homebrew cask app catalog. ([Website](https://yep.github.io/app-downloader/)) — `Swift`
 - [Applite](https://github.com/milanvarady/Applite) - User-friendly GUI app for Homebrew Casks. Install, update, and uninstall apps with a single click. ([Website](https://applite.app/)) — `Swift` `Python`
 - [Arroxy](https://github.com/antonio-orionus/Arroxy) - Video and audio downloader powered by yt-dlp, with a built-in browser, playlists, subtitles and download profiles. ([Website](https://arroxy.com/)) — `TypeScript`
 - [Extream Download Manager](https://github.com/subhra74/xdm) - a powerful tool to increase download speeds up to 500% ([Website](https://subhra74.github.io/xdm/)) — `Java`
@@ -876,7 +876,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD) - LibreCAD is a free Open Source CAD application for Windows, Apple and Linux. Support and documentation are free from our large, dedicated community of users, contributors and developers. ([Website](https://librecad.org)) — `C++` `C`
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - Digital darkroom and RAW developer with physically modelled film stock simulation. ([Website](https://lighttable.app)) — `Python` `Rust` `Swift`
 - [Lumela](https://github.com/tw4/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then adds background, padding and shadow. — `Rust` `TypeScript`
-- [macSVG](https://github.com/dsward2/macSVG) - macOS application for designing HTML5 SVG (Scalable Vector Graphics) art and animation with a WebKit web view. ([Website](http://macsvg.org/)) — `Objective-C`
+- [macSVG](https://github.com/dsward2/macSVG) - macOS application for designing HTML5 SVG (Scalable Vector Graphics) art and animation with a WebKit web view. — `Objective-C`
 - [Material Colors Native](https://github.com/BafS/Material-Colors-native) - Choose your Material colours and copy the hex code. — `JavaScript` `Objective-C`
 - [Nugget](https://github.com/cartesiancs/nugget-app) - Video editing software designed for motion effects and versatility. — `TypeScript`
 - [Pencil2D Animation](https://github.com/pencil2d/pencil) - Pencil2D is an animation/drawing software for macOS, Windows, and Linux. It lets you create traditional hand-drawn animation (cartoon) using both bitmap and vector graphics. — `C++`
@@ -1018,7 +1018,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [AgentBar](https://github.com/michalstrnadel/AgentBar) - Menu bar and notch status for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI and others), with Allow and Deny for Claude Code, Codex and Copilot permission requests. ([Website](https://michalstrnadel.com/agentbar)) — `Swift` `JavaScript`
 - [AI Usage](https://github.com/neoromantic/ai-usage) - Menu bar app and CLI that show how much Claude Code, Codex and Grok quota is left on each machine and whether it lasts until the reset. ([Website](https://www.sergeybaus.com/ai-usage)) — `Go` `Swift`
 - [AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar) - Menu bar app that shows Claude, ChatGPT, Cursor and GitHub Copilot usage limits with reset countdowns and pace warnings. ([Website](https://yagcioglutoprak.github.io/AIQuotaBar/)) — `Python`
-- [Airpass](https://github.com/alvesjtiago/airpass) - Status bar Mac application to overcome time constrained WiFi networks. ([Website](http://airpass.tiagoalves.me/)) — `JavaScript`
+- [Airpass](https://github.com/alvesjtiago/airpass) - Status bar Mac application to overcome time constrained WiFi networks. — `JavaScript`
 - [AirPoise](https://github.com/jaskirat1616/AirPoise) - Menu bar app that uses AirPods motion sensors for head-posture reminders and configurable head-gesture shortcuts. ([Website](https://airpoise.vercel.app/)) — `Swift`
 - [AirStats](https://github.com/byrencheema/airstats) - Menu bar system monitor for CPU, memory, GPU, network, disk, battery, temperature, and processes, with a desktop widget. ([Website](https://airstats.app)) — `Swift`
 - [Aman Disk](https://github.com/MidZai/aman_disk) - S.M.A.R.T. health, temperature history and performance test for your Mac's internal drives. ([Website](https://github.com/MidZai/aman_disk)) — `Swift`
@@ -1448,7 +1448,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [FSNotes](https://github.com/glushchenko/fsnotes) - Notes manager for macOS/iOS: modern notational velocity (nvALT) on steroids. — `Swift`
 - [joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. ([Website](https://joplinapp.org)) — `TypeScript` `JavaScript`
 - [Jupyter Notebook Viewer](https://github.com/tuxu/nbviewer-app) - Notebook viewer for macOS. — `Swift`
-- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer. ([Website](https://madebyzan.github.io/knovum/)) — `Rust` `TypeScript`
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer. ([Website](https://madebyzan.github.io/knovum/)) — `Rust` `TypeScript` `Vue`
 - [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, docs and files with terminal tabs and a local MCP server. No account required; imports Evernote, Notion, OneNote, Google Docs and Markdown. ([Website](https://www.koru.do/en)) — `Rust`
 - [Lemma](https://github.com/fus3r/lemma) - PDF reader for mathematics textbooks and papers that turns theorem and equation references into links, folds proofs and checks the derivations you write. ([Website](https://github.com/fus3r/lemma)) — `Swift`
 - [linked](https://github.com/lostdesign/linked) - 🧾 Your daily journal app, diary or anything else to unclutter your mind. Let linked help you get focused by writing down what is in your mind on a daily basis. ([Website](https://uselinked.com)) — `JavaScript` `Vue` `CSS`
@@ -1488,7 +1488,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 ### 📦 Other (22)
 - [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator) - Cross platform configuration tool for the Betaflight firmware. ([Website](https://betaflight.com/)) — `JavaScript`
-- [Cakebrew](https://github.com/brunophilipe/Cakebrew) - Manage your Homebrew formulas with style using Cakebrew. ([Website](http://www.cakebrew.com)) — `Objective-C`
+- [Cakebrew](https://github.com/brunophilipe/Cakebrew) - Manage your Homebrew formulas with style using Cakebrew. — `Objective-C`
 - [ChipMunk](https://github.com/esrlabs/chipmunk) - Log analysis tool. — `Rust`
 - [DevDocs for macOS](https://github.com/dteoh/devdocs-macos) - An unofficial DevDocs API documentation viewer. — `Swift`
 - [Frostline](https://github.com/Yvsleyen00941/Frostline) - Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off. ([Website](https://yorben.me/frostline/)) — `JavaScript`
@@ -1595,7 +1595,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Codex Account Switcher](https://github.com/liuzhao1225/codex-account-switcher) - Native macOS menu bar app for switching multiple Codex Desktop and CLI accounts and monitoring weekly usage. ([Website](https://liuzhao1225.github.io/codex-account-switcher/)) — `Swift`
 - [Command Reopen](https://github.com/Feng6611/mac-command-reopen) - Makes Cmd+Tab restore minimized and closed windows with zero permissions. ([Website](https://commandreopen.com/)) — `Swift`
 - [Condution](https://github.com/Shabang-Systems/Condution) - Create tasks, manage due dates, and filter with powerful perspectives. ([Website](https://www.condution.com)) — `JavaScript`
-- [ControlPlane](https://github.com/dustinrue/ControlPlane) - Automate running tasks based on where you are or what you do. ([Website](http://www.controlplaneapp.com)) — `Swift`
+- [ControlPlane](https://github.com/dustinrue/ControlPlane) - Automate running tasks based on where you are or what you do. — `Swift`
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display... — `Qml` `C++` `Glsl`
 - [CoPanda](https://github.com/rgdevment/CopyPaste) - Clipboard manager with a searchable local history, no account and no telemetry. ([Website](https://www.copanda.app/)) — `Rust` `TypeScript`
 - [Copia](https://github.com/geragarazagh/copia) - Clipboard manager that keeps every copy and pastes several at once or one by one. ([Website](https://geragaraza.com/apps/copia/)) — `Swift`
@@ -1667,7 +1667,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [KIAgent](https://github.com/edjafarov/kiagent-core) - Personal digital memory: indexes your mail, chats and documents into a local SQLite database and serves them to AI assistants over MCP. ([Website](https://localkiagent.com)) — `TypeScript`
 - [KinetAios](https://github.com/phinn/KinetAios) - Local-first multi-engine AI agent dashboard: run Claude Code, Codex, and a built-in ReAct engine side by side with shared cross-engine memory, MCP, and 40+ tools. ([Website](https://phinn.github.io/KinetAios/)) — `TypeScript`
 - [Kiwix](https://github.com/kiwix/apple) - Kiwix for iOS and macOS, build on Swift. — `Swift`
-- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer. ([Website](https://madebyzan.github.io/knovum/)) — `Rust` `TypeScript`
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them, and cites the page or timestamp behind each answer. ([Website](https://madebyzan.github.io/knovum/)) — `Rust` `TypeScript` `Vue`
 - [Kodi](https://github.com/xbmc/xbmc) - Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. ([Website](https://kodi.tv/)) — `C++`
 - [Koodo Reader](https://github.com/koodo-reader/koodo-reader) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web. ([Website](https://koodoreader.com)) — `JavaScript` `TypeScript`
 - [Kopi](https://github.com/code-devanshu/kopi) - Local-first clipboard manager with searchable history, pinboards and plain-text paste. Skips password manager copies. ([Website](https://kopi.devanshuverma.in)) — `Rust` `TypeScript` `Swift`
@@ -2387,7 +2387,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Control your external monitor brightness, contrast or volume directly from a menulet or with keyboard native keys. — `Swift` `Objective-C`
 - [Monolingual](https://github.com/IngmarStein/Monolingual) - Remove unnecessary language resources from macOS — `Swift`
 - [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Cross-platform GUI desktop client for FRP (frpc) intranet exposure. Turn your local services into public addresses with one click. ([Website](https://moonproxy.app)) — `Rust` `TypeScript`
-- [Mos](https://github.com/Caldis/Mos) - Smooth your mouse's scrolling and reverse the mouse scroll direction ([Website](http://mos.caldis.me)) — `Swift` `TypeScript`
+- [Mos](https://github.com/Caldis/Mos) - Smooth your mouse's scrolling and reverse the mouse scroll direction — `Swift` `TypeScript`
 - [MQTTX](https://github.com/emqx/MQTTX) - An elegant Cross-platform MQTT 5.0 desktop client. — `JavaScript` `TypeScript`
 - [MultiScreenDock](https://github.com/fgomsan/MultiScreenDock) - Mirrors your live macOS Dock across all connected displays, including stacked upper monitors, with native Folder Stacks and a 120 Hz magnification wave. ([Website](https://multiscreendock.fgomsan.here.now)) — `Swift`
 - [Music Router](https://github.com/drumandbytes/music-router) - Menu-bar utility that stops Music.app from auto-launching and routes media keys to the app you actually use, like Spotify. ([Website](https://github.com/drumandbytes/music-router)) — `Swift`
@@ -2506,7 +2506,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [ShinyMac](https://github.com/pballada/shinyMac) - Mac cleaner with a native SwiftUI interface: Smart Care, complete app uninstaller, junk and Xcode cleanup, Space Lens and hidden macOS settings. — `Swift`
 - [Shuffle](https://github.com/WizenPainter/shuffle) - Fast, GPU-rendered file manager and Finder alternative built in Rust with GPUI, featuring dual panes, tabs, a fuzzy command palette, terminal mode, and theming. ([Website](https://www.shuffleapp.co/)) — `Rust`
 - [sigstop](https://github.com/Mohamed-Elshesheny/sigstop) - Menu bar break reminder that infers what you are doing and holds the break during calls, with zero permissions. ([Website](https://sigstop-app.vercel.app)) — `Swift`
-- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) — `Swift`
+- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) ([App Store](https://apps.apple.com/app/id6816359860)) — `Swift` `Python`
 - [SimpleScreenTab](https://github.com/k33ssa/SimpleScreenTab) - Per-monitor Cmd-Tab app switcher that shows only the apps on the display under the mouse. — `Swift`
 - [Skilly](https://github.com/tryskilly/skilly) - Voice-first AI tutor that watches your screen and points at on-screen UI elements to teach creative software like Blender, Figma, and Premiere. ([Website](https://tryskilly.app)) — `Swift`
 - [SlimHUD - Cyanocitta](https://github.com/AlexPerathoner/SlimHUD) - Replacement for MacOS' volume, brightness and keyboard backlight HUDs. — `Swift`
@@ -2735,7 +2735,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Rectangle is a window manager heavily based on Spectacle, written in Swift. ([Website](https://rectangleapp.com)) — `Swift`
 - [ShiftIt](https://github.com/fikovnik/ShiftIt) - Managing windows size and position in OSX. — `Objective-C`
 - [Show Desktop](https://github.com/stanczykwyatt/show-desktop) - Hides every window with one click or a shortcut to show the Desktop, then brings them all back exactly as they were. ([Website](https://stanczykwyatt.github.io/show-desktop/)) — `Swift`
-- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) — `Swift`
+- [Sill](https://github.com/Saffsanity/sill) - Show any Mac window, or the whole desktop, on your iPhone or iPad, and send touch, Apple Pencil, trackpad and keyboard input back to the Mac. Free, with no servers. ([Website](https://getsill.app)) ([App Store](https://apps.apple.com/app/id6816359860)) — `Swift` `Python`
 - [SimpleScreenTab](https://github.com/k33ssa/SimpleScreenTab) - Per-monitor Cmd-Tab app switcher that shows only the apps on the display under the mouse. — `Swift`
 - [Slate](https://github.com/jigish/slate) - Slate is a window management application similar to Divvy and SizeUp — `Objective-C`
 - [SlideScroll](https://github.com/majnioui/SlideScroll) - Scrolling window manager in the style of niri and PaperWM: windows are columns on a strip you swipe or scroll through. ([Website](https://slidescroll.majnioui.me)) — `Rust`
