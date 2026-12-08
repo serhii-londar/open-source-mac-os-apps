@@ -6758,6 +6758,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://freshen.gatheon.com/img/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://freshen.gatheon.com",
+      "repo_url" : "https://github.com/depthsky2016/freshen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/depthsky2016/freshen/main/assets/shot-updates.webp"
+      ],
+      "short_description" : "Checks every installed app for updates at once, installs them with one click, rolls back for 3 days and uninstalls apps with their leftovers.",
+      "title" : "Freshen"
+    },
+    {
+      "categories" : [
         "system",
         "utilities"
       ],
