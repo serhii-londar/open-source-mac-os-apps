@@ -1,7 +1,7 @@
 {
   "apps_by_category" : {
-    "ai" : 9,
-    "audio" : 112,
+    "ai" : 10,
+    "audio" : 113,
     "backup" : 11,
     "browser" : 24,
     "chat" : 23,
@@ -30,14 +30,14 @@
     "keyboard" : 19,
     "mail" : 11,
     "medical" : 2,
-    "menubar" : 160,
+    "menubar" : 161,
     "music" : 18,
     "news" : 2,
     "notes" : 35,
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
-    "productivity" : 145,
+    "productivity" : 146,
     "screensaver" : 7,
     "security" : 20,
     "sharing-files" : 14,
@@ -48,7 +48,7 @@
     "terminal" : 40,
     "touch-bar" : 2,
     "utilities" : 160,
-    "video" : 31,
+    "video" : 32,
     "vpn--proxy" : 14,
     "wallpaper" : 15,
     "window-management" : 41
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-08T22:23:04Z",
-  "total_apps" : 1392,
+  "generated_at" : "2026-12-08T23:24:39Z",
+  "total_apps" : 1397,
   "total_categories" : 53
 }
