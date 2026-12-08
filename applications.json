@@ -23606,6 +23606,26 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/vortilis/vorpilot/main/.github/readme/logo.png",
+      "languages" : [
+        "go",
+        "typescript",
+        "vue"
+      ],
+      "official_site" : "https://vortilis.com",
+      "repo_url" : "https://github.com/vortilis/vorpilot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/vortilis/vorpilot/main/.github/readme/tour-1-explore.gif",
+        "https://raw.githubusercontent.com/vortilis/vorpilot/main/.github/readme/tour-2-customize.gif",
+        "https://raw.githubusercontent.com/vortilis/vorpilot/main/.github/readme/tour-3-act.gif"
+      ],
+      "short_description" : "kubectl, but with hands: a keyboard-driven Kubernetes client for every cluster in your kubeconfigs, native, not Electron.",
+      "title" : "VorPilot"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "system"
