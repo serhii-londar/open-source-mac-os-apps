@@ -5460,6 +5460,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "terminal",
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/muesli/duf",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/muesli/duf/master/duf.png"
+      ],
+      "short_description" : "Disk Usage/Free Utility - a better 'df' alternative.",
+      "title" : "duf"
+    },
+    {
+      "categories" : [
         "finder",
         "utilities"
       ],
@@ -5602,6 +5620,33 @@
       ],
       "short_description" : "Manage shell aliases and multi-step terminal automations with schedules and global hotkeys.",
       "title" : "EasyAlias"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tisfeng/Easydict/dev/Easydict/App/Assets.xcassets/white-black-icon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift",
+        "python",
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/tisfeng/Easydict",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.28.46-1674185354.gif",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.01.35-1674183779.gif",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.24.37-1674185125.gif",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.26.25-1674185209.gif",
+        "https://github.com/Jerry23011/Easydict/assets/89069957/c16f3c20-1748-411e-be04-11d8fe0e61af",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/Log-1688378715.png",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/immerse-1686534718.gif",
+        "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-05-28_16.32.18-1685262784.png"
+      ],
+      "short_description" : "Easydict is a concise and easy-to-use translation dictionary macOS App that allows you to easily and elegantly look up words or translate text.",
+      "title" : "Easydict"
     },
     {
       "categories" : [
@@ -8214,6 +8259,26 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/consolelabs/hidden/develop/hidden/Assets.xcassets/AppIcon.appiconset/icon_512@1x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://d.foundation/opensource",
+      "repo_url" : "https://github.com/consolelabs/hidden",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/consolelabs/hidden/develop/img/hero.gif",
+        "https://raw.githubusercontent.com/consolelabs/hidden/develop/img/store/1-tidy-menu-bar.png",
+        "https://raw.githubusercontent.com/consolelabs/hidden/develop/img/store/3-settings.png"
+      ],
+      "short_description" : "An ultra-light MacOS utility that helps hide menu bar icons.",
+      "title" : "hidden"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "",
@@ -10080,6 +10145,24 @@
     },
     {
       "categories" : [
+        "backup",
+        "security",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kopia/kopia/master/icons/kopia.svg",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://kopia.io",
+      "repo_url" : "https://github.com/kopia/kopia",
+      "screenshots" : [
+        "https://img.youtube.com/vi/sHJjSpasWIo/0.jpg"
+      ],
+      "short_description" : "Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.",
+      "title" : "kopia"
+    },
+    {
+      "categories" : [
         "notes",
         "productivity"
       ],
@@ -10320,6 +10403,27 @@
 
       ],
       "short_description" : "Dedicated Mac app for website auditing and crawling. ",
+      "title" : "Lantern"
+    },
+    {
+      "categories" : [
+        "vpn--proxy",
+        "menubar",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/getlantern/lantern/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/1024-mac.png",
+      "languages" : [
+        "dart",
+        "go",
+        "python",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/getlantern/lantern",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "title" : "Lantern"
     },
     {
@@ -15029,6 +15133,30 @@
     },
     {
       "categories" : [
+        "productivity",
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/store-icon-128.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://openbot.run/",
+      "repo_url" : "https://github.com/nightly-labs/openbot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/01-agents-next-to-every-tab.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/02-ask-about-the-page.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/03-agents-act-only-with-your-ok.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/04-watch-prices-while-you-browse.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/05-a-whole-team-in-your-side-panel.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/marquee-promo-tile-1400x560.png",
+        "https://raw.githubusercontent.com/nightly-labs/openbot/main/docs/store-assets/chrome-web-store/small-promo-tile-440x280.png"
+      ],
+      "short_description" : "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "title" : "OpenBot"
+    },
+    {
+      "categories" : [
         "video",
         "subtitles"
       ],
@@ -15806,6 +15934,32 @@
       ],
       "short_description" : "Offline PDF editor for editing text and images, signing, forms, OCR, redaction, compression, and Office conversion.",
       "title" : "Paperwing"
+    },
+    {
+      "categories" : [
+        "development",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "typescript",
+        "mdx"
+      ],
+      "official_site" : "https://paradev.com",
+      "repo_url" : "https://github.com/ParadevAI/Paradev",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/banner.gif",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/agents-working.gif",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/agent-monitoring.gif",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/diff-viewer.png",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/browser-ports.png",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/automations.png",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/cli-demo.gif",
+        "https://raw.githubusercontent.com/ParadevAI/Paradev/main/apps/marketing/public/images/readme/cloud-workspaces.png"
+      ],
+      "short_description" : "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
+      "title" : "Paradev"
     },
     {
       "categories" : [
@@ -21848,6 +22002,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/XAMPPRocky/tokei",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Count your code, quickly.",
+      "title" : "tokei"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
@@ -22664,6 +22836,28 @@
       ],
       "short_description" : "Native menu bar client for Xray-core with VLESS, REALITY, VMess, Trojan, Shadowsocks, Hysteria2 and WireGuard subscriptions, routing rules and TUN mode.",
       "title" : "V2Mac"
+    },
+    {
+      "categories" : [
+        "vpn--proxy",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/v2rayA/v2rayA/main/gui/public/static/v2raya-icon.svg",
+      "languages" : [
+        "go",
+        "typescript",
+        "vue",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/v2rayA/v2rayA",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/v2rayA/v2rayA/main/docs/images/screenshot.png",
+        "https://raw.githubusercontent.com/v2rayA/v2rayA/main/docs/images/routinga.png"
+      ],
+      "short_description" : "A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS.",
+      "title" : "v2rayA"
     },
     {
       "categories" : [
@@ -24036,6 +24230,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://xtool.sh",
+      "repo_url" : "https://github.com/xtool-org/xtool",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/xtool-org/xtool/main/Documentation/xtool.docc/Resources/Cover.png"
+      ],
+      "short_description" : "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "title" : "xtool"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "https://raw.githubusercontent.com/asmvik/yabai/master/assets/icon/icon.png",
@@ -24515,6 +24727,26 @@
       ],
       "short_description" : "Keep an eye on what's happening on your machine and in the world. ",
       "title" : "Übersicht"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "productivity",
+        "images"
+      ],
+      "icon_url" : "https://imageglass.org/img/iglogo.svg?dpl=dpl_FrE55bTatsbZPkKKrsuD14pGqT8g",
+      "languages" : [
+        "c_sharp"
+      ],
+      "official_site" : "https://imageglass.org",
+      "repo_url" : "https://github.com/d2phap/ImageGlass",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/ca49c1be-4ab6-4714-b23b-8b094b5eda90",
+        "https://imageglass.org/_next/image?url=%2Fimg%2Fsite%2Fhero-surf-at-sunset-34b7c9.webp&w=1920&q=75&dpl=dpl_FrE55bTatsbZPkKKrsuD14pGqT8g",
+        "https://imageglass.org/_next/image?url=%2Fimg%2Fsite%2Fhero-frame-terrier-dark-0b0ce2.webp&w=640&q=75&dpl=dpl_FrE55bTatsbZPkKKrsuD14pGqT8g"
+      ],
+      "short_description" : "🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.",
+      "title" : "🖼️ ImageGlass"
     }
   ]
 }
