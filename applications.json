@@ -19841,6 +19841,22 @@
     },
     {
       "categories" : [
+        "other"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/syncthing/syncthing-macos",
+      "screenshots" : [
+        "https://user-images.githubusercontent.com/1050166/48157165-35970f00-e2cf-11e8-8009-10bfbf7fbce2.png"
+      ],
+      "short_description" : "Frugal nativemacOS macOS Syncthing application bundle. ",
+      "title" : "syncthing-macosx"
+    },
+    {
+      "categories" : [
         "menubar",
         "system",
         "utilities"
@@ -19856,22 +19872,6 @@
       ],
       "short_description" : "Everyday tools around the MacBook notch: a window switcher, window arranging, a launcher, on-device dictation, clipboard history, timers and a system monitor, each turned on only if you want it.",
       "title" : "Sysbar"
-    },
-    {
-      "categories" : [
-        "other"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "objective_c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/syncthing/syncthing-macos",
-      "screenshots" : [
-        "https://user-images.githubusercontent.com/1050166/48157165-35970f00-e2cf-11e8-8009-10bfbf7fbce2.png"
-      ],
-      "short_description" : "Frugal nativemacOS macOS Syncthing application bundle. ",
-      "title" : "syncthing-macosx"
     },
     {
       "categories" : [
