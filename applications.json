@@ -893,7 +893,7 @@
         "javascript",
         "css"
       ],
-      "official_site" : "https://klaudiosinani.com/ao",
+      "official_site" : "https://klaudiosinani.com/ao/",
       "repo_url" : "https://github.com/klaudiosinani/ao",
       "screenshots" : [
         "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/list-navigation.gif",
@@ -1219,7 +1219,7 @@
       "languages" : [
         "cpp"
       ],
-      "official_site" : "https://www.aseprite.org",
+      "official_site" : "https://aseprite.org/",
       "repo_url" : "https://github.com/aseprite/aseprite",
       "screenshots" : [
         "https://aseprite.org/assets/images/atlas.gif",
@@ -4428,7 +4428,7 @@
       "categories" : [
         "podcast"
       ],
-      "icon_url" : "https://cdn.rawgit.com/z-------------/cumulonimbus/35c95868/build/icon.svg",
+      "icon_url" : "https://cdn.jsdelivr.net/gh/z-------------/cumulonimbus@35c95868/build/icon.svg",
       "languages" : [
         "javascript"
       ],
@@ -8307,7 +8307,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://d.foundation/opensource",
+      "official_site" : "https://dwarves.foundation/opensource/",
       "repo_url" : "https://github.com/consolelabs/hidden",
       "screenshots" : [
         "https://raw.githubusercontent.com/consolelabs/hidden/develop/img/hero.gif",
@@ -10467,7 +10467,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://icing.space/tools/lantern/",
+      "official_site" : "https://royalicing.com/tools/lantern",
       "repo_url" : "https://github.com/RoyalIcing/Lantern",
       "screenshots" : [
 
@@ -10548,7 +10548,7 @@
         "swift",
         "objective_c"
       ],
-      "official_site" : "https://max.codes/latest",
+      "official_site" : "https://max.codes/latest/",
       "repo_url" : "https://github.com/mangerlahn/Latest",
       "screenshots" : [
         "https://raw.githubusercontent.com/mangerlahn/Latest/master/latest.png"
@@ -10711,7 +10711,7 @@
         "javascript",
         "rust"
       ],
-      "official_site" : "https://hackjutsu.com/Lepton",
+      "official_site" : "https://hackjutsu.com/Lepton/",
       "repo_url" : "https://github.com/hackjutsu/Lepton",
       "screenshots" : [
         "https://raw.githubusercontent.com/hackjutsu/Lepton/master/docs/img/portfolio/stay_organized.png",
@@ -10838,7 +10838,7 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://discuss.bradroot.me/tags/c/projects/13/life-saver/7",
+      "official_site" : "https://bradroot.me/",
       "repo_url" : "https://github.com/amiantos/lifesaver",
       "screenshots" : [
         "https://raw.githubusercontent.com/amiantos/lifesaver/master/Design/screensaver/lifesaver-screenshots-1.1.png",
@@ -11551,8 +11551,8 @@
       "official_site" : "https://objective-see.org/products/lulu.html",
       "repo_url" : "https://github.com/objective-see/LuLu",
       "screenshots" : [
-        "https://objective-see.com/images/LL/alert.png",
-        "https://objective-see.com/patreon/images/patreon.jpg"
+        "https://objective-see.org/images/LL/alert.png",
+        "https://objective-see.org/patreon/images/patreon.jpg"
       ],
       "short_description" : "LuLu is macOS firewall application that aims to block unauthorized (outgoing) network traffic. ",
       "title" : "LuLu"
