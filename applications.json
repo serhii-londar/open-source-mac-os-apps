@@ -16979,8 +16979,10 @@
         "swift"
       ],
       "official_site" : "https://sidhantsinha.com/apps/pixtamer",
+      "app_store_url" : "https://apps.apple.com/app/pixtamer/id6831520622",
       "repo_url" : "https://github.com/heysidhant/pixtamer",
       "screenshots" : [
+        "https://raw.githubusercontent.com/heysidhant/pixtamer/main/docs/demo.gif",
         "https://raw.githubusercontent.com/heysidhant/pixtamer/main/docs/screenshot.png"
       ],
       "short_description" : "Batch convert, compress, resize and rename images into web-ready JPEG, PNG, WebP and AVIF, with responsive widths and presets.",
