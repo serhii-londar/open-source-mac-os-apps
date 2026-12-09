@@ -1563,6 +1563,24 @@
     },
     {
       "categories" : [
+        "video",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/keellab-dev/avatar-studio/main/app/build/icon.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/keellab-dev/avatar-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/keellab-dev/avatar-studio/main/assets/hero-preview.png"
+      ],
+      "short_description" : "Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI.",
+      "title" : "Avatar Studio"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "system"
