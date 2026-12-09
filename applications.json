@@ -6726,6 +6726,26 @@
       "title" : "Floppeek"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6835913837?platform=mac",
+      "categories" : [
+        "notes",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wesleyel/flowie/main/assets/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://flowie.org/",
+      "repo_url" : "https://github.com/wesleyel/flowie",
+      "screenshots" : [
+        "https://flowie.org/images/01-outline-en-US.jpg",
+        "https://flowie.org/images/07-links-en-US.jpg",
+        "https://flowie.org/images/08-dark-en-US.jpg"
+      ],
+      "short_description" : "Keyboard-first outliner with backlinks, live mirrors and natively rendered LaTeX math, storing notes locally.",
+      "title" : "Flowie"
+    },
+    {
       "categories" : [
         "menubar",
         "development"
