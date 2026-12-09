@@ -3827,6 +3827,31 @@
     },
     {
       "categories" : [
+        "development",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/leepokai/Codync/main/apps/desktop/resources/icon.svg",
+      "languages" : [
+        "rust",
+        "typescript",
+        "kotlin",
+        "swift"
+      ],
+      "official_site" : "https://www.codync.dev",
+      "repo_url" : "https://github.com/leepokai/Codync",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/leepokai/Codync/main/docs/screenshots/android-account.png",
+        "https://raw.githubusercontent.com/leepokai/Codync/main/docs/screenshots/android-roster.png",
+        "https://raw.githubusercontent.com/leepokai/Codync/main/docs/screenshots/desktop-macos.png",
+        "https://raw.githubusercontent.com/leepokai/Codync/main/docs/screenshots/launch-film.jpg",
+        "https://raw.githubusercontent.com/leepokai/Codync/main/docs/screenshots/mcp-access/desktop-mcp-access.png"
+      ],
+      "short_description" : "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac.",
+      "title" : "Codync"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "https://raw.githubusercontent.com/losnoco/Cog/main/CogAssets.xcassets/AppIcon.appiconset/icon_512x512.png",
