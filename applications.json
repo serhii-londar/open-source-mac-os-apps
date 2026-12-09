@@ -8172,6 +8172,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://harbofly.app/harbofly-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://harbofly.app",
+      "repo_url" : "https://github.com/carloshpdoc/Harbofly",
+      "screenshots" : [
+        "https://harbofly.app/harbofly-demo-en.jpg"
+      ],
+      "short_description" : "Menu bar app and CLI that reclaims disk space from dev build artifacts, caches and AI model weights. Trash-first, git-aware stale project detection.",
+      "title" : "Harbofly"
+    },
+    {
+      "categories" : [
         "system",
         "utilities"
       ],
