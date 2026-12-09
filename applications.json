@@ -7628,10 +7628,16 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/apps/desktop",
       "repo_url" : "https://github.com/desktop/desktop",
       "screenshots" : [
-        "https://cloud.githubusercontent.com/assets/359239/26094502/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png"
+        "https://cloud.githubusercontent.com/assets/359239/26094502/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/unreachable-commits-demo.gif",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/ado-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/bitbucket-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/git-credential-manager.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/gitlab-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/unreachable-commits-history.png"
       ],
       "short_description" : "Simple collaboration from your desktop. ",
       "title" : "GitHub Desktop"
@@ -7673,7 +7679,7 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/git-up/GitUp/master/GitUp/Application/Application.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "languages" : [
         "objective_c"
       ],
@@ -7684,7 +7690,9 @@
         "https://i.imgur.com/ZfxM7su.png",
         "https://i.imgur.com/29hxDcJ.png",
         "https://i.imgur.com/dWpJExk.png",
-        "https://i.imgur.com/6cuPcT4.png"
+        "https://i.imgur.com/6cuPcT4.png",
+        "https://github.com/user-attachments/assets/de78def6-798a-439b-bce6-a926de9b0a6d",
+        "https://github.com/user-attachments/assets/e904078c-f6de-486f-8e61-e1e6cdc57afb"
       ],
       "short_description" : "The Git interface you've been missing all your life has finally arrived. ",
       "title" : "GitUp"
@@ -7711,14 +7719,18 @@
         "utilities",
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/glanceformac/glance/main/Resources/icon/glance-icon.svg",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://glanceformac.vercel.app",
       "repo_url" : "https://github.com/glanceformac/glance",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/characters.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/shadow-clones.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/shadow-clones-pill.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/touch-bar.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/clipboard-switches.png"
       ],
       "short_description" : "Turns the MacBook notch into a live island with music and synced lyrics, Cinema mode that makes the screen and Touch Bar glow with Chrome video, Claude Code approvals, a teleprompter, a file shelf and keep awake.",
       "title" : "Glance"
@@ -7865,7 +7877,9 @@
       "official_site" : "",
       "repo_url" : "https://github.com/yqrashawn/GokuRakuJoudo",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner-profile.jpg",
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner.json.png",
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner.edn.png"
       ],
       "short_description" : "Karabiner-Elements configuration manager, rescue to bloated karabiner.json ",
       "title" : "GokuRakuJoudo"
@@ -7947,7 +7961,8 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/icon.png",
       "languages" : [
-        "swift"
+        "swift",
+        "dart"
       ],
       "official_site" : "https://grained.space",
       "repo_url" : "https://github.com/w3ltyyy/Grain",
@@ -8018,15 +8033,23 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/master-1024.png",
       "languages" : [
+        "javascript",
         "typescript",
         "swift"
       ],
       "official_site" : "https://github.com/Enzoo404/gravitybox",
       "repo_url" : "https://github.com/Enzoo404/gravitybox",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-capsules-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-context-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-session-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-tokens-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-capsules-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-card-context-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-card-session-dark.png"
       ],
       "short_description" : "Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing.",
       "title" : "GravityBox"
