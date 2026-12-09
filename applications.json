@@ -24649,6 +24649,24 @@
     },
     {
       "categories" : [
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mukesh-craft/zenith/tauri-migration/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://github.com/mukesh-craft/zenith/releases",
+      "repo_url" : "https://github.com/mukesh-craft/zenith",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mukesh-craft/zenith/tauri-migration/docs/ads/demo.gif",
+        "https://raw.githubusercontent.com/mukesh-craft/zenith/tauri-migration/docs/ads/social-preview.png"
+      ],
+      "short_description" : "Local-first AI finance research agent: live quotes, news globe, portfolio, backtester and 31 tools in a native Tauri app; BYOK or local Ollama/LM Studio, encrypted local database, no account or telemetry.",
+      "title" : "Zenith Finance"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
