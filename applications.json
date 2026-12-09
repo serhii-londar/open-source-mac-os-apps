@@ -7333,21 +7333,18 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "https://github.githubassets.com/favicons/favicon-dark.png",
+      "icon_url" : "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/app-icon.png",
       "languages" : [
         "objective_c",
         "shell"
       ],
-      "official_site" : "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup",
+      "official_site" : "https://alexandersmyslowski.github.io/gdrive-tiger-backup/",
       "repo_url" : "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup",
       "screenshots" : [
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-tiger.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-history.png",
-        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-history.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-tiger.png"
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png"
       ],
       "short_description" : "Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.",
       "title" : "GDrive Backup Tiger"
