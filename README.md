@@ -46,7 +46,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 |--------|-------|
 | 📱 Total Applications | 1403 |
 | 📂 Categories | 53 |
-| 🔝 Top Languages | Swift: 787 • TypeScript: 234 • Rust: 200 • JavaScript: 143 • Objective-C: 101 |
+| 🔝 Top Languages | Swift: 787 • TypeScript: 234 • Rust: 200 • JavaScript: 144 • Objective-C: 101 |
 
 ## Contents
 - [AI](#ai)
@@ -115,7 +115,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [dashAI](https://github.com/DashAISoftware/dashAI) - Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation. ([Website](https://www.dash-ai.com/)) — `Python` `JavaScript`
 - [DictaZero](https://github.com/nasadunadu/TypeZero) - Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback. ([Website](https://dictazero.mykkai.com/en/)) — `Swift` `C++`
 - [Doan](https://github.com/SinhyeokKang/doan-design) - Design app and CLI where coding agents like Claude Code and Codex draw drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. ([Website](https://doan.design)) — `TypeScript` `Go`
-- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `TypeScript` `Swift`
+- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
 - [Kagan](https://github.com/kagan-sh/kagan) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
 - [Krewbot](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
 - [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) - Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q&A, Keychain-secured credentials, and window sharing protection. — `Swift`
@@ -431,7 +431,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) - Visual editor for Ghostty terminal themes, colours, fonts and window settings, with every change previewed live in your open terminals. — `Rust` `TypeScript`
 - [GitAhead](https://github.com/gitahead/gitahead/) - A graphical Git client designed to help you understand and manage your source code history. ([Website](https://gitahead.github.io/gitahead.com/)) — `C++` `C`
 - [GitHalo](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync board, dedicated Worktree workspace, interactive rebase, 3-way conflict editor, hunk staging, and unified Stash/Shelf. — `Rust`
-- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `TypeScript` `Swift`
+- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
 - [Gridfy](https://github.com/Slllava/gridfy) - Quickly calculate column widths and get correct results for your grid. — `JavaScript` `TypeScript`
 - [Harbofly](https://github.com/carloshpdoc/Harbofly) - Menu bar app and CLI that reclaims disk space from dev build artifacts, caches and AI model weights. Trash-first, git-aware stale project detection. ([Website](https://harbofly.app)) — `Swift`
 - [HarnessBridge](https://github.com/Larrtroffen/harnessbridge) - Open-source app for migrating AI coding-agent sessions between Claude Code, Codex, DeepSeek Harness, OMP, Qoder, and 40+ harnesses. ([Website](https://github.com/Larrtroffen/harnessbridge)) — `Swift`
@@ -549,7 +549,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [GitBlamePR](https://github.com/maoyama/GitBlamePR) - Mac app that shows pull request last modified each line of a file — `Swift`
 - [Gitceps](https://github.com/ArturVah/gitceps) - A gym bro who pushes your code to the cloud every time you git push, and blocks pushes that contain passwords or API keys. ([Website](https://gitceps.app)) — `Swift` `Shell` `JavaScript`
 - [GitHalo](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync board, dedicated Worktree workspace, interactive rebase, 3-way conflict editor, hunk staging, and unified Stash/Shelf. — `Rust`
-- [GitHub Desktop](https://github.com/desktop/desktop) - Simple collaboration from your desktop. — `TypeScript`
+- [GitHub Desktop](https://github.com/desktop/desktop) - Simple collaboration from your desktop. ([Website](https://github.com/apps/desktop)) — `TypeScript`
 - [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) - AI-powered, local-first app to organize your GitHub stars with auto-summaries, tags, semantic search, and release tracking. ([Website](https://gsm.aminta.top)) — `TypeScript`
 - [Gitify](https://github.com/manosim/gitify) - Your GitHub notifications on your menu bar. ([Website](https://gitify.io/)) — `JavaScript`
 - [GitUp](https://github.com/git-up/GitUp) - The Git interface you've been missing all your life has finally arrived. — `Objective-C`
@@ -1161,7 +1161,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Gestures & Scroll](https://github.com/sailjkeee/gestures-and-scroll) - Reverse mouse scrolling independently of the trackpad, map multitouch gestures, and draw shapes to launch apps. ([Website](https://github.com/sailjkeee/gestures-and-scroll)) — `Swift` `C`
 - [Ghbdtn](https://github.com/skriptoff/Ghbdtn) - Menu bar app that fixes text typed in the wrong keyboard layout (English/Russian) with an Option+Command tap: converts the selection or the last word and switches the layout. — `Swift`
 - [Glance](https://github.com/glanceformac/glance) - Turns the MacBook notch into a live island with music and synced lyrics, Cinema mode that makes the screen and Touch Bar glow with Chrome video, Claude Code approvals, a teleprompter, a file shelf and keep awake. ([Website](https://glanceformac.vercel.app)) — `Swift`
-- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `TypeScript` `Swift`
+- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
 - [GravityNotch](https://github.com/adrielakak/GravityNotch) - Turns the MacBook notch into a Dynamic Island with system HUDs that work on macOS Tahoe, a lock screen player with synced lyrics, clipboard history, screen OCR and live Claude Code agent tracking. ([Website](https://adrielakak.github.io/GravityNotch/)) — `Swift`
 - [Griasa](https://github.com/Stari-am/griasa) - Local-first meeting recorder that finds who promised what, with pre-meeting briefs, dictation and a read-only MCP server. ([Website](https://stari-am.github.io/griasa/)) — `Swift`
 - [Grux](https://github.com/dotcomjack/grux) - AI agent that runs terminal sessions it can undo and reaches your mail, calendar, meetings, and files, using your own API key or a local model. ([Website](https://gruxai.com)) — `Swift`
@@ -1569,7 +1569,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 ### ▶️ Player (21)
 - [BitSpring](https://github.com/crash2bash/bitspring) - Bit-perfect music player: native DSD, each track at its own sample rate up to 768 kHz, exclusive (hog) mode, gapless playback, and an optional parametric EQ with AutoEQ headphone profiles, crossfeed and upsampling. ([Website](https://bitspring.app)) — `Rust` `TypeScript`
 - [Frame Player](https://github.com/risenxxx/frame-player) - Video player built on libmpv with seekbar previews, subtitle search matched to the release, torrent streaming, casting to Chromecast and DLNA televisions, and watching together in sync. ([Website](https://frameplayer.app)) — `Rust` `TypeScript`
-- [Grain](https://github.com/w3ltyyy/Grain) - Cinema for Mac, iPhone and iPad: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player. ([Website](https://grained.space)) — `Swift`
+- [Grain](https://github.com/w3ltyyy/Grain) - Cinema for Mac, iPhone and iPad: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player. ([Website](https://grained.space)) — `Swift` `Dart`
 - [Hongguo Drama](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
 - [iCanHazMusic](https://github.com/deseven/iCanHazMusic) `(macOS 15.4+)` - Old-school music player with gapless playback, CUE sheets, huge playlists, Subsonic-compatible servers, scrobbling and lyrics. ([Website](https://icanhazapps.d7.wtf/music)) — `Swift`
 - [IINA](https://github.com/iina/iina) - The modern video player for macOS. ([Website](https://iina.io)) — `Swift`
@@ -1600,7 +1600,8 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="productivity"/>
 
-### ⏱️ Productivity (348)
+### ⏱️ Productivity (349)
+- [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - Open-source automated time tracker that tracks how you spend time on your devices. ([Website](https://activitywatch.net)) — `Python`
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - Open source knowledge base combining docs, a whiteboard and databases. ([Website](https://affine.pro)) — `TypeScript`
 - [Agent Hive](https://github.com/ericwang915/agent-hive) - Runs coding-agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent) as a team, with schedules, review relays and a lead agent that hands out the work. — `JavaScript`
@@ -2392,7 +2393,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Glim](https://github.com/NeoPanic/Glim) - Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. ([Website](https://github.com/glimapp/glim)) — `Rust` `Swift`
 - [gopeed](https://github.com/GopeedLab/gopeed) - A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. ([Website](https://gopeed.com)) — `Go` `Dart`
 - [GrandPerspective](https://git.code.sf.net/p/grandperspectiv/source) - Small utility for visualizing disk usage using tree maps. ([Website](https://grandperspectiv.sourceforge.net)) — `Objective-C`
-- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `TypeScript` `Swift`
+- [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
 - [GravityNotch](https://github.com/adrielakak/GravityNotch) - Turns the MacBook notch into a Dynamic Island with system HUDs that work on macOS Tahoe, a lock screen player with synced lyrics, clipboard history, screen OCR and live Claude Code agent tracking. ([Website](https://adrielakak.github.io/GravityNotch/)) — `Swift`
 - [Gray](https://github.com/zenangst/Gray) - Pick between the light appearance and the dark appearance on a per-app basis with the click of a button ([Website](https://github.com/zenangst)) — `Swift`
 - [Gridfy](https://github.com/Slllava/gridfy) - Quickly calculate column widths and get correct results for your grid. — `JavaScript` `TypeScript`
@@ -2763,7 +2764,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [EXR Converter](https://github.com/derek-rein/exr-converter) - Desktop app and CLI for EXR to video and video to EXR conversion, built for VFX dailies, review exports, and plate round-trips, with OpenColorIO color management, camera RAW support, slates and burn-ins. ([Website](https://vfx.systems/exr-converter)) — `Python`
 - [Frame Player](https://github.com/risenxxx/frame-player) - Video player built on libmpv with seekbar previews, subtitle search matched to the release, torrent streaming, casting to Chromecast and DLNA televisions, and watching together in sync. ([Website](https://frameplayer.app)) — `Rust` `TypeScript`
 - [GNU Gatekeeper](https://github.com/willamowius/gnugk) - Video conferencing server for H.323 terminals. ([Website](https://www.gnugk.org)) — `C++`
-- [Grain](https://github.com/w3ltyyy/Grain) - Cinema for Mac, iPhone and iPad: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player. ([Website](https://grained.space)) — `Swift`
+- [Grain](https://github.com/w3ltyyy/Grain) - Cinema for Mac, iPhone and iPad: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player. ([Website](https://grained.space)) — `Swift` `Dart`
 - [Grip](https://github.com/bestboystudio/grip) - Screen recorder and editor that zooms where you click, smooths the cursor, and captions your voice on device. ([Website](https://bestboy.dev/grip)) — `TypeScript` `Rust` `Svelte`
 - [HandBrake](https://github.com/HandBrake/HandBrake) - HandBrake is a video transcoder available for Linux, Mac, and Windows. ([Website](https://handbrake.fr)) — `C` `C#` `Objective-C`
 - [Hongguo Drama](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
