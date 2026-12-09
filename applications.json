@@ -412,6 +412,23 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParsifalC/agy-switcher/main/docs/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/ParsifalC/agy-switcher",
+      "repo_url" : "https://github.com/ParsifalC/agy-switcher",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParsifalC/agy-switcher/main/docs/demo.svg"
+      ],
+      "short_description" : "Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls and transactional rollback.",
+      "title" : "agy-switcher"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
