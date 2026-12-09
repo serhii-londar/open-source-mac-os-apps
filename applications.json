@@ -17031,6 +17031,7 @@
       "title" : "Pixlift"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/pixtamer/id6831520622",
       "categories" : [
         "images"
       ],
@@ -17039,7 +17040,6 @@
         "swift"
       ],
       "official_site" : "https://sidhantsinha.com/apps/pixtamer",
-      "app_store_url" : "https://apps.apple.com/app/pixtamer/id6831520622",
       "repo_url" : "https://github.com/heysidhant/pixtamer",
       "screenshots" : [
         "https://raw.githubusercontent.com/heysidhant/pixtamer/main/docs/demo.gif",
