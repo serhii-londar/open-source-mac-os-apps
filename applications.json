@@ -22,7 +22,8 @@
       "categories" : [
         "utilities",
         "menubar",
-        "system"
+        "system",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/matthewrball/abendrot/main/assets/abendrot-icon.png",
       "languages" : [
@@ -31,7 +32,10 @@
       "official_site" : "https://abendrot.app",
       "repo_url" : "https://github.com/matthewrball/abendrot",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/matthewrball/abendrot/main/assets/abendrot-demo.gif",
+        "https://abendrot.app/og-image.png?v=9340d6810856",
+        "https://abendrot.app/assets/features/popover.webp",
+        "https://abendrot.app/assets/features/displays.webp"
       ],
       "short_description" : "Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset.",
       "title" : "Abendrot"
@@ -55,7 +59,8 @@
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/log.png",
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/pref.png",
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/image.png",
-        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png"
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png",
+        "https://lostsidedead.biz/acidcamosx/acimg.jpeg"
       ],
       "short_description" : "Acid Cam v2 for macOS distorts video to create art. ",
       "title" : "Acid.Cam.v2.OSX"
