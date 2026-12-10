@@ -18947,6 +18947,23 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/rpgp/master/crates/rpgp-gui/desktop/app.rpgp.rPGP-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://rpgp.app/",
+      "repo_url" : "https://github.com/jzbz/rpgp",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/rpgp/master/packaging/screenshots/01-main-window.png",
+        "https://raw.githubusercontent.com/jzbz/rpgp/master/packaging/screenshots/02-notepad.png"
+      ],
+      "short_description" : "OpenPGP certificate and key manager built with Rust, Sequoia PGP, and Slint, with smartcard support.",
+      "title" : "rPGP"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
