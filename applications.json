@@ -5615,6 +5615,24 @@
     {
       "categories" : [
         "utilities",
+        "menubar",
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/samuelsluiter-cyber/DualSenseMac/master/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/samuelsluiter-cyber/DualSenseMac",
+      "repo_url" : "https://github.com/samuelsluiter-cyber/DualSenseMac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/samuelsluiter-cyber/DualSenseMac/master/docs/app-screenshot.png"
+      ],
+      "short_description" : "Native macOS app for PS5 DualSense and DualShock 4 controllers with full Mac control, custom Adaptive Triggers, live Audio-to-Haptics over USB-C, and Wine/CrossOver support.",
+      "title" : "DualSenseMac"
+    },
+    {
+      "categories" : [
+        "utilities",
         "terminal",
         "system"
       ],
