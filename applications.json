@@ -21077,6 +21077,25 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/assets/icon.png",
+      "languages" : [
+        "javascript",
+        "objective_c"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/stagedeck/",
+      "repo_url" : "https://github.com/srdjankotarlic/stagedeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stage-deck-powerpoint-pdf-grid.webp",
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/powerpoint-presenter-view-display-routing.webp",
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/native-powerpoint-presenter-view.webp"
+      ],
+      "short_description" : "Cue desk for PowerPoint and PDF at live events, with fullscreen slides and Presenter View on separate displays.",
+      "title" : "StageDeck"
+    },
+    {
+      "categories" : [
         "notes"
       ],
       "icon_url" : "",
