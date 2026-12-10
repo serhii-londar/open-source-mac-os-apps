@@ -1604,6 +1604,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/azzurro/master/crates/azzurro-gui/desktop/blue.azzurro.Azzurro-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://azzurro.blue/",
+      "repo_url" : "https://github.com/jzbz/azzurro",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/azzurro/master/packaging/screenshots/01-now-playing.png",
+        "https://raw.githubusercontent.com/jzbz/azzurro/master/packaging/screenshots/02-home.png"
+      ],
+      "short_description" : "Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), written in Rust with Slint.",
+      "title" : "Azzurro"
+    },
+    {
+      "categories" : [
         "menubar",
         "system",
         "utilities"
