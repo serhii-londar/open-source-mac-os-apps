@@ -19104,6 +19104,25 @@
     },
     {
       "categories" : [
+        "security",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/Vjex/SafeLock",
+      "repo_url" : "https://github.com/Vjex/SafeLock",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Vjex/SafeLock/main/docs/images/welcome-banner.png",
+        "https://raw.githubusercontent.com/Vjex/SafeLock/main/docs/images/settings-slack-guard.png",
+        "https://raw.githubusercontent.com/Vjex/SafeLock/main/docs/images/settings-modes.png"
+      ],
+      "short_description" : "Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks.",
+      "title" : "Safe Lock"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
