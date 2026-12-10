@@ -17281,6 +17281,25 @@
     {
       "categories" : [
         "audio",
+        "player",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/icon.png",
+      "languages" : [
+        "rust",
+        "lua"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/velocityzen/Plays",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/windows.webp"
+      ],
+      "short_description" : "Video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own, with HDR and Dolby Vision, hardware decoding, streams, every kind of subtitle, and casting to Chromecast, DLNA and AirPlay.",
+      "title" : "Plays"
+    },
+    {
+      "categories" : [
+        "audio",
         "music",
         "menubar",
         "utilities"
