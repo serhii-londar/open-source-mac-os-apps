@@ -67,6 +67,23 @@
     },
     {
       "categories" : [
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/hugocomunica/activity-switchboard",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/screenshot-en.png"
+      ],
+      "short_description" : "Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control.",
+      "title" : "Activity Switchboard"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
