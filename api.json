@@ -1,7 +1,7 @@
 {
   "apps_by_category" : {
-    "ai" : 10,
-    "audio" : 114,
+    "ai" : 11,
+    "audio" : 115,
     "backup" : 11,
     "browser" : 26,
     "chat" : 23,
@@ -37,7 +37,7 @@
     "other" : 19,
     "player" : 8,
     "podcast" : 5,
-    "productivity" : 148,
+    "productivity" : 149,
     "screensaver" : 7,
     "security" : 21,
     "sharing-files" : 14,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-10T15:55:53Z",
-  "total_apps" : 1415,
+  "generated_at" : "2026-12-10T20:15:02Z",
+  "total_apps" : 1418,
   "total_categories" : 53
 }
