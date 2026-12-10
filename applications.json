@@ -2585,6 +2585,27 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/packages/browseros/resources/browserclaw/icons/mac/Assets.xcassets/AppIcon.appiconset/appicon_1024.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "python"
+      ],
+      "official_site" : "https://BrowserOS.com",
+      "repo_url" : "https://github.com/browseros-ai/BrowserOS",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/docs/images/readme/neo-in-action.gif",
+        "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/docs/images/readme/how-it-works.png"
+      ],
+      "short_description" : "🌐 The browser built for your agents.",
+      "title" : "BrowserOS"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
