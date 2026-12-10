@@ -17634,6 +17634,22 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://searchbrowser.app/search/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://searchbrowser.app",
+      "repo_url" : "https://github.com/driceroland/Search",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/driceroland/Search/main/.github/screenshot.png"
+      ],
+      "short_description" : "Small, fast and quiet WebKit browser for macOS with tabs down the left, a built-in ad blocker and reading mode.",
+      "title" : "Search"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "",
