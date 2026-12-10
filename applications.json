@@ -16894,6 +16894,24 @@
     },
     {
       "categories" : [
+        "music",
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/samuelsluiter-cyber/PianoFlow/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/samuelsluiter-cyber/PianoFlow",
+      "repo_url" : "https://github.com/samuelsluiter-cyber/PianoFlow",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/samuelsluiter-cyber/PianoFlow/main/docs/app-screenshot.png",
+        "https://raw.githubusercontent.com/samuelsluiter-cyber/PianoFlow/main/docs/sheet-music-preview.png"
+      ],
+      "short_description" : "Native SwiftUI piano learning app for macOS with real vector sheet music engraving, waterfall view, MIDI and acoustic microphone pitch detection, and a free Mutopia song catalog.",
+      "title" : "PianoFlow"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
