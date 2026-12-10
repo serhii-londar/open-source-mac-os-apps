@@ -19883,6 +19883,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://box.gatheon.com/icon/box.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://box.gatheon.com",
+      "repo_url" : "https://github.com/depthsky2016/shotbox",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/depthsky2016/shotbox/main/assets/menubar.png"
+      ],
+      "short_description" : "Menu bar screenshot tool that recognizes text on-device, so you can find any screenshot again by a word in it.",
+      "title" : "Shotbox"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ixiehao/ShotMap/main/website/assets/app-icon.png",
