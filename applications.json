@@ -23096,6 +23096,22 @@
       "categories" : [
         "menubar"
       ],
+      "icon_url" : "https://desktopgoods.app/media/icons/tuck.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://desktopgoods.app/apps/tuck",
+      "repo_url" : "https://github.com/dominik-meszaros/tuck",
+      "screenshots" : [
+        "https://desktopgoods.app/og/tuck.png"
+      ],
+      "short_description" : "Hides the menu bar icons you rarely need behind one thin divider, without asking for Screen Recording permission.",
+      "title" : "Tuck"
+    },
+    {
+      "categories" : [
+        "menubar"
+      ],
       "icon_url" : "https://tuckbar.com/icon.png",
       "languages" : [
         "swift"
