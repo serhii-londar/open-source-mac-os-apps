@@ -20127,6 +20127,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/chetanpujari5105/sidekick/main/desktop/build/icon.icns",
+      "languages" : [
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://sidekickapp.in/",
+      "repo_url" : "https://github.com/chetanpujari5105/sidekick",
+      "screenshots" : [
+        "https://substack-post-media.s3.amazonaws.com/public/images/5f53a232-6ec3-4521-8c2e-b31a3c9e4bda_2400x1192.jpeg"
+      ],
+      "short_description" : "Pairs an Android phone with a Mac over local Wi-Fi for file transfer, screen mirroring, and clipboard sharing.",
+      "title" : "Sidekick"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "",
