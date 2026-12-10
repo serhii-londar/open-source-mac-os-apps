@@ -11556,6 +11556,22 @@
     },
     {
       "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mark-yuken/LocationPilot/main/LocationPilot/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mark-yuken/LocationPilot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mark-yuken/LocationPilot/main/docs/screenshot.png"
+      ],
+      "short_description" : "Simulate your iPhone's GPS location and routes from your Mac using Xcode's devicectl.",
+      "title" : "LocationPilot"
+    },
+    {
+      "categories" : [
         "development",
         "development/ios--macos",
         "utilities"
