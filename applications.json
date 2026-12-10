@@ -14292,6 +14292,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/native-ai/apps/desktop/renderer/remote/public/icon-512.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://github.com/hejiaz/native-ai-coordinator",
+      "repo_url" : "https://github.com/hejiaz/native-ai-coordinator",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/docs/images/demo-desktop.gif",
+        "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/docs/images/demo-phone.gif"
+      ],
+      "short_description" : "Stop copy-pasting between your AI apps: a planner you pick hands whole sessions to ChatGPT, Claude, Gemini, Grok, Kimi, GLM, DeepSeek and coding agents, and passes results as files. No API keys.",
+      "title" : "Native AI Coordinator"
+    },
+    {
+      "categories" : [
         "video",
         "utilities"
       ],
