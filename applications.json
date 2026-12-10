@@ -10947,6 +10947,24 @@
     },
     {
       "categories" : [
+        "editors/markdown"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/abooodbah/leanmark/main/site/assets/leanmark-icon.png",
+      "languages" : [
+        "cpp",
+        "javascript"
+      ],
+      "official_site" : "https://abooodbah.github.io/leanmark/",
+      "repo_url" : "https://github.com/abooodbah/leanmark",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/abooodbah/leanmark/main/docs/images/leanmark-mermaid.png",
+        "https://raw.githubusercontent.com/abooodbah/leanmark/main/docs/images/leanmark-settings.png"
+      ],
+      "short_description" : "Read-only Markdown viewer that renders math and Mermaid diagrams offline and reloads when the file changes; the macOS build is a preview.",
+      "title" : "LeanMark"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
