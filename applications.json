@@ -20571,6 +20571,24 @@
     },
     {
       "categories" : [
+        "terminal",
+        "social-networking"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/massimodeluisa/socli/main/design/brand/icon-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://socli.sh",
+      "repo_url" : "https://github.com/massimodeluisa/socli",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/massimodeluisa/socli/main/design/brand/og-reader.png",
+        "https://raw.githubusercontent.com/massimodeluisa/socli/main/design/brand/og.png"
+      ],
+      "short_description" : "Thread-first terminal client for X, Bluesky, Mastodon, Threads and dev/null, with a full-screen reader and a demo feed that needs no account.",
+      "title" : "SoCLI"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
