@@ -11987,6 +11987,24 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/petterblaasmo/lun/main/plugins/lun/.claude-plugin/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://lunbrowser.com",
+      "repo_url" : "https://github.com/petterblaasmo/lun",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/petterblaasmo/lun/main/docs/images/hero-light.png",
+        "https://raw.githubusercontent.com/petterblaasmo/lun/main/docs/images/split-light.png"
+      ],
+      "short_description" : "Small, quiet browser built on WebKit, with tabs down the side, spaces, Split View, Chrome extensions and Arc import.",
+      "title" : "Lun"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/alin23/lunar/master/Lunar/Assets.xcassets/AppIcon.appiconset/1024.png",
