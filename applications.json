@@ -22441,6 +22441,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aonetimeusername/thrum/main/docs/media/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.2",
+      "official_site" : "https://nazaroff.studio/thrum",
+      "repo_url" : "https://github.com/aonetimeusername/thrum",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aonetimeusername/thrum/main/docs/media/hero-en.jpg",
+        "https://raw.githubusercontent.com/aonetimeusername/thrum/main/docs/media/panel-en-dark.png",
+        "https://raw.githubusercontent.com/aonetimeusername/thrum/main/docs/media/zones-en.png",
+        "https://raw.githubusercontent.com/aonetimeusername/thrum/main/docs/media/welcome-en-light.png"
+      ],
+      "short_description" : "Haptic feedback for the MacBook trackpad: a tick as you scroll, a detent as you pinch, a thump when a desktop swipe lands and a knock at the screen edge.",
+      "title" : "Thrum"
+    },
+    {
+      "categories" : [
         "mail",
         "chat"
       ],
