@@ -16578,6 +16578,24 @@
     },
     {
       "categories" : [
+        "video",
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/patina/master/packaging/icons/patina-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://patina.video/",
+      "repo_url" : "https://github.com/jzbz/patina",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/patina/master/docs/images/player.png",
+        "https://raw.githubusercontent.com/jzbz/patina/master/docs/images/jellyfin.png"
+      ],
+      "short_description" : "Media player powered by mpv with built-in Jellyfin and YouTube clients, written in Rust with Slint.",
+      "title" : "Patina"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "development"
       ],
