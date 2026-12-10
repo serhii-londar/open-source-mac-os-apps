@@ -22880,6 +22880,23 @@
     },
     {
       "categories" : [
+        "music"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/junaydirfan/trill",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/junaydirfan/trill/master/assets/readme/screen-library.svg",
+        "https://raw.githubusercontent.com/junaydirfan/trill/master/assets/readme/screen-foryou.svg"
+      ],
+      "short_description" : "A lean Spotify client for the terminal that plays through Spotify's own player, with synced lyrics, album art and suggestions worked out locally.",
+      "title" : "trill"
+    },
+    {
+      "categories" : [
         "productivity",
         "chat"
       ],
