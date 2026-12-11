@@ -4827,26 +4827,6 @@
     },
     {
       "categories" : [
-        "finder",
-        "productivity"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/NomaDamas/AutoRAG-app/main/build/icons/256x256.png",
-      "languages" : [
-        "typescript",
-        "rust"
-      ],
-      "official_site" : "https://dazziapp.com",
-      "repo_url" : "https://github.com/NomaDamas/AutoRAG-app",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/NomaDamas/AutoRAG-app/main/assets/screens/finder-list.webp",
-        "https://raw.githubusercontent.com/NomaDamas/AutoRAG-app/main/assets/screens/ask.webp"
-      ],
-      "short_description" : "AI file manager that searches inside documents, chats and mail and answers with cited sources.",
-      "source_available" : true,
-      "title" : "Dazzi"
-    },
-    {
-      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/images/logo.png",
