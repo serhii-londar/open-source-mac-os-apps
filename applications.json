@@ -17170,6 +17170,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/JaTochNietDan/pipmark/main/site/icon.svg",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://pipmark.io",
+      "repo_url" : "https://github.com/JaTochNietDan/pipmark",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/JaTochNietDan/pipmark/main/site/settings.png"
+      ],
+      "short_description" : "Displays notification badge counts from selected apps in the macOS menu bar, individually or in groups.",
+      "title" : "Pipmark"
+    },
+    {
+      "categories" : [
         "audio",
         "music",
         "menubar"
