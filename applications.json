@@ -19047,6 +19047,22 @@
     },
     {
       "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rmuxapp/rmux/main/docs/brand/rmux.svg",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://rmux.app",
+      "repo_url" : "https://github.com/rmuxapp/rmux",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rmuxapp/rmux/main/docs/images/rmux.png"
+      ],
+      "short_description" : "Terminal workspace that organizes Ghostty terminals by project, with split panes and keyboard navigation.",
+      "title" : "rmux"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "",
