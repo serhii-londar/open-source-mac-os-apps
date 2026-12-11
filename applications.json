@@ -4716,6 +4716,23 @@
       "title" : "Dao Browser"
     },
     {
+      "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Optimas-p/darklid/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/Optimas-p/darklid",
+      "repo_url" : "https://github.com/Optimas-p/darklid",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Keeps a MacBook awake with the lid closed while turning the built-in display off, with thermal and low-battery cutoff.",
+      "title" : "Darklid"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/app/dartpdf/id6780083686?platform=mac",
       "categories" : [
         "editors",
