@@ -6847,6 +6847,25 @@
     },
     {
       "categories" : [
+        "notes",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/inchigor/flow-notes/main/macos/public/flow-notes.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://inchigor.com/flow-notes/",
+      "repo_url" : "https://github.com/inchigor/flow-notes",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/inchigor/flow-notes/main/docs/macos/screenshots/main.jpg",
+        "https://raw.githubusercontent.com/inchigor/flow-notes/main/docs/macos/screenshots/quick-capture.jpg"
+      ],
+      "short_description" : "Local-first notes in a chat with yourself, with optional end-to-end encrypted sync between macOS and Android.",
+      "title" : "Flow Notes"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
