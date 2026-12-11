@@ -24095,6 +24095,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/gug007/voice-to-text/main/website/public/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://voicetotext.cc",
+      "repo_url" : "https://github.com/gug007/voice-to-text",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/gug007/voice-to-text/main/assets/demo.gif"
+      ],
+      "short_description" : "Dictation app that pastes what you say into any app with Option+Space, transcribed on the Mac with Parakeet or Whisper, and records meetings with system audio and no bot.",
+      "title" : "VoiceToText"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
