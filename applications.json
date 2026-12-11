@@ -5432,6 +5432,25 @@
     {
       "categories" : [
         "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mertdurukan/docklane/524438f1b3209e16f2dd913a013646cba54ffce4/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mertdurukan/docklane",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mertdurukan/docklane/524438f1b3209e16f2dd913a013646cba54ffce4/docs/screenshots/hero.png",
+        "https://raw.githubusercontent.com/mertdurukan/docklane/524438f1b3209e16f2dd913a013646cba54ffce4/docs/screenshots/switcher.png"
+      ],
+      "short_description" : "Menu bar app with live thumbnails of every window on every desktop and a Command-Tab window switcher.",
+      "title" : "Docklane"
+    },
+    {
+      "categories" : [
+        "window-management",
         "productivity",
         "menubar",
         "utilities"
