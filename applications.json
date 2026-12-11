@@ -8279,6 +8279,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/zalewskigrzegorz/gzyms/main/assets/readme/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://gzyms.dev",
+      "repo_url" : "https://github.com/zalewskigrzegorz/gzyms",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zalewskigrzegorz/gzyms/main/assets/readme/banner.png",
+        "https://gzyms.dev/demo.jpg"
+      ],
+      "short_description" : "Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze.",
+      "title" : "Gzyms"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities"
