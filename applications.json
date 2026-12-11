@@ -13472,6 +13472,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/migsilva89/miolo/main/.github/assets/app-icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://mioloai.com",
+      "repo_url" : "https://github.com/migsilva89/miolo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/migsilva89/miolo/main/.github/assets/miolo-board.png"
+      ],
+      "short_description" : "Runs your personal AI bots in spaces, each with a Board you can see and click. Bots ask before they act and can use your Claude or ChatGPT plan.",
+      "title" : "Miolo"
+    },
+    {
+      "categories" : [
         "development",
         "development/ios--macos"
       ],
