@@ -13735,6 +13735,27 @@
       "title" : "Mooziac"
     },
     {
+      "categories": [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/emperorduck88/MortisBox/main/public/logo.png",
+      "languages": [
+        "Rust",
+        "Swift",
+        "TypeScript",
+        "Vue"
+      ],
+      "official_site": "https://emperorduck88.github.io/MortisBox/",
+      "repo_url": "https://github.com/emperorduck88/MortisBox",
+      "screenshots": [
+        "https://raw.githubusercontent.com/emperorduck88/MortisBox/main/docs/assets/demo-screenshot-ocr.gif",
+        "https://raw.githubusercontent.com/emperorduck88/MortisBox/main/docs/assets/demo-video-editor.gif"
+      ],
+      "short_description": "Lightweight (~4MB), offline-first desktop toolbox with screenshot, pin, native Apple Vision OCR, high-FPS ScreenCaptureKit recording, multi-track video editor, clipboard history, notes, and reminders.",
+      "title": "MortisBox"
+    },
+    {
       "categories" : [
         "utilities"
       ],
