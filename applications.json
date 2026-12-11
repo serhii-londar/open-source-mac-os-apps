@@ -16594,6 +16594,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://paste-it.app/apple-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://paste-it.app",
+      "repo_url" : "https://github.com/yipeng-git/paste-it",
+      "screenshots" : [
+        "https://paste-it.app/images/blog/roundup-paste-it-0-2-11-timeline.png",
+        "https://paste-it.app/images/blog/roundup-paste-it-0-2-11-ocr.png"
+      ],
+      "short_description" : "Local-first clipboard manager with visual cards, screenshot OCR search, custom folders, Paste Stack, and a read-only local MCP server.",
+      "title" : "Paste It!"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sindresorhus/Pasteboard-Viewer/3ab9545e24050a0ca60ab102e9c303345af8da10/Stuff/AppIcon.png",
