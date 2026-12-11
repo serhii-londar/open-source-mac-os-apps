@@ -23647,6 +23647,16 @@
       "title" : "Usagebar"
     },
     {
+            "categories" : ["menubar", "development"],
+            "icon_url" : "https://david-cohen974.github.io/usage-beacon/assets/app-icon.png",
+            "languages" : ["swift"],
+            "official_site" : "https://david-cohen974.github.io/usage-beacon/",
+            "repo_url" : "https://github.com/David-Cohen974/usage-beacon",
+            "screenshots" : ["https://david-cohen974.github.io/usage-beacon/assets/usagebeacon-mac-workspace.png"],
+            "short_description" : "Native macOS menu bar app with widgets and a floating overlay for Claude, Codex and Cursor usage limits and budgets.",
+            "title" : "UsageBeacon"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/us/app/utm-virtual-machines/id1538878817",
       "categories" : [
         "development",
