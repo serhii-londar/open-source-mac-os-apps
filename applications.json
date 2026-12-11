@@ -1366,6 +1366,22 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://github.com/AI-Labz-AI/atlas-care-core",
+      "repo_url" : "https://github.com/AI-Labz-AI/atlas-care-core",
+      "screenshots" : [],
+      "short_description" : "Read-only macOS command-line tool that explains CPU, memory pressure, swap, and storage when a Mac feels slow. It does not change the Mac.",
+      "title" : "Atlas Care Core"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://raw.githubusercontent.com/attaswift/Attabench/master/Attabench/Assets.xcassets/AppIcon.appiconset/AppIcon512.png",
