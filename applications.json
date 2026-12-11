@@ -10264,6 +10264,23 @@
     },
     {
       "categories" : [
+        "other"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/oslsliams/desktop-pet/main/docs/logo/logo-512.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://unseeninteractive.org/projects/kile",
+      "repo_url" : "https://github.com/oslsliams/desktop-pet",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/oslsliams/desktop-pet/main/docs/media/kile-parkour-run.gif",
+        "https://raw.githubusercontent.com/oslsliams/desktop-pet/main/docs/media/kile-outfit-lineup.png"
+      ],
+      "short_description" : "Desktop pet that walks across your windows, converts and compresses files you drop on it, and learns new file tricks from plain-English sentences. Works offline.",
+      "title" : "Kile"
+    },
+    {
+      "categories" : [
         "utilities",
         "terminal"
       ],
