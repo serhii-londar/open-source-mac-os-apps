@@ -15077,6 +15077,23 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://nudgeline.web.app/assets/nudgeline/app-icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://nudgeline.web.app/en",
+      "repo_url" : "https://github.com/rareram/NudgeLine",
+      "screenshots" : [
+        "https://nudgeline.web.app/assets/nudgeline/og-en.png"
+      ],
+      "short_description" : "Native macOS screen-edge timeline bar for today's calendar events, Apple Reminders, and one-click meeting links.",
+      "title" : "NudgeLine"
+    },
+    {
+      "categories" : [
         "graphics"
       ],
       "icon_url" : "https://raw.githubusercontent.com/cartesiancs/nugget-app/refs/heads/main/assets/icons/png/512x512.png",
