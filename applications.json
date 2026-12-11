@@ -1796,6 +1796,23 @@
     {
       "categories" : [
         "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://baton.kurnaz.dev/img/favicon.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://baton.kurnaz.dev",
+      "repo_url" : "https://github.com/DogukanK/baton",
+      "screenshots" : [
+        "https://baton.kurnaz.dev/img/menu.webp"
+      ],
+      "short_description" : "Menu bar app and CLI that moves Claude Code and Claude Desktop to your other Claude account when one reaches its usage limit, without restarting the session.",
+      "title" : "baton"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/qu1ncky/BatteryTray/main/docs/icon.png",
