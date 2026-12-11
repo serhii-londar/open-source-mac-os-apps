@@ -22934,6 +22934,26 @@
     },
     {
       "categories" : [
+        "touch-bar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Genesius001/touchbar-layers/main/docs/icon.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://github.com/Genesius001/touchbar-layers",
+      "repo_url" : "https://github.com/Genesius001/touchbar-layers",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Genesius001/touchbar-layers/main/docs/screens/touchbar-photo-wide.jpg",
+        "https://raw.githubusercontent.com/Genesius001/touchbar-layers/main/docs/screens/ai.png",
+        "https://raw.githubusercontent.com/Genesius001/touchbar-layers/main/docs/screens/status.png"
+      ],
+      "short_description" : "Shows Claude and Codex usage limits with reset times on the MacBook Pro Touch Bar, plus status, app dock and stock layers switched with Fn.",
+      "title" : "TouchBar Layers"
+    },
+    {
+      "categories" : [
         "development",
         "menubar",
         "social-networking"
