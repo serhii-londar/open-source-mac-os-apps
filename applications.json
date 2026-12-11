@@ -14468,6 +14468,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "music",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rzru/nightingale/master/client/src/assets/images/logo_square.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://nightingale.cafe",
+      "repo_url" : "https://github.com/rzru/nightingale",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rzru/nightingale/master/site/src/content/docs/docs/images/playback.png",
+        "https://raw.githubusercontent.com/rzru/nightingale/master/site/src/content/docs/docs/images/library.png"
+      ],
+      "short_description" : "Turns songs from your own music library into karaoke with stem separation, timed lyrics and pitch scoring.",
+      "title" : "Nightingale"
+    },
+    {
+      "categories" : [
         "keyboard",
         "utilities"
       ],
