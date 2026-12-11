@@ -53,7 +53,7 @@ func generateHeader(totalApps: Int, categoriesCount: Int, languageStats: [String
   <a href="#utilities">Utilities</a>
 </p>
 
-List of awesome open source applications for macOS. This list contains a lot of native, and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to [contribute](CONTRIBUTING.md) to the list, any suggestions are welcome!
+List of awesome open source applications for macOS. This list contains a lot of native and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to [contribute](CONTRIBUTING.md) to the list, any suggestions are welcome!
 
 To receive all new or popular applications you can join our [telegram channel](https://t.me/opensourcemacosapps).
 
