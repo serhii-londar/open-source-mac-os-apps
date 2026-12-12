@@ -9591,6 +9591,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/LingyiChen-AI/JadeAI/main/public/logo-icon.svg",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://jadeai.cturing.cn/",
+      "repo_url" : "https://github.com/LingyiChen-AI/JadeAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/LingyiChen-AI/JadeAI/main/images/resume-edit.png",
+        "https://raw.githubusercontent.com/LingyiChen-AI/JadeAI/main/images/template-list.png"
+      ],
+      "short_description" : "Local-first AI resume builder and mock interviewer with 50+ drag-and-drop templates, PDF/image resume parsing, JD ATS match analysis, and watermark-free PDF/Word export.",
+      "title" : "JadeAI"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
