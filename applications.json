@@ -13490,6 +13490,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sopitz/MirrorAct/main/docs/icon.png",
+      "languages" : [
+        "swift",
+        "c"
+      ],
+      "official_site" : "https://mirroract.com",
+      "repo_url" : "https://github.com/sopitz/MirrorAct",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sopitz/MirrorAct/main/docs/mirror.jpg",
+        "https://raw.githubusercontent.com/sopitz/MirrorAct/main/docs/android.jpg",
+        "https://raw.githubusercontent.com/sopitz/MirrorAct/main/docs/menu-bar.jpg"
+      ],
+      "short_description" : "Mirror, frame and record an iPhone, iPad or Android phone over a cable or wirelessly, with screenshots, screen recordings and a presentation mode.",
+      "title" : "MirrorAct"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/az-13/mirrorcord/main/docs/icon.png",
