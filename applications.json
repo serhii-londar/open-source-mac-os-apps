@@ -15520,6 +15520,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/coreyhaines31/onhand/v1.6.0/site/public/on-hand-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://onhandformac.com",
+      "repo_url" : "https://github.com/coreyhaines31/onhand",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/coreyhaines31/onhand/v1.6.0/docs/images/history.png",
+        "https://raw.githubusercontent.com/coreyhaines31/onhand/v1.6.0/docs/images/pinboards.png"
+      ],
+      "short_description" : "Clipboard manager that keeps copied text, links, and images searchable, including text inside screenshots, with a CLI for scripts.",
+      "title" : "On Hand"
+    },
+    {
+      "categories" : [
         "chat",
         "menubar"
       ],
