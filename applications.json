@@ -7873,6 +7873,22 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Vatsal057/Glide/main/assets/icon_source.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/Vatsal057/Glide",
+      "repo_url" : "https://github.com/Vatsal057/Glide",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Free, lightweight trackpad gestures, physical edge sliders, TrackPoint mode, and global shortcuts for macOS.",
+      "title" : "Glide"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/nirlotan/GlideDeck/main/assets/icon/glidedeck-256.png",
