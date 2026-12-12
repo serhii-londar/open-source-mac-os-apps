@@ -10618,6 +10618,24 @@
     },
     {
       "categories" : [
+        "video",
+        "backup"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/manjunani/kshan/main/docs/images/kshan-icon.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/manjunani/kshan",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Import, back up with SHA-256 verification, export and stream footage from action cameras and drones, with full USB-C control for GoPro.",
+      "title" : "Kshan"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "",
