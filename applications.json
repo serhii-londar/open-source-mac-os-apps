@@ -19521,6 +19521,26 @@
     },
     {
       "categories" : [
+        "video",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bubble-wu/screen2gif/main/native/Resources/AppIcon.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://github.com/bubble-wu/screen2gif",
+      "repo_url" : "https://github.com/bubble-wu/screen2gif",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/bubble-wu/screen2gif/main/docs/demo/keyframe-mode.gif",
+        "https://raw.githubusercontent.com/bubble-wu/screen2gif/main/docs/demo/smooth-mode.gif"
+      ],
+      "short_description" : "Menu bar app and CLI that record the screen and export a GIF. Keyframe mode keeps changed frames, shortens pauses and auto-crops; smooth mode (beta) follows the cursor with zoom and also writes an MP4.",
+      "title" : "screen2gif"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar",
         "utilities"
