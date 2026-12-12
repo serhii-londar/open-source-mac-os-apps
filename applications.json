@@ -8881,6 +8881,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/LingyiChen-AI/huiyi/main/assets/icon.svg",
+      "languages" : [
+        "c_sharp",
+        "swift"
+      ],
+      "official_site" : "https://huiyi.cturing.cn/",
+      "repo_url" : "https://github.com/LingyiChen-AI/huiyi",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/LingyiChen-AI/huiyi/main/docs/images/mac-main.png",
+        "https://raw.githubusercontent.com/LingyiChen-AI/huiyi/main/docs/images/mac-panel.png"
+      ],
+      "short_description" : "Local-first AI meeting assistant with driver-free Core Audio capture, offline 99-language transcription, live bilingual captions, speaker diarization, AI notes, and push-to-talk interpretation.",
+      "title" : "HuiYi"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
