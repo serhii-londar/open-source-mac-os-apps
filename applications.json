@@ -18189,6 +18189,22 @@
     },
     {
       "categories" : [
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/choudharyjayesh668/QuickQuit/main/QuickQuit.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.quickquit.site/",
+      "repo_url" : "https://github.com/choudharyjayesh668/QuickQuit",
+      "screenshots" : [
+        "https://www.quickquit.site/media/compact.webp"
+      ],
+      "short_description" : "Asks all open Dock apps to quit with Control+Shift+Q, keeping the apps you choose open and never force quitting.",
+      "title" : "QuickQuit"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
