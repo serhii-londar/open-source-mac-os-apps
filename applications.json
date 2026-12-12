@@ -22284,6 +22284,23 @@
     },
     {
       "categories" : [
+        "editors/text",
+        "editors/markdown"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nks-hub/textida/main/src/NksHub.Textida.App/Assets/textida-256.png",
+      "languages" : [
+        "c_sharp"
+      ],
+      "official_site" : "https://textida.nks-hub.cz/en/",
+      "repo_url" : "https://github.com/nks-hub/textida",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nks-hub/textida/main/assets/screenshots/markdown-editing.png"
+      ],
+      "short_description" : "Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview.",
+      "title" : "Textida"
+    },
+    {
+      "categories" : [
         "editors/text"
       ],
       "icon_url" : "",
