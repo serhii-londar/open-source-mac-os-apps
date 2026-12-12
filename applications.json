@@ -21860,6 +21860,24 @@
     },
     {
       "categories" : [
+        "database"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/TabularisDB/tabularis/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://tabularis.dev",
+      "repo_url" : "https://github.com/TabularisDB/tabularis",
+      "screenshots" : [
+        "https://tabularis.dev/img/overview.png",
+        "https://tabularis.dev/img/tabularis-explain-diagram-view.png"
+      ],
+      "short_description" : "SQL client for MySQL/MariaDB, PostgreSQL and SQLite, with driver plugins for more databases, SQL notebooks and visual EXPLAIN.",
+      "title" : "Tabularis"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "system"
