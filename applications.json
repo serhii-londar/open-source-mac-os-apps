@@ -14772,6 +14772,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sinqanz/notch-island/main/docs/images/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sinqanz.github.io/notch-island/",
+      "repo_url" : "https://github.com/sinqanz/notch-island",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sinqanz/notch-island/main/docs/images/hero-light.png",
+        "https://raw.githubusercontent.com/sinqanz/notch-island/main/docs/images/demo.gif"
+      ],
+      "short_description" : "A MacBook Pro-style notch for Macs that don't have one, with a music player that springs open on hover.",
+      "title" : "Notch Island"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
