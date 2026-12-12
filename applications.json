@@ -12134,6 +12134,24 @@
     },
     {
       "categories" : [
+        "music",
+        "wallpaper",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/a6h15hek/lyricwall/master/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/a6h15hek/lyricwall",
+      "repo_url" : "https://github.com/a6h15hek/lyricwall",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/a6h15hek/lyricwall/master/docs/screenshot.jpg"
+      ],
+      "short_description" : "Synced lyrics for whatever you play (YouTube in Chrome, Spotify, Apple Music), rolling on your wallpaper, made for ultrawide monitors.",
+      "title" : "LyricWall"
+    },
+    {
+      "categories" : [
         "audio",
         "music",
         "menubar"
