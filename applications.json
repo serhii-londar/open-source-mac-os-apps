@@ -5045,6 +5045,27 @@
     },
     {
       "categories" : [
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Osama-Yusuf/devdock/271cdc33f93655049ca2dbe013af964dc99d21d0/assets/icon.png",
+      "languages" : [
+        "rust",
+        "javascript",
+        "swift",
+        "go"
+      ],
+      "macos_version" : "13.0",
+      "official_site" : "https://github.com/Osama-Yusuf/devdock",
+      "repo_url" : "https://github.com/Osama-Yusuf/devdock",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Osama-Yusuf/devdock/271cdc33f93655049ca2dbe013af964dc99d21d0/docs/ports.png",
+        "https://raw.githubusercontent.com/Osama-Yusuf/devdock/271cdc33f93655049ca2dbe013af964dc99d21d0/docs/demo.gif"
+      ],
+      "short_description" : "Shows which projects and terminal sessions own the dev servers running on your Mac.",
+      "title" : "DevDock"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
