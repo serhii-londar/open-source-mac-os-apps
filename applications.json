@@ -3634,6 +3634,26 @@
         "menubar",
         "security"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/mordamax/clipsa/master/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://clipsa.dev",
+      "repo_url" : "https://github.com/mordamax/clipsa",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mordamax/clipsa/master/site/assets/app-picker.webp",
+        "https://raw.githubusercontent.com/mordamax/clipsa/master/site/assets/app-history.webp"
+      ],
+      "short_description" : "Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets.",
+      "title" : "Clipsa"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "menubar",
+        "security"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/ypankovych/clipward/main/docs/logo.png",
       "languages" : [
         "swift"
