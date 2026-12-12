@@ -14,7 +14,7 @@
   <p>
     <img src="https://img.shields.io/badge/Total%20Apps-1418-blue" alt="Total Apps"/>
     <img src="https://img.shields.io/badge/Categories-53-green" alt="Categories"/>
-    <img src="https://img.shields.io/badge/Last%20Updated-December%2011,%202026-orange" alt="Last Updated"/>
+    <img src="https://img.shields.io/badge/Last%20Updated-December%2012,%202026-orange" alt="Last Updated"/>
   </p>
 </div>
 
