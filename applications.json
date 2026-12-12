@@ -11286,6 +11286,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "video"
+      ],
+      "icon_url" : "https://listenbox.app/favicon.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://listenbox.app",
+      "repo_url" : "https://github.com/listenbox/client",
+      "screenshots" : [
+        "https://listenbox.app/assets/social-47b4e6e325bd0a74-ClfdJ-WT.png"
+      ],
+      "short_description" : "Native macOS desktop app and CLI for audio and video podcast hosting, with automatic YouTube-to-podcast syncing and RSS feed publishing.",
+      "title" : "Listenbox"
+    },
+    {
+      "categories" : [
         "editors",
         "editors/text"
       ],
