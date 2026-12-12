@@ -14789,6 +14789,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://dark-shaun.github.io/NotchStudio/assets/img/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://dark-shaun.github.io/NotchStudio/",
+      "repo_url" : "https://github.com/Dark-Shaun/NotchStudio",
+      "screenshots" : [
+        "https://dark-shaun.github.io/NotchStudio/assets/img/hero.png",
+        "https://dark-shaun.github.io/NotchStudio/assets/img/editor.png"
+      ],
+      "short_description" : "Design your own MacBook notch island by dragging in widgets like a focus timer, Now Playing and your next meeting, then publish it to the real notch.",
+      "title" : "Notch Studio"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
