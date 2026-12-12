@@ -17460,6 +17460,28 @@
     },
     {
       "categories" : [
+        "ai",
+        "audio",
+        "notes",
+        "podcast"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/apps/ios/PodLocal/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://podlocal.madvincent.app/",
+      "repo_url" : "https://github.com/JinghaoZhao/podlocal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/webui-reader.png",
+        "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/webui-ask.png",
+        "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/webui-dark.png"
+      ],
+      "short_description" : "Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export.",
+      "title" : "PodLocal"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
