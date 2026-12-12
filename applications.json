@@ -11286,6 +11286,22 @@
     },
     {
       "categories" : [
+        "podcast"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/listenjar/app/master/resources/icon.png",
+      "languages" : [
+        "dart"
+      ],
+      "official_site" : "https://listenjar.com/",
+      "repo_url" : "https://github.com/listenjar/app",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/listenjar/app/master/resources/screenshot.webp"
+      ],
+      "short_description" : "A podcast app that plays YouTube too. Every podcast and any YouTube video play free, with chapters, transcripts, and a sleep timer.",
+      "title" : "Listenjar"
+    },
+    {
+      "categories" : [
         "editors",
         "editors/text"
       ],
