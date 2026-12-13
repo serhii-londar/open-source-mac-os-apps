@@ -22266,6 +22266,26 @@
     },
     {
       "categories" : [
+        "development",
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ldakhoa/tether/main/App/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://khoale.space/apps/tether/",
+      "repo_url" : "https://github.com/ldakhoa/tether",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ldakhoa/tether/main/App/Screenshots/main-dark.png",
+        "https://raw.githubusercontent.com/ldakhoa/tether/main/App/Screenshots/inspector-network-dark.png",
+        "https://raw.githubusercontent.com/ldakhoa/tether/main/App/Screenshots/view-inspector-dark.png"
+      ],
+      "short_description" : "The all-in-one device app for mobile developers: mirror and control iOS simulators, iPhones, iPads and Android devices in one window, with logs, network capture and a view inspector, and hand the same devices to coding agents through an MCP server and a CLI.",
+      "title" : "Tether"
+    },
+    {
+      "categories" : [
         "images",
         "menubar",
         "utilities"
