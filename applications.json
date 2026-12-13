@@ -2734,6 +2734,23 @@
     },
     {
       "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://q1ngsong.github.io/Cabinet/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "27.0",
+      "official_site" : "https://q1ngsong.github.io/Cabinet/",
+      "repo_url" : "https://github.com/Q1ngSong/Cabinet",
+      "screenshots" : [
+        "https://q1ngsong.github.io/Cabinet/assets/images/cabinet-demo-en.png"
+      ],
+      "short_description" : "Give your menu bar a little cabinet. The icons you need to keep an eye on stay right on top. Tuck the rest away. One drawer for work, one for music, one for games. When the day changes pace, pull open another drawer. A new set of icons comes into view. Your menu bar, simple and quiet again. Apple silicon only.",
+      "title" : "Cabinet"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
