@@ -10629,7 +10629,10 @@
       "official_site" : "",
       "repo_url" : "https://github.com/manjunani/kshan",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/manjunani/kshan/main/docs/images/library.png",
+        "https://raw.githubusercontent.com/manjunani/kshan/main/docs/images/agents.png",
+        "https://raw.githubusercontent.com/manjunani/kshan/main/docs/images/backup.png",
+        "https://raw.githubusercontent.com/manjunani/kshan/main/docs/images/settings.png"
       ],
       "short_description" : "Import, back up with SHA-256 verification, export and stream footage from action cameras and drones, with full USB-C control for GoPro.",
       "title" : "Kshan"
