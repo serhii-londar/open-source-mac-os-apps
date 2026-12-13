@@ -7233,6 +7233,22 @@
     },
     {
       "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/0x000NULL/fruit-basket-launcher/main/assets/fruit-basket-icon-128.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://projects.ethanaldrich.net/fruit-basket/",
+      "repo_url" : "https://github.com/0x000NULL/fruit-basket-launcher",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Installs, updates and starts the Fruit Basket emulators (GBA, NES, SNES, N64, PS1, DS, PSP and more) from one game library, with signed updates and a couch mode for controllers.",
+      "title" : "Fruit Basket"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/gitlares/fs-pdf-compressor/main/assets/PDFCompresor.png",
