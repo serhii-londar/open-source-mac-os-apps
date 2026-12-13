@@ -6443,6 +6443,25 @@
     },
     {
       "categories" : [
+        "ide",
+        "editors",
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/docs/design/assets/ferris-idea-app-icon-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://damiendrash.github.io/ferris-idea/",
+      "repo_url" : "https://github.com/DamienDrash/ferris-idea",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/docs/images/shot-1-hero-dark.png",
+        "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/docs/images/shot-2-database.png"
+      ],
+      "short_description" : "Rust-native IDE for code and databases whose operations are also available as MCP tools for AI agents.",
+      "title" : "Ferris IDEA"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
