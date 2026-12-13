@@ -16649,6 +16649,26 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://pasteslip.com/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://pasteslip.com/",
+      "repo_url" : "https://github.com/pabloiocom/pasteslip",
+      "screenshots" : [
+        "https://pasteslip.com/media/history.jpg",
+        "https://pasteslip.com/media/together.jpg",
+        "https://pasteslip.com/media/kyoto.jpg"
+      ],
+      "short_description" : "Search clipboard history and text inside screenshots, combine clips in order, and redact a copy of an image.",
+      "title" : "PasteSlip"
+    },
+    {
+      "categories" : [
         "video",
         "audio"
       ],
