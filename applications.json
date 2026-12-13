@@ -18007,12 +18007,15 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://github.com/alexandryasukaitisss-cmd/purrcore",
-      "repo_url" : "https://github.com/alexandryasukaitisss-cmd/purrcore",
+      "official_site" : "https://github.com/aliaksandryasiukatsis/purrcore",
+      "repo_url" : "https://github.com/aliaksandryasiukatsis/purrcore",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/aliaksandryasiukatsis/purrcore/main/docs/screenshots/menu-panel.png",
+        "https://raw.githubusercontent.com/aliaksandryasiukatsis/purrcore/main/docs/screenshots/hardware.png",
+        "https://raw.githubusercontent.com/aliaksandryasiukatsis/purrcore/main/docs/screenshots/hardware-usbc.png",
+        "https://raw.githubusercontent.com/aliaksandryasiukatsis/purrcore/main/docs/screenshots/pet-studio.png"
       ],
-      "short_description" : "Lightweight native macOS menu bar CPU, RAM, and per-core monitor with an animated running cat and zero idle wakeups.",
+      "short_description" : "Lightweight menu bar monitor that animates your own pet to reflect CPU load and tracks GPU usage, RAM, swap, and SSD health.",
       "title" : "PurrCore"
     },
     {
