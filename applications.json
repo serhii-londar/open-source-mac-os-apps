@@ -8914,6 +8914,25 @@
     },
     {
       "categories" : [
+        "mail",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/daedlock/hyperbox/main/crates/desktop/data/icons/hicolor/256x256/apps/email.hyperbox.Hyperbox.png",
+      "languages" : [
+        "rust",
+        "qml"
+      ],
+      "official_site" : "https://hyperbox.email",
+      "repo_url" : "https://github.com/daedlock/hyperbox",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-inbox.png",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-calendar.png"
+      ],
+      "short_description" : "Email and calendar client with a Rust core and a Qt/QML interface, offline search and HTML mail drawn without a web view.",
+      "title" : "Hyperbox"
+    },
+    {
+      "categories" : [
         "keyboard",
         "utilities"
       ],
