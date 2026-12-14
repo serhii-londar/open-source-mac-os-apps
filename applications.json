@@ -15710,6 +15710,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/CopilotKit/OpenBot/main/app/src/assets/openbot-logo.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://open.bot",
+      "repo_url" : "https://github.com/CopilotKit/OpenBot",
+      "screenshots" : [
+        "https://open.bot/opengraph-image.png"
+      ],
+      "short_description" : "Workspace for AI coworkers that each get their own computer and browser, with your choice of models, agents and MCP tools.",
+      "title" : "OpenBot by CopilotKit"
+    },
+    {
+      "categories" : [
         "video",
         "subtitles"
       ],
