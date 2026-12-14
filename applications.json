@@ -2980,6 +2980,25 @@
     },
     {
       "categories" : [
+        "other"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SenseiIssei/Caruspex/main/app/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://senseiissei.github.io/Caruspex/",
+      "repo_url" : "https://github.com/SenseiIssei/Caruspex",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SenseiIssei/Caruspex/main/docs/screenshot-overview.png",
+        "https://raw.githubusercontent.com/SenseiIssei/Caruspex/main/docs/screenshot-faults.png",
+        "https://raw.githubusercontent.com/SenseiIssei/Caruspex/main/docs/screenshot-ecus.png"
+      ],
+      "short_description" : "Car diagnostics over OBD-II, UDS and K-Line: reads and clears fault codes and shows live data from every control unit, with ELM327, J2534, KKL, BMW ENET and DoIP adapters.",
+      "title" : "Caruspex"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/mipstian/catch/main/Resources/App/Assets.xcassets/AppIcon.appiconset/icon-mac1024.png",
