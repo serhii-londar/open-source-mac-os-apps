@@ -19970,6 +19970,23 @@
     },
     {
       "categories" : [
+        "terminal",
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/shareefsakk2/shellleap/master/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://shellleap.com",
+      "repo_url" : "https://github.com/shareefsakk2/shellleap",
+      "screenshots" : [
+        "https://shellleap.com/media/shellleap-ssh-sftp-client.webp"
+      ],
+      "short_description" : "SSH and SFTP client with saved hosts, tabs, split panes, jump hosts, port forwarding and a local encrypted vault, with optional AI help and agent access that never hands over your keys.",
+      "title" : "ShellLeap"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "https://raw.githubusercontent.com/fikovnik/ShiftIt/develop/artwork/ShiftIt.png",
