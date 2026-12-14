@@ -17412,6 +17412,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://retromadee.github.io/assets/icon-plugin-organizer.png",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "https://retromadee.github.io",
+      "repo_url" : "https://github.com/Retromadee/plugin-organizer",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Retromadee/plugin-organizer/main/docs/screenshot.png"
+      ],
+      "short_description" : "Sorts FL Studio's plugin list into folders by category and manufacturer, and shows which plugins your songs use.",
+      "title" : "Plugin Organizer"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Piero24/PlugNPlayMac/main/.github/image/logo.png",
