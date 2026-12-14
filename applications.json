@@ -16075,6 +16075,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tover0314-w/opentypeless/115fcd21b941f2fd0d7e3f47a201ebf5cc7608dc/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://www.opentypeless.com/en",
+      "repo_url" : "https://github.com/tover0314-w/opentypeless",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tover0314-w/opentypeless/115fcd21b941f2fd0d7e3f47a201ebf5cc7608dc/docs/images/v1.1.90-home-window-en.png",
+        "https://raw.githubusercontent.com/tover0314-w/opentypeless/115fcd21b941f2fd0d7e3f47a201ebf5cc7608dc/docs/images/v1.1.90-models-window-en.png"
+      ],
+      "short_description" : "Press a shortcut to dictate into another app, with selectable speech providers, optional text rewriting, local history, and a personal dictionary.",
+      "title" : "OpenTypeless"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
