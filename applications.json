@@ -8716,7 +8716,7 @@
         "https://raw.githubusercontent.com/Fermium/holler/main/docs/screenshots/overlay.png",
         "https://raw.githubusercontent.com/Fermium/holler/main/docs/screenshots/settings-general-light.png"
       ],
-      "short_description" : "Big, loud notifications for AI agents: a chime, a spoken message and big type on screen, through a local MCP server or HTTP API.",
+      "short_description" : "Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.",
       "title" : "Holler"
     },
     {
