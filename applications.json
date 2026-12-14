@@ -24633,6 +24633,29 @@
       "title" : "Wavo"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/wblock-ad-blocker-for-safari/id6746388723",
+      "categories" : [
+        "browser",
+        "security"
+      ],
+      "icon_url" : "https://skula.me/projects/wblock/icon.png",
+      "languages" : [
+        "swift",
+        "rust",
+        "javascript"
+      ],
+      "macos_version" : "12.3",
+      "official_site" : "https://skula.me/project/wblock/",
+      "repo_url" : "https://github.com/0xCUB3/wBlock",
+      "screenshots" : [
+        "https://skula.me/projects/wblock/screenshot-1.png",
+        "https://skula.me/projects/wblock/settings.png",
+        "https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_macos_dark.png"
+      ],
+      "short_description" : "Free, open-source Safari ad blocker with a custom Rust filter engine, up to 750,000 rules, userscripts, UserCSS, and zero telemetry.",
+      "title" : "wBlock"
+    },
+    {
       "categories" : [
         "video"
       ],
