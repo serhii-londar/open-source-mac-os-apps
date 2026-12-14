@@ -8594,6 +8594,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/UmarSiddiqui/heymate/main/docs/media/heymate-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sayheymate.com",
+      "repo_url" : "https://github.com/UmarSiddiqui/heymate",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/UmarSiddiqui/heymate/main/docs/media/heymate-readme-banner.png",
+        "https://raw.githubusercontent.com/UmarSiddiqui/heymate/main/website/assets/video/visual-answers/camera.png"
+      ],
+      "short_description" : "AI assistant in the Mac notch: hold a shortcut, ask about anything on your screen, and it answers out loud, points at the right spot or draws the answer.",
+      "title" : "HeyMate"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
