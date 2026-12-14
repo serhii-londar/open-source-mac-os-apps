@@ -24041,6 +24041,26 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/diegoyleowu/VoiceBridge/main/web/mic.png",
+      "languages" : [
+        "swift",
+        "go"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/diegoyleowu/VoiceBridge",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/diegoyleowu/VoiceBridge/main/docs/phone-en.png"
+      ],
+      "short_description" : "Use your phone's voice typing to type into any focused input box on your Mac or Windows PC over local Wi-Fi, with no phone app and 20 languages built in.",
+      "title" : "VoiceBridge"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "productivity"
