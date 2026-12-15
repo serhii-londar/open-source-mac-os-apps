@@ -25544,9 +25544,9 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/sibawono/WiredDisplay/main/iPadOSClient/WiredDisplayClient/Assets.xcassets/AppIconArt.imageset/AppIconArt.png",
       "languages" : [
-        "Swift",
-        "Objective-C",
-        "C"
+        "swift",
+        "objective-c",
+        "c"
       ],
       "official_site" : "https://github.com/sibawono/WiredDisplay",
       "repo_url" : "https://github.com/sibawono/WiredDisplay",
