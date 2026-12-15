@@ -531,7 +531,7 @@
     if (days < 30) return `${days}d ago`;
     const months = Math.floor(days / 30);
     if (months < 12) return `${months}mo ago`;
-    const years = Math.floor(days / 365);
+    const years = Math.max(1, Math.floor(days / 365));
     return `${years}y ago`;
   }
 
