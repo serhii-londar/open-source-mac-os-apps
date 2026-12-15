@@ -11034,6 +11034,23 @@
     },
     {
       "categories" : [
+        "editors/csv"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/abooodbah/leanrows/main/site/assets/leanrows-icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://abooodbah.github.io/leanrows/",
+      "repo_url" : "https://github.com/abooodbah/leanrows",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/abooodbah/leanrows/main/site/assets/leanrows-macos.png",
+        "https://raw.githubusercontent.com/abooodbah/leanrows/main/site/assets/leanrows-app.png"
+      ],
+      "short_description" : "Viewer for CSV, TSV, JSONL and log files too large for Excel that keeps only the visible rows in memory; the macOS build is a preview.",
+      "title" : "LeanRows"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
