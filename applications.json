@@ -17150,6 +17150,28 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar",
+        "productivity",
+        "keyboard"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/banozz0/pilot/main/site/press/pilot-logo-dark.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.pilotformac.com",
+      "repo_url" : "https://github.com/banozz0/pilot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/banozz0/pilot/main/.github/readme/shot-workspace.jpg",
+        "https://raw.githubusercontent.com/banozz0/pilot/main/.github/readme/shot-launcher.jpg",
+        "https://raw.githubusercontent.com/banozz0/pilot/main/.github/readme/shot-tiling-settings.jpg",
+        "https://raw.githubusercontent.com/banozz0/pilot/main/.github/readme/shot-capture-editor.jpg"
+      ],
+      "short_description" : "Tiling window manager and launcher with AI, Hyper key binds set by clicking a key on a picture of the keyboard, and one-press theming for the top bar, dock, cursor and apps.",
+      "title" : "Pilot"
+    },
+    {
+      "categories" : [
         "terminal",
         "productivity"
       ],
