@@ -12,7 +12,7 @@
     <a href="https://t.me/opensourcemacosapps"><img alt="Telegram Channel" src="https://img.shields.io/badge/Telegram-Channel-blue.svg" /></a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Apps-1436-blue" alt="Total Apps"/>
+    <img src="https://img.shields.io/badge/Total%20Apps-1450-blue" alt="Total Apps"/>
     <img src="https://img.shields.io/badge/Categories-53-green" alt="Categories"/>
     <img src="https://img.shields.io/badge/Last%20Updated-December%2015,%202026-orange" alt="Last Updated"/>
   </p>
@@ -44,9 +44,9 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 | Metric | Count |
 |--------|-------|
-| 📱 Total Applications | 1436 |
+| 📱 Total Applications | 1450 |
 | 📂 Categories | 53 |
-| 🔝 Top Languages | Swift: 805 • TypeScript: 239 • Rust: 210 • JavaScript: 147 • Objective-C: 102 |
+| 🔝 Top Languages | Swift: 814 • TypeScript: 241 • Rust: 215 • JavaScript: 149 • Objective-C: 102 |
 
 ## Contents
 - [AI](#ai)
@@ -106,11 +106,12 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 ## Applications
 <a name="ai"/>
 
-### 🤖 AI (22)
+### 🤖 AI (25)
 - [Agent Companion](https://github.com/Insourcia/agent-companion) - Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory. ([Website](https://agentcompanion.app)) — `Swift`
 - [Agent Duel](https://github.com/bottomless/agent-duel) - Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard. ([Website](https://agentduel.com)) — `TypeScript`
 - [Alook](https://github.com/alookai/alook) - Group chat where people and coding agents collaborate in shared rooms. ([Website](https://alook.ai)) — `TypeScript` `Rust`
 - [Bento](https://github.com/lhz56/bento) - Learn how software works: lessons whose code runs, and any GitHub repo as one picture in plain words, using the AI plan you already have. ([Website](https://takeitapart.app)) — `JavaScript`
+- [CodePad](https://github.com/Himanshu8881212/codepad) - Drive Claude Code, Codex, OpenCode and Pi from an Xbox or PlayStation controller, with on-device speech-to-text. — `Swift`
 - [CresoEdit](https://github.com/cresohq/cresoedit) - GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents. — `Rust`
 - [dashAI](https://github.com/DashAISoftware/dashAI) - Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation. ([Website](https://www.dash-ai.com/)) — `Python` `JavaScript`
 - [DictaZero](https://github.com/nasadunadu/TypeZero) - Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback. ([Website](https://dictazero.mykkai.com/en/)) — `Swift` `C++`
@@ -119,6 +120,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [JadeAI](https://github.com/LingyiChen-AI/JadeAI) - Local-first AI resume builder and mock interviewer with 50+ drag-and-drop templates, PDF/image resume parsing, JD ATS match analysis, and watermark-free PDF/Word export. ([Website](https://jadeai.cturing.cn/)) — `TypeScript`
 - [Kagan](https://github.com/kagan-sh/kagan) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
 - [Krewbot](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
+- [kwant](https://github.com/alexsergivan/kwant) - Open-source, self-hosted team of AI bots that hand work to each other, run routines and ask before risky steps. Runs on your Mac, a VPS or Docker with your own Claude or OpenAI logins or a local model. ([Website](https://kwant.si)) — `Rust` `TypeScript`
 - [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) - Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q&A, Keychain-secured credentials, and window sharing protection. — `Swift`
 - [Miolo](https://github.com/migsilva89/miolo) - Runs your personal AI bots in spaces, each with a Board you can see and click. Bots ask before they act and can use your Claude or ChatGPT plan. ([Website](https://mioloai.com)) — `TypeScript`
 - [MLXL3](https://github.com/0xZKnw/mlxl3) - Run EXL3-quantized LLMs locally on Apple Silicon, with an agent that works in your folders, image generation and an OpenAI-compatible server. ([Website](https://mlxl3.0xzknw.tech/)) — `Rust` `Swift`
@@ -127,6 +129,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - Local-first macOS workspace where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory on existing CLI subscriptions. ([Website](https://tzheng.dev/projects/onebrain/)) — `Rust` `TypeScript`
 - [PodLocal](https://github.com/JinghaoZhao/podlocal) - Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
 - [Resonant](https://github.com/tohmsc/resonant-community) - Free, MIT open-source local voice dictation and bot-free meeting transcription for macOS with an 11-tool MCP server. ([Website](https://www.onresonant.com)) — `Swift` `Rust` `TypeScript`
+- [Tivano](https://github.com/elijah7x/tivano) - Native macOS workspace that runs your coding-agent CLIs (Claude Code, Codex and more) as a lead plus sub-agent team. ([Website](https://tivano.app/)) — `Swift`
 - [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - Shows Claude and Codex usage limits with reset times on the MacBook Pro Touch Bar, plus status, app dock and stock layers switched with Fn. ([Website](https://github.com/Genesius001/touchbar-layers)) — `Swift` `JavaScript`
 - [Voxt](https://github.com/hehehai/voxt) - Voice input for macOS on local models: transcribe, translate and rewrite by voice in any app. ([Website](https://voxt.actnow.dev/)) — `Go` `Swift`
 
@@ -394,7 +397,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="development"/>
 
-### 👨‍💻 Development (162)
+### 👨‍💻 Development (166)
 - [AGASTHY](https://github.com/HMAKT99/Agasthy) - Maps your developer machine in one knowledge graph: repositories, runtimes, packages and AI coding agents, with token usage, impact analysis and safe disk cleanup. — `Rust` `TypeScript`
 - [Agent Duel](https://github.com/bottomless/agent-duel) - Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard. ([Website](https://agentduel.com)) — `TypeScript`
 - [Agent Hive](https://github.com/ericwang915/agent-hive) - Runs coding-agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent) as a team, with schedules, review relays and a lead agent that hands out the work. — `JavaScript`
@@ -424,6 +427,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [cmux](https://github.com/manaflow-ai/cmux) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. ([Website](https://cmux.com)) — `Swift` `Python` `Rust` `TypeScript`
 - [Codealong](https://github.com/codealong/codealong) - Mac app that tracks every Claude Code, Codex, OpenCode, Antigravity and Cursor session on your machine, grouped by repo, worktree and PR, with notch and floating-bar approvals, automated draft PR reviews, and plan usage per account. ([Website](https://www.codealong.com)) — `Rust` `TypeScript`
 - [CodeBurn](https://github.com/getagentseal/codeburn) - Menu bar app that shows what your AI coding tools cost, by project, model and task, across Claude Code, Codex, Cursor and 38 more. ([Website](https://codeburn.app)) — `TypeScript`
+- [CodePad](https://github.com/Himanshu8881212/codepad) - Drive Claude Code, Codex, OpenCode and Pi from an Xbox or PlayStation controller, with on-device speech-to-text. — `Swift`
 - [Codex Account Switcher](https://github.com/liuzhao1225/codex-account-switcher) - Native macOS menu bar app for switching multiple Codex Desktop and CLI accounts and monitoring weekly usage. ([Website](https://liuzhao1225.github.io/codex-account-switcher/)) — `Swift`
 - [Codync](https://github.com/leepokai/Codync) - Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac. ([Website](https://www.codync.dev)) — `Rust` `TypeScript` `Kotlin` `Swift`
 - [ColorSet](https://github.com/DigiDNA/ColorSet) - ColorSet is a macOS utility and framework allowing developers to manage custom interface colors with ease. ([Website](https://imazing.com/colorset)) — `Swift` `C#` `Objective-C`
@@ -454,6 +458,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs, one-at-a-time approvals and usage costs. Unofficial, not affiliated with Meta. ([Website](https://helicon.sh)) — `TypeScript` `Rust`
 - [Higgs](https://github.com/panbanda/higgs) - Dashboard and chat app for the Higgs inference server: runs MLX models on Apple Silicon behind OpenAI- and Anthropic-compatible APIs, routes to remote providers, and traces every request. ([Website](https://github.com/panbanda/higgs)) — `Rust` `TypeScript`
 - [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - A free, open-source command center for indie makers: what you won, what to watch, and what to do next, from the menu bar. ([Website](https://www.escapethematrix.app/#open-source)) — `Swift`
+- [Hunt](https://github.com/Osama-Yusuf/hunt) `(macOS 13.0+)` - Shows which projects and terminal sessions own the dev servers running on your Mac. ([Website](https://github.com/Osama-Yusuf/hunt)) — `Rust` `JavaScript` `Swift` `Go`
 - [Hush](https://github.com/OgnjenAdzic28/hush) - Lets AI agents see and use any Mac app in the background, about 178 ms per action, without taking focus or moving your pointer. ([Website](https://github.com/OgnjenAdzic28/hush)) — `Rust`
 - [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Download App Store and TestFlight IPAs and decrypt them locally with FairPlay, with credential management for iOS devices. ([Website](https://github.com/Re13orn/IPA-Decrypt)) — `Go` `Swift`
 - [JustTags](https://github.com/kaphacius/just-tags) - JustTags in a macOS app for working with BERTLV EMV tags. ([Website](https://kaphacius.github.io/just-tags/)) — `Swift`
@@ -538,9 +543,11 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) - Menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you, done or working, and brings its window to the front in one click. ([Website](https://switchstation.sssflow.com/rail)) — `Swift`
 - [tern](https://github.com/your-moon/tern) - Native SSH client written in Rust on GPUI, with saved hosts, a command picker, SFTP browser, split panes, port forwards and encrypted sync. ([Website](https://tern.carrot-soft.tech)) — `Rust`
 - [TernaryCode](https://github.com/ilhamnadhif/ternarycode) - Native terminal workspace for many projects and the AI coding agents in them (Claude Code, Codex, OpenCode). Shows which agent is waiting for you, with a browser panel agents can drive, diff review and git worktrees. ([Website](https://ilhamnadhif.github.io/ternarycode/)) — `Rust`
+- [Tether](https://github.com/ldakhoa/tether) - The all-in-one device app for mobile developers: mirror and control iOS simulators, iPhones, iPads and Android devices in one window, with logs, network capture and a view inspector, and hand the same devices to coding agents through an MCP server and a CLI. ([Website](https://khoale.space/apps/tether/)) — `Swift` `Rust`
 - [ThinkWatch Lite](https://github.com/ThinkWatchProject/ThinkWatch-Lite) - Local gateway for Claude Code, Codex and other AI coding clients, with upstream switching, per-request cost records and redaction of API keys before requests leave. ([Website](https://thinkwat.ch/lite/)) — `Rust` `TypeScript`
 - [Threadlines](https://github.com/Threadlines/threadlines) - Desktop app for running coding agents like Claude Code, Codex, OpenCode and Cursor, with several agents in one thread, a Git worktree per thread, and pull requests, CI and a browser beside the chat. ([Website](https://www.threadlines.dev)) — `TypeScript`
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running. ([Website](https://tintpad.com)) — `Swift`
+- [Tivano](https://github.com/elijah7x/tivano) - Native macOS workspace that runs your coding-agent CLIs (Claude Code, Codex and more) as a lead plus sub-agent team. ([Website](https://tivano.app/)) — `Swift`
 - [TokenTracker](https://github.com/xiufengsun/TokenTracker) - Local-first menu bar app and CLI that tracks AI token usage and estimated cost across Claude Code, Codex, Cursor, Gemini, Copilot and more without reading prompts. ([Website](https://www.tokentracker.cc)) — `Swift` `TypeScript`
 - [TouchGrassBar](https://github.com/FabienGreard/TouchGrassBar) - Shows Codex and Claude limits, observed token usage, trends, and public friend rankings from the macOS menu bar. ([Website](https://touchgrassbar.com/)) — `Rust` `TypeScript`
 - [Trek](https://github.com/dokyit/Trek) - Native app that runs Claude Code, Codex, OpenCode, Cursor, Copilot and other coding agents, plus API and local models, from one inbox, with approvals, per-turn diffs and undo, worktrees, a terminal and a browser beside each thread. ([Website](https://trekdesktop.com)) — `Rust` `Swift`
@@ -635,7 +642,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="ios--macos"/>
 
-#### 📱 iOS / macOS (35)
+#### 📱 iOS / macOS (36)
 - [AppBox](https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation) - Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dropbox account. ([Website](https://getappbox.com)) — `Swift`
 - [AppIcons](https://github.com/kuyawa/AppIcons) - Tool for generating icons in all sizes as required by macOS and iOS apps. — `Swift`
 - [Asset Catalog Tinkerer](https://github.com/insidegui/AssetCatalogTinkerer) - App that lets you open .car files and browse/extract their images. — `Swift` `Objective-C` `C`
@@ -667,6 +674,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [quokka](https://github.com/dutradotdev/quokka) - Inspect and clean a USB-connected iPhone from the macOS terminal: storage, apps, media, syslog. No jailbreak. — `Rust`
 - [SmartPush](https://github.com/shaojiankui/SmartPush) - iOS Push Notification Debug App. — `Objective-C`
 - [Stringz](https://github.com/mohakapt/Stringz) - A lightweight and powerful editor for localizing iOS, macOS, tvOS, and watchOS applications. — `Swift`
+- [Tether](https://github.com/ldakhoa/tether) - The all-in-one device app for mobile developers: mirror and control iOS simulators, iPhones, iPads and Android devices in one window, with logs, network capture and a view inspector, and hand the same devices to coding agents through an MCP server and a CLI. ([Website](https://khoale.space/apps/tether/)) — `Swift` `Rust`
 - [UTM](https://github.com/utmapp/UTM) - Virtual machines for iOS and macOS. ([Website](https://getutm.app)) ([App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817)) — `Swift` `Objective-C`
 - [WWDC](https://github.com/insidegui/WWDC) - Unofficial WWDC app for macOS. — `Swift`
 - [WWDC.srt](https://github.com/ssamadgh/WWDCsrt) - Powerful app for downloading subtitle for each WWDC session video since 2013 in (srt) format. — `Html` `Swift`
@@ -737,7 +745,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="markdown"/>
 
-#### 📝 Markdown (41)
+#### 📝 Markdown (42)
 - [Backtickle](https://github.com/masud90/backtickle) - Markdown reader and editor with side-by-side preview, six flavors, math, Mermaid diagrams, citations and PDF/Word export. ([Website](https://masud90.github.io/backtickle/)) — `TypeScript` `Rust`
 - [Coluracetam](https://github.com/kageroumado/coluracetam) - Markdown reader with Quick Look and thumbnail extensions, so .md files render on spacebar and in Finder. ([Website](https://kagerou.glass/coluracetam/)) — `Swift`
 - [Devot](https://github.com/devot-notes/devot) - Local-first Markdown notes for Mac and iPhone with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools. ([Website](https://devot.online)) — `TypeScript` `Rust` `Swift`
@@ -777,6 +785,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Sarala](https://github.com/solancer/sarala) - WYSIWYG Markdown editor that renders in place with no preview pane, with Mermaid and D2 diagrams, math and offline voice typing. ([Website](https://sarala.solancer.com)) — `TypeScript` `Rust`
 - [Scrap](https://github.com/Anubhavdxt/scrap) - Menu bar scratchpad with a fixed set of pads kept as plain Markdown files, live Markdown styling and search across all pads. — `Swift`
 - [Splat](https://github.com/sventmueller/splat) - Markdown editor with a live, editable preview that turns edits in the preview into minimal changes to the source. ([Website](https://github.com/sventmueller/splat)) — `Rust`
+- [Textida](https://github.com/nks-hub/textida) - Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview. ([Website](https://textida.nks-hub.cz/en/)) — `C#`
 - [Textus](https://github.com/CatVinci-Studio/Textus) - The next-generation Markdown editor and knowledge tool, made for writing with AI: math, tables, Mermaid diagrams, plugins, and an AI whose every edit is a suggestion, with cloud or local models. ([Website](https://textus.md)) — `TypeScript` `Rust`
 - [Zettlr](https://github.com/Zettlr/Zettlr) - A Markdown Editor for the 21st century. ([Website](https://www.zettlr.com/)) — `JavaScript` `TypeScript`
 
@@ -788,11 +797,12 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="text"/>
 
-#### ✏️ Text (17)
+#### ✏️ Text (19)
 - [CotEditor](https://github.com/coteditor/CotEditor) - Lightweight Plain Text Editor for macOS. ([Website](https://coteditor.com)) — `Swift` `Html`
 - [Downright](https://github.com/ezzy1630/Downright) - Native macOS Markdown reader and editor for ordinary files, with Quick Look, Finder thumbnails, source-preserving rendering, and safe review of external rewrites. ([Website](https://downright.cc/)) — `Swift`
 - [Geany](https://github.com/geany/geany) - Geany is a powerful, stable and lightweight programmer's text editor that provides tons of useful features without bogging down your workflow. ([Website](https://www.geany.org/)) — `C` `C++`
 - [LiteEdit](https://github.com/arietan/lite-edit) - Fast, native macOS code editor under 1 MB built with Swift and AppKit, no Electron. ([Website](https://arietan.github.io/lite-edit/)) — `Swift`
+- [MacPad](https://github.com/nks-hub/nks-macpad) - Native tabbed text editor with draft recovery, a split editor and Markdown preview. ([Website](https://nks-hub.cz/en/reference/repo-nks-macpad)) — `Swift`
 - [MacVim](https://github.com/macvim-dev/macvim) - Text editor for macOS. ([Website](https://macvim.org)) — `Vim Script` `C`
 - [Markout](https://github.com/maxmilian/markout) - Native Markdown editor with live preview, offline KaTeX math, Mermaid diagrams, and HTML/PDF export. ([Website](https://github.com/maxmilian/markout)) — `Swift`
 - [Meboki](https://github.com/mebokihq/meboki) - Offline grammar checker that underlines English mistakes as you type in any app and fixes them in place, using an open-weight model running on your Mac. ([Website](https://meboki.com)) — `Swift`
@@ -803,6 +813,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Notepad++ for Mac](https://github.com/nextpad-plus-plus/nextpad-plus-plus-macos) - Native macOS port of the Notepad++ code editor — no Wine, no emulation; runs natively on Apple Silicon and Intel Macs. ([Website](https://nextpad.org)) — `C++` `Objective-C`
 - [Notesnook](https://github.com/streetwriters/notesnook) - A fully open source and end-to-end encrypted note taking alternative to Evernote. ([Website](https://notesnook.com)) — `JavaScript` `TypeScript`
 - [SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) - General purpose plain text editor for macOS. Widely known for its live collaboration feature. — `Objective-C`
+- [Textida](https://github.com/nks-hub/textida) - Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview. ([Website](https://textida.nks-hub.cz/en/)) — `C#`
 - [TextMate](https://github.com/textmate/textmate) - TextMate is a graphical text editor for macOS. — `Objective-C`
 - [Tincta](https://github.com/CodingFriends/Tincta) - One-window text editor with syntax highlighting. ([Website](https://codingfriends.github.io/Tincta/)) — `Objective-C`
 - [VimR](https://github.com/qvacua/vimr) - Refined Neovim experience for macOS. — `Swift`
@@ -1049,7 +1060,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="menubar"/>
 
-### 📊 Menubar (416)
+### 📊 Menubar (420)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control. — `Swift`
 - [Adrafinil](https://github.com/kageroumado/adrafinil) - Keeps your Mac awake only while AI agents are working, then lets it sleep normally. ([Website](https://kagerou.glass/adrafinil/)) — `Swift`
@@ -1102,6 +1113,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [BrowserOS](https://github.com/browseros-ai/BrowserOS) - 🌐 The browser built for your agents. ([Website](https://BrowserOS.com)) — `Rust` `TypeScript` `Python`
 - [Bulchimbeon](https://github.com/s3onghyun/bulchimbeon) - Menu bar app that keeps the Mac awake only while AI coding agents are working, with lid-closed mode and heat and battery safeguards. ([Website](https://github.com/s3onghyun/bulchimbeon)) — `Swift`
 - [Bye-AppQuit](https://github.com/designsbymuzeer/Bye-Mac-App) - A minimal native macOS app to quickly view and Bulk kill running processes. ([Website](https://github.com/designsbymuzeer/Bye-Mac-App)) — `Swift`
+- [Cabinet](https://github.com/Q1ngSong/Cabinet) `(macOS 27.0+)` - Give your menu bar a little cabinet. The icons you need to keep an eye on stay right on top. Tuck the rest away. One drawer for work, one for music, one for games. When the day changes pace, pull open another drawer. A new set of icons comes into view. Your menu bar, simple and quiet again. Apple silicon only. ([Website](https://q1ngsong.github.io/Cabinet/)) — `Swift`
 - [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the USB-C link speed or charging wattage at the screen edge next to the port when you plug something in, with an eject button. ([Website](https://cablepeek.pages.dev)) — `Swift`
 - [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) - Local-first voice input for macOS. Hold a shortcut, speak, and text is typed at your cursor. No account, no telemetry. ([Website](https://dragonkingio.github.io/cadenza-site/)) — `Swift`
 - [CalmMouse](https://github.com/Malik1942/CalmMouse) - Menu bar app that stops the Magic Mouse scrolling the page every time you click, with straight-line scrolling, tap to click and per-app rules; it also smooths scroll-wheel mice and turns a game controller into a mouse. ([Website](https://calmmouse.malikzhang.com)) — `Swift`
@@ -1123,6 +1135,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Clipbara](https://github.com/mobrava/Clipbara) - Paste-like clipboard manager with pinboards, Quick Look previews, search, and one-click copying. ([Website](https://github.com/mobrava/Clipbara)) — `Swift`
 - [Clipboard Router](https://github.com/ibrolord/clipboard-router) - Native macOS clipboard manager with searchable history, text transforms, paste queues, reviewed actions, and an encrypted Vault. ([Website](https://ibrolord.github.io/clipboard-router-releases/)) — `Swift`
 - [ClipFlow](https://github.com/praneeth552/clipflow) - Clipboard history manager for macOS with terminal-style navigation, image previews, and cursor-following popup. ([Website](https://github.com/praneeth552/clipflow)) — `Swift`
+- [Clipsa](https://github.com/mordamax/clipsa) - Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
 - [Clipward](https://github.com/ypankovych/clipward) - Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
 - [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - Local-first clipboard manager with encrypted LAN sync across macOS, Windows, and Android, file transfer, Android notification mirroring, screenshots, and on-device OCR. ([Website](https://github.com/JunWeiUp/Clipy)) — `Swift` `Dart` `TypeScript`
 - [Clip’M](https://github.com/Frazer/clipM) - Clipboard manager with searchable history, previews, reusable snippets, and paste transformations. ([Website](https://frazer.github.io/clipM/)) — `Swift`
@@ -1379,6 +1392,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Smorza](https://github.com/rokoov/smorza) - Per-app volume, mute and output device for every Mac app, from the menu bar. No audio driver. ([Website](https://smorza.app)) — `Swift`
 - [sniffnet](https://github.com/GyulyVGC/sniffnet) - Comfortably monitor your network traffic 🕵️‍♂️. ([Website](https://sniffnet.app)) — `Rust`
 - [Sony Hub](https://github.com/gst537/SonyHub) - Menu bar and desktop controller for Sony wireless headphones and earbuds with ANC, hardware EQ, listening modes, and multipoint switching. ([Website](https://gst537.github.io/SonyHub/)) — `Swift` `C++`
+- [Spare](https://github.com/coreyhaines31/spare) - Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close. ([Website](https://spareformac.com)) — `Swift`
 - [SpotAsk](https://github.com/shiquda/SpotAsk) - One hotkey to ask any AI from the Mac menu bar: in-app answers with your own API key, or smart routing to web AI, CLI agents and desktop apps. ([Website](https://shiquda.github.io/SpotAsk/)) — `Swift`
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) - Menu bar app for managing SSH port forwards (local, remote, SOCKS, jump host) that auto-reconnects when the connection drops. ([Website](https://github.com/0fuz/ssh-tunnel-manager)) — `Swift`
 - [StableBar](https://github.com/Seb-GRAF/StableBar) - Customizable menu bar replacement with themes, widgets, popups and AeroSpace, yabai or OmniWM workspaces. ([Website](https://stablebar.app)) — `Swift`
@@ -1413,6 +1427,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Tokens on Track](https://github.com/gnibu/tokens-on-track) - Menu bar tracker for Claude Code, Codex, OpenCode Go, OpenRouter and Cursor quotas that shows whether you are spending faster than each window refills. ([Website](https://github.com/gnibu/tokens-on-track)) — `Swift`
 - [TokenTracker](https://github.com/xiufengsun/TokenTracker) - Local-first menu bar app and CLI that tracks AI token usage and estimated cost across Claude Code, Codex, Cursor, Gemini, Copilot and more without reading prompts. ([Website](https://www.tokentracker.cc)) — `Swift` `TypeScript`
 - [Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for streams, anime, games, and meetings, plus instant screen text translation — works offline on your Mac or in the cloud, with glossaries that keep character names right. ([Website](https://tomoru.acane.dev)) — `Go` `Swift`
+- [Top Frame](https://github.com/OLLAMA123/top-frame) - Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake. ([Website](https://ollama123.github.io/top-frame/)) — `Rust` `JavaScript`
 - [TopOff](https://github.com/ihazgithub/TopOff) - Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill. ([Website](https://github.com/ihazgithub/TopOff)) — `Swift`
 - [TouchGrassBar](https://github.com/FabienGreard/TouchGrassBar) - Shows Codex and Claude limits, observed token usage, trends, and public friend rankings from the macOS menu bar. ([Website](https://touchgrassbar.com/)) — `Rust` `TypeScript`
 - [Transcripted](https://github.com/r3dbars/transcripted) - Local-first Mac menubar app for meeting notes and hold-to-talk dictation, saved as plain Markdown, with a read-only MCP server. ([Website](https://transcripted.app)) — `Swift`
@@ -1626,17 +1641,18 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="podcast"/>
 
-### 🎙️ Podcast (6)
+### 🎙️ Podcast (7)
 - [Cumulonimbus](https://github.com/z-------------/CPod) - Simple, beautiful podcast app. — `JavaScript`
 - [Doughnut](https://github.com/dyerc/Doughnut) - Podcast player and library for mac — `Swift`
 - [gPodder](https://github.com/gpodder/gpodder) - gPodder is a simple, open source podcast client. ([Website](https://gpodder.github.io/)) — `Python`
+- [Listenjar](https://github.com/listenjar/app) - A podcast app that plays YouTube too. Every podcast and any YouTube video play free, with chapters, transcripts, and a sleep timer. ([Website](https://listenjar.com/)) — `Dart`
 - [mkchromecast](https://github.com/muammar/mkchromecast) - Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices. — `Python`
 - [Podlive for macOS](https://github.com/Podlive/podlive-macos) - macOS client to listen to live streaming podcasts (only). It currently supports all livestreams broadcasting via Ultraschall with [Studio Link On Air](https://studio-link.de). — `Objective-C`
 - [PodLocal](https://github.com/JinghaoZhao/podlocal) - Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
 
 <a name="productivity"/>
 
-### ⏱️ Productivity (358)
+### ⏱️ Productivity (360)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - Open-source automated time tracker that tracks how you spend time on your devices. ([Website](https://activitywatch.net)) — `Python`
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - Open source knowledge base combining docs, a whiteboard and databases. ([Website](https://affine.pro)) — `TypeScript`
@@ -1679,6 +1695,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Clipboard](https://github.com/Slackadays/Clipboard) - An easy-to-use clipboard manager with time saving features that work across all terminals. ([Website](https://GetClipboard.app)) — `C++`
 - [Clipboard Router](https://github.com/ibrolord/clipboard-router) - Native macOS clipboard manager with searchable history, text transforms, paste queues, reviewed actions, and an encrypted Vault. ([Website](https://ibrolord.github.io/clipboard-router-releases/)) — `Swift`
 - [Clipnest](https://github.com/echoVic/clipnest) - Open-source clipboard history for macOS and Windows with keyboard-first search, pinned panels and on-device text recognition for screenshots. ([Website](https://clipnest.echovic.com/en/)) — `Go` `TypeScript`
+- [Clipsa](https://github.com/mordamax/clipsa) - Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
 - [Clipward](https://github.com/ypankovych/clipward) - Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
 - [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - Local-first clipboard manager with encrypted LAN sync across macOS, Windows, and Android, file transfer, Android notification mirroring, screenshots, and on-device OCR. ([Website](https://github.com/JunWeiUp/Clipy)) — `Swift` `Dart` `TypeScript`
 - [Clocker](https://github.com/n0shake/Clocker) - ⏲ macOS app to plan and organize through timezones. — `Swift` `Objective-C`
@@ -1779,6 +1796,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Krewbot](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
 - [Kumquat](https://github.com/iandifilippo/Kumquat) - Convert or edit any file mid-drag: tap Shift and drop it on a ring of formats and tools. ([Website](https://iandifilippo.github.io/Kumquat/)) — `Swift`
 - [Kurenai](https://github.com/Lorder19/kurenai) - Clipboard history with search, saved snippet lists and a paste queue that pastes copied items one by one with Cmd+V. Skips passwords and keeps history encrypted. ([Website](https://lorder19.github.io/kurenai/)) — `Swift`
+- [kwant](https://github.com/alexsergivan/kwant) - Open-source, self-hosted team of AI bots that hand work to each other, run routines and ask before risky steps. Runs on your Mac, a VPS or Docker with your own Claude or OpenAI logins or a local model. ([Website](https://kwant.si)) — `Rust` `TypeScript`
 - [Ladder](https://github.com/nicolocardozo/ladder) - Workspace for AI coding agents that runs Claude Code, Codex and ACP agents across many repos in one window, with approval cards, a git worktree per session and plan usage limits. ([Website](https://itsladder.dev)) — `TypeScript`
 - [Larynx](https://github.com/StopBanning/larynx) - Free, fully offline push-to-talk dictation on the Neural Engine that types clean text in any app and learns your words. ([Website](https://larynx.cc)) — `Swift`
 - [Laylakqor](https://github.com/Abbos29/laylakqor) - Snow on the desktop that settles on your windows, can follow the real weather and grows a drift as a focus timer, with a New Year garland and a snowman. — `Swift`
@@ -2010,11 +2028,12 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="security"/>
 
-### 🔒 Security (40)
+### 🔒 Security (41)
 - [AppLocker](https://github.com/TranPhuong319/AppLocker) - Kernel-level application locking tool built with Apple Endpoint Security and Liquid Glass UI. ([Website](https://github.com/TranPhuong319/AppLocker)) — `Swift`
 - [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. ([Website](https://astermail.org)) — `TypeScript`
 - [bodycam](https://github.com/omlahore/bodycam) - Menu bar app and CLI that record what AI coding agents do on your Mac, including the files and secrets they read. ([Website](https://omlahore.github.io/bodycam/)) — `Go` `Swift`
 - [ClearanceKit](https://github.com/craigjbass/clearancekit) - File-access control for macOS that protects sensitive user data from supply-chain attacks using Endpoint Security. ([Website](https://craigjbass.github.io/clearancekit/)) — `Swift`
+- [Clipsa](https://github.com/mordamax/clipsa) - Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
 - [Clipward](https://github.com/ypankovych/clipward) - Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
 - [Cloaker](https://github.com/spieglt/cloaker) - simple drag-and-drop, password-based file encryption. — `Rust`
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) - Copies the newest 2FA code from Mail or Messages with one shortcut, and includes a Touch ID authenticator for TOTP and HOTP codes. ([Website](https://stanczykwyatt.github.io/copy-2fa/)) — `Swift`
@@ -2107,7 +2126,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="system"/>
 
-### ⚙️ System (103)
+### ⚙️ System (106)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control. — `Swift`
 - [Adieu](https://github.com/lijunyu726/adieu) - Free uninstaller and cleaner that explains why each item can be removed. Also reviews app leftovers, large files, developer caches and Git worktrees. ([Website](https://adieu.lijunyu.com.cn)) — `Swift`
@@ -2198,13 +2217,16 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [SlimHUD - Cyanocitta](https://github.com/AlexPerathoner/SlimHUD) - Replacement for MacOS' volume, brightness and keyboard backlight HUDs. — `Swift`
 - [Sloth](https://github.com/sveinbjornt/Sloth) - Sloth is an macOS application that displays a list of all open files and sockets in use by all running applications on your system. — `Objective-C`
 - [SpaceMap](https://github.com/renkagod/spacemap) - Disk usage analyzer that draws your disk as a nested treemap you can zoom into, filling in live while the scan runs. — `Swift`
+- [Spare](https://github.com/coreyhaines31/spare) - Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close. ([Website](https://spareformac.com)) — `Swift`
 - [Spotter](https://github.com/spotter-application/spotter) - 🔭 Productivity tool to launch everything. — `Dart` `C++`
 - [Stats](https://github.com/exelban/stats) - macOS system monitor in your menu bar — `Swift`
 - [Suishouqian](https://github.com/xfanchuang-dot/suishouqian) - Move large Mac apps to an external drive with a symlink left behind; automatic backup before migration and rollback on failure. — `Swift`
 - [Sysbar](https://github.com/Atanur/sysbar) - Everyday tools around the MacBook notch: a window switcher, window arranging, a launcher, on-device dictation, clipboard history, timers and a system monitor, each turned on only if you want it. ([Website](https://sysbar.atanur.dev/)) — `Swift`
 - [TactileBar](https://github.com/tr0drigues/TactileBar) - Precision menu bar telemetry instrument and 26-switch industrial command deck for macOS with 1-click Bluetooth RF, multi-volume disk management, and live Mach kernel CPU/RAM gauges. ([Website](https://github.com/tr0drigues/TactileBar)) — `Swift`
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Clean system and developer junk, find duplicates, uninstall apps with their leftovers and monitor the system, with every deletion going to the Trash. ([Website](https://tidybyte.site/mac)) — `Swift`
 - [TidyLeft](https://github.com/seanay-sys/tidyleft) - Uninstall apps with all their files, find leftovers of deleted apps, clear developer caches, see disk usage and reset broken settings, moving everything to the Trash. ([Website](https://github.com/seanay-sys/tidyleft)) — `Swift`
 - [Tidymint](https://github.com/HaiTrung-Workspace/tidymint) - Free Mac cleaner that shows what it found before you press Clean, moves everything to the Trash with Undo, and cleans caches, duplicates, app leftovers and per-app data. ([Website](https://tidymint.app)) — `Swift`
+- [Top Frame](https://github.com/OLLAMA123/top-frame) - Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake. ([Website](https://ollama123.github.io/top-frame/)) — `Rust` `JavaScript`
 - [Turbo Boost Switcher](https://github.com/rugarciap/Turbo-Boost-Switcher) - Turbo Boost Switcher is a little application for Mac computers that allows to enable and/or disable the Turbo Boost feature. — `Objective-C`
 - [Vitals](https://github.com/slawek19926/Vitals) - Native macOS system monitor for Apple Silicon, SMC sensors, processes, disks, network and system health. ([Website](https://github.com/slawek19926/Vitals)) — `Swift` `C++`
 - [Voltio](https://github.com/Mohit-Sharma-ML/voltio) - Native macOS menu bar battery monitor with live power-flow visualization, connected-device battery tracking, charge-limit status, and desktop widgets. ([Website](https://github.com/Mohit-Sharma-ML/voltio)) — `Swift`
@@ -2292,7 +2314,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="utilities"/>
 
-### 🛠️ Utilities (494)
+### 🛠️ Utilities (497)
 - [Abendrot](https://github.com/matthewrball/abendrot) - Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
 - [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - Open-source automated time tracker that tracks how you spend time on your devices. ([Website](https://activitywatch.net)) — `Python`
 - [Adieu](https://github.com/lijunyu726/adieu) - Free uninstaller and cleaner that explains why each item can be removed. Also reviews app leftovers, large files, developer caches and Git worktrees. ([Website](https://adieu.lijunyu.com.cn)) — `Swift`
@@ -2550,6 +2572,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Three-finger trackpad gestures for middle-click and middle-drag. — `Swift`
 - [Mimer](https://github.com/hasanjafri/Mimer) - Fast, private, developer-first clipboard manager with type-aware history, ⌘K transforms, and history encrypted at rest. ([Website](https://mimer.hasanjafri.com/)) — `Swift`
 - [Mimi](https://github.com/yuxino/mimi) - Live bilingual subtitles for videos, streams and online classes using system audio and configurable speech and translation services. ([Website](https://mimi.yuxino.cn/en/)) — `Rust` `TypeScript`
+- [MirrorAct](https://github.com/sopitz/MirrorAct) - Mirror, frame and record an iPhone, iPad or Android phone over a cable or wirelessly, with screenshots, screen recordings and a presentation mode. ([Website](https://mirroract.com)) — `Swift` `C`
 - [Mirrorcord](https://github.com/az-13/mirrorcord) - Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip. ([Website](https://az-13.github.io/mirrorcord/)) — `Swift`
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. ([Website](https://github.com/us/mocker)) — `Swift`
 - [Mole](https://github.com/tw93/Mole) - Clean, uninstall, analyze, optimize, and monitor your Mac from the terminal. ([Website](https://mole.fit)) — `Shell`
@@ -2727,6 +2750,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Thaw](https://github.com/thaw-app/Thaw) - Actively maintained menu bar manager for macOS 26+: hide and show items, search, hotkeys, profiles, and appearance controls. ([Website](https://www.getthaw.app)) — `Swift`
 - [ThenGenerator](https://github.com/87kangsw/ThenGenerator) - Xcode Source Editor Extension for 'Then' — `Swift`
 - [Thrum](https://github.com/aonetimeusername/thrum) `(macOS 14.2+)` - Haptic feedback for the MacBook trackpad: a tick as you scroll, a detent as you pinch, a thump when a desktop swipe lands and a knock at the screen edge. ([Website](https://nazaroff.studio/thrum)) — `Swift`
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Clean system and developer junk, find duplicates, uninstall apps with their leftovers and monitor the system, with every deletion going to the Trash. ([Website](https://tidybyte.site/mac)) — `Swift`
 - [TidyLeft](https://github.com/seanay-sys/tidyleft) - Uninstall apps with all their files, find leftovers of deleted apps, clear developer caches, see disk usage and reset broken settings, moving everything to the Trash. ([Website](https://github.com/seanay-sys/tidyleft)) — `Swift`
 - [Tidymint](https://github.com/HaiTrung-Workspace/tidymint) - Free Mac cleaner that shows what it found before you press Clean, moves everything to the Trash with Undo, and cleans caches, duplicates, app leftovers and per-app data. ([Website](https://tidymint.app)) — `Swift`
 - [Tietie](https://github.com/KLWSharpe/tietie) - Clipboard history with number-key pasting, search for text inside copied images and clean plain-text pasting. ([Website](https://github.com/KLWSharpe/tietie/blob/main/README.en.md)) — `Swift`
@@ -2736,6 +2760,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [Tokens on Track](https://github.com/gnibu/tokens-on-track) - Menu bar tracker for Claude Code, Codex, OpenCode Go, OpenRouter and Cursor quotas that shows whether you are spending faster than each window refills. ([Website](https://github.com/gnibu/tokens-on-track)) — `Swift`
 - [Toma](https://github.com/felipebasurto/toma) - Menu bar app that records a region of the screen and saves it as MP4, HEVC or GIF, like ⇧⌘4 for video. ([Website](https://toma.felipebasurto.com)) — `Swift`
 - [Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for streams, anime, games, and meetings, plus instant screen text translation — works offline on your Mac or in the cloud, with glossaries that keep character names right. ([Website](https://tomoru.acane.dev)) — `Go` `Swift`
+- [Top Frame](https://github.com/OLLAMA123/top-frame) - Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake. ([Website](https://ollama123.github.io/top-frame/)) — `Rust` `JavaScript`
 - [TRex](https://github.com/amebalabs/TRex) - TRex is the easiest way to copy the uncopyable text from images, YouTube videos, Zoom calls and more. If you can see it - you can copy it. TRex captures any text right into your Clipboard with magic of OCR. — `Swift`
 - [TripleClick](https://github.com/wilu222/tripleclick) - Menu bar app that turns a three-finger trackpad click into a middle click, with optional middle-drag that leaves three-finger swipes to macOS. ([Website](https://github.com/wilu222/tripleclick)) — `Swift`
 - [Triwarden](https://github.com/sinhong2011/triwarden) - Native Mac password manager for Vaultwarden and Bitwarden with Touch ID, AutoFill, and SSH agent. ([Website](https://triwarden.cc/)) — `Swift`
@@ -2812,7 +2837,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 
 <a name="video"/>
 
-### 🎬 Video (64)
+### 🎬 Video (65)
 - [Acid.Cam.v2.OSX](https://github.com/lostjared/Acid.Cam.v2.OSX) - Acid Cam v2 for macOS distorts video to create art. ([Website](https://lostsidedead.biz/acidcamosx/index.html)) — `C++` `C`
 - [AerialSwap](https://github.com/mxpalm/AerialSwap) - Turns any video into a native Aerial wallpaper for the lock screen and desktop, in its own group in System Settings, with trimming, seamless loops and smooth unlock slow-down. — `Swift`
 - [AgentCut](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website](https://github.com/AmirS2411/agentcut)) — `Swift`
@@ -2841,6 +2866,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [MacYT](https://github.com/sameerbajaj/MacYT) - Native macOS app for downloading video and audio from any URL with format selection and SponsorBlock integration. ([Website](https://sameerbajaj.com/tools/macyt/)) — `Swift`
 - [Manul](https://github.com/hormuz-labs/manul) - Open-source AI video editor: describe the edit in plain language, point at a frame when something is off, and review a before/after of every change, all edited locally. ([Website](https://manul.si)) — `TypeScript`
 - [MenuTube](https://github.com/edanchenkov/MenuTube) - Catch YouTube into your macOS menu bar! — `JavaScript` `Html`
+- [MirrorAct](https://github.com/sopitz/MirrorAct) - Mirror, frame and record an iPhone, iPad or Android phone over a cable or wirelessly, with screenshots, screen recordings and a presentation mode. ([Website](https://mirroract.com)) — `Swift` `C`
 - [Mooziac](https://github.com/shirkeharsh/mooziac) - Native macOS 4K YouTube video and menu bar music player with hardware acceleration, Hero Player mode, SponsorBlock, and trackpad gestures. ([Website](https://mooziac.pages.dev)) — `Swift`
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native FFmpeg front end for batch video-to-MP4 conversion, trimming, cropping, rotating, and merging. ([Website](https://ixiehao.github.io/MP4Flow/en/)) — `Swift`
 - [MPV](https://github.com/mpv-player/mpv) - Lightweight, highly configurable media player. ([Website](https://mpv.io)) — `C`
