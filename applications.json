@@ -20822,6 +20822,26 @@
     },
     {
       "categories" : [
+        "music",
+        "player",
+        "streaming",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ColinTenaguillo/sonora-tui",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ColinTenaguillo/sonora-tui/main/docs/preview.png",
+        "https://raw.githubusercontent.com/ColinTenaguillo/sonora-tui/main/docs/demo.gif"
+      ],
+      "short_description" : "Terminal music player for TIDAL, Spotify, Apple Music, Deezer, SoundCloud, YouTube Music, Navidrome/Subsonic, Jellyfin, Plex and local files, with gapless hi-res playback, synced lyrics and scrobbling.",
+      "title" : "sonora-tui"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "utilities"
