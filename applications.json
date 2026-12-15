@@ -12500,6 +12500,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aashrithchittamuru/MacNotch/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/aashrithchittamuru/MacNotch",
+      "repo_url" : "https://github.com/aashrithchittamuru/MacNotch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aashrithchittamuru/MacNotch/main/docs/images/demo.gif",
+        "https://raw.githubusercontent.com/aashrithchittamuru/MacNotch/main/docs/images/twoactivities.png"
+      ],
+      "short_description" : "Turns the MacBook notch into a Dynamic Island for music with album art and controls, Clock timers, AirPods battery, charging, volume and brightness, with two activities at once.",
+      "title" : "MacNotch"
+    },
+    {
+      "categories" : [
         "system",
         "menubar"
       ],
