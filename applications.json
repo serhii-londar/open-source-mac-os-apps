@@ -16531,6 +16531,22 @@
     },
     {
       "categories" : [
+        "browser",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rounded-corners/pane/main/.github/assets/logo.png",
+      "languages" : [
+        "cpp",
+        "swift",
+        "objective_c"
+      ],
+      "official_site" : "https://rounded.works",
+      "repo_url" : "https://github.com/rounded-corners/pane",
+      "short_description" : "Arc-inspired macOS browser on Chromium where every profile is an isolated identity with its own session, proxy, fingerprint, and Chrome extensions, encrypted on disk.",
+      "title" : "Pane"
+    },
+    {
+      "categories" : [
         "downloader",
         "finance"
       ],
