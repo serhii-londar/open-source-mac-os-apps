@@ -13472,6 +13472,27 @@
     },
     {
       "categories" : [
+        "audio",
+        "music",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mirli-ai/soundbox/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://mirli.app",
+      "repo_url" : "https://github.com/mirli-ai/soundbox",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mirli-ai/soundbox/main/site/public/product/app-studio.webp",
+        "https://raw.githubusercontent.com/mirli-ai/soundbox/main/site/public/product/app-music.webp",
+        "https://raw.githubusercontent.com/mirli-ai/soundbox/main/site/public/product/app-sfx.webp"
+      ],
+      "short_description" : "Local AI studio for sound effects, music, songs, text-to-speech and voice cloning on open models, with a multi-track timeline and an MCP server.",
+      "title" : "Mirli"
+    },
+    {
+      "categories" : [
         "development",
         "development/ios--macos"
       ],
