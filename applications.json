@@ -23315,6 +23315,26 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/OLLAMA123/top-frame/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://ollama123.github.io/top-frame/",
+      "repo_url" : "https://github.com/OLLAMA123/top-frame",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/OLLAMA123/top-frame/main/docs/screenshots/overview-dark.png",
+        "https://raw.githubusercontent.com/OLLAMA123/top-frame/main/docs/screenshots/network-dark.png"
+      ],
+      "short_description" : "Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake.",
+      "title" : "Top Frame"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ihazgithub/TopOff/main/docs/assets/topoff-icon-transparent.png",
