@@ -6495,6 +6495,25 @@
     },
     {
       "categories" : [
+        "games",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/omesser/fidget/main/branding/logo-art/logo-512.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://omesser.github.io/fidget/",
+      "repo_url" : "https://github.com/omesser/fidget",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/omesser/fidget/main/docs/readme/buddy-bot-chat.gif",
+        "https://raw.githubusercontent.com/omesser/fidget/main/docs/readme/chat-surface.png"
+      ],
+      "short_description" : "Desktop pet that walks along your windows, naps and chats with you, with swappable characters and an optional link to your AI agent.",
+      "title" : "Fidget"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
