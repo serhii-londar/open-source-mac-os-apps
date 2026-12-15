@@ -11016,6 +11016,25 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/abooodbah/leandoc/main/site/assets/leandoc-icon.png",
+      "languages" : [
+        "cpp",
+        "javascript",
+        "objective_c"
+      ],
+      "official_site" : "https://abooodbah.github.io/leandoc/",
+      "repo_url" : "https://github.com/abooodbah/leandoc",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/abooodbah/leandoc/main/site/assets/leandoc-window.png",
+        "https://raw.githubusercontent.com/abooodbah/leandoc/main/site/assets/leandoc-fidelity-bar.png"
+      ],
+      "short_description" : "Read-only Word (.docx) viewer that lays out pages like Word without Office installed; the macOS build is a preview.",
+      "title" : "LeanDoc"
+    },
+    {
+      "categories" : [
         "editors/markdown"
       ],
       "icon_url" : "https://raw.githubusercontent.com/abooodbah/leanmark/main/site/assets/leanmark-icon.png",
