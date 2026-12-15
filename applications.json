@@ -1726,6 +1726,25 @@
     },
     {
       "categories" : [
+        "finder"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/TursiThePanda/bamboo-files/main/app/AppIcon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "26.0",
+      "official_site" : "https://red-panda.cz/bamboo/",
+      "repo_url" : "https://github.com/TursiThePanda/bamboo-files",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TursiThePanda/bamboo-files/main/docs/screenshots/two-panes.png",
+        "https://raw.githubusercontent.com/TursiThePanda/bamboo-files/main/docs/screenshots/connect.png",
+        "https://raw.githubusercontent.com/TursiThePanda/bamboo-files/main/docs/screenshots/batch-rename.png"
+      ],
+      "short_description" : "Dual-pane file manager with tabs, SFTP, FTP, WebDAV and S3 servers that stay in the sidebar and reconnect after sleep, 7z and RAR archives, and Android phones over USB.",
+      "title" : "Bamboo Files"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
