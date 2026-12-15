@@ -10798,6 +10798,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alexsergivan/kwant/main/apps/mac/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://kwant.si",
+      "repo_url" : "https://github.com/alexsergivan/kwant",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alexsergivan/kwant/main/docs/media/spaces.webp",
+        "https://raw.githubusercontent.com/alexsergivan/kwant/main/docs/media/handoff.webp"
+      ],
+      "short_description" : "Open-source, self-hosted team of AI bots that hand work to each other, run routines and ask before risky steps. Runs on your Mac, a VPS or Docker with your own Claude or OpenAI logins or a local model.",
+      "title" : "kwant"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
