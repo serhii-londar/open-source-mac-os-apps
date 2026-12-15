@@ -21040,6 +21040,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/coreyhaines31/spare/v0.20.0/.github/brushed/icon-after.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://spareformac.com",
+      "repo_url" : "https://github.com/coreyhaines31/spare",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/coreyhaines31/spare/v0.20.0/docs/images/spare-light.png",
+        "https://raw.githubusercontent.com/coreyhaines31/spare/v0.20.0/docs/images/spare-dark.png"
+      ],
+      "short_description" : "Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close.",
+      "title" : "Spare"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
