@@ -8968,6 +8968,27 @@
     },
     {
       "categories" : [
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Osama-Yusuf/hunt/b8b729c8e9b281e95828cb15243ad4d6472fcb64/assets/icon.png",
+      "languages" : [
+        "rust",
+        "javascript",
+        "swift",
+        "go"
+      ],
+      "macos_version" : "13.0",
+      "official_site" : "https://github.com/Osama-Yusuf/hunt",
+      "repo_url" : "https://github.com/Osama-Yusuf/hunt",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Osama-Yusuf/hunt/b8b729c8e9b281e95828cb15243ad4d6472fcb64/docs/ports.png",
+        "https://raw.githubusercontent.com/Osama-Yusuf/hunt/b8b729c8e9b281e95828cb15243ad4d6472fcb64/docs/demo.gif"
+      ],
+      "short_description" : "Shows which projects and terminal sessions own the dev servers running on your Mac.",
+      "title" : "Hunt"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
