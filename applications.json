@@ -22930,6 +22930,23 @@
         "utilities",
         "system"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://tidybyte.site/mac",
+      "repo_url" : "https://github.com/YORDINDIA/tidybyte",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/mac-overview.png"
+      ],
+      "short_description" : "Clean system and developer junk, find duplicates, uninstall apps with their leftovers and monitor the system, with every deletion going to the Trash.",
+      "title" : "TidyByte"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "system"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/seanay-sys/tidyleft/main/Resources/AppIcon-1024.png",
       "languages" : [
         "swift"
