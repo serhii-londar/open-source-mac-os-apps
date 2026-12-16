@@ -5951,6 +5951,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/RomainLegeais444/eclat/main/docs/icone.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/RomainLegeais444/eclat",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/RomainLegeais444/eclat/main/docs/demo-eclat.gif",
+        "https://raw.githubusercontent.com/RomainLegeais444/eclat/main/docs/captures/clean.png",
+        "https://raw.githubusercontent.com/RomainLegeais444/eclat/main/docs/captures/monitor.png"
+      ],
+      "short_description" : "Clean caches, find large files and duplicates, uninstall apps and check your Mac's security, with an on-device AI assistant.",
+      "title" : "Éclat"
+    },
+    {
+      "categories" : [
         "ide",
         "development"
       ],
