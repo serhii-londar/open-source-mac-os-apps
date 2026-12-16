@@ -5986,6 +5986,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dadada98hu/edge-pad/main/docs/assets/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dadada98hu/edge-pad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dadada98hu/edge-pad/main/docs/assets/hero-preview.png"
+      ],
+      "short_description" : "Lightweight native Swift 6 menu bar app for Mac trackpad edge gestures to adjust brightness and volume, with corner taps, clean mode lock, and a live palm-rejection monitor.",
+      "title" : "EdgePad"
+    },
+    {
+      "categories" : [
         "editors/markdown"
       ],
       "icon_url" : "",
