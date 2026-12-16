@@ -20985,6 +20985,26 @@
     },
     {
       "categories" : [
+        "images",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://sniptick.soaring-labs.com/assets/sniptick.png",
+      "languages" : [
+        "go",
+        "objective-c",
+        "c"
+      ],
+      "official_site" : "https://sniptick.soaring-labs.com/",
+      "repo_url" : "https://github.com/SoaringLabs/SnipTick",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SoaringLabs/SnipTick/main/docs/images/readme-cover-en.png"
+      ],
+      "short_description" : "Screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR.",
+      "title" : "SnipTick"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
