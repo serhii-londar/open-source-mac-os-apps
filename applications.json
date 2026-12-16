@@ -24209,6 +24209,27 @@
       "title" : "UsageBeacon"
     },
     {
+      "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/f-gozie/usage-os/main/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://usageos.app",
+      "repo_url" : "https://github.com/f-gozie/usage-os",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/f-gozie/usage-os/main/docs/screenshots/day.png",
+        "https://raw.githubusercontent.com/f-gozie/usage-os/main/docs/screenshots/week.png",
+        "https://raw.githubusercontent.com/f-gozie/usage-os/main/docs/screenshots/timeline.png"
+      ],
+      "short_description" : "Private time tracker that shows where your time goes, by app, website and project, on a 24-hour dial with a daily recap. Never takes screenshots; everything stays on your Mac.",
+      "title" : "UsageOS"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/us/app/utm-virtual-machines/id1538878817",
       "categories" : [
         "development",
