@@ -434,6 +434,24 @@
     },
     {
       "categories" : [
+        "editors/markdown"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/cgxopen/AgentEd/HEAD/src-tauri/icons/icon.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://agentedapp.com/?ref=os-mac-apps",
+      "repo_url" : "https://github.com/cgxopen/AgentEd",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cgxopen/AgentEd/HEAD/docs/images/linked-files.png",
+        "https://raw.githubusercontent.com/cgxopen/AgentEd/HEAD/docs/images/claude-md.png"
+      ],
+      "short_description" : "Visual Markdown editor with links between files, backlinks, a broken-link check and PDF export. Works offline, with no account or telemetry. Apple Silicon only.",
+      "title" : "AgentEd"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
