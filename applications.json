@@ -10157,6 +10157,25 @@
     },
     {
       "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ketansingrole/KChess/cca4e2091286fd5135b76d1082c56c9275f20682/apps/gpui/assets/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "macos_version" : "12.0",
+      "official_site" : "https://ketansingrole.github.io/KChess/",
+      "repo_url" : "https://github.com/ketansingrole/KChess",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ketansingrole/KChess/cca4e2091286fd5135b76d1082c56c9275f20682/site/screenshots/analysis.jpg",
+        "https://raw.githubusercontent.com/ketansingrole/KChess/cca4e2091286fd5135b76d1082c56c9275f20682/site/screenshots/puzzles.jpg",
+        "https://raw.githubusercontent.com/ketansingrole/KChess/cca4e2091286fd5135b76d1082c56c9275f20682/site/screenshots/play.jpg"
+      ],
+      "short_description" : "Chess app: play Stockfish from beginner to full strength or on Lichess, review every game with Stockfish, and train with Lichess puzzles and drills from your own mistakes.",
+      "title" : "KChess"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/browser_extension_icons.png",
