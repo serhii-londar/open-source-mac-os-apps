@@ -7941,6 +7941,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/apoorvgarg31/glide/main/.github/glide.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/apoorvgarg31/glide",
+      "repo_url" : "https://github.com/apoorvgarg31/glide",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/apoorvgarg31/glide/main/Examples/Glide-Diagram.png",
+        "https://raw.githubusercontent.com/apoorvgarg31/glide/main/Examples/Glide-Notes.png"
+      ],
+      "short_description" : "Control Mac apps by voice or text and draw diagrams you can click through. Voice and Text require your own OpenAI API key.",
+      "title" : "Glide"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/nirlotan/GlideDeck/main/assets/icon/glidedeck-256.png",
