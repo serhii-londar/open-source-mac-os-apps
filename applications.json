@@ -11352,6 +11352,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "images",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/416rehman/Lighter/main/docs/brand/lighter-icon.svg",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/416rehman/Lighter",
+      "repo_url" : "https://github.com/416rehman/Lighter",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/416rehman/Lighter/main/docs/screenshots/hero.gif",
+        "https://raw.githubusercontent.com/416rehman/Lighter/main/docs/screenshots/web-ui.png"
+      ],
+      "short_description" : "Offline desktop app, Finder quick action, CLI, and local web UI that compresses and converts 136 file formats.",
+      "title" : "Lighter"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hollowbit-dev/lightshaper/main/assets/icon.png",
