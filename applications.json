@@ -13883,6 +13883,23 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/logo.png",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "https://github.com/yushui2022/Moltskin-Browser",
+      "repo_url" : "https://github.com/yushui2022/Moltskin-Browser",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/side-agent.png"
+      ],
+      "short_description" : "Chromium browser with separate local profiles for testing web apps across multiple signed-in accounts.",
+      "title" : "Moltskin Browser"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "",
