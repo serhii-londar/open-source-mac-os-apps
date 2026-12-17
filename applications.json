@@ -17751,6 +17751,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AlexMC/pocket-deck/main/app/AppIcon.svg",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://alexmc.github.io/stream-deck/#pocket-deck",
+      "repo_url" : "https://github.com/AlexMC/pocket-deck",
+      "screenshots" : [
+        "https://alexmc.github.io/stream-deck/images/pocket-deck-panel-1112.webp",
+        "https://alexmc.github.io/stream-deck/images/pocket-deck-island-1080.webp"
+      ],
+      "short_description" : "Floating Stream Deck+ panel that runs your Stream Deck plugins when the deck isn't connected, and shows it on your other Macs.",
+      "title" : "Pocket Deck"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "",
