@@ -8789,6 +8789,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Fermium/holler/main/docs/screenshots/icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://fermium.ltd.uk/apps/holler/",
+      "repo_url" : "https://github.com/Fermium/holler",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Fermium/holler/main/docs/screenshots/overlay.png",
+        "https://raw.githubusercontent.com/Fermium/holler/main/docs/screenshots/settings-general-light.png"
+      ],
+      "short_description" : "Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.",
+      "title" : "Holler"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
