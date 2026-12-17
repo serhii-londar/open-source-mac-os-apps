@@ -21253,6 +21253,22 @@
     },
     {
       "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://xyzizm.github.io/spotroute-core/assets/apple-touch-icon.png",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "https://xyzizm.github.io/spotroute-core/",
+      "repo_url" : "https://github.com/xyzizm/spotroute-core",
+      "screenshots" : [
+        "https://xyzizm.github.io/spotroute-core/assets/window.png"
+      ],
+      "short_description" : "Route audio from individual Mac apps to different output devices with independent volume and EQ.",
+      "title" : "SpotRoute"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities",
         "system"
