@@ -14372,6 +14372,24 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://myarc.dev/favicon.png",
+      "languages" : [
+        "rust",
+        "cpp"
+      ],
+      "official_site" : "https://myarc.dev/",
+      "repo_url" : "https://github.com/bitbonsai/myarc",
+      "screenshots" : [
+        "https://myarc.dev/product-window-light.webp",
+        "https://myarc.dev/product-window-dark.webp"
+      ],
+      "short_description" : "Open-source Arc replacement built on Chromium and Rust with Spaces, Profiles, pinned tabs, Peek, Split View, Boosts, one-click Arc import, and built-in CLI/MCP agent control.",
+      "title" : "myArc"
+    },
+    {
+      "categories" : [
         "games",
         "utilities"
       ],
