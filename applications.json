@@ -17062,6 +17062,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Fermium/peel-good-inc/main/docs/brand/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://fermium.ltd.uk/apps/peel-good-inc/",
+      "repo_url" : "https://github.com/Fermium/peel-good-inc",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Fermium/peel-good-inc/main/docs/screenshots/popover-review-light.png",
+        "https://raw.githubusercontent.com/Fermium/peel-good-inc/main/docs/screenshots/settings-printers-light.png"
+      ],
+      "short_description" : "Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.",
+      "title" : "Peel Good Inc."
+    },
+    {
+      "categories" : [
         "graphics"
       ],
       "icon_url" : "",
