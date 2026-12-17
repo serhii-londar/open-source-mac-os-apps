@@ -21122,7 +21122,8 @@
       "official_site" : "https://www.parthjadhav.com/products/spaceo",
       "repo_url" : "https://github.com/ParthJadhav/SpaceO",
       "screenshots" : [
-        "https://raw.githubusercontent.com/ParthJadhav/SpaceO/main/docs/images/viewer.png"
+        "https://raw.githubusercontent.com/ParthJadhav/open-source-mac-os-apps/74052a5aa3938bc44de23572d99d640f5988d95a/spaceo-viewer-workspace.png",
+        "https://raw.githubusercontent.com/ParthJadhav/open-source-mac-os-apps/74052a5aa3938bc44de23572d99d640f5988d95a/spaceo-viewer-assist.png"
       ],
       "short_description" : "Gives AI agents separate virtual displays to operate Mac apps without taking over your screen or pointer.",
       "title" : "SpaceO"
