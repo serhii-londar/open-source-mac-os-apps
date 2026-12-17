@@ -12431,6 +12431,27 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "system",
+        "audio"
+      ],
+      "icon_url" : "https://affinity-ops.github.io/mac-deck-studio/icon.svg",
+      "languages" : [
+        "javascript",
+        "objective_c"
+      ],
+      "official_site" : "https://affinity-ops.github.io/mac-deck-studio/",
+      "repo_url" : "https://github.com/affinity-ops/mac-deck-studio",
+      "screenshots" : [
+        "https://affinity-ops.github.io/mac-deck-studio/screenshots/01-studio-main.png",
+        "https://affinity-ops.github.io/mac-deck-studio/screenshots/02-website-symbol-editor.png"
+      ],
+      "short_description" : "Visual macOS Stream Deck studio with 24 Addon Packs (Adobe, Final Cut, DaVinci, Logic, OBS v5, Home Assistant, CoreMIDI, Studio Lights, OSC), PIN-paired iPad Web PWA, Android/Echo Show 5 apps, and MCP server.",
+      "title" : "Mac Deck Studio"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
