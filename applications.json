@@ -11699,6 +11699,21 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Generated-Computers/Locals/main/docs/assets/emblem.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://generatedcomputers.com",
+      "repo_url" : "https://github.com/Generated-Computers/Locals",
+      "screenshots" : [],
+      "short_description" : "Local AI server that runs many coding agents at once on Apple Silicon, with tool calls that always parse and one-command setup for OpenCode, Claude Code, Cline and Aider.",
+      "title" : "Locals"
+    },
+    {
+      "categories" : [
         "audio",
         "video",
         "productivity"
