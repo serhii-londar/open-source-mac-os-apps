@@ -25344,6 +25344,22 @@
     },
     {
       "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://whisper-transcriber-suite.com/assets/apple-touch-icon.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://whisper-transcriber-suite.com/",
+      "repo_url" : "https://github.com/Milomilo777/whisper-transcriber-suite",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Transcribes audio and video locally with Whisper (MLX on Apple silicon), labels speakers and exports subtitles, TXT and DOCX.",
+      "title" : "Whisper Transcriber Suite"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity"
       ],
