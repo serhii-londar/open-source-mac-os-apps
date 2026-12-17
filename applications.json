@@ -3999,6 +3999,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParthJadhav/codex-controller/main/build/icon.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ParthJadhav/codex-controller",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParthJadhav/codex-controller/main/docs/screenshots/codex-controller-main.png",
+        "https://raw.githubusercontent.com/ParthJadhav/codex-controller/main/docs/screenshots/codex-controller-mappings.png"
+      ],
+      "short_description" : "Map DualSense controller buttons and gestures to shortcuts in the Codex desktop app.",
+      "title" : "Codex Controller"
+    },
+    {
+      "categories" : [
         "development",
         "productivity",
         "utilities"
