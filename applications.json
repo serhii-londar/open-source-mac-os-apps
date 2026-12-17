@@ -19493,6 +19493,24 @@
     },
     {
       "categories" : [
+        "finder",
+        "backup"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Lacike007/rsync-commander/main/docs/icon.png",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "https://lacike007.github.io/rsync-commander/",
+      "repo_url" : "https://github.com/Lacike007/rsync-commander",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Lacike007/rsync-commander/main/docs/screenshots/en/main.png"
+      ],
+      "short_description" : "Dual-pane file manager built on rsync with verified transfers, SSH servers, scheduled backups and optional AI.",
+      "title" : "Rsync Commander"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
