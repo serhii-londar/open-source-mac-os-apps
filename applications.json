@@ -20822,24 +20822,6 @@
     },
     {
       "categories" : [
-        "system"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "objective_c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/sveinbjornt/Sloth",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_icon.png",
-        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_screenshot1.jpg",
-        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_screenshot2.jpg"
-      ],
-      "short_description" : "Sloth is an macOS application that displays a list of all open files and sockets in use by all running applications on your system. ",
-      "title" : "Sloth"
-    },
-    {
-      "categories" : [
         "utilities",
         "menubar",
         "productivity"
@@ -20855,6 +20837,24 @@
       ],
       "short_description" : "Menu bar tool for inserting reusable text snippets from a customizable grid with a global shortcut.",
       "title" : "Slot"
+    },
+    {
+      "categories" : [
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/sveinbjornt/Sloth",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_icon.png",
+        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_screenshot1.jpg",
+        "https://raw.githubusercontent.com/sveinbjornt/Sloth/master/resources/sloth_screenshot2.jpg"
+      ],
+      "short_description" : "Sloth is an macOS application that displays a list of all open files and sockets in use by all running applications on your system. ",
+      "title" : "Sloth"
     },
     {
       "categories" : [
