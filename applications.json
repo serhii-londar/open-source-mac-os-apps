@@ -4754,6 +4754,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/oozoofrog/cydeck/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://oozoofrog.dev/cydeck/",
+      "repo_url" : "https://github.com/oozoofrog/cydeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/oozoofrog/cydeck/main/docs/assets/cydeck-panel-en.png",
+        "https://raw.githubusercontent.com/oozoofrog/cydeck/main/docs/assets/cydeck-implants-en.png",
+        "https://raw.githubusercontent.com/oozoofrog/cydeck/main/docs/assets/cydeck-overlay-en.png"
+      ],
+      "short_description" : "Pure-Swift Metal macOS menu bar hardware monitor with live Mac schematics, zero-TCC external I/O bay, and a 4 KiB-capped local MCP server for AI coding agents.",
+      "title" : "Cydeck"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
