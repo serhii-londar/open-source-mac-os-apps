@@ -18167,6 +18167,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "streaming"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/srdjankotarlic/protimer/main/docs/icon.png",
+      "languages" : [
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/protimer/",
+      "repo_url" : "https://github.com/srdjankotarlic/protimer",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/protimer/main/docs/screenshot-control.png",
+        "https://raw.githubusercontent.com/srdjankotarlic/protimer/main/docs/screenshot-output.png"
+      ],
+      "short_description" : "Stage timer for Apple Silicon Macs with independent speaker displays, local network control and transparent OBS countdown overlays.",
+      "title" : "ProTimer"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "menubar"
       ],
