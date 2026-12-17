@@ -15060,6 +15060,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ArunSiddardha/notch/main/assets/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/ArunSiddardha/notch",
+      "repo_url" : "https://github.com/ArunSiddardha/notch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ArunSiddardha/notch/main/assets/hero-3d.png",
+        "https://raw.githubusercontent.com/ArunSiddardha/notch/main/assets/demos/kyoto.gif"
+      ],
+      "short_description" : "Voice agent in the MacBook notch that sees your screen, points and draws to explain (including 3D), and clicks or types only after you say yes. Runs on your own Claude Code login or Anthropic API key.",
+      "title" : "Notch"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
