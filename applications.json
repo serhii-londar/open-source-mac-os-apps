@@ -13882,6 +13882,24 @@
       "title" : "Mole Widget"
     },
     {
+      "categories": [
+        "other",
+        "menubar"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/Baymaxxx/momoyu-pet/main/src-tauri/icons/256x256.png",
+      "languages": [
+        "Rust",
+        "TypeScript"
+      ],
+      "official_site": "https://momoyu.dianmm.site/?src=open_source_macos_apps",
+      "repo_url": "https://github.com/Baymaxxx/momoyu-pet",
+      "screenshots": [
+        "https://momoyu.dianmm.site/og-cat-desk.png"
+      ],
+      "short_description": "Quiet desktop cat companion that types along with you, purrs on headpats, and visits your buddy's screen.",
+      "title": "Momoyu"
+    },
+    {
       "categories" : [
         "database"
       ],
