@@ -21348,6 +21348,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://squared-focus.vercel.app/img/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://squared-focus.vercel.app",
+      "repo_url" : "https://github.com/monchilin81/squared-focus",
+      "screenshots" : [
+        "https://squared-focus.vercel.app/img/en-3d-inicio-bloqueo-claro.png",
+        "https://squared-focus.vercel.app/img/en-6-pausa-claro.png",
+        "https://squared-focus.vercel.app/img/en-10-historial-claro.png"
+      ],
+      "short_description" : "Menu bar focus timer that hides the apps you pick and turns on Do Not Disturb until your session ends.",
+      "title" : "Squared Focus"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Camponotus-vagus/Squeeze7z/main/docs/images/icon.png",
