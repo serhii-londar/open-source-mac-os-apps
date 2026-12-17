@@ -24395,6 +24395,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParthJadhav/Verve/master/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.parthjadhav.com/products/verve",
+      "repo_url" : "https://github.com/ParthJadhav/Verve",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParthJadhav/Verve/master/docs/preview.gif",
+        "https://raw.githubusercontent.com/ParthJadhav/Verve/master/docs/preferences.png"
+      ],
+      "short_description" : "Find and open apps, files and folders or calculate expressions from the keyboard.",
+      "title" : "Verve"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/haplollc/Vesalius/main/Vesalius/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
