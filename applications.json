@@ -3371,7 +3371,9 @@
       "official_site" : "https://github.com/theDanButuc/Claude-Usage-Monitor",
       "repo_url" : "https://github.com/theDanButuc/Claude-Usage-Monitor",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/theDanButuc/Claude-Usage-Monitor/main/screenshots/Screenshot.png",
+        "https://raw.githubusercontent.com/theDanButuc/Claude-Usage-Monitor/main/screenshots/Screenshot%201.png",
+        "https://raw.githubusercontent.com/theDanButuc/Claude-Usage-Monitor/main/screenshots/Extra%20Usage.png"
       ],
       "short_description" : "Native macOS menu bar app that tracks Claude.ai usage with colour-coded icons and reset timers.",
       "title" : "Claude Usage Monitor"
