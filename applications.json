@@ -2675,6 +2675,26 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dvigo/bulkbrew/main/assets/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://bulkbrew-amber.vercel.app",
+      "repo_url" : "https://github.com/dvigo/bulkbrew",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dvigo/bulkbrew/main/assets/preview.jpg",
+        "https://raw.githubusercontent.com/dvigo/bulkbrew/main/assets/showcase-export.jpg",
+        "https://raw.githubusercontent.com/dvigo/bulkbrew/main/assets/showcase-uninstall.jpg",
+        "https://raw.githubusercontent.com/dvigo/bulkbrew/main/assets/showcase-share.jpg"
+      ],
+      "short_description" : "Visual bulk app installer, uninstaller (--zap), and Brewfile generator for macOS powered by 11,000+ Homebrew packages.",
+      "title" : "BulkBrew"
+    },
+    {
+      "categories" : [
         "finder",
         "utilities"
       ],
