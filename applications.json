@@ -4296,7 +4296,7 @@
       "screenshots" : [
         "https://raw.githubusercontent.com/geragarazagh/copia/main/docs/scene.webp"
       ],
-      "short_description" : "Clipboard manager that keeps every copy and pastes several at once or one by one.",
+      "short_description" : "Clipboard manager: keeps what is copied, pastes several at once or one by one.",
       "title" : "Copia"
     },
     {
@@ -17509,9 +17509,10 @@
       "official_site" : "https://geragaraza.com/apps/pixlift/",
       "repo_url" : "https://github.com/geragarazagh/pixlift",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/geragarazagh/pixlift/main/docs/select.webp",
+        "https://raw.githubusercontent.com/geragarazagh/pixlift/main/docs/lifted.webp"
       ],
-      "short_description" : "Screenshots and screen recording, plus text and color from the screen; each capture is saved, copied to the clipboard, or both.",
+      "short_description" : "Screen capture: screenshots and recordings, saved or copied; text and color, copied.",
       "title" : "Pixlift"
     },
     {
