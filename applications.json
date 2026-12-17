@@ -7481,6 +7481,25 @@
     },
     {
       "categories" : [
+        "security",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nyyhao/gatekeeper-watch/main/assets/icon-512.png",
+      "languages" : [
+        "Swift"
+      ],
+      "official_site" : "https://macappindex.com/gatekeeper-watch",
+      "repo_url" : "https://github.com/nyyhao/gatekeeper-watch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nyyhao/gatekeeper-watch/main/assets/menubar-popover.png",
+        "https://raw.githubusercontent.com/nyyhao/gatekeeper-watch/main/assets/inspector-window.png"
+      ],
+      "short_description" : "Native SwiftUI macOS menu bar utility, notch HUD, and CLI for inspecting Gatekeeper notarization, Developer ID code signing, quarantine flags, and Apple Silicon architectures.",
+      "title" : "GatekeeperWatch"
+    },
+    {
+      "categories" : [
         "backup",
         "menubar",
         "utilities"
