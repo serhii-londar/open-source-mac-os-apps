@@ -17976,6 +17976,23 @@
     },
     {
       "categories" : [
+        "streaming"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/srdjankotarlic/pptbridge-sk-obs/main/docs/assets/icon-512.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
+      "repo_url" : "https://github.com/srdjankotarlic/pptbridge-sk-obs",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/pptbridge-sk-obs/main/docs/assets/workflow-overview.png",
+        "https://raw.githubusercontent.com/srdjankotarlic/pptbridge-sk-obs/main/docs/assets/demo-preview.png"
+      ],
+      "short_description" : "OBS Studio plugin for Apple Silicon Macs that separates audience slides from presenter views for PDF and PowerPoint presentations.",
+      "title" : "PPTBridge SK"
+    },
+    {
+      "categories" : [
         "development",
         "development/git"
       ],
