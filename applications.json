@@ -2583,6 +2583,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/brookyapp/brooky/main/App/Icon/AppIcon-1024.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "official_site" : "https://brookyapp.github.io/",
+      "repo_url" : "https://github.com/brookyapp/brooky",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/brookyapp/brooky/main/Distribution/site/src/assets/shots/main-dark.png",
+        "https://raw.githubusercontent.com/brookyapp/brooky/main/Distribution/site/src/assets/shots/menubar-dark.png"
+      ],
+      "short_description" : "Native macOS audio mixer for calls that combines microphones, multichannel audio interfaces, apps, and system audio into an uncompressed 48 kHz stereo virtual microphone with a separate headphone mix.",
+      "title" : "Brooky"
+    },
+    {
+      "categories" : [
         "browser",
         "utilities"
       ],
