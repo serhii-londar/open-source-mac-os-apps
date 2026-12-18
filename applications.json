@@ -8846,6 +8846,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dvd90/hone/main/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://dvd90.github.io/hone/",
+      "repo_url" : "https://github.com/dvd90/hone",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dvd90/hone/main/docs/demo.gif"
+      ],
+      "short_description" : "Improve prompts and run AI text actions on text selected in any app with a hotkey, using your Claude, ChatGPT or Gemini subscription or an API key.",
+      "title" : "Hone"
+    },
+    {
+      "categories" : [
         "video",
         "player"
       ],
