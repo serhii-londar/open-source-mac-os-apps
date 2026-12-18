@@ -19356,6 +19356,24 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/khlq29/riffle/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "13.0",
+      "official_site" : "",
+      "repo_url" : "https://github.com/khlq29/riffle",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/khlq29/riffle/main/docs/riffle-window.png",
+        "https://raw.githubusercontent.com/khlq29/riffle/main/docs/riffle-fullscreen.jpg"
+      ],
+      "short_description" : "Full-screen photo viewer: open one photo, then swipe, scroll or press the arrow keys to go through the rest of its folder.",
+      "title" : "Riffle"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
