@@ -1383,6 +1383,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/loc-dp/atobar/main/site/public/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://loc-dp.github.io/atobar/",
+      "repo_url" : "https://github.com/loc-dp/atobar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/loc-dp/atobar/main/docs/images/hero.png"
+      ],
+      "short_description" : "See which project or container is holding a port, next to system stats, battery charge limiting and fan control in the menu bar.",
+      "title" : "AtoBar"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://raw.githubusercontent.com/attaswift/Attabench/master/Attabench/Assets.xcassets/AppIcon.appiconset/AppIcon512.png",
