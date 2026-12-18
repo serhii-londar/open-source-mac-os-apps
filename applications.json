@@ -2855,6 +2855,25 @@
       "categories" : [
         "browser"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/cam-browser/cam-browser/main/icon/AppIcon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "26.0",
+      "official_site" : "https://github.com/cam-browser/cam-browser",
+      "repo_url" : "https://github.com/cam-browser/cam-browser",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cam-browser/cam-browser/main/docs/start-page.png",
+        "https://raw.githubusercontent.com/cam-browser/cam-browser/main/docs/sidebar.png",
+        "https://raw.githubusercontent.com/cam-browser/cam-browser/main/docs/topbar.png"
+      ],
+      "short_description" : "Native Swift browser with real Liquid Glass that takes the page's colour, a free on-device AI helper, and ad and tracker blocking.",
+      "title" : "Cam"
+    },
+    {
+      "categories" : [
+        "browser"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/yuvrajangadsingh/camber/main/build/icon.png",
       "languages" : [
         "javascript"
