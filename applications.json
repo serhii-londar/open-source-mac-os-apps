@@ -24963,6 +24963,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "swift",
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://vpaste.app/",
+      "repo_url" : "https://github.com/Loxonl/vPaste-desktop",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Clipboard manager with a native macOS panel for searching history, previewing cards, and pasting items in sequence.",
+      "title" : "vPaste"
+    },
+    {
+      "categories" : [
         "utilities",
         "vpn--proxy",
         "menubar"
