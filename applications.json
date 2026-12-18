@@ -24483,6 +24483,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://desktopgoods.app/icons/vigil.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://desktopgoods.app/apps/vigil",
+      "repo_url" : "https://github.com/dominik-meszaros/vigil",
+      "screenshots" : [
+        "https://desktopgoods.app/media/demos/vigil.jpg"
+      ],
+      "short_description" : "Keep your Mac awake for a set time or until an app quits, with a countdown in the menu bar.",
+      "title" : "Vigil (keep awake)"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
