@@ -20752,6 +20752,25 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python",
+        "swift",
+        "html",
+        "shell"
+      ],
+      "official_site" : "https://octer.ai/research/skydive-office",
+      "repo_url" : "https://github.com/octer-ai/skydive_worker",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/octer-ai/skydive_worker/main/docs/workbench.en.png"
+      ],
+      "short_description" : "A Mac workspace for Skydive that keeps Feishu requests, tasks, a work log and local memory together.",
+      "title" : "skydive_worker"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "",
