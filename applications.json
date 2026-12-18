@@ -25524,6 +25524,23 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Fuzzy-and-Fluffy/windsify-free/main/Assets/WindsifyMac.xcassets/AppIcon.appiconset/AppIcon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://windsify.com",
+      "repo_url" : "https://github.com/Fuzzy-and-Fluffy/windsify-free",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Windows keyboard shortcuts on Mac for people switching from Windows to Mac: Ctrl+C/V copy and paste, Alt+Tab, Alt+F4 and Home/End, without swapping modifier keys. The Free edition is GPL-3.0; an optional paid Pro edition adds window snapping.",
+      "title" : "Windsify"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "",
