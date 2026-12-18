@@ -11503,6 +11503,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aliakpoyraz/lithe/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://lithe.aliakpoyraz.com",
+      "repo_url" : "https://github.com/aliakpoyraz/lithe",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aliakpoyraz/lithe/main/docs/assets/hero-dark.png",
+        "https://raw.githubusercontent.com/aliakpoyraz/lithe/main/docs/assets/displays.png",
+        "https://raw.githubusercontent.com/aliakpoyraz/lithe/main/docs/assets/brightness.png",
+        "https://raw.githubusercontent.com/aliakpoyraz/lithe/main/docs/assets/sound.png"
+      ],
+      "short_description" : "Menu bar toolkit for hidden HiDPI modes, XDR extra brightness, a system-wide mic mute, keep-awake with the lid closed and smooth mouse scrolling.",
+      "title" : "Lithe"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://reef.echovic.com/icon-512.png",
