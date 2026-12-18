@@ -20541,6 +20541,22 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/second-light/sidelight/main/.github/images/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/second-light/sidelight",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/second-light/sidelight/main/.github/images/hero-dark.png"
+      ],
+      "short_description" : "Free sideloader for your Apple devices that renews your apps before the 7 days run out, keeps them updated from GitHub and puts big updates on in seconds.",
+      "title" : "Sidelight"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "",
