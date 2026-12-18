@@ -5339,6 +5339,27 @@
         "system",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/zapotylok/diskmap/main/assets/icon.svg",
+      "languages" : [
+        "python",
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zapotylok/diskmap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zapotylok/diskmap/main/assets/screenshots/map-light.png",
+        "https://raw.githubusercontent.com/zapotylok/diskmap/main/assets/screenshots/plan-light.png",
+        "https://raw.githubusercontent.com/zapotylok/diskmap/main/assets/screenshots/steps-light.png"
+      ],
+      "short_description" : "Partition map and layout planner for external drives: every change is a diskutil command you see before it runs, NTFS and ext4 included.",
+      "title" : "diskmap"
+    },
+    {
+      "categories" : [
+        "system",
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/Devanshgoel-123/diskpilot/main/src-tauri/icons/128x128@2x.png",
       "languages" : [
         "rust",
