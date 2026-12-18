@@ -22273,6 +22273,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/garv-seth/tachyhand/main/docs/media/icon.png",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://github.com/garv-seth/tachyhand",
+      "repo_url" : "https://github.com/garv-seth/tachyhand",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/garv-seth/tachyhand/main/docs/media/2048-by-voice.png",
+        "https://raw.githubusercontent.com/garv-seth/tachyhand/main/docs/media/excalidraw-by-voice.png"
+      ],
+      "short_description" : "Voice-controlled computer use that runs fully on your Mac. Talk and it operates your apps through the accessibility tree, with on-device speech and local 4B/9B models, no cloud or API key.",
+      "title" : "Tachyhand"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "system"
