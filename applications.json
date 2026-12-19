@@ -22218,7 +22218,7 @@
         "https://raw.githubusercontent.com/yooongZa/tabledown/eb7b57ac0ccb0ced1bff959550e5a16500bc01dd/assets/tabledown-paste-comparison.png",
         "https://lazinessisthemotherof.dev/assets/screens/tabledown-menu.png"
       ],
-      "short_description" : "Convert tables between Excel or Google Sheets and Markdown using copy and paste.",
+      "short_description" : "Copy Excel and Google Sheets tables into AI chats as Markdown. Export Excel formulas and referenced values across sheets as XML, or paste AI-generated tables back into Excel.",
       "title" : "Tabledown"
     },
     {
