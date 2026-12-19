@@ -22128,6 +22128,24 @@
     },
     {
       "categories" : [
+        "games",
+        "sharing-files"
+      ],
+      "icon_url" : "https://swizardneo.31tu.com/img/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://swizardneo.31tu.com",
+      "repo_url" : "https://github.com/SSStingg/SWizardNeo",
+      "screenshots" : [
+        "https://swizardneo.31tu.com/img/mtp.png",
+        "https://swizardneo.31tu.com/img/dbibackend.png"
+      ],
+      "short_description" : "Open-source macOS Switch file transfer and game installer with MTP, DBIbackend, FTP and Hekate USB modes.",
+      "title" : "SWizardNeo"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
