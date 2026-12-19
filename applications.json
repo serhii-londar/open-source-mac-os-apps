@@ -18860,6 +18860,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "vpn--proxy",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rayfish/rayfish/master/macos/Rayfish/Assets.xcassets/AppIcon.appiconset/icon-256.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://rayfish.xyz",
+      "repo_url" : "https://github.com/rayfish/rayfish",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Peer-to-peer mesh VPN over iroh that connects Macs, servers, and phones without an account or control server.",
+      "title" : "Rayfish"
+    },
+    {
+      "categories" : [
         "development/other-development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/morluto/rea/main/assets/rea-plugin.png",
