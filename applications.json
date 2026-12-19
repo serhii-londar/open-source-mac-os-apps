@@ -22222,6 +22222,23 @@
       "categories" : [
         "database"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/igor-alexandrov/tabletist/main/assets/icon/tabletist-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://igor.works/tabletist/",
+      "repo_url" : "https://github.com/igor-alexandrov/tabletist",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/igor-alexandrov/tabletist/main/assets/screenshots/macos-table.webp",
+        "https://raw.githubusercontent.com/igor-alexandrov/tabletist/main/assets/screenshots/macos-sql.webp"
+      ],
+      "short_description" : "Fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files.",
+      "title" : "Tabletist"
+    },
+    {
+      "categories" : [
+        "database"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/tablex-org/tablex/main/.github/logo.png",
       "languages" : [
         "rust"
