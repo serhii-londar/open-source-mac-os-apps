@@ -14898,6 +14898,27 @@
     },
     {
       "categories" : [
+        "backup",
+        "terminal",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/uttam-gelot/nodh/main/apps/desktop/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://nodh.dev",
+      "repo_url" : "https://github.com/uttam-gelot/nodh",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/uttam-gelot/nodh/main/docs/screenshots/dashboard-light.png",
+        "https://raw.githubusercontent.com/uttam-gelot/nodh/main/docs/screenshots/browse.png",
+        "https://raw.githubusercontent.com/uttam-gelot/nodh/main/docs/screenshots/flow-detail.png"
+      ],
+      "short_description" : "Plain-file incremental backup app and CLI in Rust with BLAKE3 verification, S3-compatible storage support, and an offline SQLite catalog to search unplugged drives.",
+      "title" : "nodh"
+    },
+    {
+      "categories" : [
         "productivity",
         "editors/text"
       ],
