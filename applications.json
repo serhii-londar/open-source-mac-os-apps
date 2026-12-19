@@ -22203,6 +22203,25 @@
       "title" : "Tabear"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6768205551",
+      "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yooongZa/tabledown/eb7b57ac0ccb0ced1bff959550e5a16500bc01dd/assets/generated/tablemark_app_1024.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://tabledown.lazinessisthemotherof.dev/en/",
+      "repo_url" : "https://github.com/yooongZa/tabledown",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yooongZa/tabledown/eb7b57ac0ccb0ced1bff959550e5a16500bc01dd/assets/tabledown-paste-comparison.png",
+        "https://lazinessisthemotherof.dev/assets/screens/tabledown-menu.png"
+      ],
+      "short_description" : "Convert tables between Excel or Google Sheets and Markdown using copy and paste.",
+      "title" : "Tabledown"
+    },
+    {
       "categories" : [
         "database"
       ],
