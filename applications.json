@@ -23978,6 +23978,25 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Adonis0123/typepilot/main/docs/images/icon.png",
+      "languages" : [
+        "rust",
+        "objective_c"
+      ],
+      "official_site" : "https://github.com/Adonis0123/typepilot",
+      "repo_url" : "https://github.com/Adonis0123/typepilot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Adonis0123/typepilot/main/docs/images/typepilot.png"
+      ],
+      "short_description" : "Lightweight per-app input source switcher in Rust for macOS and Windows, with optional extension-free rules for Chrome address bar and web pages.",
+      "title" : "TypePilot"
+    },
+    {
+      "categories" : [
         "menubar",
         "productivity"
       ],
