@@ -24639,6 +24639,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jeremiah123-luma/voicekey/main/docs/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/jeremiah123-luma/voicekey",
+      "repo_url" : "https://github.com/jeremiah123-luma/voicekey",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jeremiah123-luma/voicekey/main/docs/banner.png"
+      ],
+      "short_description" : "Press Option+Z in any app, speak, and your words go to the Claude Code session you pick; the reply comes back as message bubbles, with on-device speech recognition.",
+      "title" : "VoiceKey"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "productivity"
