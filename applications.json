@@ -24279,6 +24279,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yincongcyincong/VA/main/assets/app-icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://github.com/yincongcyincong/VA",
+      "repo_url" : "https://github.com/yincongcyincong/VA",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yincongcyincong/VA/main/docs/screenshots/local-agent.png",
+        "https://raw.githubusercontent.com/yincongcyincong/VA/main/docs/gallery/cover-avatar.png"
+      ],
+      "short_description" : "Talk to an existing Codex, Claude Code or DeepSeek Harness session through a 3D desktop character with on-device speech recognition, spoken replies and dances.",
+      "title" : "VA"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "security"
       ],
