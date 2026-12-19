@@ -2438,6 +2438,25 @@
       "title" : "Boxer"
     },
     {
+      "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Atomheart-Father/BOXZ-Office/master/claude-plugin/.claude-plugin/icon.png",
+      "languages" : [
+        "python",
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://boxzstudio.xyz/projects/boxz-office/",
+      "repo_url" : "https://github.com/Atomheart-Father/BOXZ-Office",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Atomheart-Father/BOXZ-Office/master/office/tools/assets/studio.png"
+      ],
+      "short_description" : "Keeps the roles, work, skills and mail of your AI coding tools in one place, while Claude Code, Codex, OpenCode, Pi, Antigravity and DeepSeek Harness stay in their own windows.",
+      "title" : "BoxZ Office"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/app/id6814343506?platform=mac",
       "categories" : [
         "extensions",
