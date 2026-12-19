@@ -10516,6 +10516,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kivio-app/kivio/main/public/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://github.com/kivio-app/kivio",
+      "repo_url" : "https://github.com/kivio-app/kivio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kivio-app/kivio/main/docs/screenshots/chat-client.png",
+        "https://raw.githubusercontent.com/kivio-app/kivio/main/docs/screenshots/cli-orchestration.png"
+      ],
+      "short_description" : "Open-source desktop workspace for local coding CLIs (Claude Code, Codex, OpenCode, and more) with a built-in Rust agent, translation, and screen Q&A.",
+      "title" : "Kivio Desktop"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
