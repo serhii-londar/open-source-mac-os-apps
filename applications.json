@@ -5690,6 +5690,26 @@
     },
     {
       "categories" : [
+        "sharing-files",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fballiano/drivecraft/main/docs/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://drivecraft.fabrizioballiano.com/",
+      "repo_url" : "https://github.com/fballiano/drivecraft",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fballiano/drivecraft/main/docs/screenshots/overview.png",
+        "https://raw.githubusercontent.com/fballiano/drivecraft/main/docs/screenshots/account-folders.png",
+        "https://raw.githubusercontent.com/fballiano/drivecraft/main/docs/screenshots/activity.png"
+      ],
+      "short_description" : "Sync client for OneDrive, Dropbox, Google Drive, iCloud Drive, MEGA, Nextcloud, S3, SFTP and more, built on rclone, with selective sync and files on demand.",
+      "title" : "DriveCraft"
+    },
+    {
+      "categories" : [
         "games",
         "utilities"
       ],
