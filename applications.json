@@ -1758,6 +1758,25 @@
       "title" : "Bar27"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6817510508",
+      "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "languages" : [
+        "c",
+        "objective_c"
+      ],
+      "official_site" : "https://baresudoku.com",
+      "repo_url" : "https://github.com/alparslandev/baresudoku",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/mac-1-board.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/mac-3-hint.png"
+      ],
+      "short_description" : "Ad-free Sudoku with no account, no tracking and no internet access, in 59 languages, with hints that explain the logic step by step.",
+      "title" : "Bare Sudoku"
+    },
+    {
       "categories" : [
         "menubar",
         "news",
