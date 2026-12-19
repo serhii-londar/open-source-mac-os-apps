@@ -24353,6 +24353,24 @@
     },
     {
       "categories" : [
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Fallet666/vent/main/docs/images/vent.png",
+      "languages" : [
+        "cpp",
+        "swift"
+      ],
+      "official_site" : "https://github.com/Fallet666/vent",
+      "repo_url" : "https://github.com/Fallet666/vent",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Fallet666/vent/main/docs/images/temperature-dark.png",
+        "https://raw.githubusercontent.com/Fallet666/vent/main/docs/images/noise-light.png"
+      ],
+      "short_description" : "Set a target temperature from the menu bar and get a visual warning when your Mac’s fans may be loud.",
+      "title" : "Vent"
+    },
+    {
+      "categories" : [
         "security"
       ],
       "icon_url" : "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/BCH_Logo_30x30.png",
