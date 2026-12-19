@@ -21131,6 +21131,22 @@
     },
     {
       "categories" : [
+        "graphics"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/FerX/sparkline-studio/main/assets/icons/SparkLine.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://sparkline.studio/en/",
+      "repo_url" : "https://github.com/FerX/sparkline-studio",
+      "screenshots" : [
+        "https://sparkline.studio/static/img/screens/en/light/main.jpg"
+      ],
+      "short_description" : "Draw parts, design boxes and preview laser cutting and engraving jobs.",
+      "title" : "SparkLine Studio"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
