@@ -554,6 +554,25 @@
     {
       "categories" : [
         "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/janluca22467/AIPal/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/janluca22467/AIPal",
+      "repo_url" : "https://github.com/janluca22467/AIPal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/janluca22467/AIPal/main/docs/assets/demo.gif",
+        "https://raw.githubusercontent.com/janluca22467/AIPal/main/docs/assets/hero.png",
+        "https://raw.githubusercontent.com/janluca22467/AIPal/main/docs/assets/settings-assistant.png"
+      ],
+      "short_description" : "3D desktop pet that walks on your windows, listens for its name and answers through Claude Code, Codex, Copilot, Gemini or a local Ollama model.",
+      "title" : "AIPal"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/yagcioglutoprak/AIQuotaBar/main/assets/logo.png",
