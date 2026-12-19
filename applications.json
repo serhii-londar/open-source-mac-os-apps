@@ -9329,6 +9329,25 @@
     },
     {
       "categories" : [
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/leslieeeth/incake/main/packaging/ledger-mac-icon.svg",
+      "languages" : [
+        "python",
+        "typescript"
+      ],
+      "official_site" : "https://incake.app/en",
+      "repo_url" : "https://github.com/leslieeeth/incake",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/leslieeeth/incake/4fad4719cb3cb9dc0e73524f8f64b0b67c1eaa3f/docs/screenshots/overview-en.png",
+        "https://raw.githubusercontent.com/leslieeeth/incake/4fad4719cb3cb9dc0e73524f8f64b0b67c1eaa3f/docs/screenshots/import-en.png",
+        "https://raw.githubusercontent.com/leslieeeth/incake/4fad4719cb3cb9dc0e73524f8f64b0b67c1eaa3f/docs/screenshots/investments-en.png"
+      ],
+      "short_description" : "Reconcile bank and wallet statements across currencies and generate monthly financial reports with a local double-entry ledger on Apple silicon Macs.",
+      "title" : "incake"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "",
