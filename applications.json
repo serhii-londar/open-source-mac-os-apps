@@ -14372,6 +14372,27 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/main/docs/brand/dome/icon/icon-mac-1024.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://trymyday.com",
+      "repo_url" : "https://github.com/Ghaith-Ayadi/myday-app",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/main/docs/screenshots/home-dark.png",
+        "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/main/docs/screenshots/desktops.png",
+        "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/main/docs/screenshots/gallery-panels.png"
+      ],
+      "short_description" : "Time log for your Mac that sorts every minute of your day into work, play, people, sleep and moving, 100% local.",
+      "title" : "MyDay"
+    },
+    {
+      "categories" : [
         "games",
         "utilities"
       ],
