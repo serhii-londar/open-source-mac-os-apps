@@ -5543,6 +5543,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/logo-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/docktwin356/DockTwin",
+      "repo_url" : "https://github.com/docktwin356/DockTwin",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/hero.png"
+      ],
+      "short_description" : "A live twin of the macOS Dock on a second display, with Liquid Glass, magnification, light and dark mode, and touch-monitor support.",
+      "title" : "DockTwin"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://dolphin-emu.org/m/static/img/logo.72ba8e6312af.png",
