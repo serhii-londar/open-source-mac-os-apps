@@ -8882,6 +8882,22 @@
     },
     {
       "categories" : [
+        "browser",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ldd502966120-ux/hop-browser-open/main/%E5%AE%98%E7%BD%91/hop/assets/icon-512.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://hop.800liangshan.com/",
+      "repo_url" : "https://github.com/ldd502966120-ux/hop-browser-open",
+      "screenshots" : [],
+      "short_description" : "Native WebKit browser with a built-in local MCP server, so AI agents can work in a separate AI space while you watch.",
+      "title" : "Hop Browser"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "https://dlh49gjxx49i3.cloudfront.net/logo-light.png",
