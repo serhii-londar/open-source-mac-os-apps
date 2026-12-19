@@ -10157,6 +10157,22 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "https://lazinessisthemotherof.dev/products/keep-moving-and-code-on/en/",
+      "repo_url" : "https://github.com/yooongZa/keep-moving-and-code-on",
+      "screenshots" : [],
+      "short_description" : "Keep working on the move. Prevent your MacBook from sleeping when you close the lid and automatically connect to your iPhone hotspot when you unplug or leave Wi-Fi.",
+      "title" : "KEEP MOVING AND CODE ON"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/docs/images/browser_extension_icons.png",
