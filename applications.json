@@ -14172,6 +14172,26 @@
     },
     {
       "categories" : [
+        "images",
+        "video",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/xy-tuoren/MSnip/main/docs/msnip-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://msnip.online",
+      "repo_url" : "https://github.com/xy-tuoren/MSnip",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/xy-tuoren/MSnip/main/docs/showcase/hero-en.png",
+        "https://raw.githubusercontent.com/xy-tuoren/MSnip/main/docs/msnip-settings-en.png"
+      ],
+      "short_description" : "Lightweight (~3.5 MB) pure-native Swift macOS menu bar utility for smart screenshots, annotation, scrolling capture, GIF/MP4 recording, pinned overlays, offline Vision OCR, LaTeX recognition, and instant translation with zero third-party dependencies.",
+      "title" : "MSnip"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/qybaihe/mu/main/desktop/resources/app.png",
