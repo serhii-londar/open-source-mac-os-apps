@@ -18370,6 +18370,24 @@
     },
     {
       "categories" : [
+        "development",
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://qampanion.com/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://qampanion.com/",
+      "repo_url" : "https://github.com/qampanion/qampanion",
+      "screenshots" : [
+        "https://qampanion.com/resources/posters/doc_flow_map-poster.jpg",
+        "https://qampanion.com/resources/posters/doc_create_action-poster.jpg"
+      ],
+      "short_description" : "Native macOS app for iOS and Android regression and E2E testing with a visual editor, screenshot comparison, API requests, CLI and MCP integration.",
+      "title" : "Qampanion"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
