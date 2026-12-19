@@ -18622,6 +18622,25 @@
     },
     {
       "categories" : [
+        "editors",
+        "editors/text",
+        "productivity"
+      ],
+      "icon_url" : "https://wpoid.com/favicon.svg",
+      "languages" : [
+        "Swift"
+      ],
+      "official_site" : "https://wpoid.com/quillpress-pro/",
+      "repo_url" : "https://github.com/arunpd/quillpress",
+      "screenshots" : [
+        "https://wpoid.com/quillpress-pro/demo-poster.jpg",
+        "https://wpoid.com/quillpress-pro/og-card.jpg"
+      ],
+      "short_description" : "Native SwiftUI macOS editorial writing studio for WordPress with visual Gutenberg blocks, Media Library picker, SEO/AEO/GEO pre-flight checks, and BYOK/local Ollama AI.",
+      "title" : "QuillPress"
+    },
+    {
+      "categories" : [
         "development/ios--macos",
         "terminal",
         "utilities"
