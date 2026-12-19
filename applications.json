@@ -16749,6 +16749,24 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aminozuur/pairs/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://pairs.eftegarie.com",
+      "repo_url" : "https://github.com/aminozuur/pairs",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aminozuur/pairs/main/docs/settings.png"
+      ],
+      "short_description" : "Auto-close brackets and quotes systemwide, like a code editor, in every app you type in.",
+      "title" : "Pairs"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
