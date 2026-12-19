@@ -24297,6 +24297,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ericrall/vahren/main/site/assets/vahren-icon.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://vahren.rall.digital/",
+      "repo_url" : "https://github.com/ericrall/vahren",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ericrall/vahren/main/site/assets/vahren-chat-paper.png",
+        "https://raw.githubusercontent.com/ericrall/vahren/main/site/assets/vahren-ephemeral-dark.png"
+      ],
+      "short_description" : "Sovereign local-first Private AI Chat, RAM-only Ephemeral Chat, and XChaCha20-Poly1305 encrypted personal vault for notes, PDFs, and voice memos with bundled Apple Silicon Metal AI, Touch ID, and optional client-side E2EE sync.",
+      "title" : "Vahren"
+    },
+    {
+      "categories" : [
         "browser"
       ],
       "icon_url" : "",
