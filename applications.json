@@ -15399,6 +15399,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/shiyue1250/nuttle/main/icon.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://nuttle.dev/en/",
+      "repo_url" : "https://github.com/shiyue1250/nuttle",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/shiyue1250/nuttle/main/preview.png"
+      ],
+      "short_description" : "Local library of what you read and discuss across platforms (posts with full reply trees, group chats, video transcripts, email, files), with a built-in Bot that runs tasks and cites the original quotes, and an MCP server so Claude Code, Codex or any AI can search it.",
+      "title" : "Nuttle"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
