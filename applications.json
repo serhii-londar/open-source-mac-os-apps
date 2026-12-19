@@ -68,24 +68,30 @@
     {
       "categories" : [
         "system",
-        "menubar"
+        "menubar",
+        "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/icon.png",
       "languages" : [
-        "swift"
+        "swift",
+        "c"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/hugocomunica/activity-switchboard/releases/latest",
       "repo_url" : "https://github.com/hugocomunica/activity-switchboard",
       "screenshots" : [
-        "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/screenshot-en.png"
+        "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/intel-en.png",
+        "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/intel-es.png",
+        "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+        "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp"
       ],
-      "short_description" : "Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control.",
+      "short_description" : "Light macOS menu bar system monitor with fan control for Apple silicon. CPU, memory, temperatures, network and apps. 8 languages.",
       "title" : "Activity Switchboard"
     },
     {
       "categories" : [
         "productivity",
-        "utilities"
+        "utilities",
+        "menubar"
       ],
       "icon_url" : "https://activitywatch.net/img/banner.png",
       "languages" : [
@@ -95,9 +101,12 @@
       "repo_url" : "https://github.com/ActivityWatch/activitywatch",
       "screenshots" : [
         "https://activitywatch.net/img/screenshots/v0.14.0/activity-day-full.png",
-        "https://activitywatch.net/img/screenshots/v0.14.0/timeline.png"
+        "https://activitywatch.net/img/screenshots/v0.14.0/timeline.png",
+        "https://ci.appveyor.com/api/projects/status/vm7g9sdfi2vgix6n?svg=true",
+        "https://activitywatch.net/img/screenshots/web/v0.14.0_activity-day-full.webp",
+        "https://activitywatch.net/img/screenshots/web/v0.14.0_timeline.webp"
       ],
-      "short_description" : "Open-source automated time tracker that tracks how you spend time on your devices.",
+      "short_description" : "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "title" : "ActivityWatch"
     },
     {
