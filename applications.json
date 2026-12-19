@@ -22310,6 +22310,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/superlowburn/take-it-easy/v3.3.2/assets/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/superlowburn/take-it-easy/releases/tag/v3.3.2",
+      "repo_url" : "https://github.com/superlowburn/take-it-easy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/superlowburn/take-it-easy/v3.3.2/assets/screenshots/menubar-control-center.png",
+        "https://raw.githubusercontent.com/superlowburn/take-it-easy/v3.3.2/assets/screenshots/studio-blend.png"
+      ],
+      "short_description" : "Switch your Mac’s display settings and wallpaper together, then restore your previous setup from the menu bar.",
+      "title" : "Take It Easy"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/marvtub/takes-public/main/assets/icon-1024.png",
