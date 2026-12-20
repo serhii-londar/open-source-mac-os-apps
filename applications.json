@@ -19440,6 +19440,25 @@
     },
     {
       "categories" : [
+        "backup",
+        "images",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/artificiadrian/rollport/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://artificiadrian.github.io/rollport/",
+      "repo_url" : "https://github.com/artificiadrian/rollport",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/artificiadrian/rollport/main/docs/rollport.webp"
+      ],
+      "short_description" : "Import new photos and videos from your iPhone to a folder on your Mac over USB.",
+      "title" : "Rollport"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities",
         "menubar"
