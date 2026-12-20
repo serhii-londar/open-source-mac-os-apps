@@ -12543,6 +12543,25 @@
     },
     {
       "categories" : [
+        "system",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rodrigomcps/mac-tune/main/assets/icon.png",
+      "languages" : [
+        "shell",
+        "python"
+      ],
+      "official_site" : "https://github.com/rodrigomcps/mac-tune",
+      "repo_url" : "https://github.com/rodrigomcps/mac-tune",
+      "screenshots" : [
+        "https://github.com/rodrigomcps/mac-tune/releases/download/v2.1.0/mac-tune-m4-air.png",
+        "https://raw.githubusercontent.com/rodrigomcps/mac-tune/main/assets/social-preview.png"
+      ],
+      "short_description" : "Command-line tool that shows what fills your Mac's disk and drains its battery in sleep, including Claude Code, Codex and Cursor storage, then compares free space after a cleanup.",
+      "title" : "mac-tune"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/p0deje/Maccy/master/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-1024w.png",
