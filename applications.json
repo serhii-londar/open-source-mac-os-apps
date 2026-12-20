@@ -15171,6 +15171,25 @@
         "notes",
         "productivity"
       ],
+      "icon_url" : "https://noteelus.github.io/assets/icon-512.png",
+      "languages" : [
+        "kotlin"
+      ],
+      "official_site" : "https://noteelus.github.io/",
+      "repo_url" : "https://github.com/Noteelus/Noteelus",
+      "screenshots" : [
+        "https://noteelus.github.io/assets/hero-window.png",
+        "https://noteelus.github.io/assets/hero-window-dark.png"
+      ],
+      "short_description" : "Offline-first Markdown notes app with live math tables, charts, offline 2D/3D maps, weekly Agenda, whiteboard, and AES-256-GCM encrypted folders.",
+      "title" : "Noteelus"
+    },
+    {
+      "categories" : [
+        "editors/markdown",
+        "notes",
+        "productivity"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/codexu/note-gen/dev/src-tauri/icons/icon.png",
       "languages" : [
         "typescript",
