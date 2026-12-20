@@ -23956,7 +23956,7 @@
         "https://raw.githubusercontent.com/shahriarpshuvo/tymbloc/main/docs/images/shot-board.png",
         "https://raw.githubusercontent.com/shahriarpshuvo/tymbloc/main/docs/images/tile-calendar.png"
       ],
-      "short_description" : "Menu bar planner with time blocks, a Kanban board, a work timer, a bullet journal and spoken reminders.",
+      "short_description" : "Menu bar planner with time blocks, a Kanban board and a work timer. An AI assistant plans your day, and a built-in MCP server lets Claude and other AI tools manage it.",
       "title" : "Tymbloc"
     },
     {
