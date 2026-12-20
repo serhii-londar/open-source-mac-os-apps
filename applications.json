@@ -12128,6 +12128,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ozeranskii/Lumen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/light.png",
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/lamp.png"
+      ],
+      "short_description" : "Controls Matter lights directly over Thread or Wi-Fi, without the Home app or a vendor cloud.",
+      "title" : "Lumen"
+    },
+    {
+      "categories" : [
         "images",
         "productivity"
       ],
