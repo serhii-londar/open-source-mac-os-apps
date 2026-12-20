@@ -19757,6 +19757,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/StevenACZ/SapoWhisper/main/SapoWhisper/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sapo.stevenacz.com",
+      "repo_url" : "https://github.com/StevenACZ/SapoWhisper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/StevenACZ/SapoWhisper/main/docs/images/settings.png"
+      ],
+      "short_description" : "Dictation app that records from a global shortcut, transcribes on-device with Whisper MLX or with optional cloud engines, and pastes the text into the active app.",
+      "title" : "SapoWhisper"
+    },
+    {
+      "categories" : [
         "editors/markdown",
         "editors"
       ],
