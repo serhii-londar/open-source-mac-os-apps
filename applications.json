@@ -16660,6 +16660,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/anonbeat1/overheard/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getoverheard.dev/",
+      "repo_url" : "https://github.com/anonbeat1/overheard",
+      "screenshots" : [
+        "https://getoverheard.dev/menubar.jpg",
+        "https://getoverheard.dev/transcript.jpg"
+      ],
+      "short_description" : "Menu bar recorder that saves calls as separate audio tracks and timestamped Markdown transcripts with speaker labels.",
+      "title" : "Overheard"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
