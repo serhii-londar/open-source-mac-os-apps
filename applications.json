@@ -805,6 +805,26 @@
     },
     {
       "categories" : [
+        "development",
+        "ai",
+        "security"
+      ],
+      "icon_url" : "https://anclav.sh/apple-touch-icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://anclav.sh",
+      "repo_url" : "https://github.com/anclav-dev/anclav",
+      "screenshots" : [
+        "https://anclav.sh/og-image.png",
+        "https://anclav.sh/demos/hero-walkthrough-poster.webp"
+      ],
+      "short_description" : "Isolated Debian Linux microVMs for AI coding agents with per-workspace fail-closed networking and a built-in browser.",
+      "title" : "anclav"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/mortenjust/androidtool-mac/master/AndroidTool/Images.xcassets/AppIcon.appiconset/androidToolIcon1024.png",
