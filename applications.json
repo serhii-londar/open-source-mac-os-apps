@@ -25397,6 +25397,26 @@
     },
     {
       "categories" : [
+        "mail"
+      ],
+      "icon_url" : "https://wicket.webkubor.online/apple-touch-icon.png",
+      "languages" : [
+        "typescript",
+        "python",
+        "rust"
+      ],
+      "official_site" : "https://wicket.webkubor.online/en/",
+      "repo_url" : "https://github.com/webkubor/wicket",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/webkubor/wicket/main/docs/assets/inbox-light.png",
+        "https://raw.githubusercontent.com/webkubor/wicket/main/docs/assets/gate-dialog-light.png",
+        "https://raw.githubusercontent.com/webkubor/wicket/main/docs/assets/gate-light.png"
+      ],
+      "short_description" : "Open-source Mac email client for people and AI agents with unified inbox, one-click verification codes, built-in TOTP authenticator, and approval-gated MCP access.",
+      "title" : "Wicket"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://www.widelands.org/static/img/logo.png",
