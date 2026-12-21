@@ -6089,6 +6089,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/3xyy/ephedrine/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/3xyy/ephedrine",
+      "repo_url" : "https://github.com/3xyy/ephedrine",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/3xyy/ephedrine/main/docs/menu.png",
+        "https://raw.githubusercontent.com/3xyy/ephedrine/main/docs/settings.png"
+      ],
+      "short_description" : "Menu bar app that keeps your Mac awake while Claude Code is working, even with the lid closed, then lets it sleep once Claude is done.",
+      "title" : "Ephedrine"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
