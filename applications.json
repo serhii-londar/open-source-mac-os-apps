@@ -25231,6 +25231,24 @@
     },
     {
       "categories" : [
+        "images",
+        "utilities"
+      ],
+      "icon_url" : "https://wellsnap.net/icon-512.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://wellsnap.net/",
+      "repo_url" : "https://github.com/hashtriton/wellsnap",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Capture screenshots on macOS, add numbered callouts and pin a screenshot above other windows.",
+      "title" : "WellSnap"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/1000ch/whale/main/static/Icon.png",
