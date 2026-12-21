@@ -7941,6 +7941,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/neel542/glide/main/assets/logo.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/neel542/glide",
+      "repo_url" : "https://github.com/neel542/glide",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/neel542/glide/main/docs/shots/listening.png",
+        "https://raw.githubusercontent.com/neel542/glide/main/docs/shots/settings.png",
+        "https://raw.githubusercontent.com/neel542/glide/main/docs/shots/activity.png"
+      ],
+      "short_description" : "Type or say what you want done and it clicks and types on your Mac, planned by a local model or by your Claude or ChatGPT plan.",
+      "title" : "Glide (AI agent)"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/nirlotan/GlideDeck/main/assets/icon/glidedeck-256.png",
