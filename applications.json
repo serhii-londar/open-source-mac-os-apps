@@ -8770,6 +8770,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://thelastsheep.github.io/hogwatch/assets/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://thelastsheep.github.io/hogwatch/",
+      "repo_url" : "https://github.com/TheLastSheep/hogwatch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TheLastSheep/hogwatch/main/website/assets/screens/processes-dark.png",
+        "https://raw.githubusercontent.com/TheLastSheep/hogwatch/main/website/assets/screens/theme-aurora-glass-dark.png"
+      ],
+      "short_description" : "Native SwiftUI system monitor and Activity Monitor alternative with 7 themes, 30-day SQLite history, file-lock finder, and local read-only AI MCP.",
+      "title" : "HogWatch"
+    },
+    {
+      "categories" : [
         "menubar",
         "security"
       ],
