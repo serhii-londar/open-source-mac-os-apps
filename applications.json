@@ -14597,6 +14597,23 @@
     },
     {
       "categories" : [
+        "cryptocurrency",
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Nault/Nault/master/desktop-app/assets/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://nault.cc",
+      "repo_url" : "https://github.com/Nault/Nault",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Nault/Nault/master/src/assets/img/preview.png"
+      ],
+      "short_description" : "Non-custodial wallet for the Nano (XNO) cryptocurrency, with feeless transfers, Ledger support, an address book and representative management.",
+      "title" : "Nault"
+    },
+    {
+      "categories" : [
         "finder",
         "productivity",
         "menubar"
