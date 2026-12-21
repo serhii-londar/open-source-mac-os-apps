@@ -12821,6 +12821,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kashmeister/mactouch/main/docs/media/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/kashmeister/mactouch",
+      "repo_url" : "https://github.com/kashmeister/mactouch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kashmeister/mactouch/main/docs/media/piano-loop.gif"
+      ],
+      "short_description" : "Driver that makes USB touch screen monitors work on a Mac, with multi-touch gestures, calibration and per-screen settings.",
+      "title" : "MacTouch"
+    },
+    {
+      "categories" : [
         "development",
         "terminal",
         "utilities"
