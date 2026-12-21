@@ -7998,6 +7998,21 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kirilltihonovskywork-hash/GlobeSwitch/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/kirilltihonovskywork-hash/GlobeSwitch",
+      "screenshots" : [],
+      "short_description" : "Switches the input source the instant you release the Globe (fn) key; a tap toggles two languages, a double-tap selects a third.",
+      "title" : "GlobeSwitch"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/fru-dev3/glyph/main/assets/family/studio-512.png",
