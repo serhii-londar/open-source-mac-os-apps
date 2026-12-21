@@ -18117,6 +18117,23 @@
     },
     {
       "categories" : [
+        "streaming",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/prismcam-studio/prismcam-studio/main/docs/assets/org-logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://prismcam-studio.github.io/",
+      "repo_url" : "https://github.com/prismcam-studio/prismcam-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/prismcam-studio/prismcam-studio/main/docs/assets/social-banner.png"
+      ],
+      "short_description" : "Apple Silicon-native virtual webcam and live production studio with Neural Engine AI backgrounds, USB UVC hardware controls, slide presenter, custom .cube 3D LUTs, and crash-safe 4K60 recording.",
+      "title" : "PrismCam Studio"
+    },
+    {
+      "categories" : [
         "extensions",
         "browser",
         "security"
