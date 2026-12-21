@@ -26114,6 +26114,25 @@
     },
     {
       "categories" : [
+        "graphics",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/singh-vidyush/Zenvas/main/assets/zenvas-icon.png",
+      "languages" : [
+        "typescript",
+        "javascript"
+      ],
+      "official_site" : "https://zenvas.app",
+      "repo_url" : "https://github.com/singh-vidyush/Zenvas",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/singh-vidyush/Zenvas/main/docs/screenshots/zenvas-workspace.png",
+        "https://raw.githubusercontent.com/singh-vidyush/Zenvas/main/docs/screenshots/zenvas-toolbar.png"
+      ],
+      "short_description" : "Offline-first desktop whiteboard with a code workspace, drawing tools, PDF export, and screen recording.",
+      "title" : "Zenvas"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
