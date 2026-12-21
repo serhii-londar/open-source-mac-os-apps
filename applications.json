@@ -20399,6 +20399,23 @@
     },
     {
       "categories" : [
+        "touch-bar",
+        "menubar"
+      ],
+      "icon_url" : "https://shirobar-app.web.app/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://shirobar-app.web.app",
+      "repo_url" : "https://github.com/veliyev444/ShiroBar",
+      "screenshots" : [
+        "https://shirobar-app.web.app/screenshot.png"
+      ],
+      "short_description" : "Chibi anime companion living on your MacBook Pro Touch Bar with interactive moods, sofa lounging, snacks, and dark OLED themes.",
+      "title" : "ShiroBar"
+    },
+    {
+      "categories" : [
         "notes",
         "productivity",
         "audio"
