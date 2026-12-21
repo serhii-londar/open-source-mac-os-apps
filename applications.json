@@ -1620,6 +1620,22 @@
     },
     {
       "categories" : [
+        "chat"
+      ],
+      "icon_url" : "https://www.avazal.com/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://www.avazal.com/",
+      "repo_url" : "https://github.com/charlietlamb/avazal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/charlietlamb/avazal/main/.github/images/workspace.webp"
+      ],
+      "short_description" : "Slack client for searching conversations across workspaces and turning messages into tasks.",
+      "title" : "Avazal"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "system"
