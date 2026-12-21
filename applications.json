@@ -12236,6 +12236,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/VUILabsAI/Luna-Translator/main/ios/LunaCommunity/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "languages" : [
+        "swift",
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://simultrans.vuilabs.ai/welcome/en/",
+      "repo_url" : "https://github.com/VUILabsAI/Luna-Translator",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/VUILabsAI/Luna-Translator/main/docs/assets/community-web-demo.jpg"
+      ],
+      "short_description" : "Open-source real-time speech-to-speech simultaneous interpreting app stack with native macOS ScreenCaptureKit system audio capture (no virtual audio cables), floating bilingual captions, optional voice-preserving translated speech, SRT/WebVTT export, and OBS overlay.",
+      "title" : "Luna Translator"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/alin23/lunar/master/Lunar/Assets.xcassets/AppIcon.appiconset/1024.png",
