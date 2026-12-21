@@ -10426,6 +10426,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/helloodokai/kin/main/art/icon.svg",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://helloodokai.github.io/kin/",
+      "repo_url" : "https://github.com/helloodokai/kin",
+      "screenshots" : [
+        "https://helloodokai.github.io/kin/shots/table.jpg",
+        "https://helloodokai.github.io/kin/shots/pin.jpg"
+      ],
+      "short_description" : "Menu bar assistant that keeps you company, remembers what matters and offers help, on any model including local Ollama.",
+      "title" : "kin"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
