@@ -23192,6 +23192,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://tclc.cjhuaxin.cc/app_icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://tclc.cjhuaxin.cc/en/",
+      "repo_url" : "https://github.com/cjhuaxin/tiny-chinese-lunar-calendar",
+      "screenshots" : [
+        "https://tclc.cjhuaxin.cc/screenshot-main.png"
+      ],
+      "short_description" : "Lightweight Chinese lunar calendar for the macOS menu bar built with Rust and Slint, featuring 24 solar terms, China statutory holiday badges, weather forecasts, and severe weather alerts.",
+      "title" : "Tiny Chinese Lunar Calendar"
+    },
+    {
+      "categories" : [
         "video",
         "utilities"
       ],
