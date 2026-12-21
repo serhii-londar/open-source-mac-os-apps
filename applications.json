@@ -20719,6 +20719,25 @@
     },
     {
       "categories" : [
+        "subtitles",
+        "audio",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/chc108/SimulSub-app/main/images/icon.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://chc108.github.io/SimulSub-app/",
+      "repo_url" : "https://github.com/chc108/SimulSub-app",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/chc108/SimulSub-app/main/images/en/setup.png",
+        "https://raw.githubusercontent.com/chc108/SimulSub-app/main/images/en/subtitle.png"
+      ],
+      "short_description" : "Real-time translated subtitle overlay for macOS. Captures system or per-app audio, transcribes with Gemini Live, local mlx-whisper, or Apple Speech, and translates into floating subtitles with live chat and screen OCR translation.",
+      "title" : "SimulSub"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/antvis/Sive/main/assets/sive.png",
