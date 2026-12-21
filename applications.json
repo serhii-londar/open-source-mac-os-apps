@@ -19320,6 +19320,25 @@
     {
       "categories" : [
         "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Kombuchelada/retroglow/main/docs/images/icon.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://kombuchelada.github.io/retroglow/",
+      "repo_url" : "https://github.com/Kombuchelada/retroglow",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Kombuchelada/retroglow/main/docs/images/macos-window-light.png",
+        "https://raw.githubusercontent.com/Kombuchelada/retroglow/main/docs/images/macos-window-dark.png"
+      ],
+      "short_description" : "Lighting and DPI control for the Ducky Secret M Retro mouse: its lighting mode, a custom color and its DPI steps.",
+      "title" : "Retroglow"
+    },
+    {
+      "categories" : [
+        "utilities",
         "backup",
         "menubar",
         "productivity"
