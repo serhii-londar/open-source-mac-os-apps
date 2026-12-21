@@ -10855,6 +10855,24 @@
     },
     {
       "categories" : [
+        "video"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+      "repo_url" : "https://github.com/srdjankotarlic/kyron-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/kyron-studio/main/assets/demo/kyron-studio-interface.png",
+        "https://raw.githubusercontent.com/srdjankotarlic/kyron-studio/main/assets/demo/kyron-sports-ticker.png"
+      ],
+      "short_description" : "Create scrolling tickers and lower thirds, then export transparent MOV or WebM video for OBS and vMix.",
+      "title" : "Kyron Studio"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
