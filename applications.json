@@ -2142,14 +2142,9 @@
       "official_site" : "https://bitmatchapp.github.io",
       "repo_url" : "https://github.com/BitmatchApp/Bitmatch",
       "screenshots" : [
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/mac.png",
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/ipad-transfers.png",
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/mac-add-transfer.png",
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-08/mac-completion.png",
-        "https://bitmatchapp.github.io/assets/mac.png",
-        "https://bitmatchapp.github.io/assets/og.png"
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/mac-queue-0.3.2.png"
       ],
-      "short_description" : "Offloads camera cards to several drives and verifies every copy with SHA-256 before the card is erased.",
+      "short_description" : "Backs up camera cards to multiple drives and verifies each copy with SHA-256 by default.",
       "title" : "BitMatch"
     },
     {
