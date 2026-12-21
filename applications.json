@@ -11576,6 +11576,24 @@
     },
     {
       "categories" : [
+        "wallpaper",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jeremiah123-luma/live-wallpaper/main/assets/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/jeremiah123-luma/live-wallpaper",
+      "repo_url" : "https://github.com/jeremiah123-luma/live-wallpaper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jeremiah123-luma/live-wallpaper/main/preview/polycarp.gif",
+        "https://raw.githubusercontent.com/jeremiah123-luma/live-wallpaper/main/preview/constantinople.gif"
+      ],
+      "short_description" : "Plays animated 4K pixel-art scenes by Lukyan Art behind your desktop icons and switches them on a timer, from the menu bar.",
+      "title" : "Live Wallpaper"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/smkamranqadri/llamaport/main/src-tauri/icons/128x128@2x.png",
