@@ -3966,6 +3966,23 @@
         "ai",
         "development"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/images/CodeNomad-Icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://codenomad.neuralnomadsai.org/",
+      "repo_url" : "https://github.com/NeuralNomadsAI/CodeNomad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-2.0-tour.gif"
+      ],
+      "short_description" : "Native OpenCode client for running coding agents in separate Git worktrees and reviewing their changes on a Mac or paired phone.",
+      "title" : "CodeNomad"
+    },
+    {
+      "categories" : [
+        "ai",
+        "development"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/Himanshu8881212/codepad/main/docs/icon.png",
       "languages" : [
         "swift"
