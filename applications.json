@@ -21132,6 +21132,24 @@
     {
       "categories" : [
         "development",
+        "development/web-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/howznguyen/specly/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://mac.knowns.dev/specly",
+      "repo_url" : "https://github.com/howznguyen/specly",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/howznguyen/specly/main/docs/screenshots/main-light.png",
+        "https://raw.githubusercontent.com/howznguyen/specly/main/docs/screenshots/main-dark.png"
+      ],
+      "short_description" : "Native macOS API client with live OpenAPI 3.1 validation, GraphQL, SSE and WebSocket streaming, sandboxed scripts, and plain YAML collections in Git.",
+      "title" : "Specly"
+    },
+    {
+      "categories" : [
+        "development",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/anton-abyzov/specwithcode/main/assets/prod/black-macos-1024.png",
