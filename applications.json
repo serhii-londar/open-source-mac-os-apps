@@ -19634,6 +19634,22 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rustyardorg/rustyard/main/docs/assets/logo.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://rustyard.store",
+      "repo_url" : "https://github.com/rustyardorg/rustyard",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rustyardorg/rustyard/main/docs/assets/cli-demo.png"
+      ],
+      "short_description" : "App store and package manager for apps written in Rust, with a native desktop app and a CLI. It shows which programs each app replaces and checks downloads against published checksums.",
+      "title" : "Rustyard"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://raw.githubusercontent.com/SabakiHQ/Sabaki/master/logo.png",
