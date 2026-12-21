@@ -2335,6 +2335,24 @@
     },
     {
       "categories" : [
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/crates/bolttorrent_services/icons/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Piwqust/BoltTorrent",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/releases/2.4.0/mac.png",
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/looks-light.png",
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/details-light.png"
+      ],
+      "short_description" : "BitTorrent client in Rust with a GPU-drawn window, two looks, a qBittorrent-compatible Web UI and API, RSS rules and Torznab search.",
+      "title" : "BoltTorrent"
+    },
+    {
+      "categories" : [
         "development/other-development",
         "utilities"
       ],
