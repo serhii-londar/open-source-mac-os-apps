@@ -7884,6 +7884,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/heyimteee/glance/main/assets/app-icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/heyimteee/glance",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Notch utility with an ultra-low memory footprint (about 16 MB at idle) for now playing, calendar, a file shelf and AirDrop, built in Rust.",
+      "title" : "Glance"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "terminal"
