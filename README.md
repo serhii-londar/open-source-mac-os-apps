@@ -106,7 +106,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 ## Applications
 <a name="ai"/>
 
-### 🤖 AI (25)
+### 🤖 AI (26)
 - [Agent Companion](https://github.com/Insourcia/agent-companion) - Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory. ([Website](https://agentcompanion.app)) — `Swift`
 - [Agent Duel](https://github.com/bottomless/agent-duel) - Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard. ([Website](https://agentduel.com)) — `TypeScript`
 - [Alook](https://github.com/alookai/alook) - Group chat where people and coding agents collaborate in shared rooms. ([Website](https://alook.ai)) — `TypeScript` `Rust`
@@ -117,6 +117,7 @@ Hey friend! Help me out for a couple of :beers:!  <span class="badge-patreon"><a
 - [DictaZero](https://github.com/nasadunadu/TypeZero) - Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback. ([Website](https://dictazero.mykkai.com/en/)) — `Swift` `C++`
 - [Doan](https://github.com/SinhyeokKang/doan-design) - Design app and CLI where coding agents like Claude Code and Codex draw drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. ([Website](https://doan.design)) — `TypeScript` `Go`
 - [GravityBox](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
+- [Glidepath](https://github.com/Treamz/glidepath) - Native Swift macOS agent that drives your computer through a language model: opens apps, types, clicks, reads the screen and runs whole workflows. No account, no cloud. ([Website](https://treamz.me/blog/glidepath-computer-use-agent)) — `Swift`
 - [JadeAI](https://github.com/LingyiChen-AI/JadeAI) - Local-first AI resume builder and mock interviewer with 50+ drag-and-drop templates, PDF/image resume parsing, JD ATS match analysis, and watermark-free PDF/Word export. ([Website](https://jadeai.cturing.cn/)) — `TypeScript`
 - [Kagan](https://github.com/kagan-sh/kagan) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
 - [Krewbot](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
