@@ -1813,6 +1813,24 @@
     {
       "categories" : [
         "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://mustafasahin0.github.io/BasicTimer/icon.png",
+      "languages" : [
+        "objective_c"
+      ],
+      "macos_version" : "13.0",
+      "official_site" : "https://mustafasahin0.github.io/BasicTimer/",
+      "repo_url" : "https://github.com/mustafasahin0/BasicTimer",
+      "screenshots" : [
+        "https://mustafasahin0.github.io/BasicTimer/preview.png"
+      ],
+      "short_description" : "Ultra-minimal native Objective-C menu bar countdown and Pomodoro timer (~13 MB RAM, 0.0% idle CPU, 220 KB Universal Binary) with customizable presets, progress hairline, and URL scheme automation.",
+      "title" : "BasicTimer"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/qu1ncky/BatteryTray/main/docs/icon.png",
