@@ -9603,6 +9603,24 @@
     },
     {
       "categories" : [
+        "development",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/irtazahashmi/ironpet/main/Resources/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://ironpet.ai",
+      "repo_url" : "https://github.com/irtazahashmi/ironpet",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/irtazahashmi/ironpet/main/docs/readme/shots/agents.jpg",
+        "https://raw.githubusercontent.com/irtazahashmi/ironpet/main/docs/readme/shots/chat.jpg"
+      ],
+      "short_description" : "Free, local macOS, iPhone, and Apple Watch companion for Claude Code, Cursor, Codex, and Gemini CLI with Allow / Deny approvals, voice, local meeting transcription, and Markdown memory.",
+      "title" : "IronPet"
+    },
+    {
+      "categories" : [
         "extensions"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ffittschen/IsItPrivate/master/Assets/AppIcon.png",
