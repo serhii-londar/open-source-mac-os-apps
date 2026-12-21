@@ -12749,6 +12749,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/icon-512.png",
+      "languages" : [
+        "swift",
+        "kotlin"
+      ],
+      "official_site" : "https://eeman1113.github.io/MacRemote/",
+      "repo_url" : "https://github.com/Eeman1113/MacRemote",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/hero.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/trackpad.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/media.jpg"
+      ],
+      "short_description" : "Menu bar host that turns an iPhone or Android phone into a local-network trackpad with MacBook gestures, keyboard and media remote for your Mac.",
+      "title" : "MacRemote"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "menubar"
