@@ -15104,12 +15104,12 @@
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://notch.website/",
+      "official_site" : "https://notch.website/?utm_source=serhii-londar&utm_medium=listing&utm_campaign=evergreen",
       "repo_url" : "https://github.com/cyrus-cai/notchi",
       "screenshots" : [
         "https://raw.githubusercontent.com/cyrus-cai/notchi/master/.github/shots/agent-compose.jpg"
       ],
-      "short_description" : "Turn the MacBook notch into a place to ask AI, save notes, set reminders, or run coding agents.",
+      "short_description" : "Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.",
       "title" : "Notchi"
     },
     {
