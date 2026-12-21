@@ -14701,6 +14701,21 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AceDataCloud/Nexior/main/build/icon.png",
+      "languages" : [
+        "typescript",
+        "vue"
+      ],
+      "official_site" : "https://studio.acedata.cloud/",
+      "repo_url" : "https://github.com/AceDataCloud/Nexior",
+      "screenshots" : [],
+      "short_description" : "Mac desktop workspace for organizing image and video assets, with self-hosting options and metered AI generation.",
+      "title" : "Nexior"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://getnexq.com/apple-touch-icon.png",
