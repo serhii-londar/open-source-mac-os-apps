@@ -15502,6 +15502,25 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://getocelot.app/assets/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getocelot.app",
+      "repo_url" : "https://github.com/ocelot-app/ocelot-file-manager",
+      "screenshots" : [
+        "https://getocelot.app/assets/hero-light-1240.webp",
+        "https://getocelot.app/assets/archive-light.webp"
+      ],
+      "short_description" : "File manager with a folder tree, tabs, native work with archives, network, advanced search and a plugin API.",
+      "title" : "Ocelot File Manager"
+    },
+    {
+      "categories" : [
         "utilities",
         "productivity"
       ],
