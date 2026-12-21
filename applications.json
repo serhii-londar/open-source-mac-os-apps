@@ -18185,6 +18185,24 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://davidvoitenko.github.io/proxy-workbench/",
+      "repo_url" : "https://github.com/DavidVoitenko/proxy-workbench",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DavidVoitenko/proxy-workbench/main/docs/assets/screenshots/results-dark.png",
+        "https://raw.githubusercontent.com/DavidVoitenko/proxy-workbench/main/docs/assets/screenshots/gateway-dark.png"
+      ],
+      "short_description" : "Collects free HTTP/SOCKS proxies, checks each one with a real request to your target site and serves the working ones through one rotating local proxy address.",
+      "title" : "Proxy Workbench"
+    },
+    {
+      "categories" : [
         "security",
         "development/web-development"
       ],
