@@ -14898,6 +14898,24 @@
     },
     {
       "categories" : [
+        "graphics",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://woodui.com/noda/",
+      "repo_url" : "https://github.com/woodti/noda",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/style-sketchy.png",
+        "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/style-blueprint.png"
+      ],
+      "short_description" : "Local-first native macOS infinite whiteboard and diagramming app with sketchy and architectural styles, mind maps, tables, Mermaid support, and a CLI for AI coding agents.",
+      "title" : "Noda"
+    },
+    {
+      "categories" : [
         "productivity",
         "editors/text"
       ],
