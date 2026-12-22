@@ -15881,6 +15881,23 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wlsdks/ontology-atlas/main/public/brand/atlas-symbol.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://ontologyatlas.com/en/",
+      "repo_url" : "https://github.com/wlsdks/ontology-atlas",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wlsdks/ontology-atlas/main/docs/assets/readme/topology-overview.png"
+      ],
+      "short_description" : "Shows what a codebase does and why as a map of Markdown files in its repository, shared with coding agents over MCP. Apple Silicon only.",
+      "title" : "Ontology Atlas"
+    },
+    {
+      "categories" : [
         "audio",
         "music"
       ],
