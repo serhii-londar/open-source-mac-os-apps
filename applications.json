@@ -4881,6 +4881,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DomenicoDD/Daylanes/main/assets/icon/AppIcon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://daylanes.app/",
+      "repo_url" : "https://github.com/DomenicoDD/Daylanes",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DomenicoDD/Daylanes/main/docs/readme/hero-light.jpg",
+        "https://raw.githubusercontent.com/DomenicoDD/Daylanes/main/docs/readme/reports-light.png",
+        "https://raw.githubusercontent.com/DomenicoDD/Daylanes/main/docs/readme/overview-light.png"
+      ],
+      "short_description" : "Local Mac timesheet that tracks human work and AI coding sessions separately and exports client reports.",
+      "title" : "Daylanes"
+    },
+    {
+      "categories" : [
         "menubar",
         "productivity"
       ],
