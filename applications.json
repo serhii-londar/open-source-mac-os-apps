@@ -6733,6 +6733,27 @@
       "title" : "Firefox"
     },
     {
+        "categories": [
+            "audio",
+            "productivity"
+        ],
+        "icon_url": "https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/logo.svg",
+        "languages": [
+            "typescript",
+            "python",
+            "rust"
+        ],
+        "official_site": "https://firevoice.fabwaseem.com",
+        "repo_url": "https://github.com/fabwaseem/firevoice",
+        "screenshots": [
+            "https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/speak.png",
+            "https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/voices.png",
+            "https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/dialogue.png"
+        ],
+        "short_description": "Text to speech, voice cloning, dictation and dubbing that run on your own Mac.",
+        "title": "FireVoice"
+    },
+    {
       "categories" : [
         "finder"
       ],
