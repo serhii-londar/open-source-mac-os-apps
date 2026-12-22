@@ -26268,6 +26268,25 @@
       ],
       "short_description" : "🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.",
       "title" : "🖼️ ImageGlass"
-    }
-  ]
+    },
+        {
+            "title": "SoloMD",
+            "short_description": "Local-first Markdown editor and personal knowledge workspace built with Tauri 2 + Rust, with lossless whole-note mindmap view, built-in Excalidraw/tldraw whiteboards, free E2EE multi-device sync, Pandoc-free export, and a 16-tool MCP server.",
+            "categories": [
+                "editors",
+                "notes"
+            ],
+            "repo_url": "https://github.com/zhitongblog/solomd",
+            "icon_url": "https://raw.githubusercontent.com/zhitongblog/solomd/main/app/src-tauri/icons/icon.png",
+            "screenshots": [
+                "https://raw.githubusercontent.com/zhitongblog/solomd/main/web/public/v5/en/mac-light.webp",
+                "https://raw.githubusercontent.com/zhitongblog/solomd/main/web/public/v5/en/mac-dark.webp"
+            ],
+            "official_site": "https://solomd.app",
+            "languages": [
+                "rust",
+                "typescript"
+            ]
+        }
+    ]
 }
