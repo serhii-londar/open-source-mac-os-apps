@@ -2886,6 +2886,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fil-dum/canif/main/design/logo/canif.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/fil-dum/canif",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fil-dum/canif/main/design/apercu.png"
+      ],
+      "short_description" : "Notch app that brings music, calendar, Claude Code sessions, on-device dictation, a file shelf and mouse settings together in one place.",
+      "title" : "Canif"
+    },
+    {
+      "categories" : [
         "social-networking"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/AppIcon-readme.png",
