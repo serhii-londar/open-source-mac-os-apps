@@ -24353,6 +24353,23 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/The-Veil-Foundation/veil-macos/main/.github/assets/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://veil.faustyu.xyz/",
+      "repo_url" : "https://github.com/The-Veil-Foundation/veil-macos",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/The-Veil-Foundation/veil-macos/main/.github/assets/screenshot.png"
+      ],
+      "short_description" : "Native menu bar proxy client with VLESS and Hysteria 2 support and per-app routing in TUN mode.",
+      "title" : "Veil (VPN)"
+    },
+    {
+      "categories" : [
         "security"
       ],
       "icon_url" : "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/BCH_Logo_30x30.png",
