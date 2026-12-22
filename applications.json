@@ -1906,6 +1906,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://getbeamstream.github.io/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://getbeamstream.github.io",
+      "repo_url" : "https://github.com/getbeamstream/beamstream",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/getbeamstream/beamstream/main/docs/images/conversion.png",
+        "https://raw.githubusercontent.com/getbeamstream/beamstream/main/docs/images/clipboard.png",
+        "https://raw.githubusercontent.com/getbeamstream/beamstream/main/docs/images/extension.png"
+      ],
+      "short_description" : "Keyboard launcher with clipboard history, snippets, window layouts, a calculator and script extensions.",
+      "title" : "Beamstream"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/beekeeper-studio/beekeeper-studio/master/apps/studio/public/icons/png/512x512.png",
