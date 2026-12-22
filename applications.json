@@ -21546,6 +21546,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/isonlycoolie/starfall/main/assets/star.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://theskyfall.site",
+      "repo_url" : "https://github.com/isonlycoolie/starfall",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/isonlycoolie/starfall/main/assets/readme/hero-still.webp"
+      ],
+      "short_description" : "Operates the apps on your Mac by voice or text, using your Claude or ChatGPT plan, an API key or a local model.",
+      "title" : "starfall"
+    },
+    {
+      "categories" : [
         "audio",
         "music"
       ],
