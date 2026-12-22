@@ -5009,6 +5009,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "https://pierrondi.dev/downloads/deixa",
+      "repo_url" : "https://github.com/paulopierrondi/deixa",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/paulopierrondi/deixa/main/docs/media/deixa-0.3-desktop.png"
+      ],
+      "short_description" : "Local-first macOS meeting copilot with offline Whisper transcription, local Gemma 4 over Markdown/Obsidian notes, Apple Vision OCR screenshots, and pure-SVG diagrams in a clean screen-share window.",
+      "title" : "Deixa"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
