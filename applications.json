@@ -6970,6 +6970,26 @@
       "title" : "Flying Carpet"
     },
     {
+      "categories": [
+        "utilities",
+        "system"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/YourGranpa849/FlynnTools/main/Phone/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "languages": [
+        "swift",
+        "python"
+      ],
+      "official_site": "",
+      "repo_url": "https://github.com/YourGranpa849/FlynnTools",
+      "screenshots": [
+        "https://raw.githubusercontent.com/YourGranpa849/FlynnTools/main/docs/images/window.jpg",
+        "https://raw.githubusercontent.com/YourGranpa849/FlynnTools/main/docs/images/model-page.jpg",
+        "https://raw.githubusercontent.com/YourGranpa849/FlynnTools/main/docs/images/teardown.png"
+      ],
+      "short_description": "Checks a connected iPhone's battery, charging, storage and sensors, and marks anything it could not measure as not tested.",
+      "title": "FlynnTools"
+    },
+    {
       "categories" : [
         "finder",
         "productivity",
