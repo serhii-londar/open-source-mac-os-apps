@@ -20719,6 +20719,22 @@
     },
     {
       "categories" : [
+        "vpn--proxy"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/assets/app.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Leadaxe/singbox-launcher",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/docs/screenshots/01-hero-core-and-wizard.png"
+      ],
+      "short_description" : "GUI client for sing-box with subscriptions, routing rules and a per-process traffic profiler.",
+      "title" : "Sing-Box Launcher"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "https://raw.githubusercontent.com/antvis/Sive/main/assets/sive.png",
