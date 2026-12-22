@@ -11666,6 +11666,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mjwsolo/localcode/main/docs/public/favicon-house.svg",
+      "languages" : [
+        "python",
+        "typescript"
+      ],
+      "official_site" : "https://mjwsolo.github.io/localcode/",
+      "repo_url" : "https://github.com/mjwsolo/localcode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mjwsolo/localcode/main/docs/public/shots/picker-versions.webp"
+      ],
+      "short_description" : "Terminal coding agent that runs open models on Apple Silicon, with a model picker that shows which sizes fit your Mac.",
+      "title" : "LocalCode"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://raw.githubusercontent.com/igorkulman/iOSLocalizationEditor/master/sources/LocalizationEditor/Assets.xcassets/AppIcon.appiconset/icon_512x512@1x.png",
