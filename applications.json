@@ -5603,6 +5603,24 @@
     },
     {
       "categories" : [
+        "other",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://dot-buddy.github.io/",
+      "repo_url" : "https://github.com/dot-buddy/dot-buddy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/demo.gif",
+        "https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/characters.gif"
+      ],
+      "short_description" : "A pixel desktop pet that walks along your windows, climbs them and can be thrown around, and tells you when your Claude Code session is done.",
+      "title" : "Dot Buddy"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
