@@ -18660,6 +18660,24 @@
     },
     {
       "categories" : [
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://quotaview.app/assets/app-icon.png",
+      "languages" : [
+        "Swift"
+      ],
+      "official_site" : "https://quotaview.app/",
+      "repo_url" : "https://github.com/Duoasa/QuotaView",
+      "screenshots" : [
+        "https://quotaview.app/assets/showcase/form-notch-en.png",
+        "https://quotaview.app/assets/showcase/usage-overview-en.png"
+      ],
+      "short_description" : "Native Swift and Metal Dynamic Island for macOS that tracks live tasks, in-place approvals, and quotas across 17 AI coding agents.",
+      "title" : "QuotaView"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "utilities"
