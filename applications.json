@@ -6412,6 +6412,26 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/U-Said/FastRevers/main/art/fr-1024.png",
+      "languages" : [
+        "cpp",
+        "c",
+        "objective_c"
+      ],
+      "official_site" : "https://fastrevers.com",
+      "repo_url" : "https://github.com/U-Said/FastRevers",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/U-Said/FastRevers/main/docs/demo-en.png"
+      ],
+      "short_description" : "Keyboard layout switcher that fixes words typed in the wrong layout: English with Russian, Ukrainian or Hebrew.",
+      "title" : "FastRevers"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
