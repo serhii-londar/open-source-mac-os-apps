@@ -3065,6 +3065,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/BarganConstantin/ccdeck/main/desktop/brand/kit/03-app-icons/png/ccdeck-app-1024.png",
+      "languages" : [
+        "typescript",
+        "javascript"
+      ],
+      "official_site" : "https://ccdeck.dev",
+      "repo_url" : "https://github.com/BarganConstantin/ccdeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/BarganConstantin/ccdeck/main/assets/canvas.png"
+      ],
+      "short_description" : "Local dashboard for Claude Code and Codex sessions with a queue for sessions waiting for input, integrated terminals, and usage and quota tracking.",
+      "title" : "ccdeck"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
