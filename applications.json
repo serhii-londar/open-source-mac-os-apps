@@ -21970,6 +21970,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParthJadhav/Supervisor/main/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.parthjadhav.com/products/supervisor",
+      "repo_url" : "https://github.com/ParthJadhav/Supervisor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParthJadhav/Supervisor/main/screenshots/canvas.png",
+        "https://raw.githubusercontent.com/ParthJadhav/Supervisor/main/screenshots/focus-view.png"
+      ],
+      "short_description" : "Arrange multiple Claude Code sessions on a canvas and assign each one a project folder.",
+      "title" : "Supervisor"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "video"
