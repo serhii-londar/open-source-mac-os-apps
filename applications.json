@@ -4977,6 +4977,25 @@
     {
       "categories" : [
         "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/shahriarpshuvo/menu-bar-deadline/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://shahriarpshuvo.github.io/menu-bar-deadline/",
+      "repo_url" : "https://github.com/shahriarpshuvo/menu-bar-deadline",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/shahriarpshuvo/menu-bar-deadline/main/docs/images/banner.png",
+        "https://raw.githubusercontent.com/shahriarpshuvo/menu-bar-deadline/main/docs/images/deadline-light.webp",
+        "https://raw.githubusercontent.com/shahriarpshuvo/menu-bar-deadline/main/docs/images/deadline-dark.webp"
+      ],
+      "short_description" : "Menu bar countdown to your deadlines, with reminders that come closer together near the end, a spoken alert and iCloud Drive sync.",
+      "title" : "Deadline"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Kelvanic/deckle/main/docs/icon.png",
