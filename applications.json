@@ -16767,6 +16767,24 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SSStingg/Papack/main/icon1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/SSStingg/Papack",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SSStingg/Papack/main/docs/screenshots/app-migration.png",
+        "https://raw.githubusercontent.com/SSStingg/Papack/main/docs/screenshots/cleanup-list.png"
+      ],
+      "short_description" : "Free, open-source app that moves Mac apps and their data to an external drive and cleans up junk, orphaned data, and WeChat/QQ caches.",
+      "title" : "Papack"
+    },
+    {
+      "categories" : [
         "downloader",
         "finance"
       ],
