@@ -17350,6 +17350,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zhexusun10/pi-n",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zhexusun10/pi-n/main/assets/macos/readme-graph.webp",
+        "https://raw.githubusercontent.com/zhexusun10/pi-n/main/assets/macos/readme-direct.webp"
+      ],
+      "short_description" : "Coding workbench where Pi agents hand off code through Git workspaces, with inline diff review and a built-in terminal.",
+      "title" : "pi-n"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
