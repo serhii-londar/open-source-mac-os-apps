@@ -16886,6 +16886,24 @@
         "menubar",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/patrickstar-developer/Paste/refs/heads/main/Website/favicon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://patrickstar-developer.github.io/Paste/",
+      "repo_url" : "https://github.com/patrickstar-developer/Paste",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/patrickstar-developer/Paste/refs/heads/main/Website/assets/panel-light.png"
+      ],
+      "short_description" : "Native, local-first clipboard manager for macOS with searchable history and pinboards.",
+      "title" : "Paste"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "menubar",
+        "utilities"
+      ],
       "icon_url" : "https://paste-it.app/apple-icon.png",
       "languages" : [
         "swift"
