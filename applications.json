@@ -2658,6 +2658,22 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/MufinKing/Brume/main/assets/logo.jpg",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/MufinKing/Brume",
+      "repo_url" : "https://github.com/MufinKing/Brume",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/MufinKing/Brume/main/screenshots/browser.jpg"
+      ],
+      "short_description" : "Light browser built on the system WebKit, with vertical tabs, workspaces, split view and an ad blocker.",
+      "title" : "Brume"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
