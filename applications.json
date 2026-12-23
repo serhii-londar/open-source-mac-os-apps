@@ -11468,6 +11468,22 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://thelino.org/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://thelino.org",
+      "repo_url" : "https://github.com/the-lino/LinoBrowser",
+      "screenshots" : [
+        "https://thelino.org/assets/lino-en-window.png"
+      ],
+      "short_description" : "Native WebKit browser with isolated Spaces, each with its own proxy, fingerprint, and Passkey support.",
+      "title" : "Lino"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "https://raw.githubusercontent.com/listenjar/app/master/resources/icon.png",
