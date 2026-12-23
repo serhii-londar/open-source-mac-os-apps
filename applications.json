@@ -3555,6 +3555,24 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qingtengCHINA/ClickAgain/main/ClickAgain/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512@1x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://clickagain.qingtengstudio.com/",
+      "repo_url" : "https://github.com/qingtengCHINA/ClickAgain",
+      "screenshots" : [
+        "https://clickagain.qingtengstudio.com/og/og-image.jpg?v=2"
+      ],
+      "short_description" : "Minimize or hide the active app by clicking its Dock icon again, with optional middle-click new window support.",
+      "title" : "ClickAgain"
+    },
+    {
+      "categories" : [
         "audio",
         "keyboard",
         "menubar"
