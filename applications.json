@@ -1812,6 +1812,23 @@
     },
     {
       "categories" : [
+        "system",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mkopen/battcap",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Limit your MacBook's battery charge from the command line, with nothing left running in the background.",
+      "title" : "battcap"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
