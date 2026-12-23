@@ -25859,6 +25859,24 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yenebeb/yarc/main/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://yarc.app",
+      "repo_url" : "https://github.com/yenebeb/yarc",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yenebeb/yarc/main/docs/screenshots/harbour-voyage-return.png",
+        "https://raw.githubusercontent.com/yenebeb/yarc/main/docs/screenshots/split-view.png",
+        "https://raw.githubusercontent.com/yenebeb/yarc/main/docs/screenshots/peek.png"
+      ],
+      "short_description" : "Arc replacement on Chromium that imports your Arc spaces, pinned tabs, folders and history, with a sidebar, split view, Peek, built-in ad blocking and no telemetry.",
+      "title" : "YARC"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
