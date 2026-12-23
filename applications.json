@@ -9040,6 +9040,23 @@
     },
     {
       "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://hypertray.app/logo.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://hypertray.app/",
+      "repo_url" : "https://github.com/HyperTray/hypertray",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/HyperTray/hypertray/v1.1.0/docs/images/hypertray.png",
+        "https://raw.githubusercontent.com/HyperTray/hypertray/v1.1.0/docs/images/menu-bar.png"
+      ],
+      "short_description" : "Shows USB connections, ping latency, website uptime, and shell script output in the menu bar.",
+      "title" : "HyperTray"
+    },
+    {
+      "categories" : [
         "window-management",
         "utilities",
         "menubar"
