@@ -10231,6 +10231,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/andrey-chmerev/kekoso/main/Kekoso/Kekoso/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kekoso.app/",
+      "repo_url" : "https://github.com/andrey-chmerev/kekoso",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/andrey-chmerev/kekoso/main/screenshots/recordings.webp",
+        "https://raw.githubusercontent.com/andrey-chmerev/kekoso/main/screenshots/modes.webp",
+        "https://raw.githubusercontent.com/andrey-chmerev/kekoso/main/screenshots/transcribe.webp"
+      ],
+      "short_description" : "Dictate into any app, transcribe media and identify speakers in calls on Apple silicon Macs.",
+      "title" : "Kekoso"
+    },
+    {
+      "categories" : [
         "downloader"
       ],
       "icon_url" : "https://raw.githubusercontent.com/linroid/Ketch/main/art/icon-1024.png",
