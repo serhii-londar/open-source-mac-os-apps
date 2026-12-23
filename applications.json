@@ -750,6 +750,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/TzJ2006/EyeCareAmber",
+      "repo_url" : "https://github.com/TzJ2006/EyeCareAmber",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TzJ2006/EyeCareAmber/main/docs/images/menu-en.png"
+      ],
+      "short_description" : "Gradually adjusts display color temperature and dimming around sunset, bedtime and wake time.",
+      "title" : "Amber"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities"
