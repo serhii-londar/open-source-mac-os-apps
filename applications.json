@@ -16089,6 +16089,25 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tony-sha/opendive/main/docs/assets/icon.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://tony-sha.github.io/opendive/",
+      "repo_url" : "https://github.com/tony-sha/opendive",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tony-sha/opendive/main/docs/assets/console-preview.png",
+        "https://raw.githubusercontent.com/tony-sha/opendive/main/docs/assets/overlay-preview.png",
+        "https://raw.githubusercontent.com/tony-sha/opendive/main/docs/assets/benchmark-preview.png"
+      ],
+      "short_description" : "Native macOS AI desktop agent and open-source Skydive alternative with 4-channel hybrid acceleration (359ms fast-path, Chrome/Arc CDP, streaming batch DSL), Apple Liquid Glass HUD, in-place Confirm Ring, Privacy Shield, local SQLite memory, MCP and optional Live voice companion.",
+      "title" : "OpenDive"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "",
