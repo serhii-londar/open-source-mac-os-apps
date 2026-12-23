@@ -5060,6 +5060,23 @@
       "title" : "Deploylight"
     },
     {
+      "categories": [
+        "ai",
+        "graphics"
+      ],
+      "icon_url": "https://designpod.cc/logo.png",
+      "languages": [
+        "typescript"
+      ],
+      "official_site": "https://designpod.cc",
+      "repo_url": "https://github.com/zhu482/designpod",
+      "screenshots": [
+        "https://designpod.cc/share-en.jpg"
+      ],
+      "short_description": "Open-source AI design studio with reusable brand design systems (DESIGN.md), curated inspiration library, and multi-media canvas for webpages, posters, and slides.",
+      "title": "DesignPod"
+    },
+    {
       "categories" : [
         "menubar",
         "vpn--proxy",
