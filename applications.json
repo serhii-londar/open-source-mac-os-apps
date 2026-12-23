@@ -21935,6 +21935,23 @@
     },
     {
       "categories" : [
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yeonjaee/sunset/main/apps/macos/MCP/plugin/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sunset.yeonjaee.chatgpt.site/",
+      "repo_url" : "https://github.com/yeonjaee/sunset",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yeonjaee/sunset/main/docs/sunset-mac.png",
+        "https://raw.githubusercontent.com/yeonjaee/sunset/main/docs/sunset-mac-dark.png"
+      ],
+      "short_description" : "Track AI model deprecations, check replacement models and get reminders before API shutdowns.",
+      "title" : "Sunset"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities",
         "menubar"
