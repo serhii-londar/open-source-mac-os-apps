@@ -10022,6 +10022,25 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sundagy/Kadrilux/main/desktop/Kadrilux.svg",
+      "languages" : [
+        "cpp",
+        "qml",
+        "rust"
+      ],
+      "official_site" : "https://github.com/sundagy/Kadrilux/releases",
+      "repo_url" : "https://github.com/sundagy/Kadrilux",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sundagy/Kadrilux/main/docs/gallery.png",
+        "https://raw.githubusercontent.com/sundagy/Kadrilux/main/docs/details.png"
+      ],
+      "short_description" : "Open-source alternative to XnView for browsing local folders in a thumbnail grid or sortable table, inspecting EXIF data and batch renaming images.",
+      "title" : "Kadrilux"
+    },
+    {
+      "categories" : [
         "ide",
         "ai"
       ],
