@@ -24139,6 +24139,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jhammond045/upstager/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://jhammond045.github.io/upstager/",
+      "repo_url" : "https://github.com/jhammond045/upstager",
+      "screenshots" : [
+        "https://jhammond045.github.io/upstager/demo/upstager.gif",
+        "https://raw.githubusercontent.com/jhammond045/upstager/main/docs/images/look-example.png",
+        "https://raw.githubusercontent.com/jhammond045/upstager/main/docs/images/walkthrough-rehearsal-light.png"
+      ],
+      "short_description" : "Share selected Mac windows in a video call and keep the last shared frame visible while checking private apps.",
+      "title" : "Upstager"
+    },
+    {
+      "categories" : [
         "backup",
         "utilities",
         "terminal"
