@@ -13502,6 +13502,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qubik89/MicControl-APP/main/gui/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "javascript"
+      ],
+      "official_site" : "https://miccontrol.app/en/?ref=awesome-macos-oss",
+      "repo_url" : "https://github.com/qubik89/MicControl-APP",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/qubik89/MicControl-APP/main/docs/screenshots/main-dark.png",
+        "https://raw.githubusercontent.com/qubik89/MicControl-APP/main/docs/screenshots/main-light.png"
+      ],
+      "short_description" : "Unofficial app to control DJI Mic 3 wireless microphone receivers over USB: live levels, gain, mute, noise cancelling, internal recording and battery, without a phone or DJI Mimo. Mic Mini supported with fewer settings.",
+      "title" : "Mic Control"
+    },
+    {
+      "categories" : [
         "editors/text"
       ],
       "icon_url" : "https://raw.githubusercontent.com/zyedidia/micro/master/assets/micro-logo.svg",
