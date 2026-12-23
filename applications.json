@@ -2282,6 +2282,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://j-qayyum.github.io/blurscreen/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://j-qayyum.github.io/blurscreen/",
+      "repo_url" : "https://github.com/j-qayyum/blurscreen",
+      "screenshots" : [
+        "https://j-qayyum.github.io/blurscreen/images/meeting-example.png",
+        "https://j-qayyum.github.io/blurscreen/images/settings.png"
+      ],
+      "short_description" : "Cover private details with movable, resizable boxes before sharing your Mac desktop.",
+      "title" : "BlurScreen"
+    },
+    {
+      "categories" : [
         "productivity",
         "audio"
       ],
