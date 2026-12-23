@@ -5690,6 +5690,22 @@
     },
     {
       "categories" : [
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/escapism-commits/Drop2Read/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://escapism-commits.github.io/Drop2Read/en.html",
+      "repo_url" : "https://github.com/escapism-commits/Drop2Read",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/escapism-commits/Drop2Read/main/.github/media/finder-en.gif"
+      ],
+      "short_description" : "Send books and documents from Finder to your Kindle via Apple Mail.",
+      "title" : "Drop2Read"
+    },
+    {
+      "categories" : [
         "games",
         "utilities"
       ],
