@@ -10352,6 +10352,21 @@
       "title" : "Keylane"
     },
     {
+      "categories" : [
+        "development",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/OnurrUgur/keynod/main/docs/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://xsphyrex.com/keynod/",
+      "repo_url" : "https://github.com/OnurrUgur/keynod",
+      "screenshots" : [],
+      "short_description" : "Local Keychain vault and command approval gate for AI coding agents, with Touch ID and masked command output.",
+      "title" : "Keynod"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/ua/app/keyty/id6808997332?mt=12",
       "categories" : [
         "utilities",
