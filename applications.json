@@ -16767,6 +16767,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://retromadee.github.io/assets/icon-panelbar.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://retromadee.github.io",
+      "repo_url" : "https://github.com/Retromadee/PanelBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Retromadee/PanelBar/main/docs/panel.png"
+      ],
+      "short_description" : "Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps.",
+      "title" : "PanelBar"
+    },
+    {
+      "categories" : [
         "downloader",
         "finance"
       ],
