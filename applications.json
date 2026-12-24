@@ -14634,6 +14634,23 @@
     },
     {
       "categories" : [
+        "mail",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/tenox7/neopine",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tenox7/neopine/main/docs/demo.gif"
+      ],
+      "short_description" : "Terminal email client that looks and works like Pine and Alpine.",
+      "title" : "NeoPine"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
