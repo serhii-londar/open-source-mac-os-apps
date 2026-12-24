@@ -6396,6 +6396,25 @@
     },
     {
       "categories" : [
+        "sharing-files",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jhd3197/Faro/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://faroapp.dev",
+      "repo_url" : "https://github.com/jhd3197/Faro",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jhd3197/Faro/main/docs/screenshots/overview.png",
+        "https://raw.githubusercontent.com/jhd3197/Faro/main/docs/screenshots/terminal.png"
+      ],
+      "short_description" : "Dual-pane file manager and SSH terminal for SFTP, FTP, S3-compatible storage, WebDAV and cloud drives.",
+      "title" : "Faro"
+    },
+    {
+      "categories" : [
         "terminal"
       ],
       "icon_url" : "https://raw.githubusercontent.com/snowztech/farol/main/assets/icon.png",
