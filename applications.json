@@ -18370,6 +18370,24 @@
     },
     {
       "categories" : [
+        "terminal",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/pzzaworks/pzza-code/main/.github/logo.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://code.pzza.works",
+      "repo_url" : "https://github.com/pzzaworks/pzza-code",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/pzzaworks/pzza-code/main/.github/screenshot.png"
+      ],
+      "short_description" : "Runs Claude Code, Codex, Gemini CLI and other coding agents side by side in a grid of tmux-backed terminals, with git worktree tasks, diff review and remote devices over SSH.",
+      "title" : "PzzaCode"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
