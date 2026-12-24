@@ -25271,6 +25271,25 @@
     },
     {
       "categories" : [
+        "notes",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mpointer/whimbrel/main/website/site/assets/icon-512.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://whimbrelapp.com/",
+      "repo_url" : "https://github.com/mpointer/whimbrel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mpointer/whimbrel/main/website/demo/shots/meeting.png",
+        "https://raw.githubusercontent.com/mpointer/whimbrel/main/website/demo/shots/today.png"
+      ],
+      "short_description" : "Bot-free meeting notes organized by client, with on-device transcription, local models and notes stored on your Mac.",
+      "title" : "Whimbrel"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Electrofist/WhimsyDesk/main/objects/fridge/media/icon.png",
