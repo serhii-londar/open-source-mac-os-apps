@@ -11224,6 +11224,26 @@
     },
     {
       "categories" : [
+        "development",
+        "development/git"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ymatuhin/lgtmaybe/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "vue"
+      ],
+      "official_site" : "https://github.com/ymatuhin/lgtmaybe",
+      "repo_url" : "https://github.com/ymatuhin/lgtmaybe",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ymatuhin/lgtmaybe/main/docs/screenshots/review-split-dark.png",
+        "https://raw.githubusercontent.com/ymatuhin/lgtmaybe/main/docs/screenshots/review-unified-light.png"
+      ],
+      "short_description" : "Local desktop app for reviewing Git diffs with Tree-sitter AST highlighting, persistent review progress, and prompt export.",
+      "title" : "lgtmaybe"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
