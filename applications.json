@@ -24158,6 +24158,23 @@
     },
     {
       "categories" : [
+        "vpn--proxy"
+      ],
+      "icon_url" : "https://ur.io/images/app-icon.png",
+      "languages" : [
+        "swift",
+        "go"
+      ],
+      "official_site" : "https://ur.io",
+      "repo_url" : "https://github.com/urnetwork/apple",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Decentralized VPN whose traffic exits through members' devices.",
+      "title" : "URnetwork"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
