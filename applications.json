@@ -21642,6 +21642,27 @@
     },
     {
       "categories" : [
+        "ai",
+        "browser",
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nyaaorick/stealth-browser/main/assets/icon.png",
+      "languages" : [
+        "swift",
+        "javascript",
+        "objective_c"
+      ],
+      "official_site" : "https://nyaaorick.github.io/stealth-browser/",
+      "repo_url" : "https://github.com/nyaaorick/stealth-browser",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nyaaorick/stealth-browser/main/assets/social-preview.png"
+      ],
+      "short_description" : "Agent-first macOS menu bar browser engine and CLI running unmodified Chrome on an offscreen virtual display with ScreenCaptureKit preview, Touch ID Passkeys, and 0 MB idle sleep.",
+      "title" : "Stealth Pilot"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
