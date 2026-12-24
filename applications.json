@@ -18080,6 +18080,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/beyond009/prisjam/main/docs/images/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://prisjam.d0d0d9.org/",
+      "repo_url" : "https://github.com/beyond009/prisjam",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/beyond009/prisjam/main/docs/images/screenshot-dark-en-US.png",
+        "https://raw.githubusercontent.com/beyond009/prisjam/main/docs/images/tab-page-en-dark.png",
+        "https://raw.githubusercontent.com/beyond009/prisjam/main/docs/images/rig-en.png"
+      ],
+      "short_description" : "Local-first practice app for musicians that splits any song into 6 stems, reads and edits Guitar Pro tabs (GP3-GP8), and includes a built-in guitar/bass rig with NAM and IR support.",
+      "title" : "Prisjam"
+    },
+    {
+      "categories" : [
         "downloader"
       ],
       "icon_url" : "https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/main/assets/brand/png/app-icon-256.png",
