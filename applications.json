@@ -24674,6 +24674,23 @@
     },
     {
       "categories" : [
+        "development/web-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/xjrcode/falciot-vola/main/docs/img/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://xjrcode.github.io/falciot-vola/",
+      "repo_url" : "https://github.com/xjrcode/falciot-vola",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/xjrcode/falciot-vola/main/docs/img/hero-light.png",
+        "https://raw.githubusercontent.com/xjrcode/falciot-vola/main/docs/img/graphql-assistant-dark.png"
+      ],
+      "short_description" : "Native macOS client for REST, GraphQL and Business Central APIs. Stores collections as YAML files and syncs new OpenAPI endpoints without overwriting local edits.",
+      "title" : "Vola"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
