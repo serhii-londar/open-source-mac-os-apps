@@ -9902,6 +9902,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust",
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://jtwingman.com/",
+      "repo_url" : "https://github.com/JingtianWu/jtwingman",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/JingtianWu/jtwingman/main/docs/images/engine-3d.webp",
+        "https://raw.githubusercontent.com/JingtianWu/jtwingman/main/docs/images/asks-first.webp"
+      ],
+      "short_description" : "Personal Mac agent that operates apps by voice, illustrates explanations, and completes tasks in the background.",
+      "title" : "JTWingman"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "https://raw.githubusercontent.com/brianmichel/Juice/master/Juice/Assets.xcassets/AppIcon.appiconset/Juice%20Icon%20512-1.png",
