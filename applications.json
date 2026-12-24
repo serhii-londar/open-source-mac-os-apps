@@ -18167,6 +18167,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/srdjankotarlic/prompterdeck/main/assets/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/prompterdeck/",
+      "repo_url" : "https://github.com/srdjankotarlic/prompterdeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/prompterdeck/main/docs/img/prompterdeck-hero.png",
+        "https://raw.githubusercontent.com/srdjankotarlic/prompterdeck/main/docs/img/prompterdeck-control.png",
+        "https://raw.githubusercontent.com/srdjankotarlic/prompterdeck/main/docs/img/prompterdeck-floating.png"
+      ],
+      "short_description" : "Teleprompter with free manual scrolling and no time limit. Pro adds offline voice tracking and PowerPoint speaker notes.",
+      "title" : "PrompterDeck"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "menubar"
       ],
