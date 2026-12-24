@@ -9461,9 +9461,9 @@
       "official_site" : "https://github.com/inquiline-app/inquiline-native",
       "repo_url" : "https://github.com/inquiline-app/inquiline-native",
       "screenshots" : [
-        "https://raw.githubusercontent.com/inquiline-app/inquiline-native/main/docs/images/android-on-mac.png"
+        "https://raw.githubusercontent.com/inquiline-app/inquiline-native/main/docs/images/android-on-macs.png"
       ],
-      "short_description" : "Installs Google's desktop Android 17 next to macOS on the 15-inch M2 MacBook Air, with no virtual machine (beta).",
+      "short_description" : "Installs Google's desktop Android 17 next to macOS on the 15-inch M2 and 13-inch M1 MacBook Air, with no virtual machine.",
       "title" : "Inquiline Native"
     },
     {
