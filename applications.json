@@ -14859,7 +14859,7 @@
         "https://raw.githubusercontent.com/xjrcode/falciot-niu/main/docs/img/hero-light.png",
         "https://raw.githubusercontent.com/xjrcode/falciot-niu/main/docs/img/global-sql-dark.png"
       ],
-      "short_description" : "Native macOS database client that lets you query multiple databases and APIs in a single SQL statement.",
+      "short_description" : "Native macOS client that joins data from databases and APIs in one SQL query. Explore results with pivot tables and charts, map schema relationships, and restore edits from encrypted change history.",
       "title" : "Niu"
     },
     {
