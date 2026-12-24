@@ -9415,6 +9415,24 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://fourques.github.io/InputBridge/mark.png",
+      "languages" : [
+        "cpp",
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://fourques.github.io/InputBridge/",
+      "repo_url" : "https://github.com/Fourques/InputBridge",
+      "screenshots" : [
+        "https://fourques.github.io/InputBridge/workspace-en.png"
+      ],
+      "short_description" : "Share a keyboard, mouse and clipboard over a local network. Drag files between Finder and Nautilus on Linux X11.",
+      "title" : "InputBridge"
+    },
+    {
+      "categories" : [
         "utilities",
         "games"
       ],
