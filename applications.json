@@ -23334,6 +23334,27 @@
     {
       "categories" : [
         "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/710leo/tokendot/main/desktop/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "go",
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://tokendot.app",
+      "repo_url" : "https://github.com/710leo/tokendot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/710leo/tokendot/main/site/assets/shots/en/limit-yield.webp",
+        "https://raw.githubusercontent.com/710leo/tokendot/main/docs/images/tray.png",
+        "https://raw.githubusercontent.com/710leo/tokendot/main/docs/images/speed.png"
+      ],
+      "short_description" : "Menu bar app that compares how many tokens you get with each model for 1% of your weekly quota and tracks response times and errors in Claude Code, Codex and other coding agents.",
+      "title" : "TokenDot"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/gnibu/tokens-on-track/main/Resources/AppIcon.png",
