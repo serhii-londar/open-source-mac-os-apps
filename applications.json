@@ -8934,6 +8934,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/j-boettcher/hotspot-cast/main/docs/icon.png",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "https://github.com/j-boettcher/hotspot-cast",
+      "repo_url" : "https://github.com/j-boettcher/hotspot-cast",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/j-boettcher/hotspot-cast/main/docs/menu.png"
+      ],
+      "short_description" : "Menu bar app that streams the Mac's audio live to HomePods and stereo pairs, even when they are connected through the Mac's own Internet Sharing.",
+      "title" : "HotspotCast"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
