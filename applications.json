@@ -14417,6 +14417,26 @@
     },
     {
       "categories" : [
+        "streaming",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/blackshrub/myPresenter/main/docs/brand/final/icon-256.png",
+      "languages" : [
+        "rust",
+        "dart"
+      ],
+      "official_site" : "https://mypresenter.gkbj.org",
+      "repo_url" : "https://github.com/blackshrub/myPresenter",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/blackshrub/myPresenter/main/docs/readme/live.webp",
+        "https://raw.githubusercontent.com/blackshrub/myPresenter/main/docs/readme/three-screens-en-still.webp",
+        "https://raw.githubusercontent.com/blackshrub/myPresenter/main/docs/readme/backgrounds.webp"
+      ],
+      "short_description" : "Church presentation software that shows song lyrics, Bible verses, slides and video on the room, stage and stream screens, with NDI output and a phone remote for speakers.",
+      "title" : "myPresenter"
+    },
+    {
+      "categories" : [
         "productivity",
         "menubar"
       ],
