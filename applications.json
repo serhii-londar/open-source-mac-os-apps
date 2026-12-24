@@ -18185,6 +18185,24 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://davidvoitenko.github.io/proxy-workbench/",
+      "repo_url" : "https://github.com/DavidVoitenko/proxy-workbench",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DavidVoitenko/proxy-workbench/main/docs/assets/screenshots/readme/connected-light.webp",
+        "https://raw.githubusercontent.com/DavidVoitenko/proxy-workbench/main/docs/assets/screenshots/readme/quick-start-found-light.webp"
+      ],
+      "short_description" : "Free VPN and free proxies in one app: finds the servers itself, checks them on your Mac and keeps the ones that work now.",
+      "title" : "Proxy Workbench"
+    },
+    {
+      "categories" : [
         "security",
         "development/web-development"
       ],
