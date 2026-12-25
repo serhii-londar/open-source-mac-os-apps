@@ -2533,6 +2533,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/liborvyleta/Brinkpad/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/liborvyleta/Brinkpad",
+      "repo_url" : "https://github.com/liborvyleta/Brinkpad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/liborvyleta/Brinkpad/main/docs/trackpad.png"
+      ],
+      "short_description" : "Slide along the trackpad edges to set volume, brightness and keyboard light, and press a corner to mute the microphone.",
+      "title" : "Brinkpad"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://raw.githubusercontent.com/br1sk/brisk/master/Brisk/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
