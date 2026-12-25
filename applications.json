@@ -20822,6 +20822,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/xiray/slot/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/xiray/slot",
+      "repo_url" : "https://github.com/xiray/slot",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar tool for inserting reusable text snippets from a customizable grid with a global shortcut.",
+      "title" : "Slot"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
