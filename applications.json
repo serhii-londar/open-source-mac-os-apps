@@ -8049,6 +8049,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/akhayam99/goodboy/main/apps/desktop/src-tauri/icons/icon.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://getgoodboy.dev",
+      "repo_url" : "https://github.com/akhayam99/goodboy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/akhayam99/goodboy/main/docs/readme/readme-hero-dark.webp",
+        "https://raw.githubusercontent.com/akhayam99/goodboy/main/docs/readme/readme-team-dark.webp"
+      ],
+      "short_description" : "Agentic development environment that runs Claude Code, Codex, Cursor, Gemini and local models side by side, each in its own git worktree, with a Lead agent that splits the task and hands out the steps.",
+      "title" : "Goodboy"
+    },
+    {
+      "categories" : [
         "social-networking"
       ],
       "icon_url" : "https://raw.githubusercontent.com/danielbuechele/goofy/main/goofy/Assets.xcassets/AppIcon.appiconset/goofy-macOS-Default-1024x1024@1x.png",
