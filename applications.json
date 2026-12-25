@@ -5621,6 +5621,21 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/franciscoxc/DoubleMouse/main/Assets/DoubleMouse.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://franxc.com/doublemouse/",
+      "repo_url" : "https://github.com/franciscoxc/DoubleMouse",
+      "screenshots" : [],
+      "short_description" : "Menu bar app that gives a second mouse its own pointer, so two mice, or a trackpad and a mouse, can move, click, scroll and drag on the same Mac.",
+      "title" : "DoubleMouse"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "",
