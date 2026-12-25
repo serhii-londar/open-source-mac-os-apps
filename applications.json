@@ -16328,6 +16328,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/celishq/openspot/main/app/Shell/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://openspot.sh",
+      "repo_url" : "https://github.com/celishq/openspot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/celishq/openspot/main/docs/images/panel.png",
+        "https://raw.githubusercontent.com/celishq/openspot/main/docs/images/first-spot.png"
+      ],
+      "short_description" : "Launcher for small script-based tools, shown on a panel, in the menu bar or on the desktop.",
+      "title" : "Openspot"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://opentape.app/apple-touch-icon.png",
