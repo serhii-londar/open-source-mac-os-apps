@@ -13966,6 +13966,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ixjosemi/Moonglade/main/assets/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://moonglade.josemi.me",
+      "repo_url" : "https://github.com/ixjosemi/Moonglade",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ixjosemi/Moonglade/main/assets/og.jpg",
+        "https://raw.githubusercontent.com/ixjosemi/Moonglade/main/assets/captures/panel.webp"
+      ],
+      "short_description" : "Notch indicator that shows which Claude Code, Codex and OpenCode sessions need you, and opens their terminal on click.",
+      "title" : "Moonglade"
+    },
+    {
+      "categories" : [
         "utilities",
         "vpn--proxy"
       ],
