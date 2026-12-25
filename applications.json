@@ -22162,6 +22162,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/KhanMohammadHassan/szzpect-trackpad/main/docs/screenshots/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/KhanMohammadHassan/szzpect-trackpad",
+      "repo_url" : "https://github.com/KhanMohammadHassan/szzpect-trackpad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/KhanMohammadHassan/szzpect-trackpad/main/docs/screenshots/01-hud-default.png",
+        "https://raw.githubusercontent.com/KhanMohammadHassan/szzpect-trackpad/main/docs/screenshots/02-hud-shape-circle.png",
+        "https://raw.githubusercontent.com/KhanMohammadHassan/szzpect-trackpad/main/docs/screenshots/06-screen-annotation.png"
+      ],
+      "short_description" : "Hold Option to turn a MacBook Force Touch trackpad into a temporary control pad with sliders, Taptic haptics, live screen annotation, and single-stroke shapes.",
+      "title" : "szzpect trackpad"
+    },
+    {
+      "categories" : [
         "terminal"
       ],
       "icon_url" : "",
