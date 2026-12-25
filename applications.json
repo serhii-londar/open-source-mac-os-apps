@@ -24516,6 +24516,24 @@
     },
     {
       "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/frontend/public/icon-512.png",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/openclaw-easy/ViralMint",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/docs/screenshots/clipper-bench.webp",
+        "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/docs/screenshots/video-studio.webp"
+      ],
+      "short_description" : "Cuts long videos into captioned shorts on a timeline and turns scripts into narrated videos, with on-device Whisper transcription.",
+      "title" : "ViralMint"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
