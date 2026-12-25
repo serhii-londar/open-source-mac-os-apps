@@ -1202,6 +1202,7 @@
       "official_site" : "https://appports.shimoko.com/",
       "repo_url" : "https://github.com/wzh4869/AppPorts",
       "screenshots" : [
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-overview-showcase.webp",
         "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-showcase.webp",
         "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-app-data-showcase.webp"
       ],
