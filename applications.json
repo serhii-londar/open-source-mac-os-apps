@@ -6770,6 +6770,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "music",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/engineeredbyankit/flacdeck/main/docs/screenshots/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://engineeredbyankit.in/app/flacdeck/",
+      "repo_url" : "https://github.com/engineeredbyankit/flacdeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/engineeredbyankit/flacdeck/main/docs/screenshots/glass-now-playing.png",
+        "https://raw.githubusercontent.com/engineeredbyankit/flacdeck/main/docs/screenshots/gallery.png",
+        "https://raw.githubusercontent.com/engineeredbyankit/flacdeck/main/docs/screenshots/studio.png"
+      ],
+      "short_description" : "FLAC and hi-res music player with bit-perfect playback, folder browsing, synced lyrics and an equalizer.",
+      "title" : "FlacDeck"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/app/flameshot.png",
