@@ -2264,6 +2264,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "utilities"
+      ],
+      "icon_url" : "https://lowpower.me/media/bluewhale/icon.webp",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://lowpower.me/projects/lossless-recorder/",
+      "repo_url" : "https://github.com/359392475-blue-sky/lossless-system-audio-recorder",
+      "screenshots" : [
+        "https://lowpower.me/media/bluewhale/ready.webp"
+      ],
+      "short_description" : "Free, MIT-licensed macOS recorder that captures only system audio, without the microphone or screen, and saves it as a lossless ALAC MP4. No virtual audio driver needed.",
+      "title" : "Blue Whale Recorder"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "menubar"
