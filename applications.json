@@ -26114,6 +26114,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tonieninja/zenith-player/main/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://zenithplayer.me",
+      "repo_url" : "https://github.com/tonieninja/zenith-player",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tonieninja/zenith-player/main/assets/window-dark.webp",
+        "https://raw.githubusercontent.com/tonieninja/zenith-player/main/assets/window-light.webp"
+      ],
+      "short_description" : "YouTube Music player with its own window and audio engine, synced lyrics, karaoke, a 15-band equalizer and a phone remote.",
+      "title" : "Zenith Player"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "",
