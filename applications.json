@@ -8681,6 +8681,29 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://hey-mint.pages.dev/assets/favicon.svg",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://hey-mint.pages.dev/",
+      "repo_url" : "https://github.com/shivatmax/heymint",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/shivatmax/heymint/main/docs/media/readme/hero.webp",
+        "https://raw.githubusercontent.com/shivatmax/heymint/main/docs/media/readme/hands.webp",
+        "https://raw.githubusercontent.com/shivatmax/heymint/main/docs/media/readme/notch.webp",
+        "https://raw.githubusercontent.com/shivatmax/heymint/main/docs/media/readme/coding.webp",
+        "https://raw.githubusercontent.com/shivatmax/heymint/main/docs/media/readme/clipboard.webp"
+      ],
+      "short_description" : "All-in-one voice assistant in the MacBook notch that clicks and types in your apps, with dictation, meeting notes, clipboard history and background agents.",
+      "title" : "Hey Mint"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
