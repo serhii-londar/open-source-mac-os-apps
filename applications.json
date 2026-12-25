@@ -18860,6 +18860,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://rawmemory.app/assets/icon-raw-memory.png",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://rawmemory.app",
+      "repo_url" : "https://github.com/rawmemory/raw-memory",
+      "screenshots" : [
+        "https://rawmemory.app/assets/og-raw-memory.png"
+      ],
+      "short_description" : "Local-first personal raw context and evidence-gated AI memory engine for macOS. Archives voice, clipboard, browser reads, and AI chats into local SQLite and Markdown, with a menu bar workbench, Touch ID blind-fill vault, and 7-tool stdio MCP server.",
+      "title" : "Raw Memory"
+    },
+    {
+      "categories" : [
         "development/other-development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/morluto/rea/main/assets/rea-plugin.png",
