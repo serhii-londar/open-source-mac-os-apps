@@ -20470,6 +20470,29 @@
       "title" : "Shotnix"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6818509447?platform=mac",
+      "categories" : [
+        "window-management",
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rept0rix/show-bar/main/docs/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://rept0rix.github.io/show-bar/",
+      "repo_url" : "https://github.com/rept0rix/show-bar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rept0rix/show-bar/main/docs/hero.png",
+        "https://raw.githubusercontent.com/rept0rix/show-bar/main/docs/product.png",
+        "https://raw.githubusercontent.com/rept0rix/show-bar/main/docs/features.png"
+      ],
+      "short_description" : "Native macOS menu-bar utility with a Windows-style Command-Tab window switcher, live Dock hover previews, window snapping, clipboard history, and a screenshot shelf.",
+      "title" : "Show Bar"
+    },
+    {
       "categories" : [
         "window-management",
         "menubar",
