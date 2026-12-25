@@ -23662,6 +23662,25 @@
     },
     {
       "categories" : [
+        "development",
+        "development/other-development"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "https://github.com/winterlzd/tricore-gcc-macos-arm64/blob/main/README.en.md",
+      "repo_url" : "https://github.com/winterlzd/tricore-gcc-macos-arm64",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/winterlzd/tricore-gcc-macos-arm64/main/docs/screenshots/dashboard.png",
+        "https://raw.githubusercontent.com/winterlzd/tricore-gcc-macos-arm64/main/docs/screenshots/flash-preview.png"
+      ],
+      "short_description" : "Native SwiftUI toolkit for building, flashing, and debugging Infineon AURIX firmware on Apple Silicon.",
+      "title" : "TricoreKit"
+    },
+    {
+      "categories" : [
         "music"
       ],
       "icon_url" : "",
