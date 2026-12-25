@@ -10960,6 +10960,24 @@
     {
       "categories" : [
         "video",
+        "utilities"
+      ],
+      "icon_url" : "https://studio.chenyuxia.com/assets/icon.png",
+      "languages" : [
+        "Swift"
+      ],
+      "official_site" : "https://studio.chenyuxia.com",
+      "repo_url" : "https://github.com/FlashingChen/laochen-studio",
+      "screenshots" : [
+        "https://studio.chenyuxia.com/assets/editor-3d.jpg",
+        "https://studio.chenyuxia.com/assets/library.jpg"
+      ],
+      "short_description" : "7.0 MB native macOS screen recorder and editor with auto-zoom, scrolling-safe local privacy blur, replaceable segments, and AI-assisted editing.",
+      "title" : "Laochen Studio"
+    },
+    {
+      "categories" : [
+        "video",
         "images"
       ],
       "icon_url" : "https://lapsewerk.de/favicon.svg",
