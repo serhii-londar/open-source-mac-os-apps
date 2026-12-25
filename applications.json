@@ -25106,6 +25106,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "https://wiltodelta.com/projects/watch-me-sleep/",
+      "repo_url" : "https://github.com/wiltodelta/watch-me-sleep",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wiltodelta/watch-me-sleep/main/screenshots/manual-timer.png",
+        "https://raw.githubusercontent.com/wiltodelta/watch-me-sleep/main/screenshots/settings.png"
+      ],
+      "short_description" : "Sets a sleep timer for your Mac manually or automatically, with optional camera checks for closed eyes during playback.",
+      "title" : "Watch Me Sleep"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
