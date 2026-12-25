@@ -4341,6 +4341,28 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/apogex/corbase/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "python",
+        "typescript"
+      ],
+      "official_site" : "https://corbase.app",
+      "repo_url" : "https://github.com/apogex/corbase",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/apogex/corbase/main/docs/screenshots/summary.png",
+        "https://raw.githubusercontent.com/apogex/corbase/main/docs/screenshots/sleep-rhythm.png",
+        "https://raw.githubusercontent.com/apogex/corbase/main/docs/screenshots/metrics.png",
+        "https://raw.githubusercontent.com/apogex/corbase/main/docs/screenshots/ai-analyst.png"
+      ],
+      "short_description" : "Local-first Apple Health recovery, sleep, and endurance analytics desktop app powered by Tauri v2 and embedded DuckDB (GNU AGPLv3), with no accounts or subscriptions.",
+      "title" : "Corbase"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "menubar"
