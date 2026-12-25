@@ -22699,6 +22699,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/p1e2r/tether",
+      "repo_url" : "https://github.com/p1e2r/tether",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/p1e2r/tether/main/docs/screenshots/tour.gif"
+      ],
+      "short_description" : "Self-hosted remote desktop and RustDesk alternative with your own server, a web console and single sign-on.",
+      "title" : "tether (remote desktop)"
+    },
+    {
+      "categories" : [
         "images",
         "menubar",
         "utilities"
