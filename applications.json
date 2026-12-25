@@ -5407,6 +5407,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/smresponsibilities/diypets/main/docs/logo.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/smresponsibilities/diypets",
+      "repo_url" : "https://github.com/smresponsibilities/diypets",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/smresponsibilities/diypets/main/docs/og-image.png"
+      ],
+      "short_description" : "Native Rust desktop mascot engine that creates, rigs and animates SVG pets, controllable by agents through an MCP server.",
+      "title" : "DIYPets"
+    },
+    {
+      "categories" : [
         "notes"
       ],
       "icon_url" : "https://raw.githubusercontent.com/dnote/dnote/master/assets/logo.png",
