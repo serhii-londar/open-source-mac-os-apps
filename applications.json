@@ -22432,6 +22432,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://satyamkumar.me/tare-mac/assets/icon-tare-mac.png",
+      "languages" : [
+        "Swift"
+      ],
+      "official_site" : "https://satyamkumar.me/tare-mac/",
+      "repo_url" : "https://github.com/Satyamjha108/tare-mac",
+      "screenshots" : [
+        "https://satyamkumar.me/tare-mac/assets/mockup-macos-dashboard.jpg"
+      ],
+      "short_description" : "Offline, zero-dependency, Trash-first macOS storage cleaner and CLI with Ollama duplicate blob auditing, orphaned VM detection, and a sunburst Space Lens.",
+      "title" : "Tare"
+    },
+    {
+      "categories" : [
         "chat",
         "productivity"
       ],
