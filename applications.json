@@ -24963,6 +24963,26 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "swift",
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://vpaste.app/",
+      "repo_url" : "https://github.com/Loxonl/vPaste-desktop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Loxonl/open-source-mac-os-apps/78b30f2b4f1d47fa9433294c94b4c374fde52c4e/assets/vpaste/macos/main-panel-en-light.png",
+        "https://raw.githubusercontent.com/Loxonl/open-source-mac-os-apps/78b30f2b4f1d47fa9433294c94b4c374fde52c4e/assets/vpaste/macos/search-en-light.png",
+        "https://raw.githubusercontent.com/Loxonl/open-source-mac-os-apps/78b30f2b4f1d47fa9433294c94b4c374fde52c4e/assets/vpaste/macos/ocr-reader-en-light.png"
+      ],
+      "short_description" : "Clipboard manager with a native macOS panel for searching history, previewing cards, and pasting items in sequence.",
+      "title" : "vPaste"
+    },
+    {
+      "categories" : [
         "utilities",
         "vpn--proxy",
         "menubar"
