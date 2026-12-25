@@ -3685,6 +3685,25 @@
     {
       "categories" : [
         "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://kikuai.dev/media/apps/clipstash-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kikuai.dev/apps/clipstash/",
+      "app_store_url" : "https://apps.apple.com/us/app/clipstash-pro/id6756281955",
+      "repo_url" : "https://github.com/kiku-jw/ClipStash",
+      "screenshots" : [
+        "https://kikuai.dev/media/apps/clipstash-screen1.jpg",
+        "https://kikuai.dev/media/apps/clipstash-screen2.jpg"
+      ],
+      "short_description" : "Search clipboard history from the menu bar and export selected clips to a Markdown file.",
+      "title" : "ClipStash Pro"
+    },
+    {
+      "categories" : [
+        "productivity",
         "menubar",
         "security"
       ],
