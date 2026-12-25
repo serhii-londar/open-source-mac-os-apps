@@ -21073,6 +21073,25 @@
       "title" : "Songtide"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6843581481",
+      "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yashashwi-s/sonokeep/main/press-kit/icons/sonokeep-icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://sonokeep.com",
+      "repo_url" : "https://github.com/yashashwi-s/sonokeep",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yashashwi-s/sonokeep/main/press-kit/screenshots/01-dark-library.png",
+        "https://raw.githubusercontent.com/yashashwi-s/sonokeep/main/press-kit/screenshots/02-light-library.png"
+      ],
+      "short_description" : "Native music library manager and player for local files, with bit-perfect output, tag editing and smart playlists.",
+      "title" : "SonoKeep"
+    },
+    {
       "categories" : [
         "audio",
         "menubar",
