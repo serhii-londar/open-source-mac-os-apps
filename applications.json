@@ -24500,6 +24500,25 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://vim4all.github.io/posts/VimCommander-file-manager-with-vim-keys/",
+      "repo_url" : "https://github.com/vim4all/VimCommander",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/vim4all/VimCommander/main/docs/screenshot.png",
+        "https://raw.githubusercontent.com/vim4all/VimCommander/main/docs/graph-tree.png",
+        "https://raw.githubusercontent.com/vim4all/VimCommander/main/docs/palette.png"
+      ],
+      "short_description" : "Two-pane file manager driven with vim keys, with quick previews of code, images, PDFs, CSV plots and 3D models.",
+      "title" : "VimCommander"
+    },
+    {
+      "categories" : [
         "editors/text"
       ],
       "icon_url" : "",
