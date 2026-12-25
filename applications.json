@@ -21056,6 +21056,25 @@
     },
     {
       "categories" : [
+        "finder",
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/11ucas/Sonar/main/packaging/icon-1024.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://mysonar.app",
+      "repo_url" : "https://github.com/11ucas/Sonar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/11ucas/Sonar/main/docs/readme/en/01-platforms.png",
+        "https://raw.githubusercontent.com/11ucas/Sonar/main/docs/readme/en/04-storage-presets.png",
+        "https://raw.githubusercontent.com/11ucas/Sonar/main/docs/readme/en/02-search-poster.jpg"
+      ],
+      "short_description" : "Native GPU-rendered file manager written in Go with split panes, zero-deploy SSH/SFTP, cross-device LAN/relay access, S3/R2/OSS/COS object storage, in-place previews/editing (Markdown, code, archives, images) and global search.",
+      "title" : "Sonar"
+    },
+    {
+      "categories" : [
         "audio",
         "music"
       ],
