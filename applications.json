@@ -20436,6 +20436,27 @@
     },
     {
       "categories" : [
+        "images",
+        "video",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/projectartlist/ShotLite/main/docs/assets/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://projectartlist.github.io/ShotLite/",
+      "repo_url" : "https://github.com/projectartlist/ShotLite",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/projectartlist/ShotLite/main/docs/assets/menubar-studio.png",
+        "https://raw.githubusercontent.com/projectartlist/ShotLite/main/docs/assets/before-after-showcase.png",
+        "https://raw.githubusercontent.com/projectartlist/ShotLite/main/docs/assets/clip-and-devtools-showcase.png"
+      ],
+      "short_description" : "Native menu bar screenshot, 60 FPS MP4/GIF clip recorder, scrolling capture, offline OCR, secret redaction, and Before/After visual diff studio.",
+      "title" : "ShotLite"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ixiehao/ShotMap/main/website/assets/app-icon.png",
