@@ -16644,6 +16644,23 @@
     },
     {
       "categories" : [
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hefeicoder/osx_stats_nano/v1.0.14/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://hefeicoder.github.io/osx_stats_nano/",
+      "repo_url" : "https://github.com/hefeicoder/osx_stats_nano",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hefeicoder/osx_stats_nano/v1.0.14/docs/screenshots/layouts.png"
+      ],
+      "short_description" : "Ultra-lightweight system monitor with four menu bar layouts for CPU, memory, GPU and network speeds.",
+      "title" : "OSX Stats Nano"
+    },
+    {
+      "categories" : [
         "browser"
       ],
       "icon_url" : "",
