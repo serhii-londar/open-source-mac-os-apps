@@ -23519,6 +23519,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "finder",
+        "menubar"
+      ],
+      "icon_url" : "https://usmannoor90.github.io/touchsnap/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://usmannoor90.github.io/touchsnap/",
+      "repo_url" : "https://github.com/usmannoor90/touchsnap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/usmannoor90/touchsnap/main/docs/media/settings-tapping.webp",
+        "https://raw.githubusercontent.com/usmannoor90/touchsnap/main/docs/media/cut-paste.gif"
+      ],
+      "short_description" : "Instant tap to click and tap-and-drag that drops when you lift, plus Finder cut and paste, a custom right-click menu, a path box and a file shelf.",
+      "title" : "TouchSnap"
+    },
+    {
+      "categories" : [
         "development/git"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ptsochantaris/trailer/main/PocketTrailer%20WatchKit%20App/Images.xcassets/AppIcon.appiconset/trailer1024.png",
