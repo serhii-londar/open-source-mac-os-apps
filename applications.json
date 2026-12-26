@@ -12680,6 +12680,23 @@
       "title" : "MacNTop"
     },
     {
+      "categories": [
+        "utilities"
+      ],
+      "languages": [
+        "swift",
+        "shell"
+      ],
+      "official_site": "https://github.com/mdrzn/macos-screenshot-uploader",
+      "repo_url": "https://github.com/mdrzn/macos-screenshot-uploader",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mdrzn/macos-screenshot-uploader/main/docs/commands-light.png",
+        "https://raw.githubusercontent.com/mdrzn/macos-screenshot-uploader/main/docs/settings.png"
+      ],
+      "short_description": "Capture a screenshot, upload it over SSH and paste the remote path into a coding session.",
+      "title": "macOS Screenshot Uploader"
+    },
+    {
       "categories" : [
         "utilities"
       ],
