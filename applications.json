@@ -5602,6 +5602,27 @@
       "title" : "Dorothy"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6832453438",
+      "categories" : [
+        "editors/markdown",
+        "editors/text"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://dostoevsky.app",
+      "repo_url" : "https://github.com/meroving/dostoevsky",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/screens/hero.png",
+        "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/screens/paragraph.png",
+        "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/screens/writing-private.png",
+        "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/screens/project-book.png"
+      ],
+      "short_description" : "Distraction-free writing app that keeps every version of a word, sentence or paragraph in place, with cuts and margin comments, all saved in one plain Markdown file.",
+      "title" : "Dostoevsky"
+    },
+    {
       "categories" : [
         "menubar",
         "system"
