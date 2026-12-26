@@ -18154,6 +18154,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://avantigroupai.github.io/processx-web/",
+      "repo_url" : "https://github.com/avantigroupai/ProcessX",
+      "screenshots" : [
+        "https://avantigroupai.github.io/processx-web/img/processx-demo.gif"
+      ],
+      "short_description" : "Free macOS menu-bar process explorer with live CPU, GPU and memory, a reversible one-click move of a background hog into the macOS background band, a hard CPU cap, and disk-headroom diagnostics.",
+      "title" : "ProcessX"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
