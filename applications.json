@@ -5263,6 +5263,27 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/REXKEV214/dew-clip/main/src/assets/logo.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/REXKEV214/dew-clip",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/REXKEV214/dew-clip/main/docs/images/search-en-light.webp",
+        "https://raw.githubusercontent.com/REXKEV214/dew-clip/main/docs/images/filter-en-light.webp"
+      ],
+      "short_description" : "Clipboard history with text search inside images, filters by source app and date, and sequential paste.",
+      "title" : "DewClip"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
