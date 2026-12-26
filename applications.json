@@ -13848,6 +13848,23 @@
     },
     {
       "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://modainnovation.com/modabar/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "https://modainnovation.com/modabar",
+      "repo_url" : "https://github.com/ModaInnovation/modabar",
+      "screenshots" : [
+        "https://modainnovation.com/og/modabar-en.png"
+      ],
+      "short_description" : "Free, open-source menu bar manager for Apple silicon Macs (macOS 15+). Organizes icons into zones, expands overflow icons into a second row below the MacBook notch, adapts cleanly on external displays, and adds instant keyboard search.",
+      "title" : "modaBar"
+    },
+    {
+      "categories" : [
         "utilities",
         "system",
         "terminal"
