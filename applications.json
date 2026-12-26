@@ -2174,6 +2174,24 @@
     },
     {
       "categories" : [
+        "chat"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/remyweinstein/bizlink/main/Resources/AppIcon.iconset/icon_256x256@2x.png",
+      "languages" : [
+        "cpp",
+        "c",
+        "qml"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/remyweinstein/bizlink",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/remyweinstein/bizlink/main/docs/images/chats-en.png"
+      ],
+      "short_description" : "Unofficial Skype for Business Server (on-premises) client with chat, calls, screen sharing and meetings.",
+      "title" : "BizLink"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ExistentialAudio/BlackHole/master/Images/blackhole-banner-830px.png",
