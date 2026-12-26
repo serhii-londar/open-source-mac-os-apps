@@ -19459,6 +19459,24 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nao1215/rosier/main/assets/rosier-1024.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://nao1215.github.io/rosier/",
+      "repo_url" : "https://github.com/nao1215/rosier",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nao1215/rosier/main/docs/images/library.jpg",
+        "https://raw.githubusercontent.com/nao1215/rosier/main/docs/images/comics.webp",
+        "https://raw.githubusercontent.com/nao1215/rosier/main/docs/images/compare.jpg"
+      ],
+      "short_description" : "Fast viewer for folders of pictures, videos and comics (CBZ, CBR, CB7, PDF), with up to four side by side.",
+      "title" : "Rosier"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities",
         "menubar"
