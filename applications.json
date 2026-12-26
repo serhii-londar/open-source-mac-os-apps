@@ -5009,6 +5009,28 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Aryan-Techie/phonebox-dekko/main/docs/media/logo.png",
+      "languages" : [
+        "swift",
+        "python",
+        "javascript"
+      ],
+      "official_site" : "https://dekko.aroice.in",
+      "repo_url" : "https://github.com/Aryan-Techie/phonebox-dekko",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Aryan-Techie/phonebox-dekko/main/docs/media/hero.webp",
+        "https://raw.githubusercontent.com/Aryan-Techie/phonebox-dekko/main/docs/media/desk-music.webp",
+        "https://raw.githubusercontent.com/Aryan-Techie/phonebox-dekko/main/docs/media/tasks.webp",
+        "https://raw.githubusercontent.com/Aryan-Techie/phonebox-dekko/main/docs/media/controls.webp"
+      ],
+      "short_description" : "Turns an old Android phone, iPhone or iPad into a touch panel for your Mac, with apps, music and lyrics, tasks and controls. Runs on PhoneBox.",
+      "title" : "Dekko"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
