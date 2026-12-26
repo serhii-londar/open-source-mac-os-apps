@@ -22382,6 +22382,26 @@
     },
     {
       "categories" : [
+        "development",
+        "ide",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mburaksayici/.tandem/main/src-tauri/icons/128x128.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://github.com/mburaksayici/.tandem",
+      "repo_url" : "https://github.com/mburaksayici/.tandem",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mburaksayici/.tandem/main/assets/gifs/focus.gif",
+        "https://raw.githubusercontent.com/mburaksayici/.tandem/main/assets/gifs/canvas.gif"
+      ],
+      "short_description" : "Run many coding agents side by side, with one queue for their approvals.",
+      "title" : ".tandem"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Yvsleyen00941/Tape/main/icon.png",
