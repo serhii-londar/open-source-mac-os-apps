@@ -11576,6 +11576,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/getLiveBridge/LiveBridge/main/site/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getlivebridge.com",
+      "repo_url" : "https://github.com/getLiveBridge/LiveBridge",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/getLiveBridge/LiveBridge/main/docs/assets/readme-demo.gif",
+        "https://raw.githubusercontent.com/getLiveBridge/LiveBridge/main/site/assets/livebridge-demo-poster.jpg"
+      ],
+      "short_description" : "Menu bar app for talking to Claude Code by voice: GPT-Live holds the conversation on your ChatGPT plan, and your open Claude Code session does the work.",
+      "title" : "LiveBridge"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/smkamranqadri/llamaport/main/src-tauri/icons/128x128@2x.png",
