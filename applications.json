@@ -2299,6 +2299,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Souravdey777/notchling/main/docs/images/icon.webp",
+      "languages" : [
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://notchling.souravdey.space",
+      "repo_url" : "https://github.com/Souravdey777/notchling",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Souravdey777/notchling/main/docs/images/idle.webp",
+        "https://raw.githubusercontent.com/Souravdey777/notchling/main/docs/images/working.webp",
+        "https://raw.githubusercontent.com/Souravdey777/notchling/main/docs/images/asking.webp"
+      ],
+      "short_description" : "AI companion in the MacBook notch that watches Claude Code sessions, does tasks in your apps after you allow them, and types what you dictate, on Claude, Gemini or a local model.",
+      "title" : "Bob the Notchling"
+    },
+    {
+      "categories" : [
         "menubar",
         "security"
       ],
