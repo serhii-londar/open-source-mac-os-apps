@@ -1192,6 +1192,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wzh4869/AppPorts/main/AppPorts/Resources/AppIcons/app_icon_liquid_glass.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://appports.shimoko.com/",
+      "repo_url" : "https://github.com/wzh4869/AppPorts",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-overview-showcase.webp",
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-showcase.webp",
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-app-data-showcase.webp"
+      ],
+      "short_description" : "Move large macOS applications, app data, and sandboxed containers to an external drive while keeping them launchable seamlessly via native Mach-O Stub Portals.",
+      "title" : "AppPorts"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
