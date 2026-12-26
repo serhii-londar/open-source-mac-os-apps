@@ -16644,6 +16644,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "video",
+        "menubar"
+      ],
+      "icon_url" : "https://madebydante.app/assets/othigai.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://madebydante.app/#othigai",
+      "repo_url" : "https://github.com/baladante94/othigai",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/baladante94/othigai/main/docs/screenshots/prompter.png",
+        "https://raw.githubusercontent.com/baladante94/othigai/main/docs/screenshots/editor.png"
+      ],
+      "short_description" : "Teleprompter that sits just under your camera, scrolls only while you speak and shows on-device live captions for both sides of a call.",
+      "title" : "Othigai"
+    },
+    {
+      "categories" : [
         "browser"
       ],
       "icon_url" : "",
