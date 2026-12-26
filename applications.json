@@ -5969,6 +5969,27 @@
       "title" : "Easydict"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id1539241240",
+      "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/EasySeal/Resources/Assets.xcassets/WarmSealIcon.appiconset/icon-26-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://seal.oncebench.com/",
+      "repo_url" : "https://github.com/youyinian288/EasySeal-ios-opensource",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/01-home.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/02-templates.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/03-editor.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/05-signed.png"
+      ],
+      "short_description" : "Offline electronic seal studio, physical stamp cutout tool, and PDF stamper with cross-page seals and handwritten signatures (Mac Catalyst / iPadOS / iOS).",
+      "title" : "EasySeal"
+    },
+    {
       "categories" : [
         "ide",
         "development"
