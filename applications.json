@@ -1584,6 +1584,24 @@
     },
     {
       "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://autoclip.tv/assets/folio/media/logo.svg",
+      "languages" : [
+        "python",
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://autoclip.tv/en/",
+      "repo_url" : "https://github.com/zhouxiaoka/autoclip",
+      "screenshots" : [
+        "https://autoclip.tv/img/og-en.png"
+      ],
+      "short_description" : "Local-first open-source AI video clipper (Desktop, CLI & MCP) that turns long podcasts, lectures, and streams into short clips with captions, covers, and native NLE timeline export.",
+      "title" : "AutoClip"
+    },
+    {
+      "categories" : [
         "productivity",
         "notes",
         "menubar"
