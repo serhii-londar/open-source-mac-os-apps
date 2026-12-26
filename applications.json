@@ -17045,6 +17045,26 @@
     {
       "categories" : [
         "system",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/athlan20/peek/main/website/assets/icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://peek.yuntianyou.cc",
+      "repo_url" : "https://github.com/athlan20/peek",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/athlan20/peek/main/screenshots/main.png",
+        "https://raw.githubusercontent.com/athlan20/peek/main/screenshots/storage.png",
+        "https://raw.githubusercontent.com/athlan20/peek/main/screenshots/app.png"
+      ],
+      "short_description" : "Menu bar utility for live system and port monitoring, visual disk and AI agent storage analysis, and app uninstallation with leftover cleanup.",
+      "title" : "Peek"
+    },
+    {
+      "categories" : [
+        "system",
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/TuguiDragos/Peel/edd5cb5bfbcbf59c8e41731ac953869fcaae1488/Logo/Peel-Dark.png",
