@@ -19283,6 +19283,24 @@
     {
       "categories" : [
         "development",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://ericrolph.com/assets/reset-bell/icon-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://ericrolph.com/reset-bell.html",
+      "repo_url" : "https://github.com/eric-rolph/reset-bell",
+      "screenshots" : [
+        "https://ericrolph.com/assets/reset-bell/mac-1.png"
+      ],
+      "short_description" : "Quiet menu bar notifications when Anthropic, OpenAI, or Google resets usage limits for Claude Code, Codex, or Antigravity.",
+      "title" : "Reset Bell"
+    },
+    {
+      "categories" : [
+        "development",
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/aka-kika/reshelf/main/assets/reshelf-icon.png",
