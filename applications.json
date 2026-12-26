@@ -20471,6 +20471,26 @@
     },
     {
       "categories" : [
+        "images",
+        "video",
+        "menubar"
+      ],
+      "icon_url" : "https://sanyyxx.github.io/Shotty/icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "15.0+",
+      "official_site" : "https://sanyyxx.github.io/Shotty/",
+      "repo_url" : "https://github.com/sanyyxx/Shotty",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sanyyxx/Shotty/main/docs/screenshots/hero.jpg",
+        "https://raw.githubusercontent.com/sanyyxx/Shotty/main/docs/screenshots/editor.jpg"
+      ],
+      "short_description" : "Clipboard-first screenshot tool with a floating drag-out history, scrolling capture, annotation with blur, OCR, and GIF or MP4 recording.",
+      "title" : "Shotty"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities",
