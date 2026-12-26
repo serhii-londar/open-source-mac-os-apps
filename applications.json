@@ -25524,6 +25524,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dalton-hq/wingsuit/main/docs/media/wingsuit-icon.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/dalton-hq/wingsuit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dalton-hq/wingsuit/main/docs/media/wingsuit-demo.gif",
+        "https://raw.githubusercontent.com/dalton-hq/wingsuit/main/docs/media/panel-dark.jpg",
+        "https://raw.githubusercontent.com/dalton-hq/wingsuit/main/docs/media/ghost-cursors-dark.png"
+      ],
+      "short_description" : "Runs AI agents in your other Mac apps while you keep working. Uses a local model by default, or your own cloud provider. Works with MCP clients like Claude Code and Codex.",
+      "title" : "Wingsuit by Dalton"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "",
