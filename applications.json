@@ -20915,11 +20915,11 @@
         "utilities",
         "menubar"
       ],
-      "icon_url" : "https://smoothwheel.vercel.app/assets/favicon-256.png",
+      "icon_url" : "https://smoothwheel.app/assets/favicon-256.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://smoothwheel.vercel.app",
+      "official_site" : "https://smoothwheel.app/",
       "repo_url" : "https://github.com/AntonMazur/SmoothWheel",
       "screenshots" : [
 
