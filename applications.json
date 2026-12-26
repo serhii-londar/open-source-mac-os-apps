@@ -6329,6 +6329,25 @@
         "menubar",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/helson-lin/FanBar/main/Assets/FanBarIcon-modern-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getfanbar.com",
+      "repo_url" : "https://github.com/helson-lin/FanBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/helson-lin/FanBar/main/docs/screenshots/fanbar-menu-dark-en.png",
+        "https://raw.githubusercontent.com/helson-lin/FanBar/main/docs/screenshots/fanbar-settings-cooling-dark-en.png"
+      ],
+      "short_description" : "Native macOS menu bar app for monitoring temperatures and controlling fan speeds with custom curves on Apple Silicon and Intel Macs.",
+      "title" : "FanBar"
+    },
+    {
+      "categories" : [
+        "system",
+        "menubar",
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/HanryYu/Fannic/main/Resources/Branding/AppIcon-Default.png",
       "languages" : [
         "swift"
