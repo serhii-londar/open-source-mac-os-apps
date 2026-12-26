@@ -23797,6 +23797,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yshrkume/tunebar/main/.github/assets/icon.png",
+      "languages" : [
+        "javascript",
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/yshrkume/tunebar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yshrkume/tunebar/main/.github/assets/menu-player.png",
+        "https://raw.githubusercontent.com/yshrkume/tunebar/main/.github/assets/search.png"
+      ],
+      "short_description" : "Play YouTube Music from the macOS menu bar and control playback from Terminal or Raycast.",
+      "title" : "TuneBar"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "https://raw.githubusercontent.com/billthefarmer/ctuner/master/docs/images/Tuner.png",
