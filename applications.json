@@ -10499,6 +10499,24 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/zchen654/kithscope/main/native/assets/app-icon/Kithscope.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://zchen654.github.io/kithscope/",
+      "repo_url" : "https://github.com/zchen654/kithscope",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zchen654/kithscope/main/docs/media/overview-dark.png",
+        "https://zchen654.github.io/kithscope/guides/pod-memory/containers.png"
+      ],
+      "short_description" : "Browse Kubernetes clusters, inspect memory use by container and follow Pod logs.",
+      "title" : "Kithscope"
+    },
+    {
+      "categories" : [
         "terminal"
       ],
       "icon_url" : "",
