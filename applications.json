@@ -4701,6 +4701,25 @@
       "title" : "CurlGo"
     },
     {
+      "categories": [
+        "utilities"
+      ],
+      "languages": [
+        "swift",
+        "shell"
+      ],
+      "official_site": "https://github.com/mdrzn/cursor-trail",
+      "repo_url": "https://github.com/mdrzn/cursor-trail",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mdrzn/cursor-trail/main/docs/palette-light.png",
+        "https://raw.githubusercontent.com/mdrzn/cursor-trail/main/docs/motion.gif",
+        "https://raw.githubusercontent.com/mdrzn/cursor-trail/main/docs/clicks.gif",
+        "https://raw.githubusercontent.com/mdrzn/cursor-trail/main/docs/fantasmi.gif"
+      ],
+      "short_description": "Make the pointer easier to follow in demos with motion blur, fading lines, ghost cursors and click indicators.",
+      "title": "CursorTrail"
+    },
+    {
       "categories" : [
         "video"
       ],
