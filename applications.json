@@ -22062,6 +22062,28 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jrmy-dev/sweep/main/assets/brand/app-icon.png",
+      "languages" : [
+        "rust",
+        "javascript",
+        "svelte"
+      ],
+      "official_site" : "https://sweep.byjrmy.dev",
+      "repo_url" : "https://github.com/jrmy-dev/sweep",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jrmy-dev/sweep/main/site/shots/overview-light.webp",
+        "https://raw.githubusercontent.com/jrmy-dev/sweep/main/site/shots/candidates-light.webp",
+        "https://raw.githubusercontent.com/jrmy-dev/sweep/main/site/shots/history-light.webp"
+      ],
+      "short_description" : "Reclaims the disk space coding agents leave behind, such as stale worktrees, build folders and tool caches, after checking git state and live sessions. Menu bar app and CLI.",
+      "title" : "Sweep"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://swiftbar.app/images/icon.png",
