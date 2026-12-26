@@ -6191,6 +6191,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/icon.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://eternalmonitor.dev",
+      "repo_url" : "https://github.com/sidebandstudio/EternalMonitor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp"
+      ],
+      "short_description" : "Turn an iPad or iPhone into a second display for your Mac over Wi-Fi or USB, with touch, Apple Pencil pressure and shortcut buttons.",
+      "title" : "EternalMonitor"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "menubar"
