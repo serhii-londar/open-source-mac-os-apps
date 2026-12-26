@@ -2658,6 +2658,23 @@
     },
     {
       "categories" : [
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/koative/bucketdeck/main/brand/app-icon/bucketdeck-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://bucketdeck.com",
+      "repo_url" : "https://github.com/koative/bucketdeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/koative/bucketdeck/main/docs/media/browser-grid.png",
+        "https://raw.githubusercontent.com/koative/bucketdeck/main/docs/media/storage-overview.png"
+      ],
+      "short_description" : "Browse, preview, share and restore files in Amazon S3, Cloudflare R2, MinIO and other S3-compatible storage.",
+      "title" : "Bucketdeck"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
