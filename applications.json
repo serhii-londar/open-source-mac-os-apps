@@ -5009,6 +5009,25 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qeude/Defi/main/docs/assets/defi-icon-light.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getdefi.app",
+      "repo_url" : "https://github.com/qeude/Defi",
+      "screenshots" : [
+        "https://getdefi.app/media/og.jpg",
+        "https://getdefi.app/media/app-rules.jpg"
+      ],
+      "short_description" : "Scrolling tiling window manager inspired by Niri that lays windows out as columns on a strip you move along with the keyboard.",
+      "title" : "Defi"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
