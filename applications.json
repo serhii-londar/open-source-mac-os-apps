@@ -22007,6 +22007,23 @@
     },
     {
       "categories" : [
+        "downloader"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/faisalsk0852/swath/main/extension/chromium/icons/128.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/faisalsk0852/swath",
+      "repo_url" : "https://github.com/faisalsk0852/swath",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/faisalsk0852/swath/main/design/main-light.png",
+        "https://raw.githubusercontent.com/faisalsk0852/swath/main/design/main-dark-speed-limit.png"
+      ],
+      "short_description" : "Download manager with up to 32 connections for each file that catches browser downloads, goes on after a restart, and has a speed limit that can follow the clock.",
+      "title" : "Swath"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://swiftbar.app/images/icon.png",
