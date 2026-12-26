@@ -1584,6 +1584,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "music",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/retrohog/Aureon/v1.0.0/Packaging/AppIcon-source.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/retrohog/Aureon",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/retrohog/Aureon/v1.0.0/assets/readme/page-2-shelf.svg",
+        "https://raw.githubusercontent.com/retrohog/Aureon/v1.0.0/assets/readme/page-3-receiver.svg"
+      ],
+      "short_description" : "Bit-perfect music player for FLAC, ALAC, WavPack and DSD, with a live view of the signal path, albums on a shelf, karaoke, radio and podcasts.",
+      "title" : "Aureon"
+    },
+    {
+      "categories" : [
         "productivity",
         "notes",
         "menubar"
