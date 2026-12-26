@@ -24353,6 +24353,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/strias/veostocks/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://santiagotrias.com/veostocks/",
+      "repo_url" : "https://github.com/strias/veostocks",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/strias/veostocks/main/docs/screenshot.png",
+        "https://raw.githubusercontent.com/strias/veostocks/main/docs/settings.png"
+      ],
+      "short_description" : "Stock prices in the menu bar, with charts, holdings, your own price lines and events, and price alerts.",
+      "title" : "VeoStocks"
+    },
+    {
+      "categories" : [
         "security"
       ],
       "icon_url" : "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/doc/html/en/BCH_Logo_30x30.png",
