@@ -11666,6 +11666,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/brand/png/localdive-appicon-1024.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://localdive.mertkayacs.com",
+      "repo_url" : "https://github.com/EschatiaLabs/localdive",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/assets/overlay/overlay-dark-acting@2x.png",
+        "https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/assets/overlay/overlay-light-listening@2x.png"
+      ],
+      "short_description" : "The #1 fully local, free and open source alternative to OpenAI Skydive: a menu bar voice assistant that listens, answers, points and clicks with local models.",
+      "title" : "localdive"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://raw.githubusercontent.com/igorkulman/iOSLocalizationEditor/master/sources/LocalizationEditor/Assets.xcassets/AppIcon.appiconset/icon_512x512@1x.png",
