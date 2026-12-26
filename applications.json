@@ -25540,6 +25540,25 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sibawono/WiredDisplay/main/iPadOSClient/WiredDisplayClient/Assets.xcassets/AppIconArt.imageset/AppIconArt.png",
+      "languages" : [
+        "swift",
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "https://github.com/sibawono/WiredDisplay",
+      "repo_url" : "https://github.com/sibawono/WiredDisplay",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sibawono/WiredDisplay/main/docs/images/host-display.png",
+        "https://raw.githubusercontent.com/sibawono/WiredDisplay/main/docs/images/ipad-waiting.png"
+      ],
+      "short_description" : "Turn an iPad into a low-latency USB-C or encrypted Wi-Fi Retina display for Mac and headless Mac mini, with 4:4:4 10-bit HEVC, 120 Hz ProMotion, 2-way audio, touch, Apple Pencil, and Touch ID unlock.",
+      "title" : "WiredDisplay"
+    },
+    {
+      "categories" : [
         "vpn--proxy"
       ],
       "icon_url" : "",
