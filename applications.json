@@ -16679,6 +16679,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/EvanProgramming/OverflowBar/v1.6.0/assets/overflowbar-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://overflowbar.top/",
+      "repo_url" : "https://github.com/EvanProgramming/OverflowBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/EvanProgramming/OverflowBar/v1.6.0/docs/assets/second-row-redesign.png",
+        "https://raw.githubusercontent.com/EvanProgramming/OverflowBar/v1.6.0/docs/assets/layout-preview.png"
+      ],
+      "short_description" : "Move selected menu bar icons to a second row and open their original menus with a click or the keyboard.",
+      "title" : "OverflowBar"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
