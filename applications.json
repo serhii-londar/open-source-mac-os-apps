@@ -12749,6 +12749,26 @@
     },
     {
       "categories" : [
+        "menubar",
+        "window-management",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ThiloICNS/MacQoL/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://thiloicns.github.io/MacQoL/",
+      "repo_url" : "https://github.com/ThiloICNS/MacQoL",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ThiloICNS/MacQoL/main/docs/overview.png",
+        "https://raw.githubusercontent.com/ThiloICNS/MacQoL/main/docs/snapping.gif"
+      ],
+      "short_description" : "Menu bar app with window snapping and layouts, clipboard history, OCR, pinned and live screenshots, a drop shelf and a color picker.",
+      "title" : "MacQoL"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "menubar"
