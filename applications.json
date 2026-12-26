@@ -25697,6 +25697,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tanishqnarula12/Xenio/main/ui/public/icon-192.png",
+      "languages" : [
+        "python",
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/tanishqnarula12/Xenio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tanishqnarula12/Xenio/main/docs/media/home.png",
+        "https://raw.githubusercontent.com/tanishqnarula12/Xenio/main/docs/media/war-room-command.png"
+      ],
+      "short_description" : "Voice-first AI assistant that opens and uses your Mac apps, plans your day and asks before anything risky.",
+      "title" : "XENIO"
+    },
+    {
+      "categories" : [
         "development/git"
       ],
       "icon_url" : "",
