@@ -23459,6 +23459,26 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Toys-D/TotumCommander/TotumCommander/.github/icon.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Toys-D/TotumCommander",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Toys-D/TotumCommander/TotumCommander/.github/screenshots/main-light.png",
+        "https://raw.githubusercontent.com/Toys-D/TotumCommander/TotumCommander/.github/screenshots/viewer.png",
+        "https://raw.githubusercontent.com/Toys-D/TotumCommander/TotumCommander/.github/screenshots/archive.png"
+      ],
+      "short_description" : "Dual-pane file manager in the spirit of Total Commander, with tabs, archives as folders, a built-in viewer, and network and cloud drives.",
+      "title" : "Totum Commander"
+    },
+    {
+      "categories" : [
         "touch-bar",
         "ai"
       ],
