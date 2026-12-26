@@ -3153,6 +3153,26 @@
       "title" : "Cerebro"
     },
     {
+      "categories": [
+        "menubar",
+        "system"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/mirakoz/ChargeSurf/main/docs/images/icon.png",
+      "languages": [
+        "swift",
+        "objective_c",
+        "c"
+      ],
+      "official_site": "https://mirakoz.github.io/ChargeSurf/",
+      "repo_url": "https://github.com/mirakoz/ChargeSurf",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mirakoz/ChargeSurf/main/docs/images/states-light.png",
+        "https://raw.githubusercontent.com/mirakoz/ChargeSurf/main/docs/images/settings-guide-light.png"
+      ],
+      "short_description": "Battery charge limiter for Apple Silicon MacBooks on macOS 27 that keeps the charge between two levels you choose and pauses charging when the battery gets hot.",
+      "title": "ChargeSurf"
+    },
+    {
       "categories" : [
         "games"
       ],
