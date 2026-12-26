@@ -14917,6 +14917,23 @@
     },
     {
       "categories" : [
+        "terminal",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nodecode-ai/nodecode/main/resources/assets/nodecode-logo.png",
+      "languages" : [
+        "common lisp"
+      ],
+      "official_site" : "https://nodecode.ai",
+      "repo_url" : "https://github.com/nodecode-ai/nodecode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nodecode-ai/nodecode/main/resources/assets/readme/read-pdf.gif"
+      ],
+      "short_description" : "Terminal coding agent that writes tools in Common Lisp and reuses them across sessions.",
+      "title" : "Nodecode"
+    },
+    {
+      "categories" : [
         "productivity",
         "editors/text"
       ],
