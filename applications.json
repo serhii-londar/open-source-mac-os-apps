@@ -18284,7 +18284,9 @@
       "official_site" : "https://madebydante.app/#pulsewave",
       "repo_url" : "https://github.com/baladante94/pulsewave",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/baladante94/pulsewave/main/docs/screenshots/kolam.png",
+        "https://raw.githubusercontent.com/baladante94/pulsewave/main/docs/screenshots/sound-mountains.png",
+        "https://raw.githubusercontent.com/baladante94/pulsewave/main/docs/screenshots/while-you-work.png"
       ],
       "short_description" : "Music visualizer for whatever your Mac is playing, with a border that moves around the edge of your screen while you work, synced lyrics and a menu bar meter.",
       "title" : "Pulsewave"
