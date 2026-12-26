@@ -19828,6 +19828,27 @@
     {
       "categories" : [
         "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DamienDrash/sayglyph/main/assets/logo-1024.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "svelte"
+      ],
+      "official_site" : "https://github.com/DamienDrash/sayglyph",
+      "repo_url" : "https://github.com/DamienDrash/sayglyph",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DamienDrash/sayglyph/main/assets/screenshots/home-dark.png",
+        "https://raw.githubusercontent.com/DamienDrash/sayglyph/main/assets/screenshots/styles-dark.png"
+      ],
+      "short_description" : "Push-to-talk dictation that runs entirely on your Mac, with local clean-up, an encrypted history and MDM policy support.",
+      "title" : "Sayglyph"
+    },
+    {
+      "categories" : [
+        "audio",
         "menubar"
       ],
       "icon_url" : "",
