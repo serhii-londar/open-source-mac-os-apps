@@ -5484,6 +5484,26 @@
     {
       "categories" : [
         "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/minosssh1/DockFlow/main/website/public/assets/dockflow-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://minosssh1.github.io/",
+      "repo_url" : "https://github.com/minosssh1/DockFlow",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/minosssh1/DockFlow/main/assets/screenshots/showcase_en.png",
+        "https://raw.githubusercontent.com/minosssh1/DockFlow/main/assets/screenshots/tab_rules_en.png",
+        "https://raw.githubusercontent.com/minosssh1/DockFlow/main/assets/screenshots/tab_exclusions_en.png"
+      ],
+      "short_description" : "Click the active Dock icon to minimize its window, and quit apps when their last window closes, with per-app exclusions.",
+      "title" : "DockFlow"
+    },
+    {
+      "categories" : [
+        "window-management",
         "productivity",
         "utilities"
       ],
