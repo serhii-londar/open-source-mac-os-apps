@@ -17892,6 +17892,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/elattariyassine/portwatch/main/brand/logo.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://portwatch.elattariyassine.me",
+      "repo_url" : "https://github.com/elattariyassine/portwatch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/elattariyassine/portwatch/main/brand/hero.gif"
+      ],
+      "short_description" : "Menu bar app that lists your localhost dev servers by project, stops forgotten ones and opens them on your phone.",
+      "title" : "Portwatch"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/dees91/posato/main/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/forest.png",
