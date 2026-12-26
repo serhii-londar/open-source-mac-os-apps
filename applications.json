@@ -5744,6 +5744,26 @@
     {
       "categories" : [
         "utilities",
+        "audio",
+        "games"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "c",
+        "objective_c",
+        "shell"
+      ],
+      "official_site" : "https://github.com/TxCsOffc/dualsense-mac-bluetooth",
+      "repo_url" : "https://github.com/TxCsOffc/dualsense-mac-bluetooth",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TxCsOffc/dualsense-mac-bluetooth/main/docs/cover.jpg"
+      ],
+      "short_description" : "Gives a DualSense on Bluetooth its speaker, haptics and microphone on the Mac, with no cable, dongle or SIP change, and lets Windows games in Wine/CrossOver see the wireless pad as a wired one.",
+      "title" : "dualsense-mac-bluetooth"
+    },
+    {
+      "categories" : [
+        "utilities",
         "menubar",
         "games"
       ],
