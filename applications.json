@@ -5080,6 +5080,24 @@
     },
     {
       "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/INotSleep/Detour/main/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://detourssh.com/",
+      "repo_url" : "https://github.com/INotSleep/Detour",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/INotSleep/Detour/main/docs/images/hosts.png",
+        "https://raw.githubusercontent.com/INotSleep/Detour/main/docs/images/access.png"
+      ],
+      "short_description" : "SSH and SFTP client with encrypted synchronization through Git or shared folders. Supports sharing individual hosts and credentials with team members.",
+      "title" : "Detour"
+    },
+    {
+      "categories" : [
         "development",
         "menubar"
       ],
