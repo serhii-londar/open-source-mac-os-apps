@@ -18845,6 +18845,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rafaeltorresng/rasc/main/Rasc/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://rasc.app",
+      "repo_url" : "https://github.com/rafaeltorresng/rasc",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rafaeltorresng/rasc/main/docs/images/dictate.jpg"
+      ],
+      "short_description" : "Dictation into any app and live call transcripts without a bot, transcribed on the Mac, plus a scratchpad for quick notes.",
+      "title" : "Rasc"
+    },
+    {
+      "categories" : [
         "music"
       ],
       "icon_url" : "https://raw.githubusercontent.com/jedbrnth-eng/rave-live/main/Resources/AppIcon/master_1024.png",
