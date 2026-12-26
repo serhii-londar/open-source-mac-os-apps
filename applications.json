@@ -4671,6 +4671,23 @@
     {
       "categories" : [
         "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/elattariyassine/culprit/main/brand/logo.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://culprit.elattariyassine.me",
+      "repo_url" : "https://github.com/elattariyassine/culprit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/elattariyassine/culprit/main/brand/panel.png"
+      ],
+      "short_description" : "Menu bar app that names what is slowing your internet connection, then proves it.",
+      "title" : "Culprit"
+    },
+    {
+      "categories" : [
+        "menubar",
         "utilities",
         "productivity"
       ],
