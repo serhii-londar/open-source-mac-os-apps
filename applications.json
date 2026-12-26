@@ -19952,6 +19952,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://j-qayyum.github.io/screentuck/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://j-qayyum.github.io/screentuck/",
+      "repo_url" : "https://github.com/j-qayyum/screentuck",
+      "screenshots" : [
+        "https://j-qayyum.github.io/screentuck/images/meeting-example.png",
+        "https://j-qayyum.github.io/screentuck/images/settings.png"
+      ],
+      "short_description" : "Cover private details with movable, resizable boxes before sharing your Mac desktop.",
+      "title" : "ScreenTuck"
+    },
+    {
+      "categories" : [
         "graphics"
       ],
       "icon_url" : "https://sculptforge.app/img/icon-256.png",
