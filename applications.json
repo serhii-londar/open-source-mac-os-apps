@@ -23500,6 +23500,22 @@
     },
     {
       "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://gettrail.dev/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://gettrail.dev",
+      "repo_url" : "https://github.com/ailtonvivaz/trail",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ailtonvivaz/trail/main/docs/assets/hero.webp"
+      ],
+      "short_description" : "Inspect and automate iOS and Android apps from a Mac and read VoiceOver and TalkBack announcements as text.",
+      "title" : "Trail"
+    },
+    {
+      "categories" : [
         "development/git"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ptsochantaris/trailer/main/PocketTrailer%20WatchKit%20App/Images.xcassets/AppIcon.appiconset/trailer1024.png",
