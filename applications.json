@@ -13849,6 +13849,24 @@
     {
       "categories" : [
         "utilities",
+        "development"
+      ],
+      "icon_url" : "https://modainnovation.com/modaclean/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "https://modainnovation.com/modaclean",
+      "repo_url" : "https://github.com/ModaInnovation/modaclean",
+      "screenshots" : [
+        "https://modainnovation.com/og/modaclean-en.png"
+      ],
+      "short_description" : "Free, open-source macOS disk cleaner for developers that safely finds and cleans git worktrees, scratch copies, duplicate dependencies, and caches left by AI coding agents, plus app/folder storage analysis and uninstallation. Apple silicon, macOS 15+.",
+      "title" : "modaClean"
+    },
+    {
+      "categories" : [
+        "utilities",
         "system",
         "terminal"
       ],
