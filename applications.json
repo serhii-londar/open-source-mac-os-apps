@@ -7008,6 +7008,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mrahmadt/footbridge/main/docs/images/logo-512.png",
+      "languages" : [
+        "go",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/mrahmadt/footbridge",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mrahmadt/footbridge/main/docs/images/how-it-works.png",
+        "https://raw.githubusercontent.com/mrahmadt/footbridge/main/docs/images/card-mail-light.png",
+        "https://raw.githubusercontent.com/mrahmadt/footbridge/main/docs/images/card-calendar-light.png"
+      ],
+      "short_description" : "Menu bar MCP server that lets AI assistants such as Claude and ChatGPT use Messages, Mail, Calendar, Reminders, Notes, Contacts and other Apple apps, with separate permissions for each assistant.",
+      "title" : "Footbridge"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hoangphi01/fotollection/main/src-tauri/icons/128x128.png",
