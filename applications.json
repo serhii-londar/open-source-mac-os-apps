@@ -19918,6 +19918,24 @@
     {
       "categories" : [
         "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yahorbarkouski/screencap/main/docs/readme/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://screencaping.com",
+      "repo_url" : "https://github.com/yahorbarkouski/screencap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yahorbarkouski/screencap/main/docs/readme/timeline.png",
+        "https://raw.githubusercontent.com/yahorbarkouski/screencap/main/docs/readme/inspector.png"
+      ],
+      "short_description" : "A lightweight, macOS-native activity memory for you and your agents.",
+      "title" : "Screencap"
+    },
+    {
+      "categories" : [
+        "productivity",
         "menubar",
         "utilities"
       ],
