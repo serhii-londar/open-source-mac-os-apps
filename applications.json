@@ -24239,6 +24239,23 @@
     },
     {
       "categories" : [
+        "keyboard"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/celve/uvim/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://www.uvim.app/",
+      "repo_url" : "https://github.com/celve/uvim",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/celve/uvim/main/docs/images/demo.gif"
+      ],
+      "short_description" : "Menu bar app that brings Vim mode to the text fields of macOS apps, with operators, motions, counts, registers, search and dot repeat, using only the Accessibility permission.",
+      "title" : "uvim"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "menubar"
       ],
