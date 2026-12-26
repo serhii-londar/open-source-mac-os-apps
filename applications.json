@@ -23997,6 +23997,23 @@
     },
     {
       "categories" : [
+        "mail",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/WizenPainter/ugot/main/docs/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://ugotmai.co",
+      "repo_url" : "https://github.com/WizenPainter/ugot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/WizenPainter/ugot/main/docs/screenshot.jpg"
+      ],
+      "short_description" : "Native, keyboard-driven email client for Gmail, Outlook, iCloud and any IMAP account, with a command palette, snooze, scheduled sending and an encrypted local mailbox.",
+      "title" : "Ugot"
+    },
+    {
+      "categories" : [
         "menubar",
         "productivity"
       ],
