@@ -13364,6 +13364,26 @@
       "title" : "MenuMeters"
     },
     {
+      "categories": [
+        "utilities"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/mdrzn/menustats/main/docs/logo.png",
+      "languages": [
+        "swift",
+        "c"
+      ],
+      "official_site": "https://github.com/mdrzn/menustats",
+      "repo_url": "https://github.com/mdrzn/menustats",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mdrzn/menustats/main/docs/tour.webp",
+        "https://raw.githubusercontent.com/mdrzn/menustats/main/docs/tab-system.png",
+        "https://raw.githubusercontent.com/mdrzn/menustats/main/docs/tab-apps.png",
+        "https://raw.githubusercontent.com/mdrzn/menustats/main/docs/tab-ports.png"
+      ],
+      "short_description": "Inspect resource usage, running apps, listening ports and coding agents from the macOS menu bar.",
+      "title": "MenuStats"
+    },
+    {
       "categories" : [
         "video"
       ],
