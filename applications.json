@@ -25648,6 +25648,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "editors/text"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Destaq/wordhoard/main/docs/emblem.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://wordhoard.simonilincev.com",
+      "repo_url" : "https://github.com/Destaq/wordhoard",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Destaq/wordhoard/main/docs/readme/hero.webp",
+        "https://raw.githubusercontent.com/Destaq/wordhoard/main/docs/readme/book.webp"
+      ],
+      "short_description" : "Journal and novel editor with one daily word goal for both.",
+      "title" : "Wordhoard"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "",
