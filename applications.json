@@ -12681,6 +12681,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://yushu-ing.github.io/MacOverseas/",
+      "repo_url" : "https://github.com/yushu-ing/MacOverseas",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-home-en.png",
+        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-qwenbridge.png",
+        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-purity.png"
+      ],
+      "short_description" : "Native Swift/AppKit macOS cross-region Apple ecosystem diagnostics and unlock launchpad featuring Liquid Glass UI, zero-SIP Siri custom LLM bridge (Claude, DeepSeek, GPT, Gemini), Apple News/Global Maps/iCloud+ Private Relay helpers, 6-axis network purity check, and one-click rollback.",
+      "title" : "MacOverseas"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sarensw/MacPacker/main/assets/AppIcon-iOS-Default-1024x1024@1x.png",
