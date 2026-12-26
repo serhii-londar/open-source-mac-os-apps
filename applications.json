@@ -10836,6 +10836,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/s7i-labs/kvmate/main/site/public/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kvmate.s7i.dev",
+      "repo_url" : "https://github.com/s7i-labs/kvmate",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/s7i-labs/kvmate/main/site/public/screens/screen-light.png",
+        "https://raw.githubusercontent.com/s7i-labs/kvmate/main/site/public/screens/status-light.png"
+      ],
+      "short_description" : "Screen, keyboard and power of PCs with Intel AMT, the KVM built into many business computers, even in the BIOS or when the system won't start.",
+      "title" : "KVMate"
+    },
+    {
+      "categories" : [
         "ai",
         "productivity"
       ],
