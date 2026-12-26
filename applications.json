@@ -18445,6 +18445,26 @@
     },
     {
       "categories" : [
+        "database"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dev-taosif-net/querithm/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "c_sharp",
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://querithm.app",
+      "repo_url" : "https://github.com/dev-taosif-net/querithm",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dev-taosif-net/querithm/main/docs/images/query.png",
+        "https://raw.githubusercontent.com/dev-taosif-net/querithm/main/docs/images/autocomplete.png",
+        "https://raw.githubusercontent.com/dev-taosif-net/querithm/main/docs/images/diagram.png"
+      ],
+      "short_description" : "SQL IDE for SQL Server, PostgreSQL, MySQL/MariaDB, Oracle, CockroachDB, TiDB, ClickHouse, SQLite and DuckDB, with schema-aware autocomplete, query plans, charts and ER diagrams.",
+      "title" : "Querithm"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Dbhardwaj99/Quest-For-Duskara/main/Assets/AppIcon.icon/Assets/icon-default.png",
