@@ -6805,6 +6805,24 @@
     },
     {
       "categories" : [
+        "mail"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/flectar/mail/main/resources/app-icon/flectar-mail.iconset/icon_512x512.png",
+      "languages" : [
+        "rust"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://flectar.com/mail/",
+      "repo_url" : "https://github.com/flectar/mail",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png"
+      ],
+      "short_description" : "Lightweight, native email, calendar and contacts client for Gmail, Outlook, Microsoft 365 and any IMAP, POP3 or JMAP service. Written in Rust, it renders email without a WebView and uses about 20 MB of private memory at idle.",
+      "title" : "Flectar Mail"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities",
