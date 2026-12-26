@@ -21642,6 +21642,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sailjkeee/stay-awake-timer/main/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/sailjkeee/stay-awake-timer",
+      "repo_url" : "https://github.com/sailjkeee/stay-awake-timer",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sailjkeee/stay-awake-timer/main/Docs/ready-en.png",
+        "https://raw.githubusercontent.com/sailjkeee/stay-awake-timer/main/Docs/running-en.png"
+      ],
+      "short_description" : "Keeps your Mac awake for a set time and shows the remaining time in the menu bar.",
+      "title" : "Stay Awake Timer"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
