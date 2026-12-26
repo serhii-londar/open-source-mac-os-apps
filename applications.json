@@ -7902,6 +7902,24 @@
       "title" : "Glance"
     },
     {
+      "categories": [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url": "https://glancedisplays.com/img/logo.png",
+      "languages": [
+        "rust",
+        "typescript"
+      ],
+      "official_site": "https://glancedisplays.com",
+      "repo_url": "https://github.com/leemcdonaldbuilds/glance-displays",
+      "screenshots": [
+        "https://glancedisplays.com/img/hero-dark.png"
+      ],
+      "short_description": "Saves display layouts, monitor inputs and sound output as scenes and switches between them from the menu bar.",
+      "title": "Glance Displays"
+    },
+    {
       "categories" : [
         "system",
         "utilities",
