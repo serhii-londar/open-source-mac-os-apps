@@ -44,7 +44,7 @@
     "social-networking" : 6,
     "streaming" : 2,
     "subtitles" : 1,
-    "system" : 58,
+    "system" : 59,
     "terminal" : 41,
     "touch-bar" : 3,
     "utilities" : 167,
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-26T06:18:48Z",
-  "total_apps" : 1450,
+  "generated_at" : "2026-12-26T14:11:55Z",
+  "total_apps" : 1451,
   "total_categories" : 53
 }
