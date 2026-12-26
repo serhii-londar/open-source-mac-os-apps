@@ -3277,6 +3277,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tejus09/clack/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/tejus09/clack",
+      "repo_url" : "https://github.com/tejus09/clack",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tejus09/clack/main/docs/images/panel.png",
+        "https://raw.githubusercontent.com/tejus09/clack/main/docs/images/demo.gif"
+      ],
+      "short_description" : "Lightweight clipboard history: hold Shift-Command, tap V until you reach the copy you want, then let go to paste it.",
+      "title" : "Clack"
+    },
+    {
+      "categories" : [
         "system",
         "menubar"
       ],
