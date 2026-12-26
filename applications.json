@@ -2978,6 +2978,25 @@
       "title" : "CapyBar"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/caramel/id6741873881",
+      "categories" : [
+        "extensions"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DevinoSolutions/caramel/cd23bc6a/apps/caramel-extension/brand/generated/macos/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "typescript",
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "https://grabcaramel.com",
+      "repo_url" : "https://github.com/DevinoSolutions/caramel",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Safari extension that looks for coupon codes and tries them at checkout. No account needed.",
+      "title" : "Caramel"
+    },
+    {
       "categories" : [
         "audio",
         "menubar",
