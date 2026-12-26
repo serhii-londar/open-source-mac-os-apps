@@ -24602,6 +24602,23 @@
       "title" : "VODForge"
     },
     {
+      "categories": [
+        "utilities"
+      ],
+      "languages": [
+        "swift",
+        "shell"
+      ],
+      "official_site": "https://github.com/mdrzn/voicebar",
+      "repo_url": "https://github.com/mdrzn/voicebar",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mdrzn/voicebar/main/docs/panel.png",
+        "https://raw.githubusercontent.com/mdrzn/voicebar/main/docs/models.png"
+      ],
+      "short_description": "Hear when Codex or Claude Code finishes and listen to replies while working in another window. VoiceBar lowers music volume during playback.",
+      "title": "VoiceBar"
+    },
+    {
       "categories" : [
         "audio",
         "menubar",
