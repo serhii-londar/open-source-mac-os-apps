@@ -6073,6 +6073,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ArnaudDerosin/emebal/main/.github/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ArnaudDerosin/emebal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ArnaudDerosin/emebal/main/.github/assets/side-by-side.gif",
+        "https://raw.githubusercontent.com/ArnaudDerosin/emebal/main/.github/assets/screen-area.gif"
+      ],
+      "short_description" : "Menu bar translator that shows Claude's natural translation (through your own Claude Code), Apple's on-device one, or both side by side when you press ⌘C twice, and lets you translate text you can't copy, like slides and images, by selecting any area of the screen.",
+      "title" : "Emebal"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
