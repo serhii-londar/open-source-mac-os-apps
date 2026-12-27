@@ -17001,13 +17001,13 @@
         "swift",
         "go"
       ],
-      "official_site" : "https://paxproxy.org/",
+      "official_site" : "https://paxproxy.org/en/",
       "repo_url" : "https://github.com/Moore-developers/pax-connect-app",
       "screenshots" : [
         "https://paxproxy.org/assets/demo/en/overview.webp",
         "https://paxproxy.org/assets/demo/en/session-detail.webp"
       ],
-      "short_description" : "Native macOS 26 sing-box proxy client with per-app TUN routing, local AI CLI usage analysis, and 59 local MCP tools.",
+      "short_description" : "Native macOS 15+ (Apple Silicon) sing-box proxy client with per-app TUN routing, 1-click proxy chaining, built-in leak checks, local AI CLI usage tracking, and 10 core local MCP tools.",
       "title" : "Pax Connect"
     },
     {
