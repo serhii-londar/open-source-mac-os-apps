@@ -25488,6 +25488,25 @@
     },
     {
       "categories" : [
+        "window-management",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/erkininfinity/WinDockBar/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/erkininfinity/WinDockBar",
+      "repo_url" : "https://github.com/erkininfinity/WinDockBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/erkininfinity/WinDockBar/main/docs/images/en-light.png",
+        "https://raw.githubusercontent.com/erkininfinity/WinDockBar/main/docs/images/en-dark.png"
+      ],
+      "short_description" : "A macOS taskbar with separate buttons for open windows and Chrome profiles, a two-column Start menu and a system tray.",
+      "title" : "WinDockBar"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "https://github.com/Conxt/WindowGlue/raw/main/Assets/Icon-MacOS-256x256.png",
