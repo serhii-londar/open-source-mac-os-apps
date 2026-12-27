@@ -952,6 +952,24 @@
     },
     {
       "categories" : [
+        "browser",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/D0bby999/anyprofile/master/build/appicon.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://anytools.world/en/anyprofile",
+      "repo_url" : "https://github.com/D0bby999/anyprofile",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Local antidetect browser, lightweight Android 12.1 VMs (~1 GiB/VM) with Apple Metal GPU, and built-in MCP server for AI agents.",
+      "title" : "AnyProfile"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/klaudiosinani/ao/master/docs/media/logo.png",
