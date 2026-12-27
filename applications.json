@@ -16626,6 +16626,25 @@
     },
     {
       "categories" : [
+        "development/web-development",
+        "editors"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Blaise1030/orso/v0.1.43/site/public/brand/orso-logo.png",
+      "languages" : [
+        "go",
+        "typescript",
+        "vue"
+      ],
+      "official_site" : "https://projectorso.cc",
+      "repo_url" : "https://github.com/Blaise1030/orso",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Blaise1030/orso/v0.1.43/site/src/assets/app/landing-preview-light.png"
+      ],
+      "short_description" : "Edit the website in your GitHub repo with forms, a live preview or a coding agent, and publish through pull requests.",
+      "title" : "Orso"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
