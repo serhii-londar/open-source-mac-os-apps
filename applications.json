@@ -16143,6 +16143,25 @@
       "title" : "OpenCore Legacy Patcher"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/opendisk/id6793260558",
+      "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://opendisk.app/images/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://opendisk.app",
+      "repo_url" : "https://github.com/137137137/OpenDisk",
+      "screenshots" : [
+        "https://opendisk.app/images/screenshot.png",
+        "https://raw.githubusercontent.com/137137137/OpenDisk/main/docs/treemap.png"
+      ],
+      "short_description" : "Disk space analyzer with ring and treemap charts, a duplicate finder and search across every file.",
+      "title" : "OpenDisk"
+    },
+    {
       "categories" : [
         "games"
       ],
