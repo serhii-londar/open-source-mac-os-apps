@@ -16496,6 +16496,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/decaf7/orbit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/decaf7/orbit/main/docs/hero-dark.webp",
+        "https://raw.githubusercontent.com/decaf7/orbit/main/docs/together.png"
+      ],
+      "short_description" : "Voice assistant in English and Arabic that opens apps, moves windows, clicks and types for you, with speech on device and Claude for bigger tasks.",
+      "title" : "Orbit"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://raw.githubusercontent.com/saawant12/orbit-play-ps5/main/assets/brand/orbit-play-icon.png",
