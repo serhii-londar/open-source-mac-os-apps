@@ -17117,6 +17117,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/debajyotiadhikari/peel/main/docs/assets/icon.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://debajyotiadhikari.github.io/peel/",
+      "repo_url" : "https://github.com/debajyotiadhikari/peel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/debajyotiadhikari/peel/main/docs/assets/peel-in-finder.jpg",
+        "https://raw.githubusercontent.com/debajyotiadhikari/peel/main/docs/assets/hero-showcase.png"
+      ],
+      "short_description" : "Offline radial file converter and utility toolkit supporting 41 formats and codecs, target-size compression, video/audio tools, PDF toolkit, OCR, and metadata stripping.",
+      "title" : "Peel (File Converter)"
+    },
+    {
+      "categories" : [
         "graphics"
       ],
       "icon_url" : "",
