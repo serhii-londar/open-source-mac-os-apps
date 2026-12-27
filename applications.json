@@ -8103,6 +8103,22 @@
       "title" : "GokuRakuJoudo"
     },
     {
+        "categories": [
+            "wallpaper"
+        ],
+        "icon_url": "https://raw.githubusercontent.com/Lytchy2024/golden-gate-live/main/assets/icon.png",
+        "languages": [
+            "swift"
+        ],
+        "official_site": "",
+        "repo_url": "https://github.com/Lytchy2024/golden-gate-live",
+        "screenshots": [
+            "https://raw.githubusercontent.com/Lytchy2024/golden-gate-live/main/assets/hero-banner.png"
+        ],
+        "short_description": "Native macOS live wallpaper app keeping Apple's 4K Golden Gate wave animations playing on your unlocked Desktop, synced to local sunrise and sunset.",
+        "title": "Golden Gate Live"
+    },
+    {
       "categories" : [
         "social-networking"
       ],
