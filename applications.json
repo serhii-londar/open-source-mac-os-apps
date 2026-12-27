@@ -7978,6 +7978,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qupe/Glidify/main/Glidify/Glidify.icon/Assets/glidify-icon-graphite-chrome-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://glidify.de/",
+      "repo_url" : "https://github.com/qupe/Glidify",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/qupe/Glidify/main/docs/screenshots/screen-startpage.jpg",
+        "https://raw.githubusercontent.com/qupe/Glidify/main/docs/screenshots/screen-immersive.jpg",
+        "https://raw.githubusercontent.com/qupe/Glidify/main/docs/screenshots/screen-album.jpg"
+      ],
+      "short_description" : "Native macOS Spotify client in SwiftUI and AppKit with word-synced lyrics, 25-language offline translation, 6-band EQ, local files, and CLI control.",
+      "title" : "Glidify"
+    },
+    {
+      "categories" : [
         "utilities",
         "editors/markdown",
         "editors/json",
