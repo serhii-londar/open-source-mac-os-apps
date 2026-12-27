@@ -1456,6 +1456,23 @@
     },
     {
       "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/crueber/audiliberate/main/docs/assets/icon-512.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://crueber.github.io/audiliberate/",
+      "repo_url" : "https://github.com/crueber/audiliberate",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/crueber/audiliberate/main/docs/assets/screenshot-library.png",
+        "https://raw.githubusercontent.com/crueber/audiliberate/main/docs/assets/screenshot-settings.png"
+      ],
+      "short_description" : "Desktop app and CLI that turns an Audible library into one tagged, chaptered, lossless M4B per book.",
+      "title" : "Audiliberate"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar",
         "utilities"
