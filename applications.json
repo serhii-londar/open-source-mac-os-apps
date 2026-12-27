@@ -5815,6 +5815,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://www.dureai.dev/assets/f18a1535658ad1d754361d600ead1a5071ac2daa52c1f3631ed9392307918d7d.svg",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.dureai.dev",
+      "repo_url" : "https://github.com/hebbianai/dure",
+      "screenshots" : [
+        "https://www.dureai.dev/assets/01f89a5d233fced2327a5574671cfcbecc5e15c52077b5db70e07d5c614c6d79.png"
+      ],
+      "short_description" : "Desktop, CLI, and iPhone workspace for running Claude Code, Codex, and Gemini CLI across multiple accounts and SSH servers with lead-to-worker orchestration.",
+      "title" : "Dure"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
