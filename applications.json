@@ -15604,9 +15604,9 @@
       "official_site" : "https://odybrowser.com/",
       "repo_url" : "https://github.com/odybrowser/ody",
       "screenshots" : [
-        "https://odybrowser.com/hero/weekend.webp",
-        "https://odybrowser.com/hero/journey.webp",
-        "https://odybrowser.com/clips/milos/split-view.webp"
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/01-spaces.webp",
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/02-mini-player.webp",
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/03-split-and-player.webp"
       ],
       "short_description" : "Chromium browser with vertical tabs, Peek previews, and support for importing Spaces, nested folders, and Split Views from Arc.",
       "title" : "Ody"
