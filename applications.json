@@ -21018,6 +21018,26 @@
     },
     {
       "categories" : [
+        "images",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ugzv/snapario/main/site/assets/icon-180.png",
+      "languages" : [
+        "swift",
+        "c_sharp"
+      ],
+      "official_site" : "https://snapario.com",
+      "repo_url" : "https://github.com/ugzv/snapario",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ugzv/snapario/main/site/assets/film/snapario.webp",
+        "https://raw.githubusercontent.com/ugzv/snapario/main/site/assets/og.jpg"
+      ],
+      "short_description" : "Keeps recent screenshots on a shelf at the edge of the screen, ready to drag into any app one or several at a time.",
+      "title" : "Snapario"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "productivity"
