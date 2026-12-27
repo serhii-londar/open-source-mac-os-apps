@@ -10077,6 +10077,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://kaeso.app/home/mac-app-icon-256.avif",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kaeso.app/mac",
+      "repo_url" : "https://github.com/logicplanes/kaeso",
+      "screenshots" : [
+        "https://kaeso.app/home/mac-light-2400.avif",
+        "https://kaeso.app/home/mac-dark-2400.avif",
+        "https://kaeso.app/social/desktop.jpg"
+      ],
+      "short_description" : "Mac app for the MIT Rust self-hosted AI gateway.",
+      "title" : "Kaeso"
+    },
+    {
+      "categories" : [
         "ide",
         "ai"
       ],
