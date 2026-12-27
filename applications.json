@@ -13867,6 +13867,27 @@
     },
     {
       "categories" : [
+        "productivity",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ezBuilder/modiv/main/docs/assets/modiv-icon.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://github.com/ezBuilder/modiv",
+      "repo_url" : "https://github.com/ezBuilder/modiv",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ezBuilder/modiv/main/docs/assets/hero-home-dark.png",
+        "https://raw.githubusercontent.com/ezBuilder/modiv/main/docs/assets/store-26-dark.png",
+        "https://raw.githubusercontent.com/ezBuilder/modiv/main/docs/assets/studio-mxmouse.png"
+      ],
+      "short_description" : "Native Swift + Rust macOS platform combining 26 flagship utilities (MX Master HID++, Display DDC with wake restore, Window Snap, Clipboard OCR, Audio ProcessTap, Sunburst Disk Map) in one ~47 MB app with verified 0-Byte uninstall.",
+      "title" : "Modiv"
+    },
+    {
+      "categories" : [
         "utilities",
         "system",
         "terminal"
