@@ -15593,6 +15593,25 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://odybrowser.com/icon.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://odybrowser.com/",
+      "repo_url" : "https://github.com/odybrowser/ody",
+      "screenshots" : [
+        "https://odybrowser.com/clips/spaces.webp",
+        "https://odybrowser.com/clips/split-view.webp"
+      ],
+      "short_description" : "Chromium browser with vertical tabs, Peek previews, and support for importing Spaces, nested folders, and Split Views from Arc.",
+      "title" : "Ody"
+    },
+    {
+      "categories" : [
         "chat",
         "development",
         "productivity"
