@@ -20105,6 +20105,28 @@
     },
     {
       "categories" : [
+        "window-management",
+        "menubar",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/dorukyksl/riffle/main/website/img/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "26.0",
+      "official_site" : "https://appriffle.com/",
+      "repo_url" : "https://github.com/dorukyksl/riffle",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/dorukyksl/riffle/main/docs/deck-dark.png",
+        "https://raw.githubusercontent.com/dorukyksl/riffle/main/docs/list.png",
+        "https://raw.githubusercontent.com/dorukyksl/riffle/main/docs/search.png"
+      ],
+      "short_description" : "Switches between single windows on every desktop, with live previews and a search that forgives typos.",
+      "title" : "Riffle – window switcher"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
