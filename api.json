@@ -1,15 +1,15 @@
 {
   "apps_by_category" : {
-    "ai" : 25,
-    "audio" : 119,
+    "ai" : 26,
+    "audio" : 120,
     "backup" : 11,
-    "browser" : 27,
+    "browser" : 28,
     "chat" : 24,
     "cryptocurrency" : 4,
-    "database" : 24,
+    "database" : 25,
     "development" : 100,
     "development/git" : 19,
-    "development/ios--macos" : 26,
+    "development/ios--macos" : 27,
     "development/json-parsing" : 3,
     "development/other-development" : 14,
     "development/web-development" : 8,
@@ -23,7 +23,7 @@
     "extensions" : 9,
     "finance" : 1,
     "finder" : 33,
-    "games" : 18,
+    "games" : 19,
     "graphics" : 23,
     "ide" : 16,
     "images" : 33,
@@ -37,21 +37,21 @@
     "other" : 19,
     "player" : 8,
     "podcast" : 6,
-    "productivity" : 154,
+    "productivity" : 155,
     "screensaver" : 7,
     "security" : 21,
-    "sharing-files" : 16,
+    "sharing-files" : 17,
     "social-networking" : 6,
     "streaming" : 3,
     "subtitles" : 1,
     "system" : 62,
-    "terminal" : 42,
+    "terminal" : 43,
     "touch-bar" : 3,
-    "utilities" : 170,
+    "utilities" : 172,
     "video" : 36,
     "vpn--proxy" : 16,
     "wallpaper" : 15,
-    "window-management" : 42
+    "window-management" : 44
   },
   "categories" : [
     {
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-28T12:27:05Z",
-  "total_apps" : 1493,
+  "generated_at" : "2026-12-28T12:39:57Z",
+  "total_apps" : 1506,
   "total_categories" : 53
 }
