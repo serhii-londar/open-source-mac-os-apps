@@ -2070,7 +2070,7 @@
         "https://better-screenshot.bugdrop.dev/assets/annotate.webp",
         "https://better-screenshot.bugdrop.dev/assets/report.webp"
       ],
-      "short_description" : "Capture screenshots, pin comments to specific details, and export a set of annotated images as a PDF or Markdown report.",
+      "short_description" : "Capture screenshots, permanently redact private details, pin comments and share annotated images as PDF or Markdown reports.",
       "title" : "Better Screenshot"
     },
     {
