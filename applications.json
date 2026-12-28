@@ -23241,6 +23241,22 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/The-Convenience-Store/takeaway/main/apps/desktop-gpui/assets/product/takeaway-icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://theconveniencestore.ai/takeaway",
+      "repo_url" : "https://github.com/The-Convenience-Store/takeaway",
+      "screenshots" : [],
+      "short_description" : "Open-source meeting notes app that records meetings on your Mac without a bot joining the call and writes the notes with hosted AI, your own key or an on-device model.",
+      "title" : "Takeaway"
+    },
+    {
+      "categories" : [
         "video"
       ],
       "icon_url" : "https://raw.githubusercontent.com/marvtub/takes-public/main/assets/icon-1024.png",
