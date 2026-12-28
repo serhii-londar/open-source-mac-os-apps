@@ -22277,6 +22277,25 @@
     },
     {
       "categories" : [
+        "terminal",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/main/assets/images/logo.svg",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/CNVioletTech/ssh-tool",
+      "repo_url" : "https://github.com/CNVioletTech/ssh-tool",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/main/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/main/docs/screenshots/terminal-ai-dark.png",
+        "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/main/docs/screenshots/monitor.png"
+      ],
+      "short_description" : "Cross-platform native Rust + GPUI SSH, SFTP, Telnet, Serial, and RDP client with agentless Linux monitoring, built-in port forwarding, offline-first AI assistant, and optional self-hosted E2EE cloud sync.",
+      "title" : "SSH Tool"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
