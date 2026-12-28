@@ -3286,6 +3286,26 @@
     },
     {
       "categories" : [
+        "development",
+        "development/other-development",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/LuisMr1997/centro-de-control/main/docs/images/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://luismr1997.github.io/centro-de-control/",
+      "repo_url" : "https://github.com/LuisMr1997/centro-de-control",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/LuisMr1997/centro-de-control/main/docs/images/screens/main-window.png",
+        "https://raw.githubusercontent.com/LuisMr1997/centro-de-control/main/docs/images/screens/setup-sheet.png",
+        "https://raw.githubusercontent.com/LuisMr1997/centro-de-control/main/docs/images/screens/outgoing-calls.png"
+      ],
+      "short_description" : "One native window to find, prepare, run and watch every local project you develop: detection for many stacks, normalized logs, setup and coding agents.",
+      "title" : "Centro de Control"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/cerebroapp/cerebro/master/build/icons/128x128.png",
