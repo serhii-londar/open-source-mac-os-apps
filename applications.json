@@ -12955,6 +12955,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/QI-Tony/MagicZoom/392e28dcb6adaf2f117303cfb7911c9cfe6b8446/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/QI-Tony/MagicZoom",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Adds trackpad-style two-finger pinch-to-zoom to Apple Magic Mouse without pressing a key or clicking.",
+      "title" : "MagicZoom"
+    },
+    {
+      "categories" : [
         "development",
         "utilities",
         "menubar"
