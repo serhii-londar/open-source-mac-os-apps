@@ -570,6 +570,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/galfrevn/airflow/main/clients/macos/Resources/AppIcon.png",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://airflow.computer/",
+      "repo_url" : "https://github.com/galfrevn/airflow",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/galfrevn/airflow/main/site/public/clips/files.webp"
+      ],
+      "short_description" : "Control your Mac by voice with on-device speech recognition and reuse steps from tasks you have completed.",
+      "title" : "Airflow"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://user-images.githubusercontent.com/407470/36247877-281b38a2-1268-11e8-8a11-016df1abd6e9.png",
