@@ -1192,6 +1192,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wzh4869/AppPorts/main/AppPorts/Resources/AppIcons/app_icon_liquid_glass.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://appports.shimoko.com/",
+      "repo_url" : "https://github.com/wzh4869/AppPorts",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-overview-showcase.webp",
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-showcase.webp",
+        "https://raw.githubusercontent.com/wzh4869/AppPorts/main/assets/screenshots/appports-app-data-showcase.webp"
+      ],
+      "short_description" : "Move large macOS applications, app data, and sandboxed containers to an external drive while keeping them launchable seamlessly via native Mach-O Stub Portals.",
+      "title" : "AppPorts"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
@@ -1562,6 +1581,24 @@
       ],
       "short_description" : "Voice input for any app: press fn, speak, and the text is cleaned up, translated or rewritten at the cursor, using the speech and AI services you choose with your own API keys.",
       "title" : "Auralink"
+    },
+    {
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://autoclip.tv/assets/folio/media/logo.svg",
+      "languages" : [
+        "python",
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://autoclip.tv/en/",
+      "repo_url" : "https://github.com/zhouxiaoka/autoclip",
+      "screenshots" : [
+        "https://autoclip.tv/img/og-en.png"
+      ],
+      "short_description" : "Local-first open-source AI video clipper (Desktop, CLI & MCP) that turns long podcasts, lectures, and streams into short clips with captions, covers, and native NLE timeline export.",
+      "title" : "AutoClip"
     },
     {
       "categories" : [
@@ -2174,6 +2211,24 @@
     },
     {
       "categories" : [
+        "chat"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/remyweinstein/bizlink/main/Resources/AppIcon.iconset/icon_256x256@2x.png",
+      "languages" : [
+        "cpp",
+        "c",
+        "qml"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/remyweinstein/bizlink",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/remyweinstein/bizlink/main/docs/images/chats-en.png"
+      ],
+      "short_description" : "Unofficial Skype for Business Server (on-premises) client with chat, calls, screen sharing and meetings.",
+      "title" : "BizLink"
+    },
+    {
+      "categories" : [
         "audio"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ExistentialAudio/BlackHole/master/Images/blackhole-banner-830px.png",
@@ -2332,6 +2387,24 @@
       ],
       "short_description" : "Voice dictation menubar app using Telnyx STT and LLM APIs.",
       "title" : "Bolo"
+    },
+    {
+      "categories" : [
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/crates/bolttorrent_services/icons/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Piwqust/BoltTorrent",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/releases/2.4.0/mac.png",
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/looks-light.png",
+        "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/details-light.png"
+      ],
+      "short_description" : "BitTorrent client in Rust with a GPU-drawn window, two looks, a qBittorrent-compatible Web UI and API, RSS rules and Torznab search.",
+      "title" : "BoltTorrent"
     },
     {
       "categories" : [
@@ -2976,6 +3049,25 @@
       ],
       "short_description" : "Lightweight menu bar manager for macOS 27 that hides the icons you pick, including ones behind the notch, and keeps them one click away.",
       "title" : "CapyBar"
+    },
+    {
+      "app_store_url" : "https://apps.apple.com/app/caramel/id6741873881",
+      "categories" : [
+        "extensions"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DevinoSolutions/caramel/cd23bc6a/apps/caramel-extension/brand/generated/macos/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "typescript",
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "https://grabcaramel.com",
+      "repo_url" : "https://github.com/DevinoSolutions/caramel",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Safari extension that looks for coupon codes and tries them at checkout. No account needed.",
+      "title" : "Caramel"
     },
     {
       "categories" : [
@@ -3960,6 +4052,23 @@
       ],
       "short_description" : "CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
       "title" : "CodeEdit"
+    },
+    {
+      "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/images/CodeNomad-Icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://codenomad.neuralnomadsai.org/",
+      "repo_url" : "https://github.com/NeuralNomadsAI/CodeNomad",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-2.0-tour.gif"
+      ],
+      "short_description" : "Native OpenCode client for running coding agents in separate Git worktrees and reviewing their changes on a Mac or paired phone.",
+      "title" : "CodeNomad"
     },
     {
       "categories" : [
@@ -5006,6 +5115,25 @@
       ],
       "short_description" : "Deezer Desktop app for Windows, Linux and macOS. ",
       "title" : "DeezPlayer"
+    },
+    {
+      "categories" : [
+        "window-management",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qeude/Defi/main/docs/assets/defi-icon-light.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getdefi.app",
+      "repo_url" : "https://github.com/qeude/Defi",
+      "screenshots" : [
+        "https://getdefi.app/media/og.jpg",
+        "https://getdefi.app/media/app-rules.jpg"
+      ],
+      "short_description" : "Scrolling tiling window manager inspired by Niri that lays windows out as columns on a strip you move along with the keyboard.",
+      "title" : "Defi"
     },
     {
       "categories" : [
@@ -6194,6 +6322,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/icon.png",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://eternalmonitor.dev",
+      "repo_url" : "https://github.com/sidebandstudio/EternalMonitor",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp"
+      ],
+      "short_description" : "Turn an iPad or iPhone into a second display for your Mac over Wi-Fi or USB, with touch, Apple Pencil pressure and shortcut buttons.",
+      "title" : "EternalMonitor"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "menubar"
@@ -6351,6 +6500,25 @@
         "menubar",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/helson-lin/FanBar/main/Assets/FanBarIcon-modern-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getfanbar.com",
+      "repo_url" : "https://github.com/helson-lin/FanBar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/helson-lin/FanBar/main/docs/screenshots/fanbar-menu-dark-en.png",
+        "https://raw.githubusercontent.com/helson-lin/FanBar/main/docs/screenshots/fanbar-settings-cooling-dark-en.png"
+      ],
+      "short_description" : "Native macOS menu bar app for monitoring temperatures and controlling fan speeds with custom curves on Apple Silicon and Intel Macs.",
+      "title" : "FanBar"
+    },
+    {
+      "categories" : [
+        "system",
+        "menubar",
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/HanryYu/Fannic/main/Resources/Branding/AppIcon-Default.png",
       "languages" : [
         "swift"
@@ -6415,6 +6583,25 @@
       ],
       "short_description" : "Linux/Mac fork of FAR Manager v2",
       "title" : "far2l"
+    },
+    {
+      "categories" : [
+        "sharing-files",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jhd3197/Faro/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://faroapp.dev",
+      "repo_url" : "https://github.com/jhd3197/Faro",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jhd3197/Faro/main/docs/screenshots/overview.png",
+        "https://raw.githubusercontent.com/jhd3197/Faro/main/docs/screenshots/terminal.png"
+      ],
+      "short_description" : "Dual-pane file manager and SSH terminal for SFTP, FTP, S3-compatible storage, WebDAV and cloud drives.",
+      "title" : "Faro"
     },
     {
       "categories" : [
@@ -6805,6 +6992,43 @@
       ],
       "short_description" : "Powerful yet simple to use screenshot software.",
       "title" : "Flameshot"
+    },
+    {
+      "categories" : [
+        "notes",
+        "menubar",
+        "editors/markdown"
+      ],
+      "icon_url" : "https://tryfleck.app/assets/favicon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://tryfleck.app/",
+      "repo_url" : "https://github.com/elevatesoft/Fleck",
+      "screenshots" : [
+        "https://tryfleck.app/assets/screenshots/fleck-mac-1-15-1-menu-bar-panel-monochrome-light.png",
+        "https://tryfleck.app/assets/screenshots/fleck-mac-1-15-1-agent-access-monochrome-light.png"
+      ],
+      "short_description" : "Write local Markdown notes in the Mac menu bar and grant MCP clients access to selected notes or folders.",
+      "title" : "Fleck"
+    },
+    {
+      "categories" : [
+        "mail"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/flectar/mail/main/resources/app-icon/flectar-mail.iconset/icon_512x512.png",
+      "languages" : [
+        "rust"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://flectar.com/mail/",
+      "repo_url" : "https://github.com/flectar/mail",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png"
+      ],
+      "short_description" : "Lightweight, native email, calendar and contacts client for Gmail, Outlook, Microsoft 365 and any IMAP, POP3 or JMAP service. Written in Rust, it renders email without a WebView and uses about 20 MB of private memory at idle.",
+      "title" : "Flectar Mail"
     },
     {
       "categories" : [
@@ -8071,6 +8295,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/akhayam99/goodboy/main/apps/desktop/src-tauri/icons/icon.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://getgoodboy.dev",
+      "repo_url" : "https://github.com/akhayam99/goodboy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/akhayam99/goodboy/main/docs/readme/readme-hero-dark.webp",
+        "https://raw.githubusercontent.com/akhayam99/goodboy/main/docs/readme/readme-team-dark.webp"
+      ],
+      "short_description" : "Agentic development environment that runs Claude Code, Codex, Cursor, Gemini and local models side by side, each in its own git worktree, with a Lead agent that splits the task and hands out the steps.",
+      "title" : "Goodboy"
+    },
+    {
+      "categories" : [
         "social-networking"
       ],
       "icon_url" : "https://raw.githubusercontent.com/danielbuechele/goofy/main/goofy/Assets.xcassets/AppIcon.appiconset/goofy-macOS-Default-1024x1024@1x.png",
@@ -8531,6 +8774,24 @@
       ],
       "short_description" : "Open-source app for migrating AI coding-agent sessions between Claude Code, Codex, DeepSeek Harness, OMP, Qoder, and 40+ harnesses.",
       "title" : "HarnessBridge"
+    },
+    {
+      "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/scarletkc/Hatoba/main/apps/desktop/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://hatoba.fog.moe",
+      "repo_url" : "https://github.com/scarletkc/Hatoba",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/scarletkc/Hatoba/main/docs/media/ai-assistant.png",
+        "https://raw.githubusercontent.com/scarletkc/Hatoba/main/docs/media/dashboard.png"
+      ],
+      "short_description" : "SSH client with an AI assistant beside each terminal, SFTP, port forwarding, and end-to-end encrypted sync through your own Cloudflare account or server.",
+      "title" : "Hatoba"
     },
     {
       "categories" : [
@@ -10044,6 +10305,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://kaeso.app/home/mac-app-icon-256.avif",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kaeso.app/mac",
+      "repo_url" : "https://github.com/logicplanes/kaeso",
+      "screenshots" : [
+        "https://kaeso.app/home/mac-light-2400.avif",
+        "https://kaeso.app/home/mac-dark-2400.avif",
+        "https://kaeso.app/social/desktop.jpg"
+      ],
+      "short_description" : "Mac app for the MIT Rust self-hosted AI gateway.",
+      "title" : "Kaeso"
+    },
+    {
+      "categories" : [
         "ide",
         "ai"
       ],
@@ -11490,6 +11770,22 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://thelino.org/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://thelino.org",
+      "repo_url" : "https://github.com/the-lino/LinoBrowser",
+      "screenshots" : [
+        "https://thelino.org/assets/lino-en-window.png"
+      ],
+      "short_description" : "Native WebKit browser with isolated Spaces, each with its own proxy, fingerprint, and Passkey support.",
+      "title" : "Lino"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "https://raw.githubusercontent.com/listenjar/app/master/resources/icon.png",
@@ -11539,6 +11835,25 @@
       ],
       "short_description" : "Open-source focus timer that grows a reef as you finish sessions, with menu bar controls, ambient sounds and a desktop widget.",
       "title" : "Little Reef"
+    },
+    {
+      "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://arayofsunshine.dev/static/branding/product-littleclean.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://arayofsunshine.dev/littleclean",
+      "repo_url" : "https://github.com/leibnizli/LittleClean",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/4eb9d387-71de-4ddc-bf1e-fbeb42739c92",
+        "https://github.com/user-attachments/assets/29ff0c9b-5e2d-4d20-95d8-216b209e93a7",
+        "https://github.com/user-attachments/assets/d57b6f01-12bd-476a-aee9-b41b514e1796"
+      ],
+      "short_description" : "Uninstall apps and remove leftover files, clear caches, and see how much disk space developer tools use.",
+      "title" : "LittleClean"
     },
     {
       "categories" : [
@@ -11685,6 +12000,25 @@
       ],
       "short_description" : "Menu bar app that records meetings and calls and transcribes them locally with Whisper and pyannote speaker recognition, with dictation into any app.",
       "title" : "Local Transcriber"
+    },
+    {
+      "categories" : [
+        "development",
+        "ai",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mjwsolo/localcode/main/docs/public/favicon-house.svg",
+      "languages" : [
+        "python",
+        "typescript"
+      ],
+      "official_site" : "https://mjwsolo.github.io/localcode/",
+      "repo_url" : "https://github.com/mjwsolo/localcode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mjwsolo/localcode/main/docs/public/shots/picker-versions.webp"
+      ],
+      "short_description" : "Terminal coding agent that runs open models on Apple Silicon, with a model picker that shows which sizes fit your Mac.",
+      "title" : "LocalCode"
     },
     {
       "categories" : [
@@ -14619,6 +14953,23 @@
     },
     {
       "categories" : [
+        "cryptocurrency",
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Nault/Nault/master/desktop-app/assets/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://nault.cc",
+      "repo_url" : "https://github.com/Nault/Nault",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Nault/Nault/master/src/assets/img/preview.png"
+      ],
+      "short_description" : "Non-custodial wallet for the Nano (XNO) cryptocurrency, with feeless transfers, Ledger support, an address book and representative management.",
+      "title" : "Nault"
+    },
+    {
+      "categories" : [
         "finder",
         "productivity",
         "menubar"
@@ -14720,6 +15071,23 @@
       ],
       "short_description" : "Finder extension that adds New File to the right-click menu and toolbar, with custom file types and starter templates.",
       "title" : "NewFile"
+    },
+    {
+      "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AceDataCloud/Nexior/main/build/icon.png",
+      "languages" : [
+        "typescript",
+        "vue"
+      ],
+      "official_site" : "https://studio.acedata.cloud/",
+      "repo_url" : "https://github.com/AceDataCloud/Nexior",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Mac desktop workspace for organizing image and video assets, with self-hosting options and metered AI generation.",
+      "title" : "Nexior"
     },
     {
       "categories" : [
@@ -14917,6 +15285,24 @@
       ],
       "short_description" : "Makes the menu bar clock unreadable so it stops telling you how late it is, without hiding anything or asking for permissions.",
       "title" : "Nocturne"
+    },
+    {
+      "categories" : [
+        "graphics",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://woodui.com/noda/",
+      "repo_url" : "https://github.com/woodti/noda",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/style-sketchy.png",
+        "https://raw.githubusercontent.com/woodti/noda/main/docs/assets/style-blueprint.png"
+      ],
+      "short_description" : "Local-first native macOS infinite whiteboard and diagramming app with sketchy and architectural styles, mind maps, tables, Mermaid support, and a CLI for AI coding agents.",
+      "title" : "Noda"
     },
     {
       "categories" : [
@@ -16110,6 +16496,25 @@
       "title" : "OpenCore Legacy Patcher"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/opendisk/id6793260558",
+      "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://opendisk.app/images/app-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://opendisk.app",
+      "repo_url" : "https://github.com/137137137/OpenDisk",
+      "screenshots" : [
+        "https://opendisk.app/images/screenshot.png",
+        "https://raw.githubusercontent.com/137137137/OpenDisk/main/docs/treemap.png"
+      ],
+      "short_description" : "Disk space analyzer with ring and treemap charts, a duplicate finder and search across every file.",
+      "title" : "OpenDisk"
+    },
+    {
       "categories" : [
         "games"
       ],
@@ -16695,6 +17100,26 @@
       ],
       "short_description" : "Stop iTunes from opening when you connect your iPhone. ",
       "title" : "Overkill"
+    },
+    {
+      "categories" : [
+        "ai",
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://oxil.dev/favicon.svg",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://oxil.dev",
+      "repo_url" : "https://github.com/zach0028/oxil",
+      "screenshots" : [
+        "https://oxil.dev/og-image.png",
+        "https://raw.githubusercontent.com/zach0028/oxil/main/docs/assets/oxil-humaneval.png"
+      ],
+      "short_description" : "Open-source (Apache-2.0) Rust and Direct Metal 4 local AI engine for Apple Silicon (GGUF, MLX, FP8) with instant NVMe KV-cache resume, HYPIC mid-context edit stitching, and a 330 KB pure Swift MacBook notch live HUD.",
+      "title" : "OXIL"
     },
     {
       "categories" : [
@@ -23481,6 +23906,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/TortoTech/torto/main/assets/macos/torto-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://tortotech.github.io/en/",
+      "repo_url" : "https://github.com/TortoTech/torto",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/focus-mode-en.jpg",
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/library-en.jpg",
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/reading-layout-en.jpg"
+      ],
+      "short_description" : "Ebook reader with a focus mode that brings each passage into view and keeps figures with their captions.",
+      "title" : "Torto"
+    },
+    {
+      "categories" : [
         "touch-bar",
         "ai"
       ],
@@ -24535,6 +24978,24 @@
       ],
       "short_description" : "Refined Neovim experience for macOS. ",
       "title" : "VimR"
+    },
+    {
+      "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/frontend/public/icon-512.png",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/openclaw-easy/ViralMint",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/docs/screenshots/clipper-bench.webp",
+        "https://raw.githubusercontent.com/openclaw-easy/ViralMint/main/docs/screenshots/video-studio.webp"
+      ],
+      "short_description" : "Cuts long videos into captioned shorts on a timeline and turns scripts into narrated videos, with on-device Whisper transcription.",
+      "title" : "ViralMint"
     },
     {
       "categories" : [
