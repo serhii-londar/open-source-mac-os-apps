@@ -6971,7 +6971,7 @@
       "short_description" : "Powerful yet simple to use screenshot software.",
       "title" : "Flameshot"
     },
-        {
+    {
       "categories" : [
         "notes",
         "menubar",
@@ -15061,7 +15061,9 @@
       ],
       "official_site" : "https://studio.acedata.cloud/",
       "repo_url" : "https://github.com/AceDataCloud/Nexior",
-      "screenshots" : [],
+      "screenshots" : [
+
+      ],
       "short_description" : "Mac desktop workspace for organizing image and video assets, with self-hosting options and metered AI generation.",
       "title" : "Nexior"
     },
