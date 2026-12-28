@@ -2,24 +2,6 @@
   "applications" : [
     {
       "categories" : [
-        "productivity",
-        "utilities"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/icon.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/DinoCodes-Potter/Origin",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/search.png",
-        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/themes.png"
-      ],
-      "short_description" : "File search that finds things by name, contents, pictures, where they came from, or a description, with on-device AI.",
-      "title" : "Origin"
-    },
-    {
-      "categories" : [
         "games"
       ],
       "icon_url" : "https://gitea.wildfiregames.com/repo-avatars/e96cfd5a2ab42a5c657aa20c5163225b3f67e12f4a46b439a6f14bf0f3804daa",
@@ -16655,6 +16637,24 @@
       ],
       "short_description" : "Menu bar app that arranges every window on the display with one keystroke, with layouts that adapt to the window count and screen shape.",
       "title" : "ordino"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/DinoCodes-Potter/Origin",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/search.png",
+        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/themes.png"
+      ],
+      "short_description" : "File search that finds things by name, contents, pictures, where they came from, or a description, with on-device AI.",
+      "title" : "Origin"
     },
     {
       "categories" : [
