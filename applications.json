@@ -18222,6 +18222,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tanmayarya29/prontus/main/docs/icon.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://tanmayarya29.github.io/prontus/",
+      "repo_url" : "https://github.com/tanmayarya29/prontus",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tanmayarya29/prontus/main/docs/window.png"
+      ],
+      "short_description" : "Voice and text control for the Mac, offline first, in English, Hindi and Hinglish.",
+      "title" : "Prontus"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "menubar"
       ],
