@@ -22805,6 +22805,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "editors\/text"
+      ],
+      "icon_url" : "https:\/\/textwarden.io\/site\/mascot.svg",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https:\/\/textwarden.io\/",
+      "repo_url" : "https:\/\/github.com\/PhilipSchmid\/textwarden",
+      "screenshots" : [
+        "https:\/\/textwarden.io\/site\/mail-hero.webp"
+      ],
+      "short_description" : "Grammar checker that proofreads on your Mac instead of in the cloud. English works out of the box, other languages run through a local LanguageTool server. No account, no subscription.",
+      "title" : "TextWarden"
+    },
+    {
+      "categories" : [
         "chat"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Codeux-Software/Textual/main/App/Resources/Assets.xcassets/Application/applicationIcon.appiconset/icon_512x512.png",
