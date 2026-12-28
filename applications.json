@@ -13555,6 +13555,39 @@
       "short_description" : "Lightweight local-first Markdown notes app with split editor and preview, LaTeX, Mermaid and wikilinks.",
       "title" : "MiaoYan"
     },
+        {
+      "categories" : [
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/maskarauder/MicDrop/main/apps/ios/MicDrop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "languages" : [
+        "go",
+        "objective_c"
+      ],
+      "official_site" : "https://maskarauder.com/micdrop/",
+      "repo_url" : "https://github.com/maskarauder/MicDrop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/maskarauder/MicDrop/main/docs/images/macos-desktop/audio.png"
+      ],
+      "short_description" : "Wi-Fi audio bridge that turns an Android phone or iPhone into a wireless speaker and microphone; the Apple Silicon macOS 14.2+ host is experimental.",
+      "title" : "MicDrop"
+        },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     {
       "categories" : [
         "editors/text"
