@@ -6953,6 +6953,25 @@
       "short_description" : "Powerful yet simple to use screenshot software.",
       "title" : "Flameshot"
     },
+        {
+      "categories" : [
+        "notes",
+        "menubar",
+        "editors/markdown"
+      ],
+      "icon_url" : "https://tryfleck.app/assets/favicon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://tryfleck.app/",
+      "repo_url" : "https://github.com/elevatesoft/Fleck",
+      "screenshots" : [
+        "https://tryfleck.app/assets/screenshots/fleck-mac-1-15-1-menu-bar-panel-monochrome-light.png",
+        "https://tryfleck.app/assets/screenshots/fleck-mac-1-15-1-agent-access-monochrome-light.png"
+      ],
+      "short_description" : "Write local Markdown notes in the Mac menu bar and grant MCP clients access to selected notes or folders.",
+      "title" : "Fleck"
+    },
     {
       "categories" : [
         "mail"
