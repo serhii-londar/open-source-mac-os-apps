@@ -26361,6 +26361,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/sophiie-ai/whispur/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://whispur.app",
+      "repo_url" : "https://github.com/sophiie-ai/whispur",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sophiie-ai/whispur/main/docs/screenshots/hero-menubar.png",
+        "https://raw.githubusercontent.com/sophiie-ai/whispur/main/docs/screenshots/recording-overlay.png"
+      ],
+      "short_description" : "Menu-bar voice dictation for macOS with local-first Apple Speech and NVIDIA Parakeet, optional cloud STT, and optional AI cleanup.",
+      "title" : "Whispur"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
