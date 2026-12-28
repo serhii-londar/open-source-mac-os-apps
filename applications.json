@@ -8642,6 +8642,24 @@
     },
     {
       "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/scarletkc/Hatoba/main/apps/desktop/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://hatoba.fog.moe",
+      "repo_url" : "https://github.com/scarletkc/Hatoba",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/scarletkc/Hatoba/main/docs/media/ai-assistant.png",
+        "https://raw.githubusercontent.com/scarletkc/Hatoba/main/docs/media/dashboard.png"
+      ],
+      "short_description" : "SSH client with an AI assistant beside each terminal, SFTP, port forwarding, and end-to-end encrypted sync through your own Cloudflare account or server.",
+      "title" : "Hatoba"
+    },
+    {
+      "categories" : [
         "wallpaper",
         "screensaver"
       ],
