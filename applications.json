@@ -22557,6 +22557,23 @@
     {
       "categories" : [
         "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hmcelik/stem-splitter/main/packaging/icon.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/hmcelik/stem-splitter",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hmcelik/stem-splitter/main/docs/window.png"
+      ],
+      "short_description" : "Splits songs into vocals, drums, bass, guitar, piano and more on your own Mac, with synced playback and lossless stems you can drag into a DAW.",
+      "title" : "Stem Splitter"
+    },
+    {
+      "categories" : [
+        "audio",
         "productivity"
       ],
       "icon_url" : "https://stenografista.com/apple-touch-icon.png",
