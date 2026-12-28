@@ -19146,6 +19146,24 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/QuoteMem/QuoteMem/main/docs/images/icon.png",
+      "languages" : [
+        "javascript",
+        "python",
+        "shell"
+      ],
+      "official_site" : "https://quotemem.github.io/QuoteMem/",
+      "repo_url" : "https://github.com/QuoteMem/QuoteMem",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/QuoteMem/QuoteMem/main/site/assets/console-overview.webp"
+      ],
+      "short_description" : "Menu bar app for reviewing what coding agents remember, with source quotes and version history.",
+      "title" : "QuoteMem"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "utilities"
