@@ -28,7 +28,7 @@
     "ide" : 16,
     "images" : 32,
     "keyboard" : 19,
-    "mail" : 11,
+    "mail" : 12,
     "medical" : 2,
     "menubar" : 169,
     "music" : 19,
@@ -48,7 +48,7 @@
     "terminal" : 41,
     "touch-bar" : 3,
     "utilities" : 167,
-    "video" : 34,
+    "video" : 35,
     "vpn--proxy" : 14,
     "wallpaper" : 15,
     "window-management" : 41
@@ -330,7 +330,7 @@
       "title" : "iOS / macOS"
     }
   ],
-  "generated_at" : "2026-12-27T06:18:58Z",
-  "total_apps" : 1451,
+  "generated_at" : "2026-12-28T06:28:12Z",
+  "total_apps" : 1453,
   "total_categories" : 53
 }
