@@ -17479,6 +17479,23 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qwq-qwq/Pinpast/main/Pinpast/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://pinpast.perek.rest",
+      "repo_url" : "https://github.com/qwq-qwq/Pinpast",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/qwq-qwq/Pinpast/main/web/html/screenshots/trip-replay.jpg",
+        "https://raw.githubusercontent.com/qwq-qwq/Pinpast/main/web/html/screenshots/replay-detail.jpg"
+      ],
+      "short_description" : "Personal travel map built from the geotags of your Photos library: trips, visited countries, a heat map and a photo-by-photo replay.",
+      "title" : "Pinpast"
+    },
+    {
+      "categories" : [
         "utilities",
         "images"
       ],
