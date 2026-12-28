@@ -23514,6 +23514,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/TortoTech/torto/main/assets/macos/torto-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://tortotech.github.io/en/",
+      "repo_url" : "https://github.com/TortoTech/torto",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/focus-mode-en.jpg",
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/library-en.jpg",
+        "https://raw.githubusercontent.com/TortoTech/torto/main/assets/screenshots/reading-layout-en.jpg"
+      ],
+      "short_description" : "Ebook reader with a focus mode that brings each passage into view and keeps figures with their captions.",
+      "title" : "Torto"
+    },
+    {
+      "categories" : [
         "touch-bar",
         "ai"
       ],
