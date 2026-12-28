@@ -13555,7 +13555,7 @@
       "short_description" : "Lightweight local-first Markdown notes app with split editor and preview, LaTeX, Mermaid and wikilinks.",
       "title" : "MiaoYan"
     },
-        {
+    {
       "categories" : [
         "audio"
       ],
@@ -13571,23 +13571,7 @@
       ],
       "short_description" : "Wi-Fi audio bridge that turns an Android phone or iPhone into a wireless speaker and microphone; the Apple Silicon macOS 14.2+ host is experimental.",
       "title" : "MicDrop"
-        },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    },
     {
       "categories" : [
         "editors/text"
