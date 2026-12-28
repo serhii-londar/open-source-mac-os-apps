@@ -8014,6 +8014,25 @@
       "title" : "GitHub Desktop"
     },
     {
+    "categories": [
+        "development/git",
+        "menubar"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/sidler/GitHubMonitor/master/Resources/AppIcon.svg",
+      "languages": [
+        "swift"
+      ],
+      "official_site": "https://sidler.github.io/GitHubMonitor/",
+      "repo_url": "https://github.com/sidler/GitHubMonitor",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sidler/GitHubMonitor/master/Docs/screenshots/light/review.png",
+        "https://raw.githubusercontent.com/sidler/GitHubMonitor/master/Docs/screenshots/light/window.png",
+        "https://raw.githubusercontent.com/sidler/GitHubMonitor/master/Docs/screenshots/light/menubar.png"
+      ],
+      "short_description": "Review, approve and merge GitHub pull requests in a native app, with counts of what is waiting for you in the menu bar.",
+      "title": "GitHub Monitor"
+    },
+    {
       "categories" : [
         "development/git"
       ],
