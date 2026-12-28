@@ -639,6 +639,21 @@
     },
     {
       "categories" : [
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/defai-digital/akitty/main/assets/icon-source.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://akitty.automatosx.com/",
+      "repo_url" : "https://github.com/defai-digital/akitty",
+      "screenshots" : [],
+      "short_description" : "Native macOS terminal that keeps local and SSH shells running when you detach and lets you share selected panes with a phone browser.",
+      "title" : "AkiTTY"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity"
       ],
