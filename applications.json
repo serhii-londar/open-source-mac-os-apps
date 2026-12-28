@@ -2733,24 +2733,6 @@
     {
       "categories" : [
         "menubar",
-        "system",
-        "utilities"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/Unnidentified/byper/main/assets/icon.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://byper.org",
-      "repo_url" : "https://github.com/Unnidentified/byper",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/Unnidentified/byper/main/docs/ui/popover-balanced.png"
-      ],
-      "short_description" : "True charge bypass and battery toolkit for Apple Silicon MacBooks.",
-      "title" : "byper"
-    },
-    {
-      "categories" : [
-        "menubar",
         "utilities",
         "productivity"
       ],
@@ -2766,6 +2748,24 @@
       ],
       "short_description" : "A minimal native macOS app to quickly view and Bulk kill running processes.",
       "title" : "Bye-AppQuit"
+    },
+    {
+      "categories" : [
+        "menubar",
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Unnidentified/byper/main/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://byper.org",
+      "repo_url" : "https://github.com/Unnidentified/byper",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Unnidentified/byper/main/docs/ui/popover-balanced.png"
+      ],
+      "short_description" : "True charge bypass and battery toolkit for Apple Silicon MacBooks.",
+      "title" : "byper"
     },
     {
       "categories" : [
