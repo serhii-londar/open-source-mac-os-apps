@@ -16819,6 +16819,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "menubar"
+      ],
+      "icon_url" : "https://oxil.dev/favicon.svg",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://oxil.dev",
+      "repo_url" : "https://github.com/zach0028/oxil",
+      "screenshots" : [
+        "https://oxil.dev/og-image.png",
+        "https://raw.githubusercontent.com/zach0028/oxil/main/docs/assets/oxil-humaneval.png"
+      ],
+      "short_description" : "Open-source (Apache-2.0) Rust and Direct Metal 4 local AI engine for Apple Silicon (GGUF, MLX, FP8) with instant NVMe KV-cache resume, HYPIC mid-context edit stitching, and a 330 KB pure Swift MacBook notch live HUD.",
+      "title" : "OXIL"
+    },
+    {
+      "categories" : [
         "backup",
         "images",
         "productivity",
