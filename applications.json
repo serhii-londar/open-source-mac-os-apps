@@ -21160,6 +21160,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "browser",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/royjulien/shannon-atlast/main/assets/readme/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://royjulien.github.io/shannon-atlast/",
+      "repo_url" : "https://github.com/royjulien/shannon-atlast",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/royjulien/shannon-atlast/main/assets/one-window.gif",
+        "https://raw.githubusercontent.com/royjulien/shannon-atlast/main/assets/readme/side-by-side.webp"
+      ],
+      "short_description" : "Runs Claude Code, Codex, Grok and Gemini side by side next to a WebKit browser, with a separate browser profile for each project. Needs macOS 26.",
+      "title" : "Shannon Atlast"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
