@@ -11741,6 +11741,25 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://arayofsunshine.dev/static/branding/product-littleclean.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://arayofsunshine.dev/littleclean",
+      "repo_url" : "https://github.com/leibnizli/LittleClean",
+      "screenshots" : [
+        "https://github.com/user-attachments/assets/4eb9d387-71de-4ddc-bf1e-fbeb42739c92",
+        "https://github.com/user-attachments/assets/29ff0c9b-5e2d-4d20-95d8-216b209e93a7",
+        "https://github.com/user-attachments/assets/d57b6f01-12bd-476a-aee9-b41b514e1796"
+      ],
+      "short_description" : "Uninstall apps and remove leftover files, clear caches, and see how much disk space developer tools use.",
+      "title" : "LittleClean"
+    },
+    {
+      "categories" : [
         "chat",
         "productivity"
       ],
