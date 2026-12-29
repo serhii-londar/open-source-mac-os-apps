@@ -11310,6 +11310,26 @@
     },
     {
       "categories" : [
+        "development/web-development",
+        "development/git"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/stormhop/kurlo/main/apps/desktop/build/appicon.png",
+      "languages" : [
+        "go",
+        "svelte",
+        "typescript"
+      ],
+      "official_site" : "https://kurlo.dev",
+      "repo_url" : "https://github.com/stormhop/kurlo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stormhop/kurlo/main/apps/web/src/assets/screenshots/request-editor.png",
+        "https://raw.githubusercontent.com/stormhop/kurlo/main/apps/web/src/assets/screenshots/landing-git.png"
+      ],
+      "short_description" : "Fast, local-first API client for HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT, and SOAP with YAML collections in Git.",
+      "title" : "Kurlo"
+    },
+    {
+      "categories" : [
         "menubar",
         "streaming",
         "utilities"
