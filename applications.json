@@ -2806,6 +2806,23 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/johnsusek/burner-mac-desktops-mcp/main/assets/logo-light.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/johnsusek/burner-mac-desktops-mcp",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Runs extra macOS desktops in the background, where AI agents and UI tests can click, type and take screenshots without a virtual machine.",
+      "title" : "Burner"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
