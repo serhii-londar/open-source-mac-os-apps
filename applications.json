@@ -10868,6 +10868,27 @@
     },
     {
       "categories" : [
+        "notes",
+        "productivity",
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/khairan-app/khairan/main/app/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://khairan.app/en/",
+      "repo_url" : "https://github.com/khairan-app/khairan",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/khairan-app/khairan/main/docs/screenshots/en/meeting-summary-light.png",
+        "https://raw.githubusercontent.com/khairan-app/khairan/main/docs/screenshots/en/today-light.png"
+      ],
+      "short_description" : "Notes and meetings app that transcribes calls on the Mac and has Claude Code or Codex check in your code whether past action items are done.",
+      "title" : "Khairan"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
