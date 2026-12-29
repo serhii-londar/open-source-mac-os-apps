@@ -15988,6 +15988,21 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/donkhoanguyen/notifications-to-browser/main/Icon/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/donkhoanguyen/notifications-to-browser",
+      "repo_url" : "https://github.com/donkhoanguyen/notifications-to-browser",
+      "screenshots" : [],
+      "short_description" : "Opens iPhone notifications in your browser (Chrome) instead of going through iPhone Mirroring.",
+      "title" : "Notifications to Browser"
+    },
+    {
+      "categories" : [
         "terminal",
         "development"
       ],
