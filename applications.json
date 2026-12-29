@@ -16425,6 +16425,23 @@
     },
     {
       "categories" : [
+        "finder",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hanxiao/omni-macos/main/site/omni/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://hanxiao.io/omni/",
+      "repo_url" : "https://github.com/hanxiao/omni-macos",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hanxiao/omni-macos/main/docs/assets/readme/demo-light.webp"
+      ],
+      "short_description" : "Semantic search for local documents, code, scans, photos, recordings and videos, with the model and index kept on your Mac.",
+      "title" : "Omni"
+    },
+    {
+      "categories" : [
         "downloader",
         "productivity",
         "utilities"
