@@ -25430,6 +25430,16 @@
       "title" : "Vibe"
     },
     {
+        "categories": ["menubar", "utilities"],
+        "icon_url": "https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/icon.png",
+        "languages": ["swift"],
+        "official_site": "https://viberes.app",
+        "repo_url": "https://github.com/m-moravcik/VibeRes",
+        "screenshots": ["https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/root-v4-light.png"],
+        "short_description": "Menu bar resolution switcher with display profiles that apply when you plug in.",
+        "title": "VibeRes"
+    },
+    {
       "categories" : [
         "news"
       ],
