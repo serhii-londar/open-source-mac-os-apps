@@ -25920,6 +25920,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/YourTraceApps/trace-engine/main/docs/images/logo.png",
+      "languages" : [
+        "swift",
+        "go"
+      ],
+      "official_site" : "https://www.yourtraceapp.com/engine/",
+      "repo_url" : "https://github.com/YourTraceApps/trace-engine",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/YourTraceApps/trace-engine/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/YourTraceApps/trace-engine/main/docs/images/part-apps.png"
+      ],
+      "short_description" : "Connects the Mac, Windows and Linux computers you own, so your Mac can use their memory, storage and processors for apps, files and AI models.",
+      "title" : "Trace Engine"
+    },
+    {
+      "categories" : [
         "development/ios--macos"
       ],
       "icon_url" : "https://gettrail.dev/apple-touch-icon.png",
