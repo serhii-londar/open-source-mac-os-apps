@@ -22866,6 +22866,25 @@
     },
     {
       "categories" : [
+        "development/other-development",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://superci.dev/mac",
+      "repo_url" : "https://github.com/supercorp-ai/superci",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/supercorp-ai/superci/main/.github/readme/mac.webp"
+      ],
+      "short_description" : "Menu bar app that runs GitHub Actions and GitLab CI jobs in disposable virtual machines on your Mac.",
+      "title" : "SuperCI"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "video"
