@@ -3409,6 +3409,28 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "productivity",
+        "images",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kunal12krishna/Circularity/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://circularity.pages.dev/",
+      "repo_url" : "https://github.com/kunal12krishna/Circularity",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kunal12krishna/Circularity/main/docs/media/hero.gif",
+        "https://raw.githubusercontent.com/kunal12krishna/Circularity/main/docs/media/three-wheels.png",
+        "https://raw.githubusercontent.com/kunal12krishna/Circularity/main/docs/media/dialog-fit.png"
+      ],
+      "short_description" : "Drag a file, tap Shift and drop it on a format to convert or compress it. Free, open source, and nothing is uploaded.",
+      "title" : "Circularity"
+    },
+    {
+      "categories" : [
         "mail"
       ],
       "icon_url" : "https://raw.githubusercontent.com/citrusmail/citrusmail/main/desktop/build/icon.png",
