@@ -10496,6 +10496,23 @@
     },
     {
       "categories" : [
+        "video",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/tugrawork-creator/kadraj/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kadraj.space/en/mac",
+      "repo_url" : "https://github.com/tugrawork-creator/kadraj",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tugrawork-creator/kadraj/8e49ce5a5b6a6ad3b26cbb171a7e9194665c7a71/site/assets/editor-mac-sound-en.webp"
+      ],
+      "short_description" : "Screen and game recorder with a built-in editor that zooms where you click, shows your camera as a bubble, and cuts the video when you delete a sentence from the transcript.",
+      "title" : "Kadraj"
+    },
+    {
+      "categories" : [
         "development",
         "ai"
       ],
