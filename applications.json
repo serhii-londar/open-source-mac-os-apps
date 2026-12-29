@@ -416,6 +416,27 @@
     },
     {
       "categories" : [
+        "ide",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kantorarthur/AGENTCode-IDE/main/app/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "cpp"
+      ],
+      "official_site" : "https://agentcode.win",
+      "repo_url" : "https://github.com/kantorarthur/AGENTCode-IDE",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kantorarthur/AGENTCode-IDE/main/docs/screenshots/agent-tree.png",
+        "https://raw.githubusercontent.com/kantorarthur/AGENTCode-IDE/main/docs/screenshots/watch-and-approve.png",
+        "https://raw.githubusercontent.com/kantorarthur/AGENTCode-IDE/main/docs/screenshots/tasks-and-pull-requests.png"
+      ],
+      "short_description" : "IDE that runs AI coding agents side by side, each in its own git worktree, and builds, tests and lints their changes before you approve them.",
+      "title" : "AGENTCode"
+    },
+    {
+      "categories" : [
         "video",
         "utilities"
       ],
