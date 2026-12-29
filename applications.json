@@ -2843,6 +2843,26 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/alexus282/ByeByeRKN-macOS/main/cmd/app/icon.png",
+      "languages" : [
+        "go",
+        "javascript"
+      ],
+      "official_site" : "https://alexus282.github.io/ByeByeRKN-macOS/",
+      "repo_url" : "https://github.com/alexus282/ByeByeRKN-macOS",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/alexus282/ByeByeRKN-macOS/main/docs/art/psiphon-en.png",
+        "https://raw.githubusercontent.com/alexus282/ByeByeRKN-macOS/main/docs/art/warp-en.png",
+        "https://raw.githubusercontent.com/alexus282/ByeByeRKN-macOS/main/docs/art/settings-en.png"
+      ],
+      "short_description" : "Menu bar VPN client for Cloudflare WARP using AmneziaWG, with optional Psiphon routing and live connection statistics.",
+      "title" : "ByeByeRKN"
+    },
+    {
+      "categories" : [
         "utilities",
         "productivity"
       ],
