@@ -4355,6 +4355,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://getstudionine.com/assets/icons/contour.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getstudionine.com/contour",
+      "repo_url" : "https://github.com/Dharma-09/contour",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Dharma-09/contour/main/docs/contour-light.png"
+      ],
+      "short_description" : "Turns the edges of the trackpad into sliders for volume, brightness and keyboard light, with different edges for each app.",
+      "title" : "Contour"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/dustinrue/ControlPlane/main/Resources/cp-icon-source.png",
