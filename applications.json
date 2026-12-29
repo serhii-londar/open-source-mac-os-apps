@@ -6627,6 +6627,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://getstudionine.com/assets/icons/fader.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getstudionine.com/fader",
+      "repo_url" : "https://github.com/Dharma-09/fader",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Dharma-09/fader/main/docs/fader-light.png"
+      ],
+      "short_description" : "Menu bar volume mixer with a volume slider, mute and EQ for every app, and output switching.",
+      "title" : "Fader (studio nine)"
+    },
+    {
+      "categories" : [
         "system",
         "menubar",
         "utilities"
