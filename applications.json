@@ -11622,6 +11622,24 @@
     },
     {
       "categories" : [
+        "notes"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/leafen-org/leafen/main/assets/readme/icons/pages.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://leafen.org",
+      "repo_url" : "https://github.com/leafen-org/leafen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/leafen-org/leafen/main/docs/guide/img/blocks-page.png",
+        "https://raw.githubusercontent.com/leafen-org/leafen/main/assets/readme/pages/board.webp"
+      ],
+      "short_description" : "Open-source workspace for notes, shared documents and project databases, hosted on your Mac or a server you run.",
+      "title" : "Leafen Pages"
+    },
+    {
+      "categories" : [
         "editors/markdown"
       ],
       "icon_url" : "https://raw.githubusercontent.com/abooodbah/leanmark/main/site/assets/leanmark-icon.png",
