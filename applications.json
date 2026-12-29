@@ -18265,6 +18265,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/marcinkowskimikolaj/pirx/main/assets/ikona/pirx.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/marcinkowskimikolaj/pirx",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/marcinkowskimikolaj/pirx/main/docs/obrazy/konfiguracja.en.png",
+        "https://raw.githubusercontent.com/marcinkowskimikolaj/pirx/main/docs/obrazy/praca-w-tle.gif"
+      ],
+      "short_description" : "Clicks and types in Mac apps in the background, on your request or for Claude Code and Codex over its built-in MCP server.",
+      "title" : "Pirx"
+    },
+    {
+      "categories" : [
         "audio",
         "music",
         "menubar"
