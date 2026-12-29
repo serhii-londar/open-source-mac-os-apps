@@ -24890,6 +24890,22 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aaryanbindage/twinbraid/main/build/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://aaryanbindage.github.io/twinbraid/",
+      "repo_url" : "https://github.com/aaryanbindage/twinbraid",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aaryanbindage/twinbraid/main/assets/screenshot.png"
+      ],
+      "short_description" : "Runs any two coding agents (Claude Code, Codex, Ollama, LM Studio or llama.cpp models, Gemini CLI, Aider) side by side on one project, so they can talk to each other while you watch and step in.",
+      "title" : "Twinbraid"
+    },
+    {
+      "categories" : [
         "utilities",
         "finder"
       ],
