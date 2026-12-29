@@ -3319,6 +3319,25 @@
     },
     {
       "categories" : [
+        "terminal",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AbishekMahi/chilli-terminal/main/assets/branding/app-icons/chilli-256.png",
+      "languages" : [
+        "c_sharp",
+        "javascript"
+      ],
+      "official_site" : "https://abishekmahi.github.io/chilli-terminal/",
+      "repo_url" : "https://github.com/AbishekMahi/chilli-terminal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/AbishekMahi/chilli-terminal/main/docs/screenshots/mac-needs-you.jpg",
+        "https://raw.githubusercontent.com/AbishekMahi/chilli-terminal/main/docs/screenshots/mac-split.jpg"
+      ],
+      "short_description" : "Terminal for running several Claude Code sessions at once, with one list of the sessions that wait for your answer. They keep running after the window closes.",
+      "title" : "Chilli Terminal"
+    },
+    {
+      "categories" : [
         "editors"
       ],
       "icon_url" : "https://raw.githubusercontent.com/ChimeHQ/Chime/main/Edit/Resources/Assets.xcassets/AppIcon.appiconset/512x512.png",
