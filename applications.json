@@ -21203,8 +21203,7 @@
       "official_site" : "https://mamontov-design.github.io/Shatl/",
       "repo_url" : "https://github.com/mamontov-design/Shatl",
       "screenshots" : [
-        "https://mamontov-design.github.io/Shatl/asset-demo-static-hero-en.png",
-        "https://mamontov-design.github.io/Shatl/asset-demo-static-add-torrent-files-en.png"
+        "https://mamontov-design.github.io/Shatl/asset-demo-static-hero-en.png"
       ],
       "short_description" : "Native BitTorrent client for Apple silicon Macs with automatic download queue management.",
       "title" : "Shatl"
