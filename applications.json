@@ -8282,6 +8282,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities",
+        "finder"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://jasonilization.github.io/Ghostbusters/",
+      "repo_url" : "https://github.com/Jasonilization/Ghostbusters",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that watches exFAT, FAT32, NTFS and SMB drives and removes the AppleDouble ._ sidecar files and .DS_Store macOS writes there, with a preview scan and a 48-hour undo.",
+      "title" : "Ghostbusters"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
