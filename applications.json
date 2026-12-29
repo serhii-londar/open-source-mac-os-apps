@@ -16728,6 +16728,24 @@
     },
     {
       "categories" : [
+        "chat",
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/openclaw-easy/openclaw-easy-desktop/main/docs/images/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://openclaw-easy.com",
+      "repo_url" : "https://github.com/openclaw-easy/openclaw-easy-desktop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/openclaw-easy/openclaw-easy-desktop/main/docs/images/screenshot-dashboard.png"
+      ],
+      "short_description" : "Installs and runs the OpenClaw AI agent without a terminal, so your own assistant answers in WhatsApp, Telegram, Slack and Discord, with local Ollama models or your own account.",
+      "title" : "OpenClaw Easy"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities",
         "menubar"
