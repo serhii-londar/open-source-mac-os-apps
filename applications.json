@@ -21789,6 +21789,25 @@
     },
     {
       "categories" : [
+        "ai"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "javascript",
+        "cpp",
+        "shell"
+      ],
+      "official_site" : "https://www.teneva.ai/smartreminder/",
+      "repo_url" : "https://github.com/Teneva-ai/smartreminder",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Teneva-ai/smartreminder/main/docs/assets/demo.gif"
+      ],
+      "short_description" : "macOS menu bar app for Claude Code and Codex notifications and supported approvals, with optional ESP32 devices for physical-button responses.",
+      "title" : "SmartReminder"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
