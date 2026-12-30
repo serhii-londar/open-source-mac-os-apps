@@ -3144,6 +3144,25 @@
     },
     {
       "categories" : [
+        "player",
+        "streaming",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ebrahimdev/caster/main/assets/icon.png",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ebrahimdev/caster",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ebrahimdev/caster/main/assets/screenshot.png"
+      ],
+      "short_description" : "Play any video on a Chromecast or DLNA smart TV, converting formats the TV can't play.",
+      "title" : "Caster"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/mipstian/catch/main/Resources/App/Assets.xcassets/AppIcon.appiconset/icon-mac1024.png",
