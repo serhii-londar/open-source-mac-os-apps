@@ -19585,7 +19585,8 @@
       ],
       "icon_url" : "https://quotaview.app/assets/app-icon.png",
       "languages" : [
-        "Swift"
+        "swift",
+        "javascript"
       ],
       "official_site" : "https://quotaview.app/",
       "repo_url" : "https://github.com/Duoasa/QuotaView",
