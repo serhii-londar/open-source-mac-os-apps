@@ -2769,6 +2769,23 @@
     },
     {
       "categories" : [
+        "browser",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/AndrewBoryk/BrowseWhere",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/AndrewBoryk/BrowseWhere/main/docs/picker.png"
+      ],
+      "short_description" : "Browser picker that asks which browser should open each link.",
+      "title" : "BrowseWhere"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
