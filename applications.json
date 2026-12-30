@@ -6740,6 +6740,23 @@
     },
     {
       "categories" : [
+        "mail"
+      ],
+      "icon_url" : "https://farnsworthsteps.com/identity/farnsworth/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://farnsworthsteps.com",
+      "repo_url" : "https://github.com/greenwichsteps/farnsworth",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/greenwichsteps/farnsworth/main/.github/screenshots/inbox.png",
+        "https://raw.githubusercontent.com/greenwichsteps/farnsworth/main/.github/screenshots/search.png"
+      ],
+      "short_description" : "Native Gmail client built on the Gmail API, with a unified inbox, local search and a command line for scripts.",
+      "title" : "Farnsworth"
+    },
+    {
+      "categories" : [
         "sharing-files",
         "terminal"
       ],
