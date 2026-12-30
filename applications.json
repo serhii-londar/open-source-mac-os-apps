@@ -21990,6 +21990,26 @@
       "title" : "Sony Hub"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id1539851747?platform=mac",
+      "categories" : [
+        "menubar",
+        "wallpaper"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/KYDronePilot/SpaceEye/master/docs/img/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://spaceeye.app",
+      "repo_url" : "https://github.com/KYDronePilot/SpaceEye",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/KYDronePilot/SpaceEye/master/docs/img/screenshots/hero.jpg",
+        "https://raw.githubusercontent.com/KYDronePilot/SpaceEye/master/docs/img/screenshots/custom-views.jpg",
+        "https://raw.githubusercontent.com/KYDronePilot/SpaceEye/master/docs/img/screenshots/full-disk.jpg"
+      ],
+      "short_description" : "Live weather satellite images of the Earth as your desktop wallpaper, updated every 15 to 20 minutes.",
+      "title" : "SpaceEye"
+    },
+    {
       "categories" : [
         "system",
         "utilities"
