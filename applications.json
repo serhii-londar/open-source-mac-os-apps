@@ -4478,9 +4478,9 @@
       "official_site" : "https://geragaraza.com/apps/copia/",
       "repo_url" : "https://github.com/geragarazagh/copia",
       "screenshots" : [
-        "https://raw.githubusercontent.com/geragarazagh/copia/main/docs/scene.webp"
+        "https://raw.githubusercontent.com/geragarazagh/copia/main/docs/scene-light.webp"
       ],
-      "short_description" : "Clipboard manager that keeps every copy and pastes several at once or one by one.",
+      "short_description" : "Clipboard manager: keeps what is copied, pastes several at once or one by one.",
       "title" : "Copia"
     },
     {
@@ -18297,9 +18297,10 @@
       "official_site" : "https://geragaraza.com/apps/pixlift/",
       "repo_url" : "https://github.com/geragarazagh/pixlift",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/geragarazagh/pixlift/main/docs/select-light.webp",
+        "https://raw.githubusercontent.com/geragarazagh/pixlift/main/docs/lifted-light.webp"
       ],
-      "short_description" : "Screenshots and screen recording, plus text and color from the screen; each capture is saved, copied to the clipboard, or both.",
+      "short_description" : "Screen capture: screenshots and recordings, saved or copied; text and color, copied.",
       "title" : "Pixlift"
     },
     {
@@ -24705,7 +24706,7 @@
       "official_site" : "https://geragaraza.com/apps/tts/",
       "repo_url" : "https://github.com/geragarazagh/tts",
       "screenshots" : [
-        "https://raw.githubusercontent.com/geragarazagh/tts/main/docs/scene.webp"
+        "https://raw.githubusercontent.com/geragarazagh/tts/main/docs/scene-light.webp"
       ],
       "short_description" : "Text to speech app that reads text aloud with the voices of macOS, Siri’s included, and saves it as MP3.",
       "title" : "TTS"
