@@ -12122,6 +12122,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/LeandroCannizzaro/LiveClaude/main/docs/assets/logo.png",
+      "languages" : [
+        "c#"
+      ],
+      "official_site" : "https://leandrocannizzaro.github.io/LiveClaude/",
+      "repo_url" : "https://github.com/LeandroCannizzaro/LiveClaude",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/LeandroCannizzaro/LiveClaude/main/docs/assets/dashboard.png",
+        "https://raw.githubusercontent.com/LeandroCannizzaro/LiveClaude/main/docs/assets/terminal.png"
+      ],
+      "short_description" : "Cross-platform OS supervisor, desktop app with embedded terminal, and two native TUIs to keep Claude Code, Cursor, Codex, and Antigravity remote sessions alive across crashes and reboots.",
+      "title" : "LiveClaude"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/smkamranqadri/llamaport/main/src-tauri/icons/128x128@2x.png",
