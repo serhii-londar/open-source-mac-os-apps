@@ -451,6 +451,23 @@
     },
     {
       "categories" : [
+        "development",
+        "terminal"
+      ],
+      "icon_url" : "https://www.aheno.xyz/icon-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://www.aheno.xyz/",
+      "repo_url" : "https://github.com/farilyaz/ahenobarbus",
+      "screenshots" : [
+        "https://www.aheno.xyz/demo.jpg"
+      ],
+      "short_description" : "Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and jobs slow or pause when a Mac gets hot or low on memory.",
+      "title" : "aheno"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
