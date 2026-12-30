@@ -16711,6 +16711,22 @@
     },
     {
       "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rakesh0x/OpenCardboard/main/apps/desktop/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://rakeshisanengineer.tech/opencardboard",
+      "repo_url" : "https://github.com/rakesh0x/OpenCardboard",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/rakesh0x/OpenCardboard/main/docs/screenshots/editor.png"
+      ],
+      "short_description" : "Local-first video editor you control by chat, with a real timeline, captions and a built-in MCP server.",
+      "title" : "OpenCardboard"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
