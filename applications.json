@@ -12334,7 +12334,9 @@
       ],
       "official_site" : "https://generatedcomputers.com",
       "repo_url" : "https://github.com/Generated-Computers/Locals",
-      "screenshots" : [],
+      "screenshots" : [
+
+      ],
       "short_description" : "Local AI server that runs many coding agents at once on Apple Silicon, with tool calls that always parse and one-command setup for OpenCode, Claude Code, Cline and Aider.",
       "title" : "Locals"
     },
