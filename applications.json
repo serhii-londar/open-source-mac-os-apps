@@ -23460,6 +23460,27 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/olalie/tapmap/main/src/tapmap/assets/icons/tapmap-256.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://tip.no/tapmap/",
+      "repo_url" : "https://github.com/olalie/tapmap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/menu_and_insights.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/application_info.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/daily_activity_report.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/open-ports.png"
+      ],
+      "short_description" : "Visualize your computer's internet connections on an interactive world map, with activity history and notifications for significant new connections.",
+      "title" : "TapMap"
+    },
+    {
+      "categories" : [
         "chat",
         "productivity"
       ],
