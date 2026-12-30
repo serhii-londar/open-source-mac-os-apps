@@ -11400,6 +11400,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/elitekid/lair/main/assets/icon/generated/png/256.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://lair.one",
+      "repo_url" : "https://github.com/elitekid/lair",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/elitekid/lair/main/assets/screenshots/split-view.png"
+      ],
+      "short_description" : "Runs several AI coding agent CLIs side by side, with git worktrees and approval prompts.",
+      "title" : "Lair"
+    },
+    {
+      "categories" : [
         "keyboard"
       ],
       "icon_url" : "",
