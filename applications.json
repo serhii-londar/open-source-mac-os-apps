@@ -5827,6 +5827,29 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kuaifan/dootask/pro/public/images/logo-app.png",
+      "languages" : [
+        "php",
+        "typescript",
+        "vue",
+        "javascript"
+      ],
+      "official_site" : "https://www.dootask.com",
+      "repo_url" : "https://github.com/kuaifan/dootask",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/hero-en.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/hero-cn-dark.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/2.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/4.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/3.png"
+      ],
+      "short_description" : "Open-source self-hosted team workspace with tasks, chat, docs, mind maps, and AI employees.",
+      "title" : "DooTask"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
