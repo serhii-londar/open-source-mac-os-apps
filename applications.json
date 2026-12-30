@@ -4835,6 +4835,24 @@
     },
     {
       "categories" : [
+        "chat",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/crueber/cuimhne/main/build/appicon.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://crueber.github.io/cuimhne/",
+      "repo_url" : "https://github.com/crueber/cuimhne",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/crueber/cuimhne/main/docs/images/01-activity-atlas-main.png",
+        "https://raw.githubusercontent.com/crueber/cuimhne/main/docs/images/02-search-hit-map.png"
+      ],
+      "short_description" : "Local-first encrypted desktop app to explore, search, and archive Signal chat history offline.",
+      "title" : "Cuimhne"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities",
         "productivity"
