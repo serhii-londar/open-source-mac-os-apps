@@ -4626,6 +4626,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/CogniticTeam/CoveyAI/main/packages/desktop/assets/icon.png",
+      "languages" : [
+        "javascript",
+        "typescript"
+      ],
+      "official_site" : "https://cogniticteam.com/products/tora/",
+      "repo_url" : "https://github.com/CogniticTeam/CoveyAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/CogniticTeam/CoveyAI/main/docs/images/task-en-light.webp",
+        "https://raw.githubusercontent.com/CogniticTeam/CoveyAI/main/docs/images/approve-en-light.webp"
+      ],
+      "short_description" : "AI assistant that chats, works in your files and shows every step, with support for your own API keys.",
+      "title" : "Covey"
+    },
+    {
+      "categories" : [
         "productivity",
         "chat"
       ],
