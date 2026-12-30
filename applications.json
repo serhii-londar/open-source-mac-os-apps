@@ -6232,6 +6232,23 @@
     },
     {
       "categories" : [
+        "security",
+        "menubar"
+      ],
+      "icon_url" : "https://getstudionine.com/assets/icons/echolock.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getstudionine.com/echolock",
+      "repo_url" : "https://github.com/Dharma-09/echolock",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Dharma-09/echolock/main/docs/echolock-light.png"
+      ],
+      "short_description" : "Locks your Mac when you walk away, by listening to the echo of a tone too high to hear.",
+      "title" : "Echolock"
+    },
+    {
+      "categories" : [
         "ide",
         "development"
       ],
