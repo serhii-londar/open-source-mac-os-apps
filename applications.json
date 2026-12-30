@@ -20056,6 +20056,23 @@
         "productivity",
         "utilities"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/Ad1th/Renderd/main/crates/renderd-desktop/icons/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://renderd.adith.xyz",
+      "repo_url" : "https://github.com/Ad1th/Renderd",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Ad1th/Renderd/main/site/static/img/social-home.png"
+      ],
+      "short_description" : "Use a Windows, Linux or Mac laptop as a second display for your Mac over your own network, with no account.",
+      "title" : "Renderd"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/fikrikarim/repose/main/assets/icon.png",
       "languages" : [
         "swift"
