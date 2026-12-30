@@ -5686,6 +5686,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nixonsucuc/doc2md/main/mac/icon.png",
+      "languages" : [
+        "python",
+        "swift"
+      ],
+      "official_site" : "https://github.com/nixonsucuc/doc2md",
+      "repo_url" : "https://github.com/nixonsucuc/doc2md",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nixonsucuc/doc2md/main/docs/app.png"
+      ],
+      "short_description" : "Turns PDFs, scans, Office files and email into Markdown for AI tools and notes, keeping tables and page numbers.",
+      "title" : "doc2md"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities",
