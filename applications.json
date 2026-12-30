@@ -1086,6 +1086,25 @@
     },
     {
       "categories" : [
+        "social-networking",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/drastikOFF/appcord/main/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/drastikOFF/appcord",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/drastikOFF/appcord/main/docs/dark.png",
+        "https://raw.githubusercontent.com/drastikOFF/appcord/main/docs/demo-dark.gif"
+      ],
+      "short_description" : "Shows the apps you choose in your Discord activity, with your own text, logo and buttons.",
+      "title" : "AppCord"
+    },
+    {
+      "categories" : [
         "utilities",
         "productivity"
       ],
