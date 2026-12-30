@@ -6231,6 +6231,25 @@
       "title" : "Easydict"
     },
     {
+      "categories": [
+        "audio",
+        "podcast"
+      ],
+      "icon_url": "https://ahzhangjing-maker.github.io/echoshelf/icons/icon-512.png",
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "official_site": "https://ahzhangjing-maker.github.io/echoshelf/home/",
+      "repo_url": "https://github.com/ahzhangjing-maker/echoshelf",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ahzhangjing-maker/echoshelf/main/assets/marketing/screenshot-light.png",
+        "https://raw.githubusercontent.com/ahzhangjing-maker/echoshelf/main/assets/marketing/screenshot-player.png"
+      ],
+      "short_description": "Local-first, zero-telemetry AI audiobook, bilingual ebook reader, and self-hosted music workspace supporting EPUB, M4B, PDF, Audiobookshelf, OPDS, OPML 2.0, and Obsidian/Anki export.",
+      "title": "EchoShelf"
+    },
+    {
       "categories" : [
         "ide",
         "development"
