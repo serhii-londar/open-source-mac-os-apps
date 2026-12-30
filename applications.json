@@ -15596,7 +15596,7 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/nodecode-ai/nodecode/main/resources/assets/nodecode-logo.png",
       "languages" : [
-        "common lisp"
+        "common_lisp"
       ],
       "official_site" : "https://nodecode.ai",
       "repo_url" : "https://github.com/nodecode-ai/nodecode",
