@@ -4096,6 +4096,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yasaricli/codebuddy/HEAD/build/icon.png",
+      "languages" : [
+        "javascript",
+        "swift"
+      ],
+      "official_site" : "https://yasaricli.github.io/codebuddy/",
+      "repo_url" : "https://github.com/yasaricli/codebuddy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yasaricli/codebuddy/HEAD/assets/banner.png",
+        "https://raw.githubusercontent.com/yasaricli/codebuddy/HEAD/assets/moods.png"
+      ],
+      "short_description" : "Desktop app that gives every Claude Code session its own pixel buddy, with a chat and a terminal one click away.",
+      "title" : "CodeBuddy"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
