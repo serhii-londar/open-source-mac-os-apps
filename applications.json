@@ -9268,6 +9268,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://tony-sha.github.io/holm/assets/holm-icon.svg",
+      "languages" : [
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://tony-sha.github.io/holm/",
+      "repo_url" : "https://github.com/tony-sha/holm",
+      "screenshots" : [
+        "https://tony-sha.github.io/holm/assets/loop-01-mcp-bidirectional-panel.webp"
+      ],
+      "short_description" : "Native macOS panels for reviewing code changes and sending decisions and screenshot annotations back to coding agents over MCP.",
+      "title" : "Holm"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
