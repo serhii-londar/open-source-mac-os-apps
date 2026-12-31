@@ -9966,6 +9966,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fengfuwan/insitu/main/resources/icon.png",
+      "languages" : [
+        "typescript",
+        "vue",
+        "swift"
+      ],
+      "official_site" : "https://fengfuwan.com/en/products/insitu/",
+      "repo_url" : "https://github.com/fengfuwan/insitu",
+      "screenshots" : [
+        "https://fengfuwan.com/assets/products/insitu/dual-pane-hero.webp",
+        "https://fengfuwan.com/assets/products/insitu/tables-sampling.webp"
+      ],
+      "short_description" : "Local-first bilingual academic PDF reader and in-situ translator with vector table locking, native macOS Vision OCR, and BYOK or Ollama support.",
+      "title" : "Insitu"
+    },
+    {
+      "categories" : [
         "development/web-development"
       ],
       "icon_url" : "",
