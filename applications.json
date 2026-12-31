@@ -7299,6 +7299,24 @@
       "title" : "Floppeek"
     },
     {
+      "categories" : [
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/qw7778821-lgtm/flow-island/0f76badb1e26cde889f91ab12bf83f46dbe4c5dd/flow-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://qw7778821-lgtm.github.io/#flow-island",
+      "repo_url" : "https://github.com/qw7778821-lgtm/flow-island",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/qw7778821-lgtm/flow-island/0f76badb1e26cde889f91ab12bf83f46dbe4c5dd/shelf.png",
+        "https://raw.githubusercontent.com/qw7778821-lgtm/flow-island/0f76badb1e26cde889f91ab12bf83f46dbe4c5dd/focus.png"
+      ],
+      "short_description" : "Keep recent screenshots, files and a focus timer in a click-to-open shelf at the top of the screen.",
+      "title" : "Flow Island"
+    },
+    {
       "app_store_url" : "https://apps.apple.com/app/id6835913837?platform=mac",
       "categories" : [
         "notes",
