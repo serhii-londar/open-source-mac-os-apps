@@ -4355,6 +4355,28 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/li-zijun/continuous-xuyan/main/docs/assets/logo.png",
+      "languages" : [
+        "python",
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://li-zijun.github.io/continuous-xuyan/",
+      "repo_url" : "https://github.com/li-zijun/continuous-xuyan",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/li-zijun/continuous-xuyan/main/docs/assets/hero-dark.png",
+        "https://raw.githubusercontent.com/li-zijun/continuous-xuyan/main/docs/assets/compare.png",
+        "https://raw.githubusercontent.com/li-zijun/continuous-xuyan/main/docs/assets/flowmap.png"
+      ],
+      "short_description" : "Local-first macOS workbench unifying official Codex, Claude Code, and Antigravity CLIs with native session resume, live multi-pane shared context, Git Worktree isolation, and a 7-stage Auto-Research pipeline.",
+      "title" : "Continuous"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/dustinrue/ControlPlane/main/Resources/cp-icon-source.png",
