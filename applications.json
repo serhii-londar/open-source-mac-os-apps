@@ -22014,6 +22014,23 @@
     },
     {
       "categories" : [
+        "ide",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/socodehq/socode/master/crates/socode-gpui/assets/app-icon-dark.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://socode.dev",
+      "repo_url" : "https://github.com/socodehq/socode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/socodehq/socode/master/docs/media/screenshot.png"
+      ],
+      "short_description" : "Native IDE for working with coding agents such as Claude Code, Codex and Cursor, with a debugger, database client and browser they share with you.",
+      "title" : "SOCode"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
