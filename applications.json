@@ -4686,7 +4686,7 @@
         "menubar",
         "system"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/oozoofrog/cydeck/main/Resources/AppIcon.png",
+      "icon_url" : "https://raw.githubusercontent.com/oozoofrog/cydeck/main/Cydeck/AppIcon.png",
       "languages" : [
         "swift"
       ],
