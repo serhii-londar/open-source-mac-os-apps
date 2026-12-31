@@ -20149,6 +20149,22 @@
     },
     {
       "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/youssef-mohamed07/release-desk/main/desktop/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.youssefmohamed.dev/apps/release-desk",
+      "repo_url" : "https://github.com/youssef-mohamed07/release-desk",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Builds, signs and uploads Flutter apps to the App Store, TestFlight, Google Play, Huawei AppGallery and the Microsoft Store, fills in the release notes and submits for review.",
+      "title" : "Release Desk"
+    },
+    {
+      "categories" : [
         "terminal",
         "utilities"
       ],
