@@ -345,6 +345,24 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/brand/tile.svg",
+      "languages" : [
+        "swift",
+        "go"
+      ],
+      "official_site" : "https://github.com/evanmroche/agent-sign",
+      "repo_url" : "https://github.com/evanmroche/agent-sign",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/desk-overview.png"
+      ],
+      "short_description" : "Approve SSH logins and Git signatures of coding agents with Touch ID or a YubiKey, through a relay that you host.",
+      "title" : "Agent Sign"
+    },
+    {
+      "categories" : [
         "development/other-development",
         "productivity"
       ],
