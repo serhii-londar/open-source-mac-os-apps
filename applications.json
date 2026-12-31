@@ -1313,10 +1313,10 @@
       "official_site" : "https://tryarras.tech/",
       "repo_url" : "https://github.com/yashashwi-s/Arras",
       "screenshots" : [
-        "https://raw.githubusercontent.com/yashashwi-s/Arras/main/assets/collages-2.5.0.webp",
-        "https://tryarras.tech/puremac/arras/features/slideshow-layers.webp"
+        "https://tryarras.tech/puremac/arras/2.6/mac-desktop.webp",
+        "https://tryarras.tech/puremac/arras/features/collages.webp"
       ],
-      "short_description" : "Desktop photo widgets and editable collages with slideshows and adjustable layers.",
+      "short_description" : "Desktop photo widgets that keep every photo in its own shape, with editable collages, slideshows and stickers.",
       "title" : "Arras"
     },
     {
