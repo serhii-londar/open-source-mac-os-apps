@@ -8827,6 +8827,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/youssef-mohamed07/halo/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.youssefmohamed.dev/apps/halo",
+      "repo_url" : "https://github.com/youssef-mohamed07/halo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/youssef-mohamed07/halo/main/docs/images/home.png",
+        "https://raw.githubusercontent.com/youssef-mohamed07/halo/main/docs/images/system.png",
+        "https://raw.githubusercontent.com/youssef-mohamed07/halo/main/docs/images/controls.png"
+      ],
+      "short_description" : "Control center in the MacBook notch: now playing, system stats, quick switches, screenshots and recording, a color picker, prayer times and a file shelf.",
+      "title" : "Halo"
+    },
+    {
+      "categories" : [
         "window-management",
         "menubar",
         "utilities"
