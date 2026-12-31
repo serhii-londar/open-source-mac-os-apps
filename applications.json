@@ -5649,6 +5649,25 @@
       "title" : "DisplayLatch"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6785437932",
+      "categories" : [
+        "productivity",
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/joanmarcriera/distavo/main/apple/Resources/Assets.xcassets/AppIcon.appiconset/icon_512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://distavo.com",
+      "repo_url" : "https://github.com/joanmarcriera/distavo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/joanmarcriera/distavo/main/docs/screenshots/1.18-notes-window/01-notes-window.jpg"
+      ],
+      "short_description" : "Menu bar app that records meetings, transcribes them on the device and writes Markdown notes with a local Ollama model.",
+      "title" : "Distavo"
+    },
+    {
       "categories" : [
         "notes"
       ],
