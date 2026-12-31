@@ -23105,6 +23105,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Saba-Burduli/swipewheel/main/Resources/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Saba-Burduli/swipewheel",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that makes a regular mouse wheel swipe like a trackpad in iPhone Mirroring.",
+      "title" : "Swipewheel"
+    },
+    {
+      "categories" : [
         "browser",
         "menubar"
       ],
