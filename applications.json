@@ -23055,6 +23055,24 @@
     },
     {
       "categories" : [
+        "development/ios--macos",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ivan-magda/swift-dead-code",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ivan-magda/swift-dead-code/main/docs/assets/demo.gif",
+        "https://raw.githubusercontent.com/ivan-magda/swift-dead-code/main/docs/assets/check.png"
+      ],
+      "short_description" : "Command-line tool that finds unused code, imports, dependencies, files and assets in SwiftPM packages and Xcode projects.",
+      "title" : "swift-dead-code"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://swiftbar.app/images/icon.png",
