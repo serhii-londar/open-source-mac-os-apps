@@ -27275,6 +27275,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/zwsn/Zap/main/Zap/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zwsn/Zap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zwsn/Zap/main/docs/screenshots/launcher-apps.png",
+        "https://raw.githubusercontent.com/zwsn/Zap/main/docs/screenshots/clipboard-history.png"
+      ],
+      "short_description" : "Native macOS app launcher with fuzzy and Pinyin search, clipboard history, a calculator, and custom web searches.",
+      "title" : "Zap"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
