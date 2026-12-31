@@ -23803,6 +23803,25 @@
     },
     {
       "categories" : [
+        "vpn--proxy",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/seeeeeeong/tetherless/main/macos/Resources/AppIcon.svg",
+      "languages" : [
+        "swift",
+        "shell",
+        "kotlin"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/seeeeeeong/tetherless",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/seeeeeeong/tetherless/main/docs/images/states.png"
+      ],
+      "short_description" : "Sends a Mac's traffic through an app on an Android phone, so it uses the phone's own data instead of the hotspot allowance.",
+      "title" : "Tetherless"
+    },
+    {
+      "categories" : [
         "images",
         "menubar",
         "utilities"
