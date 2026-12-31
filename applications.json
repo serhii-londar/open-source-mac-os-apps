@@ -12235,6 +12235,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://www.shubhamnigam.com/tools/local-llm-picker",
+      "repo_url" : "https://github.com/richexplorer/local-llm-picker-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Lists the small open-weight LLMs that fit your Mac's unified memory or a GPU's VRAM for a chosen use case, context length and quantization, with a memory estimate for each, fully offline.",
+      "title" : "Local LLM Picker"
+    },
+    {
+      "categories" : [
         "audio",
         "menubar"
       ],
