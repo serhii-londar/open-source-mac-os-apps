@@ -1302,11 +1302,12 @@
       "title" : "Aris"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6824271927",
       "categories" : [
         "images",
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/yashashwi-s/Arras/main/Sources/App/Assets.xcassets/AppIcon.appiconset/icon_128%402x.png",
+      "icon_url" : "https://raw.githubusercontent.com/yashashwi-s/Arras/main/Sources/Mobile/App/MobileAssets.xcassets/MobileIcon.appiconset/Arras.png",
       "languages" : [
         "swift"
       ],
