@@ -19977,6 +19977,24 @@
     },
     {
       "categories" : [
+        "downloader",
+        "sharing-files"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/meqiangxu/PurePT/main/Assets/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/meqiangxu/PurePT",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/meqiangxu/PurePT/main/Assets/readme/showcase-main.png",
+        "https://raw.githubusercontent.com/meqiangxu/PurePT/main/Assets/readme/showcase-analytics.png"
+      ],
+      "short_description" : "Native SwiftUI Private Tracker (PT) client for Transmission and qBittorrent with fail-closed PT Safe Mode, H&R guardrails, and multi-server Fleet management.",
+      "title" : "PurePT"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity",
         "menubar"
