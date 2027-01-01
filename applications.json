@@ -21082,6 +21082,26 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/open-string/Separatit/main/docs/media/icon.png",
+      "languages" : [
+        "swift",
+        "cpp",
+        "c"
+      ],
+      "official_site" : "https://openstring.fyi/",
+      "repo_url" : "https://github.com/open-string/Separatit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/open-string/Separatit/main/docs/media/mixer-dark.png",
+        "https://raw.githubusercontent.com/open-string/Separatit/main/docs/media/drum-pads-dark.png"
+      ],
+      "short_description" : "Isolate vocals, bass or drums from system audio in real time and record a practice take with the backing mix.",
+      "title" : "Separatit"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "",
