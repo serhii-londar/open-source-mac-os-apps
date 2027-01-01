@@ -6128,6 +6128,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Lunar13737/ds-control/main/site/icons/apple-touch-icon.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://lunar13737.github.io/ds-control/",
+      "repo_url" : "https://github.com/Lunar13737/ds-control",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Lunar13737/ds-control/main/docs/readme/en/aida.webp",
+        "https://raw.githubusercontent.com/Lunar13737/ds-control/main/docs/readme/en/themes.jpg"
+      ],
+      "short_description" : "Uses a PS5 DualSense controller as a mouse, a voice-typing key, and an approval button for what agents such as Claude Code and Codex do on your computer.",
+      "title" : "DS Control"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
