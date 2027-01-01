@@ -14325,6 +14325,24 @@
     },
     {
       "categories" : [
+        "video",
+        "player"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fancydirty/mediary-scout/main/apps/desktop/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "https://mediaryscout.app/",
+      "repo_url" : "https://github.com/fancydirty/mediary-scout",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fancydirty/mediary-scout/main/docs/images/library.png"
+      ],
+      "short_description" : "Organize movies and TV shows across cloud drives and play them directly with the bundled mpv player.",
+      "title" : "Mediary Scout"
+    },
+    {
+      "categories" : [
         "database"
       ],
       "icon_url" : "",
