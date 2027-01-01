@@ -12071,6 +12071,16 @@
       "title" : "LiteEdit"
     },
     {
+      "categories" : ["productivity", "utilities"],
+      "icon_url" : "https://raw.githubusercontent.com/NYCXAM/little-lull/main/site/public/apple-touch-icon.png",
+      "languages" : ["javascript", "python", "swift", "rust", "c++"],
+      "official_site" : "https://little-lull.maxcai.dev/en/",
+      "repo_url" : "https://github.com/NYCXAM/little-lull",
+      "screenshots" : ["https://raw.githubusercontent.com/NYCXAM/little-lull/main/docs/images/en/main.webp"],
+      "short_description" : "An open-source break reminder that adapts to your activity.",
+      "title" : "Little Lull"
+    },
+    {
       "categories" : [
         "productivity"
       ],
