@@ -10021,6 +10021,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/YakupEmreYerli/IconShuffle/main/docs/assets/logo.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://iconshuffle.app",
+      "repo_url" : "https://github.com/YakupEmreYerli/IconShuffle",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/YakupEmreYerli/IconShuffle/main/docs/assets/ui-light.png",
+        "https://raw.githubusercontent.com/YakupEmreYerli/IconShuffle/main/docs/assets/ui-dark.png"
+      ],
+      "short_description" : "Rearrange your iPhone home screen from your Mac: drag real icons between pages and folders, or ask an AI agent via MCP, with backup and rollback.",
+      "title" : "IconShuffle"
+    },
+    {
+      "categories" : [
         "ide",
         "editors"
       ],
