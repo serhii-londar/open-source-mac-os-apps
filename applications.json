@@ -17020,6 +17020,24 @@
     },
     {
       "categories" : [
+        "wallpaper",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/crueber/apple-omarchy-themes/main/site/icon-512.png",
+      "languages" : [
+        "go"
+      ],
+      "official_site" : "https://crueber.github.io/apple-omarchy-themes/",
+      "repo_url" : "https://github.com/crueber/apple-omarchy-themes",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/crueber/apple-omarchy-themes/main/assets/screenshots/explore.webp",
+        "https://raw.githubusercontent.com/crueber/apple-omarchy-themes/main/assets/screenshots/detail-drawer.webp"
+      ],
+      "short_description" : "Menu bar app to browse, preview, and apply 900+ Omarchy themes and animated video wallpapers.",
+      "title" : "Omarchy Themes for Mac"
+    },
+    {
+      "categories" : [
         "productivity",
         "development"
       ],
