@@ -19187,6 +19187,24 @@
     },
     {
       "categories" : [
+        "development",
+        "development/web-development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/847850277/postman-gpui/main/assets/icons/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/847850277/postman-gpui",
+      "repo_url" : "https://github.com/847850277/postman-gpui",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/847850277/postman-gpui/main/assets/readme/tour-en-poster.png",
+        "https://raw.githubusercontent.com/847850277/postman-gpui/main/assets/readme/e2e-demo-poster.png"
+      ],
+      "short_description" : "Native cross-platform HTTP client built with Rust and GPUI, plus a single-binary CLI and MCP server for Git-native HTTP and SQL end-to-end testing.",
+      "title" : "Postman GPUI"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
