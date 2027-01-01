@@ -8268,6 +8268,25 @@
       "categories" : [
         "development/git"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/jrmy-dev/gitsu/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://gitsu.byjrmy.dev",
+      "repo_url" : "https://github.com/jrmy-dev/gitsu",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jrmy-dev/gitsu/main/docs/assets/graph-dark.png",
+        "https://raw.githubusercontent.com/jrmy-dev/gitsu/main/docs/assets/merge-tool.png",
+        "https://raw.githubusercontent.com/jrmy-dev/gitsu/main/docs/assets/staging-lines.png"
+      ],
+      "short_description" : "Git client with a commit graph, interactive rebase, line-level staging and a three-way merge tool.",
+      "title" : "Gitsu"
+    },
+    {
+      "categories" : [
+        "development/git"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/git-up/GitUp/master/GitUp/Application/Application.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "languages" : [
         "objective_c"
