@@ -4413,6 +4413,22 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://conquerorsengine.com/icon.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://conquerorsengine.com",
+      "repo_url" : "https://github.com/conquerorsengine/conqueror",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/conquerorsengine/conqueror/main/Resources/EngineImages/EI/Editor.png"
+      ],
+      "short_description" : "2D and 3D game engine with an editor. Games can be scripted in its own languages, C#, Python, Java, C++, Rust or Zig.",
+      "title" : "Conqueror's Engine"
+    },
+    {
+      "categories" : [
         "development",
         "development/other-development"
       ],
