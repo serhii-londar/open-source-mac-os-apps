@@ -17843,6 +17843,27 @@
     },
     {
       "categories" : [
+        "graphics",
+        "ai"
+      ],
+      "icon_url" : "https://outprinted.com/apple-touch-icon.png",
+      "languages" : [
+        "typescript",
+        "python",
+        "cpp"
+      ],
+      "official_site" : "https://outprinted.com",
+      "repo_url" : "https://github.com/outprinted/outprinted",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/outprinted/outprinted/main/docs/mount-sliced.webp",
+        "https://raw.githubusercontent.com/outprinted/outprinted/main/docs/tab-try.webp",
+        "https://raw.githubusercontent.com/outprinted/outprinted/main/docs/tab-stress.webp"
+      ],
+      "short_description" : "Open-source local-first parametric 3D CAD desktop app and MCP server built on build123d, MuJoCo physics, linear-elastic FEA, and OrcaSlicer for turning coding-agent prompts into printable STEP, STL, and 3MF parts.",
+      "title" : "outprinted"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
