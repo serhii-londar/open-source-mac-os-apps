@@ -22299,6 +22299,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/VishnuSrivatsava/SocketSweep/main/src-tauri/icons/128x128@2x.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "cpp"
+      ],
+      "official_site" : "https://vishnusrivatsava.github.io/SocketSweep/",
+      "repo_url" : "https://github.com/VishnuSrivatsava/SocketSweep",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/VishnuSrivatsava/SocketSweep/main/assets/tree.png",
+        "https://raw.githubusercontent.com/VishnuSrivatsava/SocketSweep/main/assets/clear.png"
+      ],
+      "short_description" : "Fast Android storage analyzer over USB/ADB with treemap, duplicate finder, safe cleanup, and two-way file transfers.",
+      "title" : "SocketSweep"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
