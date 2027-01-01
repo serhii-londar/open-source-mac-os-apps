@@ -24467,22 +24467,22 @@
       "title" : "Vibe"
     },
     {
-      "categories": [
+      "categories" : [
         "keyboard",
         "utilities"
       ],
-      "icon_url": "https://raw.githubusercontent.com/stevedat/VieLotus-IM/main/docs/assets/app-icon-512x512.png",
-      "languages": [
-        "Swift",
-        "C++"
+      "icon_url" : "https://raw.githubusercontent.com/stevedat/VieLotus-IM/main/docs/assets/app-icon-512x512.png",
+      "languages" : [
+        "swift",
+        "cpp"
       ],
-      "official_site": "https://senboard.app",
-      "repo_url": "https://github.com/stevedat/VieLotus-IM",
-      "screenshots": [
+      "official_site" : "https://senboard.app",
+      "repo_url" : "https://github.com/stevedat/VieLotus-IM",
+      "screenshots" : [
         "https://raw.githubusercontent.com/stevedat/VieLotus-IM/main/docs/assets/og-image-en.png"
       ],
-      "short_description": "Native Vietnamese and multilingual input method built on InputMethodKit with Telex/VNI, Smart Bilingual detection, and no Accessibility permission required.",
-      "title": "VieLotus (SenBoard)"
+      "short_description" : "Native Vietnamese and multilingual input method built on InputMethodKit with Telex/VNI, Smart Bilingual detection, and no Accessibility permission required.",
+      "title" : "VieLotus (SenBoard)"
     },
     {
       "categories" : [
