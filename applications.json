@@ -24399,6 +24399,23 @@
     },
     {
       "categories" : [
+        "development/ios--macos",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/AdeptusAstartes/TapCap/master/docs/Media/Logo/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://tapcap.dev",
+      "repo_url" : "https://github.com/AdeptusAstartes/TapCap",
+      "screenshots" : [
+        "https://tapcap.dev/media/app.webp"
+      ],
+      "short_description" : "Shows every touch in a UI automation with customizable Metal shader effects, and records it as an App Store preview or demo video.",
+      "title" : "TapCap"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Yvsleyen00941/Tape/main/icon.png",
