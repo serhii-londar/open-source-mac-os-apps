@@ -5869,6 +5869,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/maralski/dory2-metal/main/docs/logo.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/maralski/dory2-metal",
+      "repo_url" : "https://github.com/maralski/dory2-metal",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/maralski/dory2-metal/main/docs/mesa-sprint.webp"
+      ],
+      "short_description" : "Run NVIDIA’s Dory2.0-4B on Apple silicon from the terminal or serve it through a local API.",
+      "title" : "dory2-metal"
+    },
+    {
+      "categories" : [
         "menubar",
         "system"
       ],
