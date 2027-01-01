@@ -7262,6 +7262,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://keithxc.github.io/floatingball/assets/floatingball-256.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://keithxc.github.io/floatingball/",
+      "repo_url" : "https://github.com/keithxc/floatingball",
+      "screenshots" : [
+        "https://keithxc.github.io/floatingball/assets/og-card.png",
+        "https://keithxc.github.io/floatingball/assets/shot-mm4-quick-deck.webp"
+      ],
+      "short_description" : "Touch-first native floating orb, radial app and window launcher, clipboard deck, and Liquid Glass Control Center for macOS, Linux Wayland, and Windows.",
+      "title" : "FloatingBall"
+    },
+    {
+      "categories" : [
         "development/web-development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/flock-php/flock/main/windows/Flock.Tray/Assets/AppIcon.png",
