@@ -15859,6 +15859,22 @@
     },
     {
       "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nativetactics/native-tactics/main/Resources/icon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://nativetactics.github.io/native-tactics/",
+      "repo_url" : "https://github.com/nativetactics/native-tactics",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nativetactics/native-tactics/main/docs/library-preview.png"
+      ],
+      "short_description" : "Launcher that builds standalone Mac apps for Apple Silicon from your own Switch 1 and Switch 2 game dumps.",
+      "title" : "Native Tactics"
+    },
+    {
+      "categories" : [
         "cryptocurrency",
         "finance"
       ],
