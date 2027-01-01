@@ -15602,6 +15602,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/joejoerey-prog/nissling/main/Design/AppIcon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/joejoerey-prog/nissling",
+      "repo_url" : "https://github.com/joejoerey-prog/nissling",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/joejoerey-prog/nissling/main/Media/nissling-demo.gif"
+      ],
+      "short_description" : "Animated desktop companion that chats through a local Ollama model.",
+      "title" : "Nissling"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
