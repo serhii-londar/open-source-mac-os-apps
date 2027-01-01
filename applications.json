@@ -10574,6 +10574,26 @@
     },
     {
       "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/langwatch/kanban-code/main/assets/app-icon.png",
+      "languages" : [
+        "swift",
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/langwatch/kanban-code",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/langwatch/kanban-code/main/assets/screenshot.webp",
+        "https://raw.githubusercontent.com/langwatch/kanban-code/main/assets/productive-mode.webp"
+      ],
+      "short_description" : "Kanban board for Claude Code, where each card links a session with its git worktree, tmux terminal and GitHub pull request.",
+      "title" : "Kanban Code"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "",
