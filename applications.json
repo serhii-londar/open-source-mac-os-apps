@@ -3138,6 +3138,24 @@
     },
     {
       "categories" : [
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/danlmrr/capcut-assistant/main/docs/icon.png",
+      "languages" : [
+        "swift",
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/danlmrr/capcut-assistant",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/danlmrr/capcut-assistant/main/docs/workspace.png",
+        "https://raw.githubusercontent.com/danlmrr/capcut-assistant/main/docs/workspace-ru.png"
+      ],
+      "short_description" : "Create offline rough cuts from narration, scripts and footage, inspect CapCut drafts and export subtitles.",
+      "title" : "CapCut Assistant"
+    },
+    {
+      "categories" : [
         "social-networking"
       ],
       "icon_url" : "https://raw.githubusercontent.com/sindresorhus/caprine/main/media/AppIcon-readme.png",
