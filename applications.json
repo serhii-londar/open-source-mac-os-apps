@@ -16711,23 +16711,6 @@
     },
     {
       "categories" : [
-        "utilities",
-        "system"
-      ],
-      "icon_url" : "https://leoanimesh.github.io/OpenClean/apple-touch-icon.png",
-      "languages" : [
-        "swift"
-      ],
-      "official_site" : "https://leoanimesh.github.io/OpenClean/",
-      "repo_url" : "https://github.com/leoAnimesh/OpenClean",
-      "screenshots" : [
-        "https://leoanimesh.github.io/OpenClean/assets/smart-scan-results.webp"
-      ],
-      "short_description" : "Free Mac cleaner that explains each item, quarantines what it removes for undo, and includes an app uninstaller, disk map and menu bar monitor.",
-      "title" : "OpenClean"
-    },
-    {
-      "categories" : [
         "chat",
         "productivity",
         "ai"
@@ -16743,6 +16726,23 @@
       ],
       "short_description" : "Installs and runs the OpenClaw AI agent without a terminal, so your own assistant answers in WhatsApp, Telegram, Slack and Discord, with local Ollama models or your own account.",
       "title" : "OpenClaw Easy"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://leoanimesh.github.io/OpenClean/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://leoanimesh.github.io/OpenClean/",
+      "repo_url" : "https://github.com/leoAnimesh/OpenClean",
+      "screenshots" : [
+        "https://leoanimesh.github.io/OpenClean/assets/smart-scan-results.webp"
+      ],
+      "short_description" : "Free Mac cleaner that explains each item, quarantines what it removes for undo, and includes an app uninstaller, disk map and menu bar monitor.",
+      "title" : "OpenClean"
     },
     {
       "categories" : [
