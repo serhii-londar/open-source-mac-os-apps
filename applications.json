@@ -10257,6 +10257,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/instrument-org/instrument/main/.github/assets/app-icon-stylized.png",
+      "languages" : [
+        "typescript",
+        "javascript"
+      ],
+      "official_site" : "https://instrument.work/?utm_source=open-source-mac-os-apps&utm_content=home",
+      "repo_url" : "https://github.com/instrument-org/instrument",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/instrument-org/instrument/main/.github/assets/readme-native-files.webp",
+        "https://raw.githubusercontent.com/instrument-org/instrument/main/.github/assets/readme-native-verizon.webp"
+      ],
+      "short_description" : "AI workspace that works in hundreds of apps with your own ChatGPT, Claude or Grok subscription, API key or local model, and stores chats and memories as plain text files on your computer.",
+      "title" : "Instrument"
+    },
+    {
+      "categories" : [
         "ide"
       ],
       "icon_url" : "https://raw.githubusercontent.com/JetBrains/intellij-community/master/docs/out/icon-loading-stat.svg",
