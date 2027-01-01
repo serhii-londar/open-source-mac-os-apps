@@ -6344,6 +6344,24 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Azzurriii/egron/main/.github/assets/logo.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://getegron.com",
+      "repo_url" : "https://github.com/Azzurriii/egron",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Azzurriii/egron/main/.github/assets/feature-monitor.png",
+        "https://raw.githubusercontent.com/Azzurriii/egron/main/.github/assets/feature-rules.png",
+        "https://raw.githubusercontent.com/Azzurriii/egron/main/.github/assets/feature-traffic.png"
+      ],
+      "short_description" : "Application firewall and network monitor that shows which servers your apps connect to and lets you allow or block them.",
+      "title" : "Egron"
+    },
+    {
+      "categories" : [
         "menubar",
         "productivity"
       ],
