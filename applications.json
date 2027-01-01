@@ -17980,6 +17980,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/pengby-ai/pengby/main/apps/desktop/assets/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://pengby.com",
+      "repo_url" : "https://github.com/pengby-ai/pengby",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/pengby-ai/pengby/main/.github/assets/desktop-light.png",
+        "https://raw.githubusercontent.com/pengby-ai/pengby/main/.github/assets/tui.png"
+      ],
+      "short_description" : "AI agent for code, browser, research and everyday work that runs on Claude Code, Codex, Antigravity, ACP agents or any model provider, from a desktop app or the terminal.",
+      "title" : "Pengby"
+    },
+    {
+      "categories" : [
         "browser",
         "productivity"
       ],
