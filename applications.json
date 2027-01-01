@@ -7867,15 +7867,15 @@
         "system",
         "menubar"
       ],
-      "icon_url" : "https://raw.githubusercontent.com/monsterminister/gklets/main/docs/icon.png",
+      "icon_url" : "https://raw.githubusercontent.com/pixelziege/gklets/main/docs/icon.png",
       "languages" : [
         "swift"
       ],
-      "official_site" : "https://monsterminister.github.io/gklets/",
-      "repo_url" : "https://github.com/monsterminister/gklets",
+      "official_site" : "https://pixelziege.github.io/gklets/",
+      "repo_url" : "https://github.com/pixelziege/gklets",
       "screenshots" : [
-        "https://raw.githubusercontent.com/monsterminister/gklets/main/docs/desktop.jpg",
-        "https://raw.githubusercontent.com/monsterminister/gklets/main/docs/edit-mode.jpg"
+        "https://raw.githubusercontent.com/pixelziege/gklets/main/docs/desktop.jpg",
+        "https://raw.githubusercontent.com/pixelziege/gklets/main/docs/edit-mode.jpg"
       ],
       "short_description" : "Shows the output of shell commands and pictures on the desktop, a lightweight successor to GeekTool.",
       "title" : "Gklets"
