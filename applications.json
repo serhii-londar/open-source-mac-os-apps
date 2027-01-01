@@ -4262,22 +4262,6 @@
       "title" : "Coluracetam"
     },
     {
-      "categories" : [
-        "development/other-development"
-      ],
-      "icon_url" : "https://conquerorsengine.com/icon.png",
-      "languages" : [
-        "cpp"
-      ],
-      "official_site" : "https://conquerorsengine.com",
-      "repo_url" : "https://github.com/conquerorsengine/conqueror",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/conquerorsengine/conqueror/main/Resources/EngineImages/EI/Editor.png"
-      ],
-      "short_description" : "2D and 3D game engine with an editor. Games can be scripted in its own languages, C#, Python, Java, C++, Rust or Zig.",
-      "title" : "Conqueror's Engine"
-    },
-    {
       "app_store_url" : "https://apps.apple.com/app/apple-store/id6757333924",
       "categories" : [
         "window-management",
@@ -4331,6 +4315,22 @@
       ],
       "short_description" : "Create tasks, manage due dates, and filter with powerful perspectives.",
       "title" : "Condution"
+    },
+    {
+      "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://conquerorsengine.com/icon.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://conquerorsengine.com",
+      "repo_url" : "https://github.com/conquerorsengine/conqueror",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/conquerorsengine/conqueror/main/Resources/EngineImages/EI/Editor.png"
+      ],
+      "short_description" : "2D and 3D game engine with an editor. Games can be scripted in its own languages, C#, Python, Java, C++, Rust or Zig.",
+      "title" : "Conqueror's Engine"
     },
     {
       "categories" : [
