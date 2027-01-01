@@ -18535,6 +18535,26 @@
     },
     {
       "categories" : [
+        "browser",
+        "utilities"
+      ],
+      "icon_url" : "https://kiteretsu903.github.io/pick-via/assets/icon-512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://kiteretsu903.github.io/pick-via/",
+      "repo_url" : "https://github.com/kiteretsu903/pick-via",
+      "screenshots" : [
+        "https://kiteretsu903.github.io/pick-via/assets/screenshots/en/browser-chooser.webp",
+        "https://kiteretsu903.github.io/pick-via/assets/screenshots/en/rules-settings.webp",
+        "https://kiteretsu903.github.io/pick-via/assets/screenshots/en/mail-chooser.webp",
+        "https://kiteretsu903.github.io/pick-via/assets/screenshots/en/files-settings.webp"
+      ],
+      "short_description" : "Browser chooser and router for opening web links, browser profiles, mailto links, and files in the app you pick or match with local rules.",
+      "title" : "PickVia"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
