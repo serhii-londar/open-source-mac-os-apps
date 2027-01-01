@@ -102,6 +102,23 @@
     },
     {
       "categories" : [
+        "development",
+        "development/git"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/build/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://adargit.com/",
+      "repo_url" : "https://github.com/mikelgarciaurbina/adar",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/docs/screenshot.png"
+      ],
+      "short_description" : "Visual Git client for browsing commit history, managing worktrees and reviewing pull requests.",
+      "title" : "Adar"
+    },
+    {
+      "categories" : [
         "extensions"
       ],
       "icon_url" : "https://cdn.adguard.com/public/Adguard/Common/adguard_safari.svg",
