@@ -22143,6 +22143,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/therealjosemaria/SoundMaxxing/main/docs/images/icon.png",
+      "languages" : [
+        "swift",
+        "c"
+      ],
+      "official_site" : "https://github.com/therealjosemaria/SoundMaxxing",
+      "repo_url" : "https://github.com/therealjosemaria/SoundMaxxing",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/therealjosemaria/SoundMaxxing/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/therealjosemaria/SoundMaxxing/main/docs/images/panel-dark.png"
+      ],
+      "short_description" : "Plays your Mac's sound on every speaker at once, in sync: Bluetooth speakers, displays, the Mac's own speakers, and iPhones and iPads through Safari.",
+      "title" : "SoundMaxxing"
+    },
+    {
+      "categories" : [
         "system",
         "utilities"
       ],
