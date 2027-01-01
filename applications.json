@@ -5506,6 +5506,24 @@
     },
     {
       "categories" : [
+        "development",
+        "graphics"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/phil8-li/dezzi/main/desktop/mac/icons/icon-512.png",
+      "languages" : [
+        "javascript",
+        "typescript"
+      ],
+      "official_site" : "https://phil8-li.github.io/dezzi-landing-page/",
+      "repo_url" : "https://github.com/phil8-li/dezzi",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/phil8-li/dezzi/main/docs/images/hero.webp"
+      ],
+      "short_description" : "Visual editor for running React, Next.js, Vite, Angular and HTML apps that sends on-page edits to a local coding agent.",
+      "title" : "Dezzi"
+    },
+    {
+      "categories" : [
         "system"
       ],
       "icon_url" : "",
