@@ -18337,6 +18337,23 @@
     },
     {
       "categories" : [
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/orcunkoraliseri/pandashot/main/src-tauri/icon-source.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://pandashot.app",
+      "repo_url" : "https://github.com/orcunkoraliseri/pandashot",
+      "screenshots" : [
+        "https://pandashot.app/og-image.png"
+      ],
+      "short_description" : "Free, offline screenshot tool for macOS and Windows that saves pixel-exact, searchable PDFs with local OCR (English, Turkish, French).",
+      "title" : "PandaShot"
+    },
+    {
+      "categories" : [
         "downloader",
         "finance"
       ],
