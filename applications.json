@@ -8334,6 +8334,24 @@
         "development",
         "development/git"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/ftuyama/git-light/main/docs/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://ftuyama.github.io/git-light/",
+      "repo_url" : "https://github.com/ftuyama/git-light",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ftuyama/git-light/main/docs/screenshot.png"
+      ],
+      "short_description" : "Free, open-source desktop Git client with a commit graph, staging, interactive rebase and a three-way conflict workspace.",
+      "title" : "Git Light"
+    },
+    {
+      "categories" : [
+        "development",
+        "development/git"
+      ],
       "icon_url" : "",
       "languages" : [
         "cpp",
