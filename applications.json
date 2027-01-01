@@ -18226,6 +18226,24 @@
     },
     {
       "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/trimdev/overwatch/main/docs/logo.svg",
+      "languages" : [
+        "blood"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/trimdev/overwatch",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/trimdev/overwatch/main/docs/strip.png",
+        "https://raw.githubusercontent.com/trimdev/overwatch/main/docs/banner.png"
+      ],
+      "short_description" : "System monitor that shows CPU, GPU, memory, temperature, power, network and disk in a strip beside the Dock.",
+      "title" : "Overwatch"
+    },
+    {
+      "categories" : [
         "ai",
         "development",
         "menubar"
