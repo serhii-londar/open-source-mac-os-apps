@@ -24279,6 +24279,25 @@
     },
     {
       "categories" : [
+        "development",
+        "utilities"
+      ],
+      "icon_url" : "https://keithxc.github.io/tio-gui/assets/tio-gui-icon.png",
+      "languages" : [
+        "c",
+        "cpp"
+      ],
+      "official_site" : "https://keithxc.github.io/tio-gui/",
+      "repo_url" : "https://github.com/keithxc/tio-gui",
+      "screenshots" : [
+        "https://keithxc.github.io/tio-gui/assets/hero-console-dark.png",
+        "https://keithxc.github.io/tio-gui/assets/feature-dual-dark.png"
+      ],
+      "short_description" : "Lightweight cross-platform serial terminal workspace built around tio for embedded developers with auto-reconnect, dual HEX+ASCII, Expect sequences, Modbus RTU, and telemetry plotter.",
+      "title" : "tio-gui"
+    },
+    {
+      "categories" : [
         "terminal",
         "development"
       ],
