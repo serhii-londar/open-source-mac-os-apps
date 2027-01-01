@@ -9685,6 +9685,27 @@
     },
     {
       "categories" : [
+        "ai",
+        "development",
+        "productivity"
+      ],
+      "icon_url" : "https://hsocial.app/media/logo.png",
+      "languages" : [
+        "typescript",
+        "rust",
+        "swift"
+      ],
+      "official_site" : "https://hsocial.app",
+      "repo_url" : "https://github.com/honestTai/hsocial",
+      "screenshots" : [
+        "https://hsocial.app/media/desktop-home.webp",
+        "https://hsocial.app/media/desktop-session.webp"
+      ],
+      "short_description" : "Local-first multi-device AI agent workbench orchestrating 29 engines across macOS, Windows, Linux, iOS, and Android over Noise IK E2EE, with shared MCP Control Center, silent background control, local voice input, and 4K/60fps remote desktop.",
+      "title" : "hsocial"
+    },
+    {
+      "categories" : [
         "development/web-development"
       ],
       "icon_url" : "https://httptoolkit.com/icon-600.png",
