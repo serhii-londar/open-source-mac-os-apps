@@ -1532,6 +1532,23 @@
       "categories" : [
         "audio"
       ],
+      "icon_url" : "https://raw.githubusercontent.com/juanra/audiobook-forge-mac/main/docs/images/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/juanra/audiobook-forge-mac/wiki",
+      "repo_url" : "https://github.com/juanra/audiobook-forge-mac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/juanra/audiobook-forge-mac/main/docs/images/main-light.png",
+        "https://raw.githubusercontent.com/juanra/audiobook-forge-mac/main/docs/images/main-dark.png"
+      ],
+      "short_description" : "Turns folders of MP3, M4A or FLAC files into M4B audiobooks with chapters, details and cover.",
+      "title" : "Audiobook Forge"
+    },
+    {
+      "categories" : [
+        "audio"
+      ],
       "icon_url" : "https://raw.githubusercontent.com/sev7enITA/AudioEnhancerMAX/main/frontend/img/audioenhancermax-logo.png",
       "languages" : [
         "python",
