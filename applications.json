@@ -3832,6 +3832,28 @@
     {
       "categories" : [
         "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/clipo-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://clipo.aluo.app/",
+      "repo_url" : "https://github.com/aluoapp/clipo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/screenshot-light.png",
+        "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/screenshot-dark-actions.png",
+        "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/screenshot-annotation-editor.png",
+        "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/screenshot-quick-access.png",
+        "https://raw.githubusercontent.com/aluoapp/clipo/main/docs/assets/screenshot-settings.png"
+      ],
+      "short_description" : "Ultra-light (~8.7 MB) pure native Swift clipboard manager with scrolling screenshots, annotation editor, offline Vision OCR, screen and GIF recording, and LAN phone sync.",
+      "title" : "Clipo"
+    },
+    {
+      "categories" : [
+        "productivity",
         "menubar",
         "security"
       ],
