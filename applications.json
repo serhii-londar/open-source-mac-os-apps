@@ -5937,6 +5937,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "ai"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/maralski/drama-studio/releases/latest",
+      "repo_url" : "https://github.com/maralski/drama-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/app.png",
+        "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/document-sections.png"
+      ],
+      "short_description" : "Give each character in a script a voice, check the spoken words against the text and export audio locally on Apple silicon.",
+      "title" : "Drama Studio"
+    },
+    {
+      "categories" : [
         "wallpaper",
         "menubar"
       ],
