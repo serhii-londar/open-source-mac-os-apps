@@ -5325,6 +5325,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/keithxc/deskport/main/app/res/icons/512/deskport.png",
+      "languages" : [
+        "cpp"
+      ],
+      "official_site" : "https://keithxc.github.io/deskport/",
+      "repo_url" : "https://github.com/keithxc/deskport",
+      "screenshots" : [
+        "https://keithxc.github.io/deskport/assets/media/desktop-hub-mm4-poster.webp",
+        "https://keithxc.github.io/deskport/assets/media/desktop-adaptive-wmn-poster.webp",
+        "https://keithxc.github.io/deskport/assets/media/terminal-tui-wmnw-poster.webp",
+        "https://keithxc.github.io/deskport/assets/media/web-browser-access-poster.webp"
+      ],
+      "short_description" : "Low-latency remote desktop host and viewer with built-in 5K/Wayland/Windows virtual displays, SSH terminal TUI, and HTTPS WebRTC browser access.",
+      "title" : "DeskPort"
+    },
+    {
+      "categories" : [
         "menubar",
         "vpn--proxy",
         "utilities"
