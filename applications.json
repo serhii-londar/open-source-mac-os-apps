@@ -13129,6 +13129,26 @@
     },
     {
       "categories" : [
+        "finder"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Taro-Hayashi/Lucenfolio/main/Icon/icon.svg",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://github.com/Taro-Hayashi/Lucenfolio",
+      "repo_url" : "https://github.com/Taro-Hayashi/Lucenfolio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Taro-Hayashi/Lucenfolio/main/docs/screenshots/05-stacked.png",
+        "https://raw.githubusercontent.com/Taro-Hayashi/Lucenfolio/main/docs/screenshots/04-side-by-side.png",
+        "https://raw.githubusercontent.com/Taro-Hayashi/Lucenfolio/main/docs/screenshots/02-settings.png",
+        "https://raw.githubusercontent.com/Taro-Hayashi/Lucenfolio/main/docs/screenshots/01-split-view.png"
+      ],
+      "short_description" : "Dual-pane file manager with tabs, horizontal and vertical split views, adjustable background transparency, and custom theme colors.",
+      "title" : "Lucenfolio"
+    },
+    {
+      "categories" : [
         "wallpaper"
       ],
       "icon_url" : "https://raw.githubusercontent.com/jedbrnth-eng/lucid-live-wallpaper/main/icon/AppIcon.png",
