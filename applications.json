@@ -16482,6 +16482,25 @@
     {
       "categories" : [
         "menubar",
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Peppe37/Notcholino/main/docs/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://notcholino.giulapi.dev",
+      "repo_url" : "https://github.com/Peppe37/Notcholino",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Peppe37/Notcholino/main/docs/assets/shots/control-center.png",
+        "https://raw.githubusercontent.com/Peppe37/Notcholino/main/docs/assets/shots/song.png"
+      ],
+      "short_description" : "Notch app you fill yourself with buttons from a plugin store, extensions with their own page, and themes.",
+      "title" : "Notcholino"
+    },
+    {
+      "categories" : [
+        "menubar",
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hungverse/notchtasks/main/.github/assets/icon.png",
