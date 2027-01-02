@@ -8123,6 +8123,27 @@
     },
     {
       "categories" : [
+        "menubar",
+        "sharing-files",
+        "utilities"
+      ],
+      "icon_url" : "https://nainish-rai.github.io/galaxy-link/icon.png",
+      "languages" : [
+        "blood",
+        "java",
+        "c"
+      ],
+      "official_site" : "https://nainish-rai.github.io/galaxy-link/",
+      "repo_url" : "https://github.com/Nainish-Rai/galaxy-link",
+      "screenshots" : [
+        "https://nainish-rai.github.io/galaxy-link/screens-dark.png",
+        "https://nainish-rai.github.io/galaxy-link/panel-and-clipboard.png"
+      ],
+      "short_description" : "Shares clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac.",
+      "title" : "Galaxy Link"
+    },
+    {
+      "categories" : [
         "streaming"
       ],
       "icon_url" : "",
