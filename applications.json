@@ -9213,6 +9213,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "audio",
+        "video",
+        "music"
+      ],
+      "icon_url" : "https://happy-studio.pages.dev/assets/happy-studio-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://happy-studio.pages.dev/",
+      "repo_url" : "https://github.com/Ivan666jjj/happy-studio",
+      "screenshots" : [
+        "https://happy-studio.pages.dev/assets/happy-studio-script.jpg",
+        "https://happy-studio.pages.dev/assets/happy-studio-art.jpg"
+      ],
+      "short_description" : "AI music and film studio that turns one idea into a script, theme song, characters, storyboard shots, and a finished short film.",
+      "title" : "Happy Studio"
+    },
+    {
+      "categories" : [
         "menubar",
         "development"
       ],
