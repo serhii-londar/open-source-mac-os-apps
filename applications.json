@@ -13719,6 +13719,23 @@
     },
     {
       "categories" : [
+        "security",
+        "utilities"
+      ],
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/tjdworud12/MacFaceUnlock",
+      "repo_url" : "https://github.com/tjdworud12/MacFaceUnlock",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tjdworud12/MacFaceUnlock/main/docs/banner.jpg",
+        "https://raw.githubusercontent.com/tjdworud12/MacFaceUnlock/main/docs/demo.gif"
+      ],
+      "short_description" : "Lightweight local face-recognition unlock utility for macOS built with pure Swift and Apple Frameworks, featuring a 5-step setup wizard, KO/EN UI, and a zero-permission SHA-256 Trusted Network Guard.",
+      "title" : "MacFaceUnlock"
+    },
+    {
+      "categories" : [
         "downloader"
       ],
       "icon_url" : "https://raw.githubusercontent.com/Suryansh-Codes2209/Macget/main/Macget/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
