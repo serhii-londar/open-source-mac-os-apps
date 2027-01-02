@@ -867,7 +867,9 @@
       ],
       "official_site" : "",
       "repo_url" : "https://github.com/surfine/Anachronano",
-      "screenshots" : [],
+      "screenshots" : [
+
+      ],
       "short_description" : "Play music on a virtual sixth- or seventh-generation iPod nano running Apple’s original firmware.",
       "title" : "Anachronano"
     },
@@ -13789,21 +13791,22 @@
       "title" : "MacNTop"
     },
     {
-      "categories": [
+      "categories" : [
         "utilities"
       ],
-      "languages": [
+      "icon_url" : "",
+      "languages" : [
         "swift",
         "shell"
       ],
-      "official_site": "https://github.com/mdrzn/macos-screenshot-uploader",
-      "repo_url": "https://github.com/mdrzn/macos-screenshot-uploader",
-      "screenshots": [
+      "official_site" : "https://github.com/mdrzn/macos-screenshot-uploader",
+      "repo_url" : "https://github.com/mdrzn/macos-screenshot-uploader",
+      "screenshots" : [
         "https://raw.githubusercontent.com/mdrzn/macos-screenshot-uploader/main/docs/commands-light.png",
         "https://raw.githubusercontent.com/mdrzn/macos-screenshot-uploader/main/docs/settings.png"
       ],
-      "short_description": "Capture a screenshot, upload it over SSH and paste the remote path into a coding session.",
-      "title": "macOS Screenshot Uploader"
+      "short_description" : "Capture a screenshot, upload it over SSH and paste the remote path into a coding session.",
+      "title" : "macOS Screenshot Uploader"
     },
     {
       "categories" : [
@@ -22869,6 +22872,23 @@
       ],
       "short_description" : "Fast Android storage analyzer over USB/ADB with treemap, duplicate finder, safe cleanup, and two-way file transfers.",
       "title" : "SocketSweep"
+    },
+    {
+      "categories" : [
+        "ide",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/socodehq/socode/master/crates/socode-gpui/assets/app-icon-dark.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://socode.dev",
+      "repo_url" : "https://github.com/socodehq/socode",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/socodehq/socode/master/docs/media/screenshot.png"
+      ],
+      "short_description" : "Native IDE for working with coding agents such as Claude Code, Codex and Cursor, with a debugger, database client and browser they share with you.",
+      "title" : "SOCode"
     },
     {
       "categories" : [
