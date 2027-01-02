@@ -19197,6 +19197,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/Dachacho/picospot",
+      "repo_url" : "https://github.com/Dachacho/picospot",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Dachacho/picospot/main/design/PicoSpot.png"
+      ],
+      "short_description" : "A 1.6 MB pure AppKit standalone macOS menu bar Spotify client powered by headless Spotify Soloist.",
+      "title" : "PicoSpot"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
