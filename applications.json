@@ -20,6 +20,23 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/marekkijo/7zip-mac/main/Sources/Shared/Assets.xcassets/AppIcon.appiconset/icon_512.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/marekkijo/7zip-mac",
+      "repo_url" : "https://github.com/marekkijo/7zip-mac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/marekkijo/7zip-mac/main/docs/images/archive-window.png",
+        "https://raw.githubusercontent.com/marekkijo/7zip-mac/main/docs/images/add-to-archive.png"
+      ],
+      "short_description" : "Native port of the 7-Zip File Manager. Browse archives before extracting, Finder menu and checksums.",
+      "title" : "7-Zip for Mac"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "system",
