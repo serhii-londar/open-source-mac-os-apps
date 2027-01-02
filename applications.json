@@ -950,6 +950,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "sharing-files",
+        "utilities"
+      ],
+      "icon_url" : "https://andromac.dev/images/apple-touch-icon.png",
+      "languages" : [
+        "swift",
+        "kotlin"
+      ],
+      "official_site" : "https://andromac.dev/",
+      "repo_url" : "https://github.com/anilmetin0/AndroMac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/anilmetin0/AndroMac/main/docs/images/hero-en.webp"
+      ],
+      "short_description" : "Links an Android phone with a Mac: notifications with replies, clipboard, files, calls and phone apps in their own windows.",
+      "title" : "AndroMac"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
