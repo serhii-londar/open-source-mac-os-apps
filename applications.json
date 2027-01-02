@@ -2261,6 +2261,23 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/naluthi/BetterClippy/main/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/naluthi/BetterClippy",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/naluthi/BetterClippy/main/assets/dropdown.png",
+        "https://raw.githubusercontent.com/naluthi/BetterClippy/main/assets/history-window.png"
+      ],
+      "short_description" : "Menu bar clipboard history with number-key selection, search, saved sections and a paste queue.",
+      "title" : "BetterClippy"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "streaming"
