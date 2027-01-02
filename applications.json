@@ -14284,6 +14284,24 @@
     },
     {
       "categories" : [
+        "terminal",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kartinul/manotify/main/Resources/AppIcon-preview.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://manotify.kartinul.me",
+      "repo_url" : "https://github.com/kartinul/manotify",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kartinul/manotify/main/docs/post/icons.png",
+        "https://raw.githubusercontent.com/kartinul/manotify/main/docs/ship.gif"
+      ],
+      "short_description" : "Command-line tool that sends native notifications with any SF Symbol or image as the icon, plus buttons and typed replies that scripts can wait for.",
+      "title" : "manotify"
+    },
+    {
+      "categories" : [
         "productivity"
       ],
       "icon_url" : "",
