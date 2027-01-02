@@ -1076,8 +1076,8 @@
   }
 
   function sortApps(apps) {
-    // When searching, rank by search relevance first, then by stars
-    if (state.query && (state.sort === "stars-desc" || state.sort === "name-asc")) {
+    // Use relevance for the default search order, but honor explicit name sorting.
+    if (state.query && state.sort === "stars-desc") {
       return apps.slice().sort((a, b) => {
         const diff = computeSearchScore(b, state.query) - computeSearchScore(a, state.query);
         if (diff !== 0) return diff;
