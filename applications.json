@@ -8736,6 +8736,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/nirtamir2/glance/main/site/icon.png",
+      "languages" : [
+        "objective_c",
+        "cpp"
+      ],
+      "official_site" : "https://glance.nirtamir.com",
+      "repo_url" : "https://github.com/nirtamir2/glance",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/nirtamir2/glance/main/site/social.png"
+      ],
+      "short_description" : "Live captions for Mac system audio or the microphone in 94 languages, with optional on-device translation into your language.",
+      "title" : "Glance"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "terminal"
