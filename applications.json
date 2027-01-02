@@ -2730,6 +2730,27 @@
     },
     {
       "categories" : [
+        "sharing-files",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Mohi1038/bridge/main/fastlane/metadata/android/en-US/images/icon.png",
+      "languages" : [
+        "go",
+        "typescript",
+        "kotlin"
+      ],
+      "official_site" : "https://mohi1038.github.io/bridge/",
+      "repo_url" : "https://github.com/Mohi1038/bridge",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Mohi1038/bridge/main/docs/assets/screenshot-desktop-inbox.png",
+        "https://raw.githubusercontent.com/Mohi1038/bridge/main/docs/assets/screenshot-scan-transfer.png",
+        "https://raw.githubusercontent.com/Mohi1038/bridge/main/docs/assets/screenshot-webshare.png"
+      ],
+      "short_description" : "Local-first file transfer, OCR inbox, image clipboard, 2FA OTP mirroring, and zero-knowledge mTLS 1.3 relay for macOS and Android.",
+      "title" : "Bridge"
+    },
+    {
+      "categories" : [
         "productivity",
         "development"
       ],
