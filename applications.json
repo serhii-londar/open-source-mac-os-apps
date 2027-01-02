@@ -24216,7 +24216,9 @@
       "icon_url" : "https://raw.githubusercontent.com/poise52/USBview-HS/main/assets/logo.png",
       "languages" : [
         "swift",
-        "haskell"
+        "haskell",
+        "vue",
+        "typescript"
       ],
       "official_site" : "https://amaecp.xyz/USBview-HS/",
       "repo_url" : "https://github.com/poise52/USBview-HS",
