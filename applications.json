@@ -1855,6 +1855,25 @@
     },
     {
       "categories" : [
+        "database",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/okan/bakrac/main/src/assets/bakrac-mark.svg",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://github.com/okan/bakrac",
+      "repo_url" : "https://github.com/okan/bakrac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/okan/bakrac/main/docs/screenshot-light.png",
+        "https://raw.githubusercontent.com/okan/bakrac/main/docs/screenshot-dark.png"
+      ],
+      "short_description" : "Desktop console for Elasticsearch with Query DSL autocomplete, inline mapping diagnostics, and macOS Keychain connection storage.",
+      "title" : "Bakrac"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/balena-io/etcher/master/assets/icon.png",
