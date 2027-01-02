@@ -19346,6 +19346,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://heypippa.app/icon-512.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "macos_version" : "26.2",
+      "official_site" : "https://heypippa.app/en/",
+      "repo_url" : "https://github.com/tschnorpfeil/pippa",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/tschnorpfeil/pippa/main/docs/images/window-light.png",
+        "https://raw.githubusercontent.com/tschnorpfeil/pippa/main/docs/images/island-send.png"
+      ],
+      "short_description" : "A free, open-source native AI agent for macOS that runs locally via oMLX and acts on files, Mail, Calendar, and websites with one-click Undo and no Full Disk Access.",
+      "title" : "Pippa"
+    },
+    {
+      "categories" : [
         "audio",
         "music",
         "menubar"
