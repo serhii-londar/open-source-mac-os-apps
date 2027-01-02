@@ -17866,6 +17866,25 @@
     },
     {
       "categories" : [
+        "development",
+        "ai"
+      ],
+      "icon_url" : "https://openprogram.io/docs/images/logo.png",
+      "languages" : [
+        "python",
+        "typescript"
+      ],
+      "official_site" : "https://openprogram.io",
+      "repo_url" : "https://github.com/Fzkuji/OpenProgram",
+      "screenshots" : [
+        "https://openprogram.io/docs/images/agents-one-window.png",
+        "https://openprogram.io/docs/images/chat_edit.png"
+      ],
+      "short_description" : "Runs Claude Code, Codex, Gemini CLI and your own agents side by side, with a sidebar that shows which are running and which need you.",
+      "title" : "OpenProgram"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar"
       ],
