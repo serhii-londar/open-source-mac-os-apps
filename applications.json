@@ -13615,6 +13615,24 @@
     },
     {
       "categories" : [
+        "finder",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "shell"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/sherman-yang/mac-finder-menu",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/sherman-yang/mac-finder-menu/main/docs/social-preview.png"
+      ],
+      "short_description" : "Finder extension that runs your own shell scripts from the top level of the right-click menu. Includes Open in VS Code and APFS transparent compression.",
+      "title" : "mac-finder-menu"
+    },
+    {
+      "categories" : [
         "system",
         "menubar"
       ],
