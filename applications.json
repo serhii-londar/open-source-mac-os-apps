@@ -21783,6 +21783,24 @@
     },
     {
       "categories" : [
+        "development",
+        "development/git"
+      ],
+      "icon_url" : "https://www.seamerge.app/images/seamerge-app-icon-240.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://www.seamerge.app/",
+      "repo_url" : "https://github.com/cykedev/seamerge",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cykedev/seamerge/main/Documentation/Images/screenshot-merge-light.png",
+        "https://raw.githubusercontent.com/cykedev/seamerge/main/Documentation/Images/screenshot-collection-light.png"
+      ],
+      "short_description" : "Native diff and three-way merge tool for Git that also compares folders, images and binary files.",
+      "title" : "Seamerge"
+    },
+    {
+      "categories" : [
         "browser"
       ],
       "icon_url" : "https://searchbrowser.app/search/apple-touch-icon.png",
