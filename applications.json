@@ -11526,6 +11526,26 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ShiinaLabs/Kipless/main/Kipless/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://shiinalabs.com/kipless/",
+      "app_store_url" : "https://apps.apple.com/us/app/kipless/id6812832674",
+      "repo_url" : "https://github.com/ShiinaLabs/Kipless",
+      "screenshots" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/f6/fa/6bf6faa7-8da1-64d3-b441-684336528907/Kipless__U5546_U5e97_U5ba3_U4f20_U56fe.001.jpeg/1286x804bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/88/24/93882481-8dfd-f8e8-cebc-858afea09b0c/Kipless__U5546_U5e97_U5ba3_U4f20_U56fe.002.jpeg/1286x804bb.jpg"
+      ],
+      "short_description" : "Lightweight menu bar utility for timed system, display, and closed-lid sleep control.",
+      "title" : "Kipless"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
