@@ -19967,6 +19967,25 @@
     },
     {
       "categories" : [
+        "graphics",
+        "utilities"
+      ],
+      "icon_url" : "https://printsilo.app/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://printsilo.app",
+      "repo_url" : "https://github.com/TargiX/PrintSilo",
+      "screenshots" : [
+        "https://printsilo.app/tour/library.webp",
+        "https://printsilo.app/app-plates.webp",
+        "https://printsilo.app/tour/queue.webp"
+      ],
+      "short_description" : "Library for 3D printing files (STL, 3MF) with search, true-scale preview on your printer's bed, duplicate finder and print log.",
+      "title" : "PrintSilo"
+    },
+    {
+      "categories" : [
         "downloader"
       ],
       "icon_url" : "https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/main/assets/brand/png/app-icon-256.png",
