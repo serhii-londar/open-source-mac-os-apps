@@ -1477,6 +1477,28 @@
     },
     {
       "categories" : [
+        "development",
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://assieme.dev",
+      "repo_url" : "https://github.com/MoatCast/assieme",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/overview.gif",
+        "https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/new-team.webp",
+        "https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/findings.webp",
+        "https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/merge.gif"
+      ],
+      "short_description" : "Runs Claude Code and Codex agents as a team of pixel-art musicians, with a git worktree for each agent that edits, a read-only reviewer, and tests before a merge.",
+      "title" : "Assieme"
+    },
+    {
+      "categories" : [
         "terminal"
       ],
       "icon_url" : "https://raw.githubusercontent.com/OpenFabrica/aster/master/site/assets/aster-icon.svg",
