@@ -21185,6 +21185,24 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/uriva/retype/main/site/apple-touch-icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://retype.uriv.me",
+      "repo_url" : "https://github.com/uriva/retype",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/uriva/retype/main/docs/demo.gif"
+      ],
+      "short_description" : "Offline menu bar utility that automatically fixes wrong keyboard layouts (English/Hebrew and English/Russian) and typos as you type.",
+      "title" : "Retype"
+    },
+    {
+      "categories" : [
         "sharing-files"
       ],
       "icon_url" : "",
