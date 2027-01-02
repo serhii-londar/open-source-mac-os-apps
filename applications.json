@@ -21414,6 +21414,23 @@
     },
     {
       "categories" : [
+        "keyboard"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://github.com/poopsterbate/Rustype",
+      "repo_url" : "https://github.com/poopsterbate/Rustype",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/poopsterbate/Rustype/main/docs/mac-light.png",
+        "https://raw.githubusercontent.com/poopsterbate/Rustype/main/docs/mac-dark.png"
+      ],
+      "short_description" : "Offline Pinyin input method for Simplified and Traditional Chinese with on-device learning and typo correction.",
+      "title" : "Rustype"
+    },
+    {
+      "categories" : [
         "games"
       ],
       "icon_url" : "https://raw.githubusercontent.com/SabakiHQ/Sabaki/master/logo.png",
