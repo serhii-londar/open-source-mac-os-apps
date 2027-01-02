@@ -23133,8 +23133,8 @@
       "icon_url" : "https://sniptick.soaring-labs.com/assets/sniptick.png",
       "languages" : [
         "go",
-        "objective-c",
-        "c"
+        "objective_c",
+        "javascript"
       ],
       "official_site" : "https://sniptick.soaring-labs.com/",
       "repo_url" : "https://github.com/SoaringLabs/SnipTick",
