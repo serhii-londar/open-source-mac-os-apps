@@ -5544,21 +5544,21 @@
       "title" : "Deploylight"
     },
     {
-      "categories": [
+      "categories" : [
         "ai",
         "graphics"
       ],
-      "icon_url": "https://designpod.cc/logo.png",
-      "languages": [
+      "icon_url" : "https://designpod.cc/logo.png",
+      "languages" : [
         "typescript"
       ],
-      "official_site": "https://designpod.cc",
-      "repo_url": "https://github.com/zhu482/designpod",
-      "screenshots": [
+      "official_site" : "https://designpod.cc",
+      "repo_url" : "https://github.com/zhu482/designpod",
+      "screenshots" : [
         "https://designpod.cc/share-en.jpg"
       ],
-      "short_description": "Open-source AI design studio with reusable brand design systems (DESIGN.md), curated inspiration library, and multi-media canvas for webpages, posters, and slides.",
-      "title": "DesignPod"
+      "short_description" : "Open-source AI design studio with reusable brand design systems (DESIGN.md), curated inspiration library, and multi-media canvas for webpages, posters, and slides.",
+      "title" : "DesignPod"
     },
     {
       "categories" : [
@@ -11547,6 +11547,7 @@
       "title" : "Kipimo"
     },
     {
+      "app_store_url" : "https://apps.apple.com/us/app/kipless/id6812832674",
       "categories" : [
         "utilities",
         "menubar",
@@ -11557,7 +11558,6 @@
         "swift"
       ],
       "official_site" : "https://shiinalabs.com/kipless/",
-      "app_store_url" : "https://apps.apple.com/us/app/kipless/id6812832674",
       "repo_url" : "https://github.com/ShiinaLabs/Kipless",
       "screenshots" : [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/f6/fa/6bf6faa7-8da1-64d3-b441-684336528907/Kipless__U5546_U5e97_U5ba3_U4f20_U56fe.001.jpeg/1286x804bb.jpg",
@@ -23126,6 +23126,26 @@
     },
     {
       "categories" : [
+        "images",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://sniptick.soaring-labs.com/assets/sniptick.png",
+      "languages" : [
+        "go",
+        "objective_c",
+        "javascript"
+      ],
+      "official_site" : "https://sniptick.soaring-labs.com/",
+      "repo_url" : "https://github.com/SoaringLabs/SnipTick",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SoaringLabs/SnipTick/main/docs/images/readme-cover-en.png"
+      ],
+      "short_description" : "Screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR.",
+      "title" : "SnipTick"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
@@ -26976,14 +26996,21 @@
       "title" : "Vibe"
     },
     {
-        "categories": ["menubar", "utilities"],
-        "icon_url": "https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/icon.png",
-        "languages": ["swift"],
-        "official_site": "https://viberes.app",
-        "repo_url": "https://github.com/m-moravcik/VibeRes",
-        "screenshots": ["https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/root-v4-light.png"],
-        "short_description": "Menu bar resolution switcher with display profiles that apply when you plug in.",
-        "title": "VibeRes"
+      "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://viberes.app",
+      "repo_url" : "https://github.com/m-moravcik/VibeRes",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/m-moravcik/VibeRes/main/docs/screenshots/root-v4-light.png"
+      ],
+      "short_description" : "Menu bar resolution switcher with display profiles that apply when you plug in.",
+      "title" : "VibeRes"
     },
     {
       "categories" : [
