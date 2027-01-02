@@ -654,6 +654,25 @@
       "title" : "AirPoise"
     },
     {
+      "categories": [
+        "sharing-files",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/EvilIrving/nsgo-airsend/main/brand/logo.png",
+      "languages": [
+        "Go"
+      ],
+      "official_site": "https://airsend.onecat.work/",
+      "repo_url": "https://github.com/EvilIrving/nsgo-airsend",
+      "screenshots": [
+        "https://raw.githubusercontent.com/EvilIrving/nsgo-airsend/main/.github/screenshots/app-connected.png",
+        "https://raw.githubusercontent.com/EvilIrving/nsgo-airsend/main/.github/screenshots/app-multipeer.png"
+      ],
+      "short_description": "Local file, Live Photo / Motion Photo, and clipboard transfer across macOS, Windows, Linux, iOS, and Android over mutual TLS 1.3, with a local CLI for scripts and AI agents.",
+      "title": "AirSend"
+    },
+    {
       "categories" : [
         "system",
         "utilities",
