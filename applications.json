@@ -1369,6 +1369,26 @@
     },
     {
       "categories" : [
+        "development/ios--macos"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift",
+        "objective_c",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/insidegui/AssetCatalogTinkerer",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/screenshot.png",
+        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/screenshot_themestore.png",
+        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/quicklook_thumb.png"
+      ],
+      "short_description" : "App that lets you open .car files and browse/extract their images.",
+      "title" : "Asset Catalog Tinkerer"
+    },
+    {
+      "categories" : [
         "development",
         "ai",
         "productivity"
@@ -1388,26 +1408,6 @@
       ],
       "short_description" : "Runs Claude Code and Codex agents as a team of pixel-art musicians, with a git worktree for each agent that edits, a read-only reviewer, and tests before a merge.",
       "title" : "Assieme"
-    },
-    {
-      "categories" : [
-        "development/ios--macos"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "swift",
-        "objective_c",
-        "c"
-      ],
-      "official_site" : "",
-      "repo_url" : "https://github.com/insidegui/AssetCatalogTinkerer",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/screenshot.png",
-        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/screenshot_themestore.png",
-        "https://raw.githubusercontent.com/insidegui/AssetCatalogTinkerer/master/quicklook_thumb.png"
-      ],
-      "short_description" : "App that lets you open .car files and browse/extract their images.",
-      "title" : "Asset Catalog Tinkerer"
     },
     {
       "categories" : [
