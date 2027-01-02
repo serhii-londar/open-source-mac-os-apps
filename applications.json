@@ -2500,6 +2500,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/SwonDev/BloodmarQ/main/arte/icono.png",
+      "languages" : [
+        "blood"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "https://swondev.github.io/BloodmarQ/",
+      "repo_url" : "https://github.com/SwonDev/BloodmarQ",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/SwonDev/BloodmarQ/main/arte/buscar-en.webp",
+        "https://raw.githubusercontent.com/SwonDev/BloodmarQ/main/arte/copia-en.webp"
+      ],
+      "short_description" : "Native bookmark manager with on-device semantic search, offline page archives, and MCP tools for AI agents.",
+      "title" : "BloodmarQ"
+    },
+    {
+      "categories" : [
         "system",
         "utilities",
         "menubar"
