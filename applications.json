@@ -16889,6 +16889,26 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://odybrowser.com/icon.png",
+      "languages" : [
+        "swift",
+        "cpp"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://odybrowser.com/",
+      "repo_url" : "https://github.com/odybrowser/ody",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/01-spaces.webp",
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/02-mini-player.webp",
+        "https://raw.githubusercontent.com/denchiklut/open-source-mac-os-apps/dad48ad5d9f215394e638c14f90e8197cee62ce9/03-split-and-player.webp"
+      ],
+      "short_description" : "Chromium browser with vertical tabs, Peek previews, and support for importing Spaces, nested folders, and Split Views from Arc.",
+      "title" : "Ody"
+    },
+    {
+      "categories" : [
         "chat",
         "development",
         "productivity"
