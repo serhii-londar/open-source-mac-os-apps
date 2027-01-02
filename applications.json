@@ -25820,6 +25820,26 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Neksand/TrueHalo/main/src/assets/logo.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://neksand.github.io/TrueHalo/",
+      "repo_url" : "https://github.com/Neksand/TrueHalo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Neksand/TrueHalo/main/docs/screenshots/main.png",
+        "https://raw.githubusercontent.com/Neksand/TrueHalo/main/docs/screenshots/settings-providers.png"
+      ],
+      "short_description" : "Lightweight native AI screen overlay built with Rust and Tauri 2 for region capture, on-device OCR, and streaming answers with zero telemetry.",
+      "title" : "TrueHalo"
+    },
+    {
+      "categories" : [
         "audio",
         "utilities"
       ],
