@@ -16661,6 +16661,24 @@
     },
     {
       "categories" : [
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://ntfy-mac.jkrumm.com/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://ntfy-mac.jkrumm.com",
+      "repo_url" : "https://github.com/jkrumm/ntfy-mac",
+      "screenshots" : [
+        "https://ntfy-mac.jkrumm.com/shots/panel-light.png",
+        "https://ntfy-mac.jkrumm.com/shots/history-light.png"
+      ],
+      "short_description" : "Native ntfy client with a menu bar panel, searchable history and a JSON CLI for scripts and coding agents.",
+      "title" : "ntfy-mac"
+    },
+    {
+      "categories" : [
         "window-management",
         "keyboard"
       ],
