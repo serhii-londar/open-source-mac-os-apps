@@ -16964,6 +16964,27 @@
     },
     {
       "categories" : [
+        "utilities",
+        "menubar",
+        "finder"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/thtsdaniel/old-habits/main/Resources/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "15.0",
+      "official_site" : "",
+      "repo_url" : "https://github.com/thtsdaniel/old-habits",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/thtsdaniel/old-habits/main/docs/images/red-button.webp",
+        "https://raw.githubusercontent.com/thtsdaniel/old-habits/main/docs/images/cut-and-paste.webp",
+        "https://raw.githubusercontent.com/thtsdaniel/old-habits/main/docs/images/address-bar.webp"
+      ],
+      "short_description" : "Brings Windows habits to a Mac: the red button quits the app, Ctrl+X moves files, and Finder gets an address bar.",
+      "title" : "Old Habits"
+    },
+    {
+      "categories" : [
         "editors/tex",
         "editors/markdown"
       ],
