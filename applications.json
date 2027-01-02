@@ -2202,6 +2202,24 @@
     },
     {
       "categories" : [
+        "images",
+        "productivity"
+      ],
+      "icon_url" : "https://better-screenshot.bugdrop.dev/bugdrop.svg",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://better-screenshot.bugdrop.dev/",
+      "repo_url" : "https://github.com/bugdrophq/better-mac-screenshot",
+      "screenshots" : [
+        "https://better-screenshot.bugdrop.dev/assets/annotate.webp",
+        "https://better-screenshot.bugdrop.dev/assets/report.webp"
+      ],
+      "short_description" : "Capture screenshots, permanently redact private details, pin comments and share annotated images as PDF or Markdown reports.",
+      "title" : "Better Screenshot"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "streaming"
