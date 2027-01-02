@@ -22893,6 +22893,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/zackfounder/skyglide/main/extension/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/zackfounder/skyglide",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zackfounder/skyglide/main/docs/img/banner.png",
+        "https://raw.githubusercontent.com/zackfounder/skyglide/main/docs/img/states-light.png"
+      ],
+      "short_description" : "Voice and text control of Mac apps through Claude or a local model, with an MCP server for Claude chats.",
+      "title" : "Skyglide"
+    },
+    {
+      "categories" : [
         "window-management"
       ],
       "icon_url" : "",
