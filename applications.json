@@ -18221,6 +18221,24 @@
     {
       "categories" : [
         "productivity",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/DinoCodes-Potter/Origin",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/search.png",
+        "https://raw.githubusercontent.com/DinoCodes-Potter/Origin/main/docs/screenshots/themes.png"
+      ],
+      "short_description" : "File search that finds things by name, contents, pictures, where they came from, or a description, with on-device AI.",
+      "title" : "Origin"
+    },
+    {
+      "categories" : [
+        "productivity",
         "development",
         "chat"
       ],
