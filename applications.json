@@ -13112,6 +13112,23 @@
     },
     {
       "categories" : [
+        "development",
+        "terminal"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/LogBrewCo/sdk/895b55798587a9eca5cabf8ebc2bbe8b4d55bd12/assets/brand/logbrew-logo-transparent-512.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://logbrew.co/en",
+      "repo_url" : "https://github.com/LogBrewCo/cli",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Rust CLI for application monitoring and logging with LogBrew. Install SDKs, query errors, logs, traces, metrics, and product analytics from the terminal, or connect any AI coding agent through MCP. Generous free tier, no card needed.",
+      "title" : "LogBrew CLI"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
