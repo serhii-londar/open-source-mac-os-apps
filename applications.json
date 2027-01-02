@@ -37,6 +37,24 @@
     },
     {
       "categories" : [
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Abhiraj-Tulsyan/eighth-rank/v1.0.1/docs/assets/logo-128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://8thrank.app",
+      "repo_url" : "https://github.com/Abhiraj-Tulsyan/eighth-rank",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Abhiraj-Tulsyan/eighth-rank/v1.0.1/docs/assets/screenshot-dark.png",
+        "https://raw.githubusercontent.com/Abhiraj-Tulsyan/eighth-rank/v1.0.1/docs/assets/session-puzzle-teacher.png"
+      ],
+      "short_description" : "Chess trainer with offline play, puzzles from your own games and a shared board for teaching.",
+      "title" : "8th Rank"
+    },
+    {
+      "categories" : [
         "utilities",
         "menubar",
         "system",
