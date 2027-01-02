@@ -7231,6 +7231,25 @@
     },
     {
       "categories" : [
+        "productivity",
+        "notes"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/fjrevoredo/mini-diarium/master/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://fenmark.app/",
+      "repo_url" : "https://github.com/fjrevoredo/mini-diarium",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/fjrevoredo/mini-diarium/master/docs/archive/assets/promotional/flatpak/main.png",
+        "https://raw.githubusercontent.com/fjrevoredo/mini-diarium/master/docs/archive/assets/promotional/flatpak/calendar.png"
+      ],
+      "short_description" : "Offline journal that encrypts your titles and text, with search and imports from Day One, Mini Diary and jrnl.",
+      "title" : "Fenmark"
+    },
+    {
+      "categories" : [
         "ide",
         "editors",
         "development/other-development"
